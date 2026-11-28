@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Botito718 - Matemática e Inglés paso a paso</title>
+<meta name="description" content="Tu asistente para aprender Matemática e Inglés paso a paso. Escuela Provincial N.º 718 Libertad, Rada Tilly.">
+<link rel="icon" href="img/escudo718.png">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<script defer src="vendor/katex/katex.min.js"></script>
+<script defer src="vendor/katex/contrib/auto-render.min.js"></script>
+<style>
+  :root{
+    --azul:#1d3f8f; --azul-osc:#132b63; --celeste:#e8eefb; --amarillo:#ffc83d;
+    --texto:#1f2933; --gris:#5f6b7a; --fondo:#f4f6fb; --blanco:#fff;
+    --radio:16px; --sombra:0 2px 12px rgba(19,43,99,.10);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--fondo);color:var(--texto);
+       display:flex;flex-direction:column;min-height:100dvh}
+  header{background:linear-gradient(120deg,var(--azul-osc),var(--azul));color:#fff;padding:10px 16px;display:flex;align-items:center;gap:12px}
+  header img{width:46px;height:46px;background:#fff;border-radius:50%;padding:3px;flex-shrink:0}
+  header .tit{flex:1;min-width:0}
+  header h1{font-size:1.1rem;margin:0;letter-spacing:.2px}
+  header p{margin:1px 0 0;font-size:.78rem;opacity:.9}
+  header button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;
+       padding:6px 12px;font:inherit;font-size:.78rem;cursor:pointer;white-space:nowrap}
+  .ia{background:#fff6dc;color:#6b4e00;font-size:.78rem;text-align:center;padding:5px 12px;border-bottom:1px solid #f3e2ad}
+  main{flex:1;width:100%;max-width:860px;margin:0 auto;padding:14px;display:flex;flex-direction:column;min-height:0}
+  .oculto{display:none!important}
+  .boton{background:var(--azul);color:#fff;border:none;border-radius:12px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer}
+  .boton:disabled{opacity:.45;cursor:default}
+  .boton.sec{background:var(--celeste);color:var(--azul)}
+  .error{color:#b42318;font-size:.88rem;margin-top:8px}
+
+  /* ---------- Pantalla de ingreso ---------- */
+  #ingreso{max-width:560px;margin:10px auto;background:var(--blanco);border-radius:var(--radio);box-shadow:var(--sombra);padding:22px}
+  #ingreso .robot{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+  #ingreso .robot img{width:70px;height:70px}
+  #ingreso h2{margin:0;font-size:1.3rem;color:var(--azul-osc)}
+  #ingreso p{line-height:1.5}
+  .check{display:flex;gap:10px;align-items:flex-start;background:var(--celeste);border-radius:12px;padding:10px 12px;margin:8px 0;cursor:pointer;font-size:.93rem;line-height:1.4}
+  .check input{margin-top:3px;width:18px;height:18px;flex-shrink:0}
+  #ingreso label.cod{display:block;font-weight:600;margin:14px 0 6px}
+  #ingreso input[type=text]{width:100%;font:inherit;padding:10px 12px;border:1.5px solid #c8d3ea;border-radius:10px}
+  #ingreso .pie{font-size:.8rem;color:var(--gris);margin-top:14px}
+  #ingreso .pie a{color:var(--azul)}
+
+  /* ---------- Chat ---------- */
+  #chat{flex:1;display:flex;flex-direction:column;min-height:0}
+  #mensajes{flex:1;overflow-y:auto;background:var(--blanco);border-radius:var(--radio);box-shadow:var(--sombra);
+       padding:14px;display:flex;flex-direction:column;gap:10px;min-height:260px}
+  .fila{display:flex;gap:8px;align-items:flex-end}
+  .fila.usuario{justify-content:flex-end}
+  .fila .av{width:30px;height:30px;border-radius:50%;background:var(--celeste);flex-shrink:0;padding:2px}
+  .msj{max-width:86%;padding:10px 14px;border-radius:16px;line-height:1.55;overflow-wrap:anywhere}
+  .usuario .msj{background:var(--azul);color:#fff;border-bottom-right-radius:4px;white-space:pre-wrap}
+  .usuario .msj img{display:block;max-width:220px;max-height:220px;border-radius:10px;margin-bottom:6px}
+  .asistente .msj{background:var(--celeste);border-bottom-left-radius:4px}
+  .asistente .msj p{margin:.35em 0}
+  .asistente .msj ul,.asistente .msj ol{margin:.35em 0;padding-left:1.35em}
+  .asistente .msj h4{margin:.6em 0 .2em;font-size:1rem;color:var(--azul-osc)}
+  .asistente .msj code{background:#fff;padding:1px 5px;border-radius:5px}
+  .msj .katex{font-size:1.08em}
+  .msj .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0;margin:.4em 0}
+  .acciones{margin-top:6px;display:flex;gap:6px}
+  .acciones button{background:none;border:none;color:var(--gris);font-size:.75rem;cursor:pointer;padding:2px 4px;text-decoration:underline}
+  .escribiendo{color:var(--gris);font-style:italic}
+  .sugerencias{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 4px;scrollbar-width:thin}
+  .sugerencias button{flex-shrink:0;background:var(--blanco);border:1.5px solid #c8d3ea;color:var(--azul-osc);border-radius:999px;
+       padding:7px 13px;font:inherit;font-size:.85rem;cursor:pointer}
+  .sugerencias button:hover{border-color:var(--azul)}
+  .adjunto{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--gris);margin-top:6px}
+  .adjunto img{height:44px;border-radius:6px}
+  .adjunto button{background:none;border:none;color:#b42318;cursor:pointer;font:inherit;font-size:.82rem}
+  .entrada{display:flex;gap:8px;margin-top:8px;align-items:flex-end}
+  .entrada textarea{flex:1;resize:none;font:inherit;padding:10px 12px;border:1.5px solid #c8d3ea;border-radius:12px;height:52px;max-height:140px}
+  .entrada .clip{background:var(--celeste);color:var(--azul);border:none;border-radius:12px;width:48px;height:48px;font-size:1.25rem;cursor:pointer;flex-shrink:0}
+  .entrada .boton{height:48px}
+
+  /* ---------- Ventanas ---------- */
+  .velo{position:fixed;inset:0;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:16px;z-index:20}
+  .ventana{background:#fff;border-radius:var(--radio);max-width:620px;width:100%;max-height:88dvh;overflow-y:auto;padding:20px 22px;line-height:1.5}
+  .ventana h3{margin-top:0;color:var(--azul-osc)}
+  .ventana h4{margin:14px 0 4px;color:var(--azul)}
+  .ventana ul{padding-left:1.2em;margin:4px 0}
+  .ventana textarea,.ventana select{width:100%;font:inherit;padding:9px 11px;border:1.5px solid #c8d3ea;border-radius:10px;margin:4px 0 10px}
+  .ventana .botones{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+  footer{text-align:center;font-size:.72rem;color:var(--gris);padding:8px 14px 12px;line-height:1.45}
+  footer a{color:var(--azul);cursor:pointer}
+  @media (max-width:560px){ header p{display:none} .msj{max-width:92%} main{padding:10px} }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="img/escudo718.png" alt="Escudo de la Escuela Provincial N.º 718 Libertad">
+  <div class="tit">
+    <h1>Botito718</h1>
+    <p>Matemática e Inglés paso a paso - Escuela N.º 718 "Libertad", Rada Tilly</p>
+  </div>
+  <button id="btn-nueva" class="oculto" type="button" title="Empezar una conversación nueva">Nueva charla</button>
+</header>
+<div class="ia">Botito718 es una inteligencia artificial, no una persona. Puede equivocarse: revisá sus respuestas y consultá a tu docente.</div>
+
+<main>
+  <!-- ===== Pantalla de ingreso ===== -->
+  <section id="ingreso">
+    <div class="robot">
+      <img src="img/escudo718.png" alt="">
+      <div>
+        <h2>¡Hola! Soy Botito718</h2>
+        <div style="color:var(--gris);font-size:.9rem">Tu asistente para aprender Matemática e Inglés paso a paso.</div>
+      </div>
+    </div>
+    <p>Soy un asistente educativo para estudiantes de <b>1.º y 3.º año</b> de la Escuela N.º 718. Te ayudo a comprender, practicar y corregir tus actividades, pero no reemplazo a tus docentes.</p>
+
+    <label class="check"><input type="checkbox" id="c1"> Soy estudiante de la Escuela N.º 718 y tengo 13 años o más.</label>
+    <label class="check"><input type="checkbox" id="c2"> Uso Botito718 con autorización de una persona adulta responsable.</label>
+    <label class="check"><input type="checkbox" id="c3"> Entiendo que es una inteligencia artificial y que no tengo que escribir datos personales (nombre completo, dirección, teléfono, fotos de personas).</label>
+
+    <label class="cod" for="codigo">Código del curso <span style="font-weight:400;color:var(--gris)">(te lo da tu docente)</span></label>
+    <input type="text" id="codigo" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribí el código">
+
+    <div id="error-ingreso" class="error oculto"></div>
+    <div style="margin-top:16px"><button class="boton" id="btn-entrar" type="button" disabled>Empezar</button></div>
+    <div class="pie">Antes de empezar, leé <a href="#" data-abrir="v-uso">Uso responsable y privacidad</a>.</div>
+  </section>
+
+  <!-- ===== Chat ===== -->
+  <section id="chat" class="oculto" aria-live="polite">
+    <div id="mensajes"></div>
+    <div class="sugerencias" id="sugerencias"></div>
+    <div id="adjunto" class="adjunto oculto"><img id="adj-img" alt="Imagen adjunta"><span>Foto lista para enviar</span><button id="adj-quitar" type="button">Quitar</button></div>
+    <div id="error" class="error oculto"></div>
+    <div class="entrada">
+      <button class="clip" id="btn-foto" type="button" title="Adjuntar una foto del ejercicio" aria-label="Adjuntar foto">📷</button>
+      <input type="file" id="archivo" accept="image/*" class="oculto">
+      <textarea id="texto" placeholder="Escribí tu consulta o pegá el ejercicio..." aria-label="Tu mensaje"></textarea>
+      <button class="boton" id="btn-enviar" type="button">Enviar</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Escuela Provincial N.º 718 "Libertad" - Rada Tilly, Chubut<br>
+  Proyecto: Prof. y Mg. Hugo D. Karlau y Mg. Lorena R. D'Andrea - <a data-abrir="v-uso">Uso responsable y privacidad</a>
+</footer>
+
+<!-- ===== Ventana: uso responsable y privacidad ===== -->
+<div class="velo oculto" id="v-uso" role="dialog" aria-modal="true" aria-labelledby="t-uso">
+  <div class="ventana">
+    <h3 id="t-uso">Uso responsable y privacidad</h3>
+    <h4>Qué es Botito718</h4>
+    <p>Es un asistente de inteligencia artificial (funciona con Claude, de la empresa Anthropic) preparado por docentes de la Escuela N.º 718 para acompañar el estudio de Matemática e Inglés de 1.º y 3.º año. No es una persona y puede cometer errores.</p>
+    <h4>Para usarlo bien</h4>
+    <ul>
+      <li>Intentá resolver primero y pedile pistas: así aprendés más.</li>
+      <li>Revisá siempre lo que te responde y, ante cualquier duda, consultá a tu docente.</li>
+      <li>No presentes como propio un trabajo que hizo la IA.</li>
+      <li>Si te sentís mal o algo te preocupa, hablá con una persona adulta de confianza o con el equipo de la escuela. En una emergencia, llamá al 911.</li>
+    </ul>
+    <h4>Tus datos</h4>
+    <ul>
+      <li>No hace falta registrarse ni escribir tu nombre. No escribas datos personales ni subas fotos de personas.</li>
+      <li>El sitio no guarda tus conversaciones: se borran al cerrar o recargar la página.</li>
+      <li>Para responder, cada mensaje se envía al servicio de Anthropic, que no lo usa para entrenar sus modelos.</li>
+      <li>Si una respuesta te pareció incorrecta o inapropiada, tocá "Reportar" debajo de esa respuesta: el reporte llega al equipo docente, sin datos tuyos.</li>
+    </ul>
+    <h4>Para las familias</h4>
+    <p>Botito718 está pensado para estudiantes desde los 13 años, con autorización de una persona adulta responsable. Tiene reglas para mantener contenidos apropiados a la edad, pero ningún filtro es perfecto: les sugerimos acompañar su uso.</p>
+    <div class="botones"><button class="boton" data-cerrar type="button">Entendido</button></div>
+  </div>
+</div>
+
+<!-- ===== Ventana: reportar una respuesta ===== -->
+<div class="velo oculto" id="v-reporte" role="dialog" aria-modal="true" aria-labelledby="t-rep">
+  <div class="ventana">
+    <h3 id="t-rep">Reportar una respuesta</h3>
+    <p style="margin-top:0">Gracias por avisar. El reporte incluye solo la respuesta de Botito718, sin datos tuyos.</p>
+    <label for="rep-motivo"><b>Motivo</b></label>
+    <select id="rep-motivo">
+      <option>La respuesta tiene un error de Matemática o de Inglés</option>
+      <option>La respuesta es inapropiada o me hizo sentir mal</option>
+      <option>No entendí la explicación</option>
+      <option>Otro motivo</option>
+    </select>
+    <label for="rep-detalle"><b>Comentario</b> (opcional, sin datos personales)</label>
+    <textarea id="rep-detalle" rows="3" maxlength="600"></textarea>
+    <div id="rep-estado" class="error oculto"></div>
+    <div class="botones">
+      <button class="boton sec" data-cerrar type="button">Cancelar</button>
+      <button class="boton" id="rep-enviar" type="button">Enviar reporte</button>
+    </div>
+  </div>
+</div>
+
+<!-- Formulario oculto para que Netlify registre los reportes -->
+<form name="reporte" data-netlify="true" netlify-honeypot="campo-trampa" hidden>
+  <input type="hidden" name="form-name" value="reporte">
+  <input name="campo-trampa"><input name="motivo"><textarea name="detalle"></textarea><textarea name="respuesta"></textarea>
+</form>
+
+<script>
+// ============================================================
+//  Botito718 - Lógica de la página
+// ============================================================
+const $ = (id) => document.getElementById(id);
+
+const SUGERENCIAS = [
+  "Necesito ayuda con una actividad de Matemática.",
+  "Ayudame a comprender este texto en inglés.",
+  "¿Podés revisar si resolví bien este problema?",
+  "Quiero practicar el verbo \"to be\".",
+  "Corregí estas oraciones en inglés y explicame mis errores.",
+  "Preparame un diálogo sencillo en inglés.",
+  "Haceme un desafío que combine Matemática e Inglés.",
+  "Dame ejercicios de divisibilidad para practicar.",
+  "Explicame las operaciones combinadas paso a paso.",
+  "Ayudame a estudiar para una evaluación de Matemática."
+];
+
+const BIENVENIDA = "¡Hola! Soy **Botito718**, tu asistente para aprender Matemática e Inglés paso a paso.\n\n" +
+  "Podés escribirme tu consulta, pegar un ejercicio o sacarle una foto con el botón 📷. " +
+  "También podés elegir una de las propuestas de abajo.\n\n¿Con qué querés empezar hoy?";
+
+const estado = { mensajes: [], enviando: false, codigo: "", imagen: null };
+
+// ---------- Almacenamiento liviano (puede fallar en algunos navegadores) ----------
+function guardar(clave, valor){ try{ sessionStorage.setItem(clave, valor); }catch(e){} }
+function leer(clave){ try{ return sessionStorage.getItem(clave); }catch(e){ return null; } }
+
+// ---------- Ventanas ----------
+document.addEventListener("click", (e) => {
+  const abrir = e.target.closest("[data-abrir]");
+  if (abrir){ e.preventDefault(); $(abrir.dataset.abrir).classList.remove("oculto"); }
+  if (e.target.closest("[data-cerrar]") || e.target.classList.contains("velo")){
+    const v = e.target.closest(".velo"); if (v) v.classList.add("oculto");
+  }
+});
+
+// ---------- Ingreso ----------
+function revisarIngreso(){
+  $("btn-entrar").disabled = !($("c1").checked && $("c2").checked && $("c3").checked && $("codigo").value.trim());
+}
+["c1","c2","c3"].forEach((id) => $(id).addEventListener("change", revisarIngreso));
+$("codigo").addEventListener("input", revisarIngreso);
+$("codigo").addEventListener("keydown", (e) => { if (e.key === "Enter" && !$("btn-entrar").disabled) entrar(); });
+$("btn-entrar").addEventListener("click", entrar);
+
+function entrar(){
+  estado.codigo = $("codigo").value.trim();
+  guardar("botito718-codigo", estado.codigo);
+  $("ingreso").classList.add("oculto");
+  $("chat").classList.remove("oculto");
+  $("btn-nueva").classList.remove("oculto");
+  iniciarChat();
+}
+
+// Si ya entró en esta pestaña, se saltea la pantalla de ingreso
+if (leer("botito718-codigo")){ $("codigo").value = leer("botito718-codigo"); entrarDirecto(); }
+function entrarDirecto(){ estado.codigo = $("codigo").value; $("ingreso").classList.add("oculto"); $("chat").classList.remove("oculto"); $("btn-nueva").classList.remove("oculto"); iniciarChat(); }
+
+// ---------- Formato de las respuestas (Markdown simple + fórmulas) ----------
+function escapar(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function enLinea(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/(^|[^*$])\*([^*\s$][^*$]*?)\*(?!\*)/g,"$1<em>$2</em>")
+          .replace(/`([^`]+)`/g,"<code>$1</code>");
+}
+function formatear(texto){
+  // Se protegen las fórmulas en bloque para no partirlas en líneas
+  const bloques = [];
+  texto = texto.replace(/\$\$([\s\S]+?)\$\$/g, (m) => { bloques.push(m); return `\u0000${bloques.length-1}\u0000`; });
+  const lineas = escapar(texto).split("\n");
+  let html = "", lista = null;
+  const cerrar = () => { if (lista){ html += `</${lista}>`; lista = null; } };
+  for (const l of lineas){
+    let m;
+    if ((m = l.match(/^\s*[-*•]\s+(.*)/))){ if (lista !== "ul"){ cerrar(); html += "<ul>"; lista = "ul"; } html += `<li>${enLinea(m[1])}</li>`; }
+    else if ((m = l.match(/^\s*(\d+)[.)]\s+(.*)/))){ if (lista !== "ol"){ cerrar(); html += `<ol start="${m[1]}">`; lista = "ol"; } html += `<li>${enLinea(m[2])}</li>`; }
+    else if ((m = l.match(/^#{1,6}\s+(.*)/))){ cerrar(); html += `<h4>${enLinea(m[1])}</h4>`; }
+    else if (/^\s*(---|\*\*\*)\s*$/.test(l)){ cerrar(); }
+    else if (l.trim() === ""){ cerrar(); }
+    else { cerrar(); html += `<p>${enLinea(l)}</p>`; }
+  }
+  cerrar();
+  return html.replace(/\u0000(\d+)\u0000/g, (m, i) => escapar(bloques[+i]));
+}
+function renderMatematica(el){
+  if (window.renderMathInElement){
+    renderMathInElement(el, { delimiters:[
+      {left:"$$",right:"$$",display:true},{left:"\\[",right:"\\]",display:true},
+      {left:"$",right:"$",display:false},{left:"\\(",right:"\\)",display:false}],
+      throwOnError:false });
+  }
+}
+
+// ---------- Burbujas ----------
+function agregarBurbuja(rol, texto, imagenURL){
+  const fila = document.createElement("div");
+  fila.className = "fila " + rol;
+  if (rol === "asistente"){
+    const av = document.createElement("img"); av.src = "img/escudo718.png"; av.alt = ""; av.className = "av";
+    fila.appendChild(av);
+  }
+  const d = document.createElement("div");
+  d.className = "msj";
+  if (rol === "asistente"){ d.innerHTML = formatear(texto); renderMatematica(d); }
+  else {
+    if (imagenURL){ const im = document.createElement("img"); im.src = imagenURL; im.alt = "Foto enviada"; d.appendChild(im); }
+    d.appendChild(document.createTextNode(texto));
+  }
+  fila.appendChild(d);
+  $("mensajes").appendChild(fila);
+  $("mensajes").scrollTop = $("mensajes").scrollHeight;
+  return d;
+}
+function agregarAcciones(burbuja, texto){
+  const acc = document.createElement("div"); acc.className = "acciones";
+  const rep = document.createElement("button"); rep.type = "button"; rep.textContent = "Reportar";
+  rep.addEventListener("click", () => abrirReporte(texto));
+  acc.appendChild(rep);
+  burbuja.appendChild(acc);
+}
+
+// ---------- Chat ----------
+function iniciarChat(){
+  estado.mensajes = [];
+  $("mensajes").innerHTML = "";
+  agregarBurbuja("asistente", BIENVENIDA);
+  const s = $("sugerencias"); s.innerHTML = "";
+  for (const t of SUGERENCIAS){
+    const b = document.createElement("button"); b.type = "button"; b.textContent = t;
+    b.addEventListener("click", () => { $("texto").value = t; enviar(); });
+    s.appendChild(b);
+  }
+  $("texto").focus();
+}
+$("btn-nueva").addEventListener("click", () => {
+  if (estado.enviando) return;
+  if (estado.mensajes.length && !confirm("¿Empezar una conversación nueva? Se borra la actual.")) return;
+  quitarImagen(); iniciarChat();
+});
+
+function mostrarError(t){ $("error").textContent = t; $("error").classList.remove("oculto"); }
+
+async function enviar(){
+  const texto = $("texto").value.trim();
+  if ((!texto && !estado.imagen) || estado.enviando) return;
+  estado.enviando = true; $("btn-enviar").disabled = true;
+  $("error").classList.add("oculto");
+  $("sugerencias").classList.add("oculto");
+
+  const imagen = estado.imagen;
+  const mensaje = { rol:"usuario", texto: texto || "Te envío una foto del ejercicio." };
+  if (imagen) mensaje.imagen = { tipo: imagen.tipo, datos: imagen.datos };
+  const burbujaUsuario = agregarBurbuja("usuario", mensaje.texto, imagen ? imagen.url : null).parentElement;
+  estado.mensajes.push(mensaje);
+  $("texto").value = ""; quitarImagen();
+
+  const burbuja = agregarBurbuja("asistente", "Pensando...");
+  burbuja.classList.add("escribiendo");
+  let respuesta = "";
+
+  try{
+    // Al servidor se manda la imagen solo en el último mensaje (las anteriores quedan marcadas)
+    const paraEnviar = estado.mensajes.map((m, i) => {
+      if (i === estado.mensajes.length - 1 || !m.imagen) return m;
+      return { rol: m.rol, texto: m.texto, imagen: { previa: true } };
+    });
+    const r = await fetch("/api/chat", {
+      method:"POST", headers:{ "Content-Type":"application/json" },
+      body: JSON.stringify({ codigo: estado.codigo, mensajes: paraEnviar })
+    });
+
+    if (!r.ok){
+      const datos = await r.json().catch(() => ({}));
+      throw Object.assign(new Error(datos.error || (r.status === 429 ? "Hay muchas consultas en este momento. Esperá un minuto y probá de nuevo." : "No se pudo obtener respuesta. Probá de nuevo.")), { status: r.status });
+    }
+
+    // Lectura de la respuesta a medida que llega
+    const lector = r.body.getReader();
+    const dec = new TextDecoder();
+    let ultimoDibujo = 0;
+    burbuja.classList.remove("escribiendo");
+    while (true){
+      const { done, value } = await lector.read();
+      if (done) break;
+      respuesta += dec.decode(value, { stream:true });
+      const ahora = Date.now();
+      if (ahora - ultimoDibujo > 120){            // se redibuja cada tanto para no trabar el teléfono
+        burbuja.innerHTML = formatear(respuesta); ultimoDibujo = ahora;
+        $("mensajes").scrollTop = $("mensajes").scrollHeight;
+      }
+    }
+    respuesta = respuesta.trim() || "No pude generar una respuesta para esa consulta. ¿Podés escribirla de otra forma?";
+    burbuja.innerHTML = formatear(respuesta);
+    renderMatematica(burbuja);
+    agregarAcciones(burbuja, respuesta);
+    estado.mensajes.push({ rol:"asistente", texto: respuesta });
+    $("mensajes").scrollTop = $("mensajes").scrollHeight;
+  } catch (e){
+    burbuja.parentElement.remove();
+    estado.mensajes.pop(); burbujaUsuario.remove();     // se descarta el mensaje que falló
+    $("texto").value = texto;                           // y se devuelve al cuadro para reintentar
+    mostrarError(e.message || "Ocurrió un error de conexión. Probá de nuevo.");
+    if (e.status === 403){                              // código incorrecto: vuelve al ingreso
+      guardar("botito718-codigo", "");
+      $("chat").classList.add("oculto"); $("ingreso").classList.remove("oculto"); $("btn-nueva").classList.add("oculto");
+      $("error-ingreso").textContent = e.message; $("error-ingreso").classList.remove("oculto");
+      $("codigo").value = ""; revisarIngreso();
+    }
+  } finally {
+    estado.enviando = false; $("btn-enviar").disabled = false;
+  }
+}
+$("btn-enviar").addEventListener("click", enviar);
+$("texto").addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey && window.matchMedia("(pointer:fine)").matches){ e.preventDefault(); enviar(); }
+});
+
+// ---------- Fotos: se achican en el teléfono antes de enviarlas ----------
+$("btn-foto").addEventListener("click", () => $("archivo").click());
+$("archivo").addEventListener("change", async () => {
+  const f = $("archivo").files[0];
+  $("archivo").value = "";
+  if (!f) return;
+  if (!f.type.startsWith("image/")){ mostrarError("Solo se pueden adjuntar imágenes."); return; }
+  try{
+    const img = await new Promise((ok, mal) => {
+      const i = new Image(); i.onload = () => ok(i); i.onerror = mal; i.src = URL.createObjectURL(f);
+    });
+    const MAX = 1400;
+    const escala = Math.min(1, MAX / Math.max(img.width, img.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(img.width * escala); c.height = Math.round(img.height * escala);
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    const url = c.toDataURL("image/jpeg", 0.82);
+    estado.imagen = { tipo:"image/jpeg", datos: url.split(",")[1], url };
+    $("adj-img").src = url; $("adjunto").classList.remove("oculto");
+    $("error").classList.add("oculto");
+  } catch (e){ mostrarError("No se pudo leer la imagen. Probá con otra foto."); }
+});
+function quitarImagen(){ estado.imagen = null; $("adjunto").classList.add("oculto"); $("adj-img").removeAttribute("src"); }
+$("adj-quitar").addEventListener("click", quitarImagen);
+
+// ---------- Reportes (llegan al panel de Formularios de Netlify) ----------
+let textoReportado = "";
+function abrirReporte(texto){
+  textoReportado = texto;
+  $("rep-detalle").value = ""; $("rep-estado").classList.add("oculto");
+  $("rep-enviar").disabled = false;
+  $("v-reporte").classList.remove("oculto");
+}
+$("rep-enviar").addEventListener("click", async () => {
+  $("rep-enviar").disabled = true;
+  const cuerpo = new URLSearchParams({
+    "form-name": "reporte", motivo: $("rep-motivo").value,
+    detalle: $("rep-detalle").value.slice(0, 600), respuesta: textoReportado.slice(0, 4000)
+  });
+  try{
+    const r = await fetch("/", { method:"POST", headers:{ "Content-Type":"application/x-www-form-urlencoded" }, body: cuerpo.toString() });
+    if (!r.ok) throw new Error();
+    $("rep-estado").style.color = "#166534";
+    $("rep-estado").textContent = "¡Gracias! El reporte se envió al equipo docente.";
+    $("rep-estado").classList.remove("oculto");
+    setTimeout(() => $("v-reporte").classList.add("oculto"), 1600);
+  } catch (e){
+    $("rep-estado").style.color = "";
+    $("rep-estado").textContent = "No se pudo enviar el reporte. Probá de nuevo más tarde.";
+    $("rep-estado").classList.remove("oculto");
+    $("rep-enviar").disabled = false;
+  }
+});
+</script>
+</body>
+</html>

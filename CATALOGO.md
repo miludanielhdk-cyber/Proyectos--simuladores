@@ -112,3 +112,10 @@ Carpeta `logos-institucionales/` con los logos oficiales de la Escuela 718, el C
 Cada aplicación nueva o modificada se guarda en `sitios/<nombre-del-sitio>/` y se publica en Netlify con ese mismo nombre, de modo que el repositorio y lo publicado coincidan siempre.
 
 La carpeta raíz conserva el proyecto previo «MathMaster AI» sin cambios.
+
+## Módulos compartidos (código en `sitios/`)
+
+| Carpeta | Qué es |
+|---|---|
+| sitios/motor-secuencias-cup | `comun.js` de las secuencias interactivas del CUP con registro del estudiante (nombre, apellido, fecha y curso) y descarga de la práctica en PDF (30/11/2026) |
+

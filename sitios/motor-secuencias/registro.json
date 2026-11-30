@@ -1,0 +1,6 @@
+{
+  "nota": "Dirección de la app web de Apps Script que recibe los envíos de 'Enviar a mi docente'. Los sitios leen este archivo: cambiarlo aquí actualiza todos los sitios sin volver a publicarlos.",
+  "endpoints": {
+    "todos": ""
+  }
+}

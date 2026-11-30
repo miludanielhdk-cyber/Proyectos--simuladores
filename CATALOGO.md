@@ -117,5 +117,5 @@ La carpeta raíz conserva el proyecto previo «MathMaster AI» sin cambios.
 
 | Carpeta | Qué es |
 |---|---|
-| sitios/motor-secuencias-cup | `comun.js` de las secuencias interactivas del CUP con registro del estudiante (nombre, apellido, fecha y curso) y descarga de la práctica en PDF (30/11/2026) |
+| sitios/motor-secuencias | `comun.js` de las secuencias interactivas (CUP 1.º y 2.º, Escuela 718 1.º y 3.º) con registro del estudiante, descarga en PDF y botón "Enviar a mi docente" a Google Sheets (30/11/2026) |
 

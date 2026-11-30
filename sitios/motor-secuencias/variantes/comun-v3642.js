@@ -46,29 +46,12 @@ function iniciarQuiz() {
       marcador.textContent = `Puntaje: ${puntos} de ${respondidas} respondidas (${QUIZ.length} en total)`;
       if (respondidas === QUIZ.length) {
         const msg = puntos >= 9 ? "¡Excelente!" : puntos >= 7 ? "¡Muy bien!" : puntos >= 5 ? "¡Bien! Repasá lo que falló" : "Repasemos juntos";
-        document.getElementById("quiz-fin").innerHTML = `<div class="clave teal"><strong>${msg}</strong> Obtuviste ${puntos} de ${QUIZ.length}. ${puntos === QUIZ.length ? "¡Respondiste todo bien!" : "Leé las pistas de las preguntas que fallaste y volvé a intentarlo."}</div>`;
+        document.getElementById("quiz-fin").innerHTML = `<div class="clave teal"><strong>${msg}</strong> Obtuviste ${puntos} de ${QUIZ.length}. Leé las pistas de las preguntas que fallaste y volvé a intentarlo.</div>`;
         if (puntos >= 7) festejar(msg);
       }
     }));
   });
   document.getElementById("quiz-reiniciar").onclick = () => { iniciarQuiz(); document.getElementById("quiz-fin").innerHTML = ""; marcador.textContent = "Puntaje: 0"; window.scrollTo(0, 0); };
-}
-
-/* ---------- clave de corrección (página de Actividades) ---------- */
-function iniciarClave() {
-  if (!window.CLAVE) return;
-  const acts = document.querySelectorAll(".act");
-  acts.forEach((a, i) => {
-    if (!CLAVE[i]) return;
-    const d = document.createElement("details"); d.className = "resp no-print";
-    d.innerHTML = `<summary>✅ Ver respuestas de la actividad</summary><div class="resp-cuerpo">${CLAVE[i]}</div>`;
-    a.appendChild(d);
-  });
-  const b = document.getElementById("clave-todas"); if (!b) return;
-  b.onclick = () => {
-    const ds = document.querySelectorAll("details.resp"), abrir = [...ds].some(d => !d.open);
-    ds.forEach(d => d.open = abrir); b.textContent = abrir ? "🙈 Ocultar todas las respuestas" : "✅ Mostrar todas las respuestas";
-  };
 }
 
 /* ---------- registro del estudiante y descarga en PDF (pedido de Hugo, 30/11/2026) ----------
@@ -78,11 +61,19 @@ function iniciarClave() {
    - En la autoevaluación: se registran las respuestas elegidas y el puntaje de cada intento.
    - Botón «Descargar mi práctica en PDF»: arma un informe con todo y abre la ventana de impresión
      del navegador (elegir «Guardar como PDF»).
-   Todo queda guardado SOLO en el navegador del estudiante (localStorage); no se envía a ningún lado.
-   Se activa en los sitios del CUP (logo del CUP) o si la página trae <html data-registro="1">. */
+   - Botón "Enviar a mi docente": manda datos, puntaje y respuestas a la planilla de la institución (Apps Script).
+   Todo queda guardado en el navegador del estudiante (localStorage) y solo se envía cuando toca ese botón.
+   Se activa en los sitios del CUP y de la Escuela 718 (por el logo) o si la página trae <html data-registro="1">. */
 window.REG = (() => {
-  const activo = document.documentElement.dataset.registro === "1" || !!document.querySelector('img.logo[src*="logo-cup"]');
+  const activo = document.documentElement.dataset.registro === "1" || !!document.querySelector('img.logo[src*="logo-cup"], img.logo[src*="logo-718"]');
   if (!activo) return null;
+  const INST = document.querySelector('img.logo[src*="logo-718"]') ? "718" : "CUP";
+  const ANIO = (() => { const m = /(\d)\s*\.?\s*[º°o]?\s*(?:er\s*)?año/i.exec(document.querySelector(".curso-chip")?.textContent || ""); return m ? m[1] + ".º año" : ""; })();
+  /* Envío a la planilla de los docentes (Apps Script). La dirección se lee de un archivo en GitHub,
+     así se puede cambiar sin volver a publicar cada sitio; ENDPOINT_RESPALDO se usa si no se puede leer. */
+  const CONFIG_URL = "https://raw.githubusercontent.com/miludanielhdk-cyber/proyectos--simuladores/main/sitios/motor-secuencias/registro.json";
+  const ENDPOINT_RESPALDO = "";
+  const CLAVE_ENVIO = "secuencias-matematica-2026";
   const sitio = (document.querySelector(".portada .etiqueta")?.textContent || document.title.split(" · ").slice(1).join(" · ") || "sitio").trim();
   const base = location.pathname.replace(/[^/]*$/, "");
   const CLAVE_DATOS = "registro-estudiante:datos";
@@ -170,9 +161,10 @@ window.REG = (() => {
 <div class="reg-acciones">
   <button class="btn" id="reg-guardar">💾 Guardar mis datos</button>
   <button class="btn navy" data-reg-pdf>📄 Descargar mi práctica en PDF</button>
+  <button class="btn" data-reg-enviar>📨 Enviar a mi docente</button>
   <span class="reg-msg" id="reg-msg" aria-live="polite"></span>
 </div>
-<p class="reg-privacidad">🔒 Tus datos y tus respuestas quedan guardados solo en este dispositivo y no se envían a ningún lado. Si usás una computadora compartida, al terminar tocá
+<p class="reg-privacidad">🔒 Tus datos y tus respuestas quedan guardados en este dispositivo. Solo les llegan a tus docentes cuando tocás "Enviar a mi docente". Si usás una computadora compartida, al terminar tocá
 <button class="btn sec" id="reg-borrar" style="padding:4px 10px;font-size:.85rem">🗑️ Borrar mis datos y respuestas</button></p>`;
     const cont = document.querySelector("main .contenedor") || document.querySelector("main");
     if (!cont) return;
@@ -206,7 +198,7 @@ window.REG = (() => {
       : `<span class="reg-falta">👤 Todavía no completaste tus datos.</span>`;
     const link = pagina === "index.html" ? `<a class="btn sec" href="#mis-datos">✏️ ${completos(d) ? "Editar" : "Completar"} mis datos</a>`
       : `<a class="btn sec" href="index.html#mis-datos">✏️ ${completos(d) ? "Editar" : "Completar"} mis datos</a>`;
-    barra.innerHTML = `<div class="contenedor">${quien}<span class="reg-acciones">${link}<button class="btn navy" data-reg-pdf>📄 Descargar PDF</button></span></div>`;
+    barra.innerHTML = `<div class="contenedor">${quien}<span class="reg-acciones">${link}<button class="btn navy" data-reg-pdf>📄 Descargar PDF</button><button class="btn" data-reg-enviar>📨 Enviar a mi docente</button></span><span class="reg-msg reg-msg-envio" aria-live="polite" style="flex-basis:100%;text-align:right"></span></div>`;
     document.querySelectorAll(".solo-print p").forEach(p => {
       if (completos(d) && /Nombre y apellido/.test(p.textContent)) p.innerHTML = `<b>Nombre y apellido:</b> ${esc(d.nombre)} ${esc(d.apellido)} &nbsp; <b>Curso:</b> ${esc(d.curso)} &nbsp; <b>Fecha:</b> ${fechaAR(d.fecha)}`;
     });
@@ -279,13 +271,13 @@ window.REG = (() => {
     if (campos) {
       const ult = acts[acts.length - 1].closest("section") || acts[acts.length - 1].parentElement;
       const b = document.createElement("div"); b.className = "reg-pdf-final no-print";
-      b.innerHTML = `<button class="btn navy" data-reg-pdf>📄 Descargar mi práctica en PDF</button>`;
+      b.innerHTML = `<button class="btn navy" data-reg-pdf>📄 Descargar mi práctica en PDF</button> <button class="btn" data-reg-enviar>📨 Enviar a mi docente</button><p class="reg-msg reg-msg-envio" aria-live="polite"></p>`;
       ult.appendChild(b);
     }
   }
   function tablaHTML(tb) {
     const c = tb.cloneNode(true);
-    c.querySelectorAll("input.reg-celda").forEach(i => { const s = document.createElement("b"); s.textContent = i.value || "—"; i.replaceWith(s); });
+    c.querySelectorAll("input.reg-celda").forEach(i => { const s = document.createElement("b"); s.textContent = i.value || "-"; i.replaceWith(s); });
     c.removeAttribute("class"); return c.outerHTML;
   }
 
@@ -296,10 +288,10 @@ window.REG = (() => {
     const r = reg(); r.quiz = r.quiz || [];
     if (nuevoIntento || !r.quiz.length) { r.quiz.push({ inicio: new Date().toISOString(), total, resp: {} }); nuevoIntento = false; if (r.quiz.length > 5) r.quiz.shift(); }
     const it = r.quiz[r.quiz.length - 1]; it.total = total;
-    it.resp[i] = { q: limpiar(q).replace(/^\s*\d+\.\s*/, ""), elegida: limpiar(elegida), correcta: limpiar(correcta), ok };
+    it.resp[i] = { q: limpiar(q).replace(/<span class="tema">[\s\S]*?<\/span>/, "").replace(/^\s*\d+\.\s*/, ""), elegida: limpiar(elegida), correcta: limpiar(correcta), ok };
     guardarReg(r);
     const n = Object.keys(it.resp).length;
-    if (n === total) { const fin = document.getElementById("quiz-fin"); if (fin && !fin.querySelector("[data-reg-pdf]")) { const d = document.createElement("div"); d.className = "reg-pdf-final no-print"; d.innerHTML = `<button class="btn navy" data-reg-pdf>📄 Descargar mi práctica en PDF</button>`; fin.after(d); } }
+    if (n === total) { const fin = document.getElementById("quiz-fin"); if (fin && !fin.querySelector("[data-reg-pdf]")) { const d = document.createElement("div"); d.className = "reg-pdf-final no-print"; d.innerHTML = `<button class="btn navy" data-reg-pdf>📄 Descargar mi práctica en PDF</button> <button class="btn" data-reg-enviar>📨 Enviar a mi docente</button><p class="reg-msg reg-msg-envio" aria-live="polite"></p>`; fin.after(d); } }
   }
 
   /* --- informe para el PDF --- */
@@ -382,21 +374,85 @@ window.REG = (() => {
     }, 400);
   }
 
+  /* --- envío a la planilla de los docentes --- */
+  const sinEtiquetas = h => { const d = document.createElement("div"); d.innerHTML = String(h || "").replace(/<span class="fr"><span>([^<]*)<\/span><span>([^<]*)<\/span><\/span>/g, "($1)/($2)"); d.querySelectorAll("math").forEach(m => m.replaceWith("√(" + m.textContent + ")")); return d.textContent.replace(/\s+/g, " ").trim(); };
+  function resumen() {
+    const r = reg(); let txt = "", acts = 0, actsTot = 0, ex = 0, exTot = 0;
+    Object.entries(r.paginas || {}).forEach(([pag, P]) => {
+      const esEx = /examen/i.test(pag) || /examen/i.test(P.titulo || "");
+      const con = Object.entries(P.acts || {}).filter(([, A]) => Object.values(A.items || {}).some(it => (it.a || "").trim() || (it.celdas && Object.values(it.celdas).some(v => (v || "").trim()))));
+      if (esEx) { ex += con.length; exTot += P.total || 0; } else { acts += con.length; actsTot += P.total || 0; }
+      if (!con.length) return;
+      txt += `\n== ${P.titulo} ==\n`;
+      con.sort((a, b) => a[0] - b[0]).forEach(([i, A]) => {
+        txt += `• ${sinEtiquetas(A.consigna).slice(0, 140)}\n`;
+        Object.entries(A.items).sort().forEach(([k, it], j) => {
+          if (it.tabla) { const v = Object.entries(it.celdas || {}).filter(([, x]) => (x || "").trim()).map(([c, x]) => { const [f, col] = c.split("-"); return `fila ${f}, col. ${+col + 1}: ${x}`; }).join("; "); if (v) txt += `   Tabla: ${v}\n`; return; }
+          const a = (it.a || "").trim(); if (!a) return;
+          txt += `   ${it.q ? sinEtiquetas(it.q).slice(0, 80) + " → " : ""}${a.replace(/\s*\n\s*/g, " / ")}\n`;
+        });
+      });
+    });
+    const ints = (r.quiz || []).filter(x => Object.keys(x.resp || {}).length);
+    let auto = "", pct = "";
+    if (ints.length) { const u = ints[ints.length - 1], ok = Object.values(u.resp).filter(x => x.ok).length; auto = `${ok} de ${u.total}` + (Object.keys(u.resp).length < u.total ? ` (respondió ${Object.keys(u.resp).length})` : ""); pct = Math.round(ok / u.total * 100);
+      txt += `\n== Autoevaluación (último intento) ==\n` + Object.entries(u.resp).sort((a, b) => a[0] - b[0]).map(([i, x]) => `${+i + 1}. ${x.ok ? "✔" : "✘"} ${sinEtiquetas(x.elegida)}`).join("\n") + "\n"; }
+    return { txt: txt.trim(), acts: `${acts} de ${actsTot}`, examen: exTot ? `${ex} de ${exTot}` : "", auto, pct, intentos: ints.length };
+  }
+  async function endpoint() {
+    try { const c = sessionStorage.getItem("registro-endpoint"); if (c) return c; } catch (e) { }
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 6000);
+      const r = await fetch(CONFIG_URL, { cache: "no-store", signal: ctl.signal }); clearTimeout(t);
+      const j = await r.json(); const u = (j.endpoints && (j.endpoints[INST] || j.endpoints.todos)) || j.endpoint || "";
+      if (u) { try { sessionStorage.setItem("registro-endpoint", u); } catch (e) { } return u; }
+    } catch (e) { }
+    return ENDPOINT_RESPALDO;
+  }
+  const avisarEnvio = (t, clase) => document.querySelectorAll(".reg-msg-envio, #reg-msg").forEach(m => { if (m.id === "reg-msg" && pagina !== "index.html") return; m.className = (m.id === "reg-msg" ? "reg-msg " : "reg-msg reg-msg-envio ") + clase; m.textContent = t; });
+  let enviando = false;
+  async function enviar() {
+    const d = datos();
+    if (!completos(d)) { if (pagina === "index.html") { avisarEnvio("Primero completá y guardá tus datos.", "error"); document.getElementById("mis-datos")?.scrollIntoView({ behavior: "smooth" }); } else location.href = "index.html#mis-datos"; return; }
+    if (enviando) return; enviando = true;
+    document.querySelectorAll("textarea.reg-resp").forEach(t => t.dispatchEvent(new Event("input")));
+    avisarEnvio("⏳ Enviando…", "");
+    await new Promise(r => setTimeout(r, 450));
+    const url = await endpoint();
+    if (!url) { avisarEnvio("El envío a tus docentes todavía no está habilitado. Mientras tanto, descargá el PDF.", "error"); enviando = false; return; }
+    const R = resumen();
+    const carga = { clave: CLAVE_ENVIO, inst: INST, anio: ANIO, curso: d.curso, apellido: d.apellido, nombre: d.nombre, fecha: fechaAR(d.fecha),
+      sitio, url: location.href.split("#")[0], auto: R.auto, autoPct: R.pct, intentos: R.intentos, acts: R.acts, examen: R.examen, respuestas: R.txt };
+    const hora = () => { const h = new Date(); return String(h.getHours()).padStart(2, "0") + ":" + String(h.getMinutes()).padStart(2, "0"); };
+    try {
+      await fetch(url, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(carga) });
+      avisarEnvio(`✔ Enviado a tus docentes a las ${hora()}. Si seguís practicando, podés volver a enviar.`, "ok");
+    } catch (e) {
+      try { // plan B: formulario oculto
+        const ifr = document.createElement("iframe"); ifr.name = "reg-envio"; ifr.style.display = "none"; document.body.appendChild(ifr);
+        const f = document.createElement("form"); f.method = "POST"; f.action = url; f.target = "reg-envio"; f.style.display = "none";
+        const i = document.createElement("input"); i.type = "hidden"; i.name = "datos"; i.value = JSON.stringify(carga); f.appendChild(i);
+        document.body.appendChild(f); f.submit(); setTimeout(() => { f.remove(); ifr.remove(); }, 15000);
+        avisarEnvio(`✔ Enviado a tus docentes a las ${hora()}.`, "ok");
+      } catch (e2) { avisarEnvio("No se pudo enviar desde aquí. Revisá la conexión o descargá el PDF y entregalo.", "error"); }
+    }
+    enviando = false;
+  }
+
   function iniciar() {
     if (pagina === "index.html" || !document.querySelector(".menu a.activo") || document.querySelector('.menu a.activo')?.getAttribute("href") === "index.html") formularioDatos();
     crearBarra();
     prepararActividades();
-    document.addEventListener("click", e => { const b = e.target.closest("[data-reg-pdf]"); if (b) { e.preventDefault(); descargarPDF(b); } });
+    document.addEventListener("click", e => { const b = e.target.closest("[data-reg-pdf]"); if (b) { e.preventDefault(); descargarPDF(b); } const v = e.target.closest("[data-reg-enviar]"); if (v) { e.preventDefault(); enviar(); } });
     if (location.hash === "#mis-datos") setTimeout(() => document.getElementById("mis-datos")?.scrollIntoView(), 200);
   }
-  return { iniciar, quizNuevoIntento, quizRespuesta, informeHTML };
+  return { iniciar, quizNuevoIntento, quizRespuesta, informeHTML, resumen, enviar };
 })();
 
 /* El archivo del tema (js/tema.js) define iniciarTema() con sus simuladores. */
 document.addEventListener("DOMContentLoaded", () => {
   if (typeof iniciarTema === "function") iniciarTema();
   iniciarQuiz();
-  iniciarClave();
   if (window.REG) REG.iniciar();
   document.querySelectorAll("[data-imprimir]").forEach(b => b.addEventListener("click", () => window.print()));
 });

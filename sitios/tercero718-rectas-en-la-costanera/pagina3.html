@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelizar con rectas · Rectas en la costanera</title>
+<meta name="description" content="Función lineal para 3.er año: pendiente, ordenada al origen, recta por dos puntos, paralelas, perpendiculares y modelización, con simuladores, juego y escape room.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Pendiente</a><a href="pagina2.html" class="">Paralelas y perpendiculares</a><a href="pagina3.html" class="activo">Modelizar</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rectas en la costanera</span><h1>Modelizar con rectas</h1><p class="bajada">Compará planes de alquiler con dos rectas y escapá del faro de Punta del Marqués resolviendo cuatro candados.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="24" fill="#E8F4FB"/><rect x="0" y="230" width="400" height="70" fill="#7DD3FC" opacity=".55"/><polygon points="300,230 320,90 340,230" fill="#fff" stroke="#1E3A5F" stroke-width="4"/><rect x="306" y="120" width="28" height="18" fill="#EF6F6C"/><polygon points="320,70 300,92 340,92" fill="#1E3A5F"/><line x1="30" y1="210" x2="260" y2="60" stroke="#F59E0B" stroke-width="6"/><line x1="30" y1="160" x2="260" y2="110" stroke="#0E7C7B" stroke-width="6"/><circle cx="137" cy="137" r="9" fill="#1E3A5F"/><text x="40" y="285" font-size="40">🚣</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>🚣 Comparador de planes</h2>
+  <p>Dos lugares alquilan kayaks en la playa (datos supuestos). Cada plan es una función lineal: <b>costo = precio por hora · horas + cargo fijo</b>. Cambiá los montos y mirá dónde se cortan las rectas.</p>
+  <div class="control">
+    <label for="cp-fa">Plan A · fijo $</label><input type="number" id="cp-fa" value="3000" style="width:100px"><label for="cp-pa">por hora $</label><input type="number" id="cp-pa" value="2000" style="width:100px">
+  </div>
+  <div class="control">
+    <label for="cp-fb">Plan B · fijo $</label><input type="number" id="cp-fb" value="0" style="width:100px"><label for="cp-pb">por hora $</label><input type="number" id="cp-pb" value="5000" style="width:100px">
+    <button class="btn" id="cp-calc">Comparar</button>
+  </div>
+  <div class="grid2">
+    <svg id="cp-svg" role="img" aria-label="Gráfico de los dos planes según las horas" style="width:100%;max-width:440px;border-radius:12px;border:1px solid var(--borde)"></svg>
+    <div id="cp-res" aria-live="polite"></div>
+  </div>
+  <div class="clave"><strong>Lo que necesitamos conocer</strong><br>El <b>punto de intersección</b> de dos rectas se obtiene <b>igualando las fórmulas</b>. En un problema de tarifas indica cuándo los dos planes cuestan lo mismo.</div>
+</section>
+<section class="bloque no-print">
+  <h2>🗝️ Escape room: «El faro de Punta del Marqués»</h2>
+  <p>Una tormenta dejó el faro cerrado con cuatro candados. Cada candado se abre con un número: la respuesta a un problema de función lineal. Resolvé en tu carpeta y probá. ¿Podés descubrir el código completo?</p>
+  <p class="resultado">Código: <span id="es-cod" style="letter-spacing:6px">••••</span></p>
+  <div id="es-candados" aria-live="polite"></div>
+  <button class="btn sec" id="es-reiniciar">🔄 Volver a empezar</button>
+</section>
+<section class="bloque">
+  <h2>🌡️ Conexión con las Ciencias Naturales</h2>
+  <p>Para pasar de grados Celsius a Fahrenheit se usa la función lineal <b>F = 1,8 · C + 32</b>. La pendiente 1,8 indica que cada grado Celsius equivale a 1,8 grados Fahrenheit, y la ordenada al origen 32 es la temperatura de congelamiento del agua en °F.</p>
+  <div class="clave teal"><strong>Pensá</strong><br>Un día de verano en Rada Tilly con 25 °C, ¿cuántos °F son? ¿Hay una temperatura que se escriba con el mismo número en las dos escalas?</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

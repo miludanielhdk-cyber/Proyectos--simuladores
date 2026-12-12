@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triángulos y segmentos en partes iguales · Sombras en la costanera</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: segmentos proporcionales y teorema de Thales, con simuladores y escape room.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Thales</a><a href="pagina2.html" class="activo">2 · Triángulos</a><a href="pagina3.html" class="">3 · Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Sombras en la costanera</span><h1>Triángulos y segmentos en partes iguales</h1><p class="bajada">Un triángulo cortado por una paralela y una construcción con regla y compás.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#E8F4FB'/><polygon points='200,40 160,140 240,140' fill='#F59E0B' opacity='.35'/><polygon points='200,40 60,260 340,260' fill='none' stroke='#1E3A5F' stroke-width='6'/><line x1='160' y1='140' x2='240' y2='140' stroke='#0E7C7B' stroke-width='6'/><g fill='#F59E0B'><circle cx='200' cy='40' r='9'/><circle cx='160' cy='140' r='9'/><circle cx='240' cy='140' r='9'/><circle cx='60' cy='260' r='9'/><circle cx='340' cy='260' r='9'/></g></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#tr-svg,#dv-svg{width:100%;max-width:560px;height:auto;background:#fff;border:2px solid var(--borde);border-radius:14px}
+</style>
+<section class="bloque">
+  <h2>🔺 Triángulos en posición de Thales</h2>
+  <div class="grid2">
+    <div>
+      <p>Si en el triángulo ABC trazamos DE <b>paralelo</b> a BC (D en AB y E en AC), los triángulos ADE y ABC están en <b>posición de Thales</b> y sus lados son proporcionales:</p>
+      <p class="resultado"><span class="fr"><span>AD</span><span>AB</span></span> = <span class="fr"><span>AE</span><span>AC</span></span> = <span class="fr"><span>DE</span><span>BC</span></span></p>
+      <p>También se cumple <span class="fr"><span>AD</span><span>DB</span></span> = <span class="fr"><span>AE</span><span>EC</span></span>.</p>
+    </div>
+    <div class="clave teal"><strong>Ejemplo</strong><br>AB = 6 cm, AC = 8 cm, BC = 10 cm y AD = 3 cm.<br>Como <span class="fr"><span>3</span><span>6</span></span> = <span class="fr"><span>1</span><span>2</span></span>, el triángulo ADE es la mitad: AE = 4 cm y DE = 5 cm.</div>
+  </div>
+  <h3>Simulador: mové el segmento DE</h3>
+  <div class="control"><label for="tr-k">Posición de DE</label><input type="range" id="tr-k" min="10" max="90" value="40"><span id="tr-kv" class="resultado"></span></div>
+  <svg id="tr-svg" viewBox="0 0 560 330" role="img" aria-label="Triángulo ABC con un segmento DE paralelo a BC que se desplaza"></svg>
+  <div aria-live="polite" id="tr-res"></div>
+</section>
+
+<section class="bloque">
+  <h2>✂️ Dividir un segmento en partes iguales</h2>
+  <p>Con regla y compás podemos dividir un segmento en partes iguales <b>sin medirlo</b>. Elegí en cuántas partes y avanzá paso a paso.</p>
+  <div class="control">
+    <label for="dv-n">Partes:</label><input type="number" id="dv-n" value="5" min="2" max="10">
+    <label for="dv-l">AB (cm):</label><input type="number" id="dv-l" value="7" min="1" max="30" step="0.5">
+    <button class="btn" id="dv-paso">▶ Paso siguiente</button>
+    <button class="btn sec" id="dv-reini">🔄 Empezar de nuevo</button>
+  </div>
+  <p class="resultado" id="dv-txt" aria-live="polite"></p>
+  <svg id="dv-svg" viewBox="0 0 560 260" role="img" aria-label="Construcción para dividir el segmento AB en partes iguales"></svg>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

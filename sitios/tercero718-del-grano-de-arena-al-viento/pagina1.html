@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencias y raíces en ℚ · Del grano de arena al viento</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: operaciones en ℚ, potencias, raíces, notación científica, irracionales y porcentaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Potencias y raíces</a><a href="pagina2.html" class="">2 · Notación científica</a><a href="pagina3.html" class="">3 · Irracionales y %</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del grano de arena al viento</span><h1>Potencias y raíces en ℚ</h1><p class="bajada">Elevamos fracciones, entendemos el exponente negativo y calculamos raíces.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='aⁿ · aᵐ = aⁿ⁺ᵐ'><rect width='400' height='300' rx='24' fill='#F59E0B' opacity='.16'/><circle cx='200' cy='140' r='92' fill='#fff'/><text x='200' y='172' text-anchor='middle' font-size='90'>⚡</text><text x='200' y='272' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>aⁿ · aᵐ = aⁿ⁺ᵐ</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.frin{display:inline-flex;flex-direction:column;align-items:center}.frin input:first-child{border-bottom:3px solid var(--navy);border-radius:10px 10px 0 0}.frin input:last-child{border-radius:0 0 10px 10px}.frin input{width:76px;text-align:center}.tabla-pot td,.tabla-pot th{padding:6px 10px;text-align:center;border-bottom:1px solid #E2E8F0}</style>
+<section class="bloque">
+  <h2>⚡ Lo que necesitamos conocer: potencias en ℚ</h2>
+  <div class="grid2">
+    <div>
+      <ol class="pasos">
+        <li>Potencia de una fracción: se elevan numerador y denominador. (<span class="fr"><span>2</span><span>3</span></span>)³ = <span class="fr"><span>8</span><span>27</span></span></li>
+        <li>Base negativa: exponente par → positivo; exponente impar → negativo.</li>
+        <li>Exponente cero: a⁰ = 1 (si a ≠ 0).</li>
+        <li>Exponente negativo: se invierte la base y el exponente pasa a ser positivo. 2⁻³ = (<span class="fr"><span>1</span><span>2</span></span>)³ = <span class="fr"><span>1</span><span>8</span></span></li>
+      </ol>
+    </div>
+    <div class="clave"><strong>Propiedades (misma base)</strong><br>
+      aⁿ · aᵐ = aⁿ⁺ᵐ &nbsp;·&nbsp; aⁿ : aᵐ = aⁿ⁻ᵐ &nbsp;·&nbsp; (aⁿ)ᵐ = aⁿ·ᵐ<br>
+      Es distributiva respecto del producto y del cociente: (a · b)ⁿ = aⁿ · bⁿ.<br>
+      <b>¡Cuidado!</b> No es distributiva respecto de la suma ni de la resta: (a + b)² ≠ a² + b².</div>
+  </div>
+  <div class="clave teal"><strong>¿Por qué el exponente negativo invierte?</strong> Mirá la escalera: cada vez que el exponente baja 1, el resultado se divide por 2.
+    <table class="tabla-pot" style="margin-top:8px"><tr><th>2³</th><th>2²</th><th>2¹</th><th>2⁰</th><th>2⁻¹</th><th>2⁻²</th><th>2⁻³</th></tr>
+    <tr><td>8</td><td>4</td><td>2</td><td>1</td><td><span class="fr"><span>1</span><span>2</span></span></td><td><span class="fr"><span>1</span><span>4</span></span></td><td><span class="fr"><span>1</span><span>8</span></span></td></tr></table></div>
+</section>
+
+<section class="bloque">
+  <h2>🛠️ La máquina de potencias</h2>
+  <p>Elegí la base (una fracción, puede ser negativa) y mové el deslizador del exponente. La máquina muestra el paso intermedio y el resultado.</p>
+  <div class="control">
+    <span>Base:</span>
+    <span class="frin"><input type="number" id="p-n" value="2" aria-label="Numerador de la base"><input type="number" id="p-d" value="3" aria-label="Denominador de la base"></span>
+    <label for="p-e">Exponente: <b id="p-ev">3</b></label>
+    <input type="range" id="p-e" min="-5" max="5" value="3">
+  </div>
+  <div id="p-res" class="resultado" aria-live="polite" style="font-size:1.4rem"></div>
+  <p id="p-exp" aria-live="polite"></p>
+</section>
+
+<section class="bloque">
+  <h2>🌱 Raíces en ℚ</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Raíz de una fracción</strong><br>Se calcula la raíz del numerador y la del denominador: <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mfrac><mn>25</mn><mn>36</mn></mfrac></mrow></msqrt></math> = <span class="fr"><span>5</span><span>6</span></span>.<br>Con decimales, primero pasamos a fracción: <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mn>0,49</mn></mrow></msqrt></math> = <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mfrac><mn>49</mn><mn>100</mn></mfrac></mrow></msqrt></math> = <span class="fr"><span>7</span><span>10</span></span> = 0,7.</div>
+    <div class="clave teal"><strong>¿Siempre hay solución?</strong><br>Índice impar: sí. <math class='mat' display='inline' displaystyle='true'><mroot><mrow><mo>−</mo><mn>8</mn></mrow><mn>3</mn></mroot></math> = −2, porque (−2)³ = −8.<br>Índice par con radicando negativo: <b>no</b>. <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mo>−</mo><mn>4</mn></mrow></msqrt></math> no existe en los números reales: ningún número al cuadrado da negativo.</div>
+  </div>
+  <h3>🔍 Probador de raíces</h3>
+  <div class="control">
+    <label for="r-i">Índice:</label><select id="r-i"><option value="2">2 (cuadrada)</option><option value="3">3 (cúbica)</option><option value="4">4</option></select>
+    <span>Radicando:</span>
+    <span class="frin"><input type="number" id="r-n" value="8" aria-label="Numerador del radicando"><input type="number" id="r-d" value="27" aria-label="Denominador del radicando"></span>
+    <button class="btn" id="r-calc">Calcular la raíz</button>
+  </div>
+  <div id="r-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablas, constante y gráfico · Rada Tilly a escala</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: razones, proporciones, proporcionalidad directa, escalas y reparto proporcional.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Proporciones</a><a href="pagina2.html" class="activo">2 · Tablas y gráficos</a><a href="pagina3.html" class="">3 · Escalas y reparto</a><a href="pagina4.html" class="">4 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rada Tilly a escala</span><h1>Tablas, constante y gráfico</h1><p class="bajada">Probá tus tablas en el graficador en vivo: ¿quedan alineadas con el origen?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#FFF8EC'/><line x1='60' y1='250' x2='370' y2='250' stroke='#1E3A5F' stroke-width='3'/><line x1='60' y1='250' x2='60' y2='30' stroke='#1E3A5F' stroke-width='3'/><line x1='60' y1='250' x2='350' y2='50' stroke='#F59E0B' stroke-width='5'/><circle cx='118' cy='210' r='8' fill='#0E7C7B'/><circle cx='176' cy='170' r='8' fill='#0E7C7B'/><circle cx='234' cy='130' r='8' fill='#0E7C7B'/><circle cx='292' cy='90' r='8' fill='#0E7C7B'/><circle cx='60' cy='250' r='8' fill='#EF6F6C'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>📋 Magnitudes directamente proporcionales</h2>
+  <p>Dos magnitudes son <b>directamente proporcionales</b> cuando el cociente entre los valores que se corresponden es siempre el mismo. Ese número es la <b>constante de proporcionalidad</b>:</p>
+  <div class="grid2">
+    <div class="clave"><strong>Constante y fórmula</strong><br>k = <span class="fr"><span>y</span><span>x</span></span> &nbsp;→&nbsp; <b>y = k · x</b><br>Si x se duplica, y se duplica; si x se reduce a la mitad, y también.</div>
+    <div class="clave teal"><strong>Gráfico</strong><br>Los puntos quedan sobre una <b>semirrecta que pasa por el origen</b> (0; 0). Cuanto más grande es k, más empinada es la semirrecta.</div>
+  </div>
+  <div class="clave coral"><strong>¡Cuidado!</strong> Que las dos magnitudes aumenten juntas <b>no alcanza</b>. La edad y la altura aumentan juntas, pero no son proporcionales.</div>
+</section>
+<section class="bloque">
+  <h2>📈 Graficador en vivo</h2>
+  <p>Escribí hasta cinco pares de valores (x; y) y tocá <b>Graficar</b>. El graficador calcula los cocientes y decide si la tabla es de proporcionalidad directa.</p>
+  <div class="grid2">
+    <div>
+      <table class="tabla-act" style="margin:0 auto"><thead><tr><th>x</th><th>y</th></tr></thead><tbody>
+        <tr><td><input id="g-x0" type="text" inputmode="decimal" size="6" aria-label="x fila 1"></td><td><input id="g-y0" type="text" inputmode="decimal" size="6" aria-label="y fila 1"></td></tr>
+        <tr><td><input id="g-x1" type="text" inputmode="decimal" size="6" aria-label="x fila 2"></td><td><input id="g-y1" type="text" inputmode="decimal" size="6" aria-label="y fila 2"></td></tr>
+        <tr><td><input id="g-x2" type="text" inputmode="decimal" size="6" aria-label="x fila 3"></td><td><input id="g-y2" type="text" inputmode="decimal" size="6" aria-label="y fila 3"></td></tr>
+        <tr><td><input id="g-x3" type="text" inputmode="decimal" size="6" aria-label="x fila 4"></td><td><input id="g-y3" type="text" inputmode="decimal" size="6" aria-label="y fila 4"></td></tr>
+        <tr><td><input id="g-x4" type="text" inputmode="decimal" size="6" aria-label="x fila 5"></td><td><input id="g-y4" type="text" inputmode="decimal" size="6" aria-label="y fila 5"></td></tr>
+      </tbody></table>
+      <div class="control" style="justify-content:center"><button class="btn" id="g-btn">Graficar</button><button class="btn sec" id="g-si">Ejemplo: tomates</button><button class="btn sec" id="g-no">Ejemplo: bicicleta</button><button class="btn sec" id="g-borrar">Borrar</button></div>
+    </div>
+    <svg id="g-svg" viewBox="0 0 360 260" style="width:100%;max-width:420px;border:2px solid var(--borde);border-radius:12px" role="img" aria-label="Gráfico de los puntos de la tabla"></svg>
+  </div>
+  <div id="g-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>🤔 ¿Es o no es?</h2>
+  <p>¿Las magnitudes son directamente proporcionales? Respondé las ocho situaciones.</p>
+  <span class="marcador" id="en-pts" aria-live="polite">Puntaje: 0</span>
+  <p class="resultado" id="en-sit"></p>
+  <div class="control"><button class="btn" id="en-si">✔ Sí, es directa</button><button class="btn navy" id="en-no">✘ No es directa</button><button class="btn sec" id="en-otra">🔄 Empezar de nuevo</button></div>
+  <p id="en-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

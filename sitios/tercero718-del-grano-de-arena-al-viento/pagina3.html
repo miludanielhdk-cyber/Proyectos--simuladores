@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irracionales y porcentaje · Del grano de arena al viento</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: operaciones en ℚ, potencias, raíces, notación científica, irracionales y porcentaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}.k-op{display:inline-flex;align-items:center;gap:4px;margin-right:10px;cursor:pointer}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Potencias y raíces</a><a href="pagina2.html" class="">2 · Notación científica</a><a href="pagina3.html" class="activo">3 · Irracionales y %</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del grano de arena al viento</span><h1>Irracionales y porcentaje</h1><p class="bajada">Números que no son fracciones y porcentajes que se calculan con un solo producto.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='raíz cuadrada de 2, aproximadamente 1,41'><rect width='400' height='300' rx='24' fill='#7C5CC4' opacity='.16'/><circle cx='200' cy='140' r='92' fill='#fff'/><text x='200' y='172' text-anchor='middle' font-size='90'>♾️</text><text x='200' y='272' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>√<tspan text-decoration='overline'>2</tspan> ≈ 1,41</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>input[type=text]{font:inherit;font-weight:800;padding:8px 10px;border:2px solid #CBD5E1;border-radius:12px;background:#fff;color:var(--navy)}input[type=text]:focus{outline:3px solid var(--naranja2);border-color:var(--naranja)}</style>
+<section class="bloque">
+  <h2>♾️ Lo que necesitamos conocer: números irracionales</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Racionales (ℚ)</strong><br>Se pueden escribir como fracción. Su expresión decimal es finita o periódica: <span class="fr"><span>3</span><span>4</span></span> = 0,75 · <span class="fr"><span>1</span><span>3</span></span> = 0,333…</div>
+    <div class="clave teal"><strong>Irracionales (𝕀)</strong><br>No se pueden escribir como fracción. Su expresión decimal es <b>infinita y no periódica</b>: <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mn>2</mn></mrow></msqrt></math> = 1,41421356… · π = 3,14159265… · 0,1010010001…</div>
+  </div>
+  <p>Racionales e irracionales forman los <b>números reales (ℝ)</b>. Todos tienen un lugar en la recta numérica.</p>
+</section>
+
+<section class="bloque">
+  <h2>🎯 Cazador de raíces</h2>
+  <p>Buscá un número que elevado al cuadrado dé el objetivo. Probá, mirá si te pasaste o te quedaste corto, y acercate con más decimales.</p>
+  <div class="control">
+    <label for="k-obj">Objetivo:</label><span id="k-obj" role="radiogroup" aria-label="Objetivo"><label class="k-op"><input type="radio" name="kobj" value="2" checked> <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mn>2</mn></mrow></msqrt></math></label><label class="k-op"><input type="radio" name="kobj" value="3"> <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mn>3</mn></mrow></msqrt></math></label><label class="k-op"><input type="radio" name="kobj" value="5"> <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mn>5</mn></mrow></msqrt></math></label><label class="k-op"><input type="radio" name="kobj" value="10"> <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mn>10</mn></mrow></msqrt></math></label></span>
+    <label for="k-x">Mi intento:</label><input type="text" id="k-x" value="1,4" inputmode="decimal" style="width:120px">
+    <button class="btn" id="k-prob">Probar</button><button class="btn sec" id="k-reini">Reiniciar</button>
+  </div>
+  <p id="k-fb" aria-live="polite" class="resultado"></p>
+  <p>Intervalo donde está la raíz: <b id="k-int">—</b></p>
+  <ol id="k-hist" style="columns:2"></ol>
+</section>
+
+<section class="bloque">
+  <h2>🏷️ Lo que necesitamos conocer: porcentaje</h2>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">%</span><h3>El p % de una cantidad</h3><p>Es <span class="fr"><span>p</span><span>100</span></span> de la cantidad. El 15 % de 2.400 = 0,15 · 2.400 = 360.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">📈</span><h3>Aumento</h3><p>Aumentar un 15 % es multiplicar por <b>1,15</b> (100 % + 15 %).</p></div>
+    <div class="tarjeta" style="--c:var(--coral)"><span class="emoji">📉</span><h3>Descuento</h3><p>Descontar un 25 % es multiplicar por <b>0,75</b> (queda el 75 %).</p></div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🧾 Calculadora de etiquetas</h2>
+  <div class="control">
+    <label for="e-p">Precio $</label><input type="number" id="e-p" value="60000" min="0" style="width:130px">
+    <select id="e-t" aria-label="Tipo de variación"><option value="d">Descuento</option><option value="a">Aumento</option></select>
+    <label for="e-q">del</label><input type="number" id="e-q" value="20" min="0" max="100" step="0.5" style="width:90px"> %
+    <button class="btn" id="e-calc">Calcular</button>
+  </div>
+  <div id="e-res" aria-live="polite"></div>
+  <div class="clave"><strong>🦊 Problema de ingenio:</strong> ¿un aumento del 10 % seguido de un descuento del 10 % deja el precio igual? Probalo con la calculadora dos veces seguidas.</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

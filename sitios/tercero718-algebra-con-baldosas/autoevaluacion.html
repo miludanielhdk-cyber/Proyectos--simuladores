@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Álgebra con baldosas</title>
+<meta name="description" content="Expresiones algebraicas y polinomios para 3.er año con baldosas algebraicas, simuladores y un juego de detective de errores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Polinomios</a><a href="pagina2.html" class="">2 · Taller de baldosas</a><a href="pagina3.html" class="">3 · Detective</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Álgebra con baldosas</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "¿Qué expresión corresponde a «el cuadrado de la suma de un número y 2»?", "ops": ["(x + 2)²", "x² + 2", "x² + 2²", "2x + 2"], "pista": "Primero se suma (x + 2) y después se eleva todo al cuadrado: hacen falta paréntesis."}, {"q": "¿Cuál es el valor numérico de x² − 3x para x = −2?", "ops": ["10", "−2", "2", "−10"], "pista": "(−2)² = 4 y −3 · (−2) = 6. Sumá: 4 + 6."}, {"q": "¿Cuál es el grado de P(x) = 5x² − x⁴ + 3?", "ops": ["4", "2", "5", "−1"], "pista": "El grado es el mayor exponente de x, no importa el orden en que esté escrito."}, {"q": "3x² − 2x + x² + 5x =", "ops": ["4x² + 3x", "3x² + 3x", "4x² − 7x", "7x³"], "pista": "Sumá solo los términos semejantes: 3x² + x² y −2x + 5x."}, {"q": "Si P(x) = 2x² + x y Q(x) = x² − 3x, entonces P(x) − Q(x) =", "ops": ["x² + 4x", "x² − 2x", "3x² − 2x", "x² + 2x"], "pista": "Al restar cambian los signos de Q: −(−3x) = +3x, entonces x + 3x = 4x."}, {"q": "(x + 3) · (x + 2) =", "ops": ["x² + 5x + 6", "x² + 6", "x² + 6x + 5", "2x + 5"], "pista": "Distributiva: x · x + 2x + 3x + 3 · 2. Pensá en el rectángulo de baldosas."}, {"q": "(x + 7)² =", "ops": ["x² + 14x + 49", "x² + 49", "x² + 7x + 49", "2x + 14"], "pista": "Cuadrado del primero, más el doble del primero por el segundo (2 · x · 7), más el cuadrado del segundo."}, {"q": "(x − 5)² =", "ops": ["x² − 10x + 25", "x² − 25", "x² − 10x − 25", "x² + 25"], "pista": "El último término es (−5)² = 25, positivo. El del medio es 2 · x · (−5) = −10x."}, {"q": "(x + 9) · (x − 9) =", "ops": ["x² − 81", "x² + 81", "x² − 18x − 81", "x² − 18"], "pista": "Binomios conjugados: los términos del medio (9x y −9x) se cancelan."}, {"q": "(x + 1)³ =", "ops": ["x³ + 3x² + 3x + 1", "x³ + 1", "x³ + 3x + 1", "x³ + x² + x + 1"], "pista": "Cubo de un binomio: a³ + 3a²b + 3ab² + b³ con a = x y b = 1."}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

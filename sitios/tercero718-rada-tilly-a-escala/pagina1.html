@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proporciones · Rada Tilly a escala</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: razones, proporciones, proporcionalidad directa, escalas y reparto proporcional.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Proporciones</a><a href="pagina2.html" class="">2 · Tablas y gráficos</a><a href="pagina3.html" class="">3 · Escalas y reparto</a><a href="pagina4.html" class="">4 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rada Tilly a escala</span><h1>Proporciones</h1><p class="bajada">Dos razones iguales forman una proporción. El producto cruzado lo confirma.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>⚖️ ¿Qué es una proporción?</h2>
+  <p>Una <b>proporción</b> es una igualdad entre dos razones: <span class="fr"><span>a</span><span>b</span></span> = <span class="fr"><span>c</span><span>d</span></span>. Los números a y d son los <b>extremos</b>; b y c son los <b>medios</b>.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Propiedad fundamental</strong><br>En toda proporción, el producto de los extremos es igual al producto de los medios:<br><span style="font-size:1.2rem"><b>a · d = b · c</b></span><br>Y al revés: si los productos son iguales, las razones forman proporción.</div>
+    <div><p class="resultado"><span class="fr"><span>500</span><span>20</span></span> = <span class="fr"><span>x</span><span>32</span></span></p>
+      <ol class="pasos"><li>Producto cruzado: 500 · 32 = 20 · x</li><li>16 000 = 20 · x</li><li>x = 16 000 : 20 = 800</li><li>Para 32 tortas fritas hacen falta 800 g de harina.</li></ol></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔎 Verificador de proporciones</h2>
+  <p>Escribí dos razones y comprobá si forman proporción (podés usar decimales con coma).</p>
+  <div class="control">
+    <label for="p-a">a =</label><input id="p-a" type="text" inputmode="decimal" size="5" value="4">
+    <label for="p-b">b =</label><input id="p-b" type="text" inputmode="decimal" size="5" value="6">
+    <label for="p-c">c =</label><input id="p-c" type="text" inputmode="decimal" size="5" value="10">
+    <label for="p-d">d =</label><input id="p-d" type="text" inputmode="decimal" size="5" value="15">
+    <button class="btn" id="p-btn">Verificar</button></div>
+  <p class="resultado" id="p-vista"></p>
+  <div id="p-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🧮 Calculadora del término desconocido</h2>
+  <p>Escribí a, b y c para resolver la proporción paso a paso.</p>
+  <div class="control">
+    <label for="c-a">a =</label><input id="c-a" type="text" inputmode="decimal" size="5" value="20">
+    <label for="c-b">b =</label><input id="c-b" type="text" inputmode="decimal" size="5" value="500">
+    <label for="c-c">c =</label><input id="c-c" type="text" inputmode="decimal" size="5" value="32">
+    <button class="btn" id="c-btn">Calcular x</button></div>
+  <p class="resultado" id="c-vista"></p>
+  <div id="c-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 Desafío</h2>
+  <p>Resolvé en tu carpeta y escribí el valor de x.</p>
+  <p class="resultado" id="dp-enun" style="font-size:1.6rem"></p>
+  <div class="control"><label for="dp-x">x =</label><input id="dp-x" type="text" inputmode="decimal" size="6"><button class="btn navy" id="dp-ver">Verificar</button><button class="btn sec" id="dp-nuevo">Otro desafío</button></div>
+  <p id="dp-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

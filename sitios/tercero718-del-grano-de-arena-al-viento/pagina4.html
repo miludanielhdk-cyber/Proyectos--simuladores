@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape room: la sala de máquinas del faro · Del grano de arena al viento</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: operaciones en ℚ, potencias, raíces, notación científica, irracionales y porcentaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Potencias y raíces</a><a href="pagina2.html" class="">2 · Notación científica</a><a href="pagina3.html" class="">3 · Irracionales y %</a><a href="pagina4.html" class="activo">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del grano de arena al viento</span><h1>Escape room: la sala de máquinas del faro</h1><p class="bajada">Cuatro candados, cuatro desafíos. ¿Podés salir antes de que suba la marea?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='4 candados'><rect width='400' height='300' rx='24' fill='#EF6F6C' opacity='.16'/><circle cx='200' cy='140' r='92' fill='#fff'/><text x='200' y='172' text-anchor='middle' font-size='90'>🔐</text><text x='200' y='272' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>4 candados</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.marea{height:22px;border-radius:999px;background:#E2E8F0;overflow:hidden;border:2px solid var(--navy)}.marea span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),#3BA7C9);transition:width 1s linear}.candados{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}@media(max-width:760px){.candados{grid-template-columns:1fr}}.candado{background:#fff;border-radius:18px;padding:16px;box-shadow:var(--sombra);border-top:6px solid var(--coral)}.candado.abierto{border-top-color:var(--verde);background:#F0FAF4}.candado h3{margin:0 0 6px}.candado .estado{font-size:1.6rem;float:right}.opc{display:flex;flex-wrap:wrap;gap:8px}.salida{font:800 1.4rem "Baloo 2",sans-serif;text-align:center}</style>
+<section class="bloque">
+  <h2>🔐 La sala de máquinas del faro</h2>
+  <p>Quedaste encerrado en la sala de máquinas de un faro de la costa patagónica. La puerta tiene <b>cuatro candados</b> y cada uno se abre con un código que sale de un cálculo. ¡Apurate: la marea está subiendo! Resolvé en tu carpeta y escribí cada código.</p>
+  <div class="control"><button class="btn navy" id="x-start">▶️ Empezar el reloj</button><span class="marcador" id="x-tiempo" aria-live="off">Tiempo: 0:00</span><span class="marcador" id="x-cont" aria-live="polite">Candados abiertos: 0 de 4</span></div>
+  <div class="marea" aria-hidden="true"><span id="x-marea"></span></div>
+  <p style="font-size:.85rem;color:var(--gris)">La marea tarda 15 minutos en llenar la sala. Si se llena, no pasa nada grave: podés seguir intentando, pero ¡tratá de ganarle!</p>
+</section>
+<section class="bloque">
+  <div class="candados">
+    <div class="candado" id="x-c1"><span class="estado">🔒</span><h3>1 · Candado de las potencias</h3>
+      <p>Calculá: (−<span class="fr"><span>1</span><span>2</span></span>)⁻³ · (<span class="fr"><span>1</span><span>2</span></span>)²</p>
+      <div class="control"><label for="x-r1">Código:</label><input type="number" id="x-r1" style="width:100px"><button class="btn" data-x="1">Probar</button><button class="btn sec" data-pista="1">💡 Pista</button></div>
+      <p class="fb" aria-live="polite"></p></div>
+    <div class="candado" id="x-c2"><span class="estado">🔒</span><h3>2 · Candado científico</h3>
+      <p>(2,5 · 10⁻³) · (4 · 10⁵) = 1 · 10ⁿ. El código es <b>n</b>.</p>
+      <div class="control"><label for="x-r2">n =</label><input type="number" id="x-r2" style="width:100px"><button class="btn" data-x="2">Probar</button><button class="btn sec" data-pista="2">💡 Pista</button></div>
+      <p class="fb" aria-live="polite"></p></div>
+    <div class="candado" id="x-c3"><span class="estado">🔒</span><h3>3 · Candado irracional</h3>
+      <p>Solo uno de estos números es irracional. Tocalo.</p>
+      <div class="opc" id="x-opc3"></div>
+      <div class="control"><button class="btn sec" data-pista="3">💡 Pista</button></div>
+      <p class="fb" aria-live="polite"></p></div>
+    <div class="candado" id="x-c4"><span class="estado">🔒</span><h3>4 · Candado del porcentaje</h3>
+      <p>La lámpara del faro cuesta $40.000. Primero aumenta un 25 % y después tiene un descuento del 20 %. El código es el precio final (sin el signo $ ni puntos).</p>
+      <div class="control"><label for="x-r4">Código:</label><input type="number" id="x-r4" style="width:120px"><button class="btn" data-x="4">Probar</button><button class="btn sec" data-pista="4">💡 Pista</button></div>
+      <p class="fb" aria-live="polite"></p></div>
+  </div>
+  <div id="x-fin" aria-live="polite"></div>
+  <div class="control"><button class="btn sec" id="x-reset">🔄 Volver a jugar</button></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

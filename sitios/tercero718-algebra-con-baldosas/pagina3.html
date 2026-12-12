@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Productos notables y detective de errores · Álgebra con baldosas</title>
+<meta name="description" content="Expresiones algebraicas y polinomios para 3.er año con baldosas algebraicas, simuladores y un juego de detective de errores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Polinomios</a><a href="pagina2.html" class="">2 · Taller de baldosas</a><a href="pagina3.html" class="activo">3 · Detective</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Álgebra con baldosas</span><h1>Productos notables y detective de errores</h1><p class="bajada">Cuadrado y cubo de un binomio, diferencia de cuadrados… y un juego para cazar los errores más frecuentes.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#FDECEC'/><text x='200' y='90' fill='#1E3A5F' font-size='30' font-weight='800' text-anchor='middle'>(x + 6)² = x² + 36</text><line x1='110' y1='80' x2='290' y2='80' stroke='#EF6F6C' stroke-width='6'/><text x='200' y='150' fill='#0E7C7B' font-size='28' font-weight='800' text-anchor='middle'>x² + 12x + 36 ✔</text><circle cx='300' cy='225' r='38' fill='none' stroke='#1E3A5F' stroke-width='10'/><line x1='272' y1='252' x2='230' y2='290' stroke='#1E3A5F' stroke-width='14' stroke-linecap='round'/><text x='120' y='240' fill='#F59E0B' font-size='54' font-weight='800' text-anchor='middle'>?</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.pol{font-size:1.25rem;font-weight:800;color:var(--navy);background:var(--cielo);border-radius:12px;padding:8px 12px;display:inline-block;margin:4px 0}
+.linea{display:block;width:100%;text-align:left;font:inherit;font-size:1.2rem;font-weight:800;color:var(--navy);background:#fff;border:2px solid var(--borde);border-radius:12px;padding:10px 14px;margin:8px 0;cursor:pointer}
+.linea:hover{background:var(--cielo)}
+.linea.mal{border-color:var(--coral);background:#FDECEC}
+.linea.bien{border-color:var(--verde);background:#E8F7EE}
+.linea:disabled{cursor:default}
+.niveles{display:flex;gap:8px;flex-wrap:wrap}
+.niveles .btn.on{outline:3px solid var(--navy)}
+.lupa{font-size:2.2rem}
+.nov{display:inline-block;background:var(--teal);color:#fff;border-radius:999px;padding:3px 12px;font-weight:800;font-size:.85rem;margin-bottom:6px}
+</style>
+<section class="bloque">
+  <h2>⭐ Los productos notables</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Cuadrado de un binomio</strong><br><span class="pol">(a + b)² = a² + 2ab + b²</span><br><span class="pol">(a − b)² = a² − 2ab + b²</span><br>«Cuadrado del primero, más (o menos) el doble del primero por el segundo, más el cuadrado del segundo».</div>
+    <div>
+      <svg viewBox="0 0 220 220" role="img" aria-label="Cuadrado de lado a + b dividido en a al cuadrado, dos rectángulos ab y b al cuadrado" style="width:100%;max-width:240px;display:block;margin:auto">
+        <rect x="10" y="10" width="130" height="130" fill="#1E3A5F"/><text x="75" y="83" fill="#fff" font-size="26" text-anchor="middle" font-weight="800">a²</text>
+        <rect x="142" y="10" width="68" height="130" fill="#0E7C7B"/><text x="176" y="83" fill="#fff" font-size="22" text-anchor="middle" font-weight="800">ab</text>
+        <rect x="10" y="142" width="130" height="68" fill="#0E7C7B"/><text x="75" y="184" fill="#fff" font-size="22" text-anchor="middle" font-weight="800">ab</text>
+        <rect x="142" y="142" width="68" height="68" fill="#F59E0B"/><text x="176" y="184" fill="#1E3A5F" font-size="22" text-anchor="middle" font-weight="800">b²</text>
+      </svg>
+      <p style="text-align:center;margin:4px 0">Euclides lo demostró así, con un dibujo, hace unos 2 300 años.</p>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="clave teal"><strong>Cubo de un binomio</strong><br><span class="pol">(a + b)³ = a³ + 3a²b + 3ab² + b³</span><br><span class="pol">(a − b)³ = a³ − 3a²b + 3ab² − b³</span></div>
+    <div class="clave teal"><strong>Diferencia de cuadrados</strong><br><span class="pol">(a + b) · (a − b) = a² − b²</span><br>Los términos del medio (+ab y −ab) se cancelan.</div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🧮 Desarrollador paso a paso</h2>
+  <p>Elegí el producto notable y los números. El desarrollador muestra cada paso.</p>
+  <div class="control"><label for="pn-tipo">Producto:</label>
+    <select id="pn-tipo"><option value="c+">(mx + n)²</option><option value="c-">(mx − n)²</option><option value="k+">(mx + n)³</option><option value="k-">(mx − n)³</option><option value="d">(mx + n) · (mx − n)</option></select></div>
+  <div class="control"><label for="pn-m">m =</label><input type="number" id="pn-m" min="1" max="5" value="1"><label for="pn-n">n =</label><input type="number" id="pn-n" min="1" max="9" value="3"><button class="btn" id="pn-calc">Desarrollar</button></div>
+  <p class="resultado" id="pn-vista"></p>
+  <ol class="pasos" id="pn-pasos" aria-live="polite"></ol>
+</section>
+
+<section class="bloque">
+  <span class="nov">✨ Nuevo en esta secuencia</span>
+  <h2><span class="lupa">🕵️</span> Detective de errores</h2>
+  <p>Cada resolución tiene <b>un paso equivocado</b>. Tocá la línea donde está el error. Hay tres niveles: ¡conseguí la placa de detective en cada uno!</p>
+  <div class="niveles" role="group" aria-label="Niveles">
+    <button class="btn sec on" data-nivel="0">Nivel 1 · Valor y términos</button>
+    <button class="btn sec" data-nivel="1">Nivel 2 · Operaciones</button>
+    <button class="btn sec" data-nivel="2">Nivel 3 · Productos notables</button>
+  </div>
+  <p class="resultado" id="dt-tit" style="margin-top:12px"></p>
+  <div id="dt-lineas"></div>
+  <div id="dt-fb" aria-live="polite"></div>
+  <div class="control"><button class="btn navy" id="dt-sig">Siguiente caso ➜</button><span class="marcador" id="dt-pts" style="position:static">Casos resueltos: 0</span></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

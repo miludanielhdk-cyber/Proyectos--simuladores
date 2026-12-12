@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notación científica · Del grano de arena al viento</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: operaciones en ℚ, potencias, raíces, notación científica, irracionales y porcentaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}.exp-inp{position:relative;top:-.8em;margin-left:2px}.exp-inp input{font-size:.85em;width:56px!important;padding:2px 4px}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Potencias y raíces</a><a href="pagina2.html" class="activo">2 · Notación científica</a><a href="pagina3.html" class="">3 · Irracionales y %</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del grano de arena al viento</span><h1>Notación científica</h1><p class="bajada">Del grano de arena a la distancia al Sol, con potencias de 10.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='a · 10ⁿ'><rect width='400' height='300' rx='24' fill='#0E7C7B' opacity='.16'/><circle cx='200' cy='140' r='92' fill='#fff'/><text x='200' y='172' text-anchor='middle' font-size='90'>🔭</text><text x='200' y='272' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>a · 10ⁿ</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>input[type=text]{font:inherit;font-weight:800;padding:8px 10px;border:2px solid #CBD5E1;border-radius:12px;background:#fff;color:var(--navy)}input[type=text]:focus{outline:3px solid var(--naranja2);border-color:var(--naranja)}.zoom-vista{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;background:#fff;border-radius:18px;padding:16px;box-shadow:var(--sombra)}.zoom-emoji{font-size:5rem;text-align:center;transition:transform .3s}.zoom-pot{font:800 2rem "Baloo 2",sans-serif;color:var(--navy)}.regla{display:flex;gap:2px;margin-top:10px}.regla span{flex:1;height:10px;border-radius:4px;background:#E2E8F0}.regla span.on{background:var(--naranja)}@media(max-width:520px){.zoom-vista{grid-template-columns:1fr}}</style>
+<section class="bloque">
+  <h2>🔭 Lo que necesitamos conocer: notación científica</h2>
+  <div class="grid2">
+    <div class="clave"><strong>a · 10ⁿ</strong><br>Un número está en notación científica cuando se escribe como <b>a · 10ⁿ</b>, con <b>1 ≤ a &lt; 10</b> y n entero.<br><br>150.000.000 = 1,5 · 10⁸ (la coma se corre 8 lugares a la izquierda).<br>0,0002 = 2 · 10⁻⁴ (la coma se corre 4 lugares a la derecha).</div>
+    <div class="clave teal"><strong>Para operar</strong><br>Multiplicar: se multiplican los números y se <b>suman</b> los exponentes.<br>Dividir: se dividen los números y se <b>restan</b> los exponentes.<br>Si queda a ≥ 10 o a &lt; 1, se ajusta: 20 · 10⁴ = 2 · 10⁵.<br>Sumar: primero, el mismo exponente.</div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🔎 Zoom de potencias de 10: del grano de arena al viento</h2>
+  <p>Mové el deslizador. Cada paso hace que todo sea <b>10 veces</b> más grande (o más chico).</p>
+  <div class="control"><label for="z-e">Escala (metros):</label><input type="range" id="z-e" min="-7" max="11" value="-4" style="width:260px"></div>
+  <div class="zoom-vista" aria-live="polite">
+    <div class="zoom-emoji" id="z-emoji">⏳</div>
+    <div><div class="zoom-pot" id="z-pot"></div><p id="z-dec" style="margin:4px 0"></p><p id="z-txt" style="margin:4px 0"></p></div>
+  </div>
+  <div class="regla" id="z-regla" aria-hidden="true"></div>
+  <p style="font-size:.85rem;color:var(--gris)">Tamaños aproximados, redondeados a la potencia de 10 más cercana.</p>
+</section>
+
+<section class="bloque">
+  <h2>🔁 Conversor a notación científica</h2>
+  <p>Escribí un número con coma decimal (por ejemplo, <b>0,00032</b> o <b>45000000</b>).</p>
+  <div class="control"><input type="text" id="n-x" value="0,00032" inputmode="decimal" aria-label="Número" style="width:200px"><button class="btn" id="n-conv">Convertir</button></div>
+  <div id="n-res" aria-live="polite"></div>
+</section>
+
+<section class="bloque">
+  <h2>✖️ Operador científico</h2>
+  <div class="control">
+    (<input type="text" id="o-a" value="3" aria-label="Número a del primer factor" style="width:70px"> · 10<sup class="exp-inp"><input type="number" id="o-m" value="5" aria-label="Exponente del primer número" style="width:70px"></sup>)
+    <select id="o-op" aria-label="Operación"><option value="*">·</option><option value=":">:</option></select>
+    (<input type="text" id="o-b" value="2" aria-label="Número b del segundo factor" style="width:70px"> · 10<sup class="exp-inp"><input type="number" id="o-n" value="4" aria-label="Exponente del segundo número" style="width:70px"></sup>)
+    <button class="btn" id="o-calc">Calcular</button>
+  </div>
+  <div id="o-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

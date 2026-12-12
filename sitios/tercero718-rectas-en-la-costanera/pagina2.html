@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rectas paralelas y perpendiculares · Rectas en la costanera</title>
+<meta name="description" content="Función lineal para 3.er año: pendiente, ordenada al origen, recta por dos puntos, paralelas, perpendiculares y modelización, con simuladores, juego y escape room.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Pendiente</a><a href="pagina2.html" class="activo">Paralelas y perpendiculares</a><a href="pagina3.html" class="">Modelizar</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rectas en la costanera</span><h1>Rectas paralelas y perpendiculares</h1><p class="bajada">Calles que nunca se cruzan y calles que se cruzan en ángulo recto: todo está en las pendientes.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="24" fill="#E8F4FB"/><line x1="40" y1="250" x2="300" y2="60" stroke="#F59E0B" stroke-width="6"/><line x1="100" y1="260" x2="360" y2="70" stroke="#F59E0B" stroke-width="6"/><line x1="60" y1="90" x2="330" y2="280" stroke="#0E7C7B" stroke-width="6"/><rect x="186" y="170" width="18" height="18" fill="none" stroke="#1E3A5F" stroke-width="3" transform="rotate(-36 195 179)"/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>✚ Paralelas y perpendiculares</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Rectas paralelas</strong><br>Tienen la <b>misma pendiente</b> y distinta ordenada al origen. Nunca se cortan.<br>Ejemplo: y = 2x + 1 e y = 2x − 3.</div>
+    <div class="clave teal"><strong>Rectas perpendiculares</strong><br>Se cortan formando un ángulo recto. El <b>producto de sus pendientes es −1</b>: la pendiente de una es la <b>inversa y opuesta</b> de la otra.<br>Ejemplo: y = <span class="fr"><span>3</span><span>4</span></span>x e y = −<span class="fr"><span>4</span><span>3</span></span>x + 2, porque <span class="fr"><span>3</span><span>4</span></span> · (−<span class="fr"><span>4</span><span>3</span></span>) = −1.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧭 Paralela y perpendicular por un punto</h2>
+  <p>Elegí una recta (pendiente como fracción y ordenada al origen) y un punto. El simulador dibuja la paralela y la perpendicular que pasan por ese punto y escribe sus ecuaciones.</p>
+  <div class="control">
+    <label for="pq-mn">Pendiente: numerador</label><input type="number" id="pq-mn" value="1" style="width:64px"><label for="pq-md">denominador</label><input type="number" id="pq-md" value="2" min="1" style="width:64px">
+    <label for="pq-b">b =</label><input type="number" id="pq-b" value="2" style="width:64px">
+    <label for="pq-px">Punto: x =</label><input type="number" id="pq-px" value="2" style="width:64px"><label for="pq-py">y =</label><input type="number" id="pq-py" value="-1" style="width:64px">
+    <button class="btn" id="pq-calc">Dibujar</button>
+  </div>
+  <div class="grid2">
+    <svg id="pq-svg" role="img" aria-label="Recta dada, su paralela y su perpendicular por el punto elegido" style="width:100%;max-width:420px;background:#fff;border-radius:12px;border:1px solid var(--borde)"></svg>
+    <div id="pq-res" aria-live="polite"></div>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>⚡ ¿Paralelas, perpendiculares o ninguna?</h2>
+  <p>Mirá las pendientes y elegí. Cada cinco aciertos, ¡festejamos!</p>
+  <p class="resultado" id="cl-enun" style="font-size:1.3rem"></p>
+  <div class="control"><button class="btn" data-cl="par">Paralelas</button><button class="btn navy" data-cl="perp">Perpendiculares</button><button class="btn sec" data-cl="nin">Ninguna</button> <span class="marcador" id="cl-marcador">Aciertos: 0 de 0</span></div>
+  <p id="cl-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

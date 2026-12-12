@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alturas y distancias · Medir sin trepar</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: teorema de Pitágoras y razones trigonométricas para medir alturas y distancias en Rada Tilly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Pitágoras</a><a href="pagina2.html" class="">2 · Razones</a><a href="pagina3.html" class="activo">3 · Alturas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Medir sin trepar</span><h1>Alturas y distancias</h1><p class="bajada">Ángulos de elevación y de depresión, un clinómetro virtual y un detective de errores con niveles.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><path d='M80 110 A120 120 0 0 0 320 110 Z' fill='#FFF4DC' stroke='#1E3A5F' stroke-width='4'/><rect x='70' y='96' width='260' height='16' rx='4' fill='#0E7C7B'/><line x1='200' y1='110' x2='130' y2='215' stroke='#1E3A5F' stroke-width='3'/><circle cx='128' cy='220' r='12' fill='#F59E0B' stroke='#1E3A5F' stroke-width='2'/><path d='M200 230 A120 120 0 0 1 133 210' fill='none' stroke='#F59E0B' stroke-width='3'/><text x='200' y='80' text-anchor='middle' font-size='22' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>clinómetro casero</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.escena svg{width:100%;height:auto;background:linear-gradient(#E8F4FB,#fff 70%);border-radius:16px;border:2px solid var(--borde)}
+.mis{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.nivel{display:inline-block;background:var(--naranja);color:#fff;border-radius:999px;padding:2px 12px;font-weight:800}
+.caso{background:#fff;border:2px solid var(--borde);border-radius:16px;padding:14px 16px;margin:10px 0}
+.caso ol{margin:6px 0;padding-left:22px}
+.caso li{margin:4px 0}
+.ops-det{display:grid;gap:8px;margin-top:8px}
+.ops-det button{text-align:left;background:var(--cielo);border:2px solid #BBD7EA;border-radius:12px;padding:8px 12px;font:inherit;cursor:pointer}
+.ops-det button.bien{background:#E6F6EC;border-color:var(--verde)}
+.ops-det button.mal{background:#FDECEC;border-color:var(--coral)}
+.pasos-cli{counter-reset:k;list-style:none;padding:0}
+.pasos-cli li{counter-increment:k;margin:8px 0;padding-left:40px;position:relative}
+.pasos-cli li::before{content:counter(k);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:800}
+</style>
+<section class="bloque">
+  <h2>🔭 Elevación y depresión</h2>
+  <div class="grid2">
+    <div>
+      <p>El <b>ángulo de elevación</b> se forma entre la horizontal de la mirada y la visual hacia algo <b>más alto</b> (la punta del faro).</p>
+      <p>El <b>ángulo de depresión</b> se forma entre la horizontal y la visual hacia algo <b>más bajo</b> (un velero visto desde el mirador).</p>
+      <p>En los dos casos aparece un triángulo rectángulo. Casi siempre conocemos la distancia horizontal y el ángulo, así que usamos la <b>tangente</b>:</p>
+      <p class="resultado">altura = distancia · tan α + altura de los ojos</p>
+    </div>
+    <div class="clave teal"><strong>¡No te olvides de los ojos!</strong><br>El triángulo empieza a la altura de los ojos de quien mira, no en el suelo. Por eso al final se suma esa altura (por ejemplo, 1,5 m).</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>📡 Clinómetro virtual: misión «Medí el faro»</h2>
+  <p>Hay un faro de altura secreta. Mové el <b>ángulo</b> hasta que la visual (línea naranja) toque justo la luz del faro. Con la distancia, el ángulo y la altura de tus ojos, calculá la altura y escribila.</p>
+  <div class="control">
+    <label for="c-ang">Ángulo: <b id="c-ang-v">20°</b></label><input type="range" id="c-ang" min="1" max="80" value="20">
+    <label for="c-dist">Distancia: <b id="c-dist-v">40 m</b></label><input type="range" id="c-dist" min="20" max="60" value="40">
+    <span>Ojos: <b id="c-ojos">1,5 m</b></span>
+  </div>
+  <div class="escena"><svg viewBox="0 0 400 260" id="c-svg" role="img" aria-label="Escena con una persona mirando la punta de un faro"></svg></div>
+  <p id="c-lect" class="resultado" aria-live="polite"></p>
+  <div class="mis control">
+    <label for="c-resp">Altura del faro (m):</label><input type="number" id="c-resp" step="any">
+    <button class="btn navy" id="c-ver">Verificar</button><button class="btn sec" id="c-nuevo">Otro faro</button>
+  </div>
+  <p id="c-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Cada caso tiene una resolución con <b>un error</b>. Encontrá en qué paso está. Son tres niveles: ¡llegá al final!</p>
+  <p><span class="nivel" id="d-nivel">Nivel 1 de 3</span></p>
+  <div class="caso" id="d-caso"></div>
+  <p id="d-fb" aria-live="polite"></p>
+  <button class="btn" id="d-sig" style="display:none">Siguiente caso ➜</button>
+</section>
+<section class="bloque">
+  <h2>🛠️ Construí tu clinómetro casero</h2>
+  <div class="grid2">
+    <div>
+      <ol class="pasos-cli">
+        <li>Pegá un sorbete sobre el borde recto de un transportador.</li>
+        <li>Atá un hilo en el centro del transportador y colgale una arandela.</li>
+        <li>Mirá la punta del objeto a través del sorbete. Un compañero lee el ángulo que marca el hilo (contando desde 0° en el medio).</li>
+        <li>Medí con cinta métrica la distancia horizontal hasta el pie del objeto y la altura de tus ojos.</li>
+        <li>Calculá: altura = distancia · tan(ángulo) + altura de los ojos. ¡Compará con otros grupos!</li>
+      </ol>
+    </div>
+    <figure style="margin:0;text-align:center"><img src="img/clinometro.png" alt="Clinómetro casero: transportador con un sorbete en el borde recto y un hilo con una arandela" style="max-width:100%;border-radius:12px;background:#fff"><figcaption style="color:var(--gris);font-size:.9rem">El hilo cuelga vertical y marca el ángulo de elevación.</figcaption></figure>
+  </div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

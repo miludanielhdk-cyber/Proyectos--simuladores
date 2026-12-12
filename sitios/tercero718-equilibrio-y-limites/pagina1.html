@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fracciones y proporciones · Equilibrio y límites en la costanera</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: ecuaciones e inecuaciones en ℚ, módulo e intervalos, con simuladores, tarjetas de repaso y autoevaluación.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Fracciones</a><a href="pagina2.html" class="">2 · Módulo</a><a href="pagina3.html" class="">3 · Intervalos</a><a href="pagina4.html" class="">4 · Tarjetas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Equilibrio y límites en la costanera</span><h1>Fracciones y proporciones</h1><p class="bajada">Limpiamos denominadores con el mínimo común múltiplo y usamos la propiedad fundamental.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#F59E0B' opacity='.15'/><line x1='40' y1='170' x2='360' y2='170' stroke='#1E3A5F' stroke-width='4'/><line x1='60' y1='162' x2='60' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='110' y1='162' x2='110' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='160' y1='162' x2='160' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='210' y1='162' x2='210' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='260' y1='162' x2='260' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='310' y1='162' x2='310' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='360' y1='162' x2='360' y2='178' stroke='#1E3A5F' stroke-width='3'/><polygon points='360,163 374,170 360,177' fill='#1E3A5F'/><text x='200' y='120' text-anchor='middle' font-size='44' font-weight='800' fill='#1E3A5F'>a · d = b · c</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.control input:not([type=range]),.control select{font:inherit;font-weight:700;padding:6px 8px;border:2px solid #CBD5E1;border-radius:8px;background:#fff;color:var(--navy)}.control input:not([type=range]):not([type=number]){width:5.5em}.control input[type=number]{width:5em}.control input:focus,.control select:focus{outline:3px solid var(--naranja);outline-offset:1px}</style>
+<section class="bloque">
+  <h2>🍰 Ecuaciones con fracciones</h2>
+  <p>Para «limpiar» los denominadores, multiplicamos <b>todos los términos de los dos miembros</b> por el mínimo común múltiplo (m.c.m.) de los denominadores. Si un numerador es una expresión, lo ponemos entre paréntesis.</p>
+  <ol class="pasos">
+    <li><span class="fr"><span>(x + 2)</span><span>5</span></span> − <span class="fr"><span>(x − 1)</span><span>2</span></span> = 1 · El m.c.m. de 5 y 2 es 10.</li>
+    <li>Multiplicamos por 10: 2 · (x + 2) − 5 · (x − 1) = 10</li>
+    <li>2x + 4 − 5x + 5 = 10 → −3x + 9 = 10 → −3x = 1 → x = −<span class="fr"><span>1</span><span>3</span></span></li>
+  </ol>
+  <div class="clave coral"><strong>🔎 Error frecuente</strong><br>En <span class="fr"><span>x</span><span>2</span></span> + 3 = <span class="fr"><span>x</span><span>4</span></span>, al multiplicar por 4 hay que multiplicar <b>también el 3</b>: 2x + 12 = x. Si te olvidás, la ecuación cambia.</div>
+</section>
+<section class="bloque">
+  <h2>🔗 Proporciones</h2>
+  <p>Una <b>proporción</b> es una igualdad entre dos razones. En toda proporción, el producto de los extremos es igual al producto de los medios:</p>
+  <p class="resultado" style="text-align:center"><span class="fr"><span>a</span><span>b</span></span> = <span class="fr"><span>c</span><span>d</span></span> &nbsp;⟺&nbsp; a · d = b · c</p>
+  <div class="grid2">
+    <div><h3>🧮 Resolvedor de proporciones</h3>
+      <p>Escribí los coeficientes de <span class="fr"><span>(a · x + b)</span><span>c</span></span> = <span class="fr"><span>(d · x + e)</span><span>f</span></span></p>
+      <div class="control"><label for="r-a">a</label><input id="r-a" value="1" size="4"><label for="r-b">b</label><input id="r-b" value="1" size="4"><label for="r-c">c</label><input id="r-c" value="4" size="4"></div>
+      <div class="control"><label for="r-d">d</label><input id="r-d" value="1" size="4"><label for="r-e">e</label><input id="r-e" value="-2" size="4"><label for="r-f">f</label><input id="r-f" value="3" size="4"><button class="btn" id="r-calc">Resolver</button></div>
+      <p class="resultado">Proporción: <span id="r-vista"></span></p>
+      <div id="r-res" aria-live="polite"></div>
+    </div>
+    <div><h3>✅ ¿Forman proporción?</h3>
+      <p>Escribí dos fracciones y comprobá con la propiedad fundamental.</p>
+      <div class="control"><input id="f-a" value="4" size="4" aria-label="Numerador de la primera fracción"><span>sobre</span><input id="f-b" value="6" size="4" aria-label="Denominador de la primera fracción"></div>
+      <div class="control"><input id="f-c" value="10" size="4" aria-label="Numerador de la segunda fracción"><span>sobre</span><input id="f-d" value="15" size="4" aria-label="Denominador de la segunda fracción"><button class="btn navy" id="f-calc">Comprobar</button></div>
+      <div id="f-res" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

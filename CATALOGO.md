@@ -68,6 +68,23 @@ Este catálogo registra **qué está publicado y dónde**. El código fuente de 
 | ia-en-el-cup | https://ia-en-el-cup.netlify.app |
 | ia-en-el-cup-2026 | https://ia-en-el-cup-2026.netlify.app |
 
+## Secuencias de 3.º año, Escuela 718 (10)
+
+Sitios generados con el motor de secuencias (portada, cuatro páginas, actividades, autoevaluación y recursos). Proyectos creados en Netlify el 12/12/2026; la primera subida se hace arrastrando cada carpeta de `sitios/` en la pestaña Deploys del proyecto.
+
+| N.º | Secuencia | Sitio | Enlace |
+|---|---|---|---|
+| 01 | Racionales entre mareas | tercero718-racionales-entre-mareas | https://tercero718-racionales-entre-mareas.netlify.app |
+| 02 | Del grano de arena al viento | tercero718-del-grano-de-arena-al-viento | https://tercero718-del-grano-de-arena-al-viento.netlify.app |
+| 03 | Álgebra con baldosas | tercero718-algebra-con-baldosas | https://tercero718-algebra-con-baldosas.netlify.app |
+| 04 | Equilibrio y límites en la costanera | tercero718-equilibrio-y-limites | https://tercero718-equilibrio-y-limites.netlify.app |
+| 05 | Rada Tilly a escala | tercero718-rada-tilly-a-escala | https://tercero718-rada-tilly-a-escala.netlify.app |
+| 06 | Rumbo a Madryn | tercero718-rumbo-a-madryn | https://tercero718-rumbo-a-madryn.netlify.app |
+| 07 | Sombras en la costanera | tercero718-sombras-en-la-costanera | https://tercero718-sombras-en-la-costanera.netlify.app |
+| 08 | Medir sin trepar | tercero718-medir-sin-trepar | https://tercero718-medir-sin-trepar.netlify.app |
+| 09 | Coordenadas en la costa | tercero718-coordenadas-en-la-costa | https://tercero718-coordenadas-en-la-costa.netlify.app |
+| 10 | Rectas en la costanera | tercero718-rectas-en-la-costanera | https://tercero718-rectas-en-la-costanera.netlify.app |
+
 ## Con nombre automático de Netlify — a identificar (9)
 
 Estos sitios conservan el nombre que Netlify asigna por defecto. Conviene abrirlos, identificar su contenido y renombrarlos (o eliminarlos si son pruebas).
@@ -102,6 +119,16 @@ Estos sitios conservan el nombre que Netlify asigna por defecto. Conviene abrirl
 | `sitios/viajandohacia4/` | «Viajando hacia 4.º año» (Escuela 718, trabajo con Simón): sitio integrador de 6 estaciones que sintetiza el Viaje de Estaciones, el Viaje de Fracciones y los Viaje por el Plano 1, 2 y 3 (ecuaciones con la cajita, fracciones, ecuaciones con fracciones, plano cartesiano, tablas y fórmulas, gráficos y rectas). Fracciones apiladas, cuentas en la hoja, Actividades con clave, panel docente (Ctrl + D) y diploma. Proyecto creado en Netlify; falta la primera subida. | 19/11/2026 |
 | `sitios/botito718/` | Botito718: asistente de Matemática e Inglés para 1.º y 3.º año de la Escuela 718 (reemplaza al GPT). Funciona con la API de Claude (Anthropic), con resguardos para menores: aviso de IA, ingreso con edad y autorización adulta, código del curso, botón Reportar (Netlify Forms), sin guardar conversaciones. Base: 16 cuadernillos de Matemática de la 718 y PDF que se agreguen en herramientas/pdfs/. Variables en Netlify: ANTHROPIC_API_KEY y CODIGO_CURSO; ver LEEME.md. Proyecto botito718 creado en Netlify; falta la primera subida. | 28/11/2026 |
 | `sitios/asistente-educativo-718-cup-iset/` | Asistente Educativo con IA (Gemini) para la Escuela 718, el CUP y el ISET N.º 812: estudiantes (tutor de Matemática, información institucional) y docentes con código (además, asistente docente). La clave de Gemini va como variable de entorno en Netlify; ver LEEME.md. Con logos de la 718, CUP y CeRET; tutor con instrucciones de Botito718 (718) y Albus Bot (CUP) + cuadernillos; información oficial del ISET (RAI, RAM, ROM, horarios TSER, diseños curriculares y correlatividades de cinco tecnicaturas) con instrucciones del Asistente 812. Con dictado, lectura en voz alta y Modo voz (globo y ecualizador). Pendiente de publicar. | 14/11/2026 |
+| `sitios/tercero718-racionales-entre-mareas/` | Secuencia 01 de 3.º año, Escuela 718: «Racionales entre mareas». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-del-grano-de-arena-al-viento/` | Secuencia 02 de 3.º año, Escuela 718: «Del grano de arena al viento». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-algebra-con-baldosas/` | Secuencia 03 de 3.º año, Escuela 718: «Álgebra con baldosas». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-equilibrio-y-limites/` | Secuencia 04 de 3.º año, Escuela 718: «Equilibrio y límites en la costanera». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-rada-tilly-a-escala/` | Secuencia 05 de 3.º año, Escuela 718: «Rada Tilly a escala». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-rumbo-a-madryn/` | Secuencia 06 de 3.º año, Escuela 718: «Rumbo a Madryn». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-sombras-en-la-costanera/` | Secuencia 07 de 3.º año, Escuela 718: «Sombras en la costanera». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-medir-sin-trepar/` | Secuencia 08 de 3.º año, Escuela 718: «Medir sin trepar». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-coordenadas-en-la-costa/` | Secuencia 09 de 3.º año, Escuela 718: «Coordenadas en la costa». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
+| `sitios/tercero718-rectas-en-la-costanera/` | Secuencia 10 de 3.º año, Escuela 718: «Rectas en la costanera». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
 
 ## Logos institucionales
 

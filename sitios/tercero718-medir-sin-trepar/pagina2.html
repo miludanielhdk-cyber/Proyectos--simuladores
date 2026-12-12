@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seno, coseno y tangente · Medir sin trepar</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: teorema de Pitágoras y razones trigonométricas para medir alturas y distancias en Rada Tilly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Pitágoras</a><a href="pagina2.html" class="activo">2 · Razones</a><a href="pagina3.html" class="">3 · Alturas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Medir sin trepar</span><h1>Seno, coseno y tangente</h1><p class="bajada">Cocientes entre lados que dependen solo del ángulo, aunque el triángulo crezca o se achique.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><polygon points='60,250 340,250 340,60' fill='#E6F4F3' stroke='#1E3A5F' stroke-width='4'/><polygon points='60,250 200,250 200,155' fill='none' stroke='#F59E0B' stroke-width='3' stroke-dasharray='8 5'/><path d='M120 250 A60 60 0 0 0 110 216' fill='none' stroke='#F59E0B' stroke-width='4'/><text x='126' y='238' font-size='24' font-weight='800' fill='#F59E0B' font-family='Nunito,sans-serif'>α</text><rect x='318' y='228' width='22' height='22' fill='none' stroke='#1E3A5F' stroke-width='3'/><text x='200' y='60' text-anchor='middle' font-size='26' font-weight='800' fill='#0E7C7B' font-family='Nunito,sans-serif'>sen · cos · tan</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.lab{display:grid;grid-template-columns:minmax(260px,1.2fr) 1fr;gap:20px;align-items:start}
+@media (max-width:760px){.lab{grid-template-columns:1fr}}
+.lab svg{width:100%;height:auto;background:#fff;border-radius:16px;border:2px solid var(--borde)}
+.razones{display:grid;gap:10px}
+.razon{background:#fff;border:2px solid var(--borde);border-radius:14px;padding:10px 14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.razon b{min-width:62px;color:var(--teal);font-size:1.1rem}
+.razon .dec{font-weight:800;color:var(--navy);font-size:1.15rem}
+.tabla-nom{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+.tabla-nom td,.tabla-nom th{padding:8px 10px;border-bottom:1px solid var(--borde);text-align:left}
+.tabla-nom th{background:var(--navy);color:#fff}
+</style>
+<section class="bloque">
+  <h2>📏 Los lados, vistos desde el ángulo α</h2>
+  <p>En un triángulo rectángulo, elegimos un ángulo agudo α. Entonces llamamos <b>cateto opuesto</b> al que está enfrente de α, <b>cateto adyacente</b> al que forma α junto con la hipotenusa, e <b>hipotenusa</b> al lado opuesto al ángulo recto.</p>
+  <table class="tabla-nom">
+    <tr><th>Razón</th><th>Se calcula</th><th>Tecla</th></tr>
+    <tr><td><b>seno de α</b></td><td>sen α = <span class="fr"><span>cateto opuesto</span><span>hipotenusa</span></span></td><td>sin</td></tr>
+    <tr><td><b>coseno de α</b></td><td>cos α = <span class="fr"><span>cateto adyacente</span><span>hipotenusa</span></span></td><td>cos</td></tr>
+    <tr><td><b>tangente de α</b></td><td>tan α = <span class="fr"><span>cateto opuesto</span><span>cateto adyacente</span></span></td><td>tan</td></tr>
+  </table>
+  <div class="clave" style="margin-top:14px"><strong>¿Por qué funcionan?</strong><br>Todos los triángulos rectángulos con el mismo ángulo α son <b>semejantes</b> (como vimos con Thales): sus lados son proporcionales. Por eso los cocientes entre lados <b>no dependen del tamaño</b>, solo del ángulo.</div>
+</section>
+<section class="bloque">
+  <h2>🧪 Laboratorio de razones</h2>
+  <p>Mové los deslizadores. Primero cambiá solo el <b>tamaño</b>: ¿cambian las razones? Después cambiá el <b>ángulo</b>.</p>
+  <div class="control">
+    <label for="r-ang">Ángulo α: <b id="r-ang-v">37°</b></label><input type="range" id="r-ang" min="5" max="85" value="37">
+    <label for="r-tam">Hipotenusa: <b id="r-tam-v">10</b></label><input type="range" id="r-tam" min="4" max="12" step="0.5" value="10">
+  </div>
+  <div class="lab">
+    <svg viewBox="0 0 320 240" id="r-svg" role="img" aria-label="Triángulo rectángulo con el ángulo α y sus lados"></svg>
+    <div class="razones" aria-live="polite">
+      <div class="razon"><b>sen α</b><span id="r-sen"></span></div>
+      <div class="razon"><b>cos α</b><span id="r-cos"></span></div>
+      <div class="razon"><b>tan α</b><span id="r-tan"></span></div>
+      <p id="r-obs" style="margin:4px 0;color:var(--gris)"></p>
+    </div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🤔 ¿Qué tengo? ¿Qué busco?</h2>
+  <p>Elegí el lado que conocés y el que buscás: te decimos qué razón conviene usar y cómo despejar.</p>
+  <div class="control">
+    <label for="q-tengo">Tengo:</label><select id="q-tengo"><option value="h">la hipotenusa</option><option value="o">el cateto opuesto a α</option><option value="a">el cateto adyacente a α</option></select>
+    <label for="q-busco">Busco:</label><select id="q-busco"><option value="o">el cateto opuesto a α</option><option value="a">el cateto adyacente a α</option><option value="h">la hipotenusa</option></select>
+    <button class="btn" id="q-ok">¿Qué razón uso?</button>
+  </div>
+  <div id="q-res" class="resultado" style="font-size:1.05rem" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

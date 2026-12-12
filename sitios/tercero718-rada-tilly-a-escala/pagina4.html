@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala de escape: el mensaje del faro · Rada Tilly a escala</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: razones, proporciones, proporcionalidad directa, escalas y reparto proporcional.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Proporciones</a><a href="pagina2.html" class="">2 · Tablas y gráficos</a><a href="pagina3.html" class="">3 · Escalas y reparto</a><a href="pagina4.html" class="activo">4 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rada Tilly a escala</span><h1>Sala de escape: el mensaje del faro</h1><p class="bajada">Cuatro candados, un cofre y un cronómetro. ¿Podrán escapar a tiempo?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#1E3A5F'/><circle cx='60' cy='50' r='3' fill='#fff'/><circle cx='120' cy='30' r='2' fill='#fff'/><circle cx='330' cy='40' r='3' fill='#fff'/><polygon points='200,95 60,40 60,150' fill='#F59E0B' opacity='.35'/><polygon points='200,95 340,40 340,150' fill='#F59E0B' opacity='.35'/><polygon points='180,250 220,250 212,110 188,110' fill='#fff'/><rect x='186' y='150' width='28' height='18' fill='#EF6F6C'/><rect x='182' y='200' width='36' height='18' fill='#EF6F6C'/><rect x='184' y='86' width='32' height='26' rx='4' fill='#F59E0B'/><path d='M0 250 Q100 235 200 250 T400 245 L400 300 L0 300Z' fill='#0E7C7B'/><text x='300' y='230' font-size='40'>🔒</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.candado{opacity:.55;transition:opacity .3s,transform .3s}
+.candado.activo{opacity:1;transform:scale(1.01);box-shadow:0 0 0 3px var(--naranja),var(--sombra)}
+.candado.abierto{opacity:1;background:#EAF7EF}
+.esc-barra{height:14px;border-radius:999px;background:var(--borde);overflow:hidden;margin:10px 0}
+.esc-barra div{height:100%;width:0;background:linear-gradient(90deg,var(--naranja),var(--teal));transition:width .5s}
+#esc-candados{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+</style>
+<section class="bloque">
+  <h2>🔦 La historia</h2>
+  <p>Una noche de tormenta, el faro de la maqueta del curso se apagó. Adentro de un cofre hay un mensaje que lo vuelve a encender, pero el cofre está protegido por <b>cuatro candados</b>. Cada candado se abre con el resultado de un problema de proporcionalidad. Guarden cada número: los van a necesitar al final.</p>
+  <div class="clave"><strong>Reglas</strong><br>Jueguen en grupos de 3 o 4. Los candados se abren en orden. Cada pista suma 30 segundos al tiempo. ¡Gana el grupo que escape más rápido!</div>
+  <div class="control"><button class="btn" id="esc-empezar">▶️ Comenzar</button><span class="marcador" id="esc-reloj" aria-live="off">⏱️ 00:00</span><button class="btn sec" id="esc-reiniciar">🔄 Reiniciar</button></div>
+  <div class="esc-barra" aria-hidden="true"><div id="esc-prog"></div></div>
+</section>
+<section class="bloque">
+  <h2>🔒 Los candados</h2>
+  <div id="esc-candados"></div>
+</section>
+<section class="bloque" id="esc-cofre" hidden>
+  <h2>🗝️ El cofre</h2>
+  <p>El cofre tiene un último candado: su código es <b>la suma de los cuatro números</b> que guardaron.</p>
+  <div class="control"><label for="cofre-in">Código del cofre:</label><input id="cofre-in" type="text" inputmode="decimal" size="6"><button class="btn navy" id="cofre-btn">Abrir el cofre</button></div>
+  <div id="cofre-fb" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

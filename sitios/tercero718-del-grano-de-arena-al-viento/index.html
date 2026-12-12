@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Del grano de arena al viento</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: operaciones en ℚ, potencias, raíces, notación científica, irracionales y porcentaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Potencias y raíces</a><a href="pagina2.html" class="">2 · Notación científica</a><a href="pagina3.html" class="">3 · Irracionales y %</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del grano de arena al viento</span><h1>Del grano de arena al viento</h1><p class="bajada">En la playa de Rada Tilly conviven números diminutos y enormes. Para operar con todos, necesitamos las herramientas de esta secuencia.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Playa con un molino eólico y granos de arena'><rect x='0' y='0' width='400' height='300' rx='24' fill='#E8F4FB'/><circle cx='330' cy='60' r='28' fill='#F59E0B'/><path d='M0 220 Q100 200 200 222 T400 215 V300 H0Z' fill='#F4D9A6'/><path d='M0 245 Q100 230 200 248 T400 240 V300 H0Z' fill='#0E7C7B' opacity='.35'/><rect x='146' y='92' width='8' height='130' fill='#1E3A5F'/><g transform='translate(150 92)'><path d='M0 0 L-6 -70 L6 -70Z' fill='#1E3A5F'/><path d='M0 0 L64 30 L58 40Z' fill='#1E3A5F'/><path d='M0 0 L-58 40 L-64 30Z' fill='#1E3A5F'/><circle r='8' fill='#F59E0B'/></g><text x='230' y='150' font-size='30' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>10⁸</text><text x='60' y='270' font-size='22' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>10⁻⁴</text><circle cx='40' cy='262' r='3' fill='#1E3A5F'/><circle cx='30' cy='270' r='2' fill='#1E3A5F'/><circle cx='48' cy='274' r='2.5' fill='#1E3A5F'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.frin{display:inline-flex;flex-direction:column;align-items:center;gap:0}.frin input:first-child{border-bottom:3px solid var(--navy);border-radius:10px 10px 0 0}.frin input:last-child{border-radius:0 0 10px 10px}.frin input{width:76px;text-align:center}</style>
+<section class="bloque">
+  <h2>🏖️ Situación inicial de aprendizaje</h2>
+  <p>En la playa de Rada Tilly conviven números de tamaños muy distintos. Un grano de arena fina mide unos <b>0,0002 m</b>. El Sol está a unos <b>150.000.000 km</b>. Y en el almacén, para el asado del domingo, Ana compra <b>1 <span class="fr"><span>1</span><span>2</span></span> kg</b> de vacío y <b><span class="fr"><span>3</span><span>4</span></span> kg</b> de chorizo.</p>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">🧮</span><h3>Operar en ℚ</h3><p>¿Cuánto paga Ana? Hay que combinar fracciones, decimales y el orden de las operaciones.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">🔭</span><h3>Lo enorme y lo diminuto</h3><p>¿Cómo escribir 150.000.000 o 0,0002 sin perderse entre ceros? Con potencias de 10.</p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">♾️</span><h3>Más allá de las fracciones</h3><p>¿Hay números que no se pueden escribir como fracción? Sí: <math class='mat' display='inline' displaystyle='true'><msqrt><mrow><mn>2</mn></mrow></msqrt></math> y π son dos de ellos.</p></div>
+  </div>
+  <div class="clave"><strong>🦊 El zorro te pregunta:</strong> antes de calcular, ¿qué operación harías primero en 30.000 − (1 <span class="fr"><span>1</span><span>2</span></span> · 12.000 + <span class="fr"><span>3</span><span>4</span></span> · 8.000)?</div>
+</section>
+
+<section class="bloque">
+  <h2>📚 Lo que necesitamos conocer: la jerarquía</h2>
+  <div class="grid2">
+    <div>
+      <ol class="pasos" style="counter-reset:p">
+        <li>Paréntesis, corchetes y llaves.</li>
+        <li>Potencias y raíces.</li>
+        <li>Multiplicaciones y divisiones.</li>
+        <li>Sumas y restas.</li>
+      </ol>
+    </div>
+    <div class="clave teal"><strong>Separar en términos</strong><br>Los signos + y − que no están dentro de un paréntesis separan términos. Cada término se resuelve por separado y al final se suman o restan.<br><br>Ejemplo: <span class="fr"><span>2</span><span>3</span></span> + <span class="fr"><span>1</span><span>4</span></span> · <span class="fr"><span>8</span><span>3</span></span> = <span class="fr"><span>2</span><span>3</span></span> + <span class="fr"><span>2</span><span>3</span></span> = <span class="fr"><span>4</span><span>3</span></span></div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🧮 Calculadora de fracciones paso a paso</h2>
+  <p>Escribí dos fracciones (podés usar numeradores negativos), elegí la operación y mirá cada paso. Para un número entero, poné denominador 1.</p>
+  <div class="control">
+    <span class="frin"><input type="number" id="c-n1" value="2" aria-label="Numerador de la primera fracción" style="width:70px"><input type="number" id="c-d1" value="3" aria-label="Denominador de la primera fracción" style="width:70px"></span>
+    <select id="c-op" aria-label="Operación"><option value="+">+</option><option value="-">−</option><option value="*" selected>·</option><option value=":">:</option></select>
+    <span class="frin"><input type="number" id="c-n2" value="9" aria-label="Numerador de la segunda fracción" style="width:70px"><input type="number" id="c-d2" value="4" aria-label="Denominador de la segunda fracción" style="width:70px"></span>
+    <button class="btn" id="c-calc">Calcular</button>
+  </div>
+  <div id="c-res" aria-live="polite"></div>
+</section>
+
+<section class="bloque">
+  <h2>🎯 ¿Qué va primero?</h2>
+  <p>Tocá la operación que hay que resolver <b>primero</b>. ¡Sumá puntos con cada acierto!</p>
+  <p class="resultado" id="j-expr" style="font-size:1.5rem"></p>
+  <div class="control" id="j-ops"></div>
+  <p id="j-fb" aria-live="polite"></p>
+  <p class="marcador" id="j-pts">Aciertos: 0</p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+
+</body></html>

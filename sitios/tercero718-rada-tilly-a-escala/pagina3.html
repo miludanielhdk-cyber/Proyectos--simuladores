@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escalas y reparto proporcional · Rada Tilly a escala</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: razones, proporciones, proporcionalidad directa, escalas y reparto proporcional.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Proporciones</a><a href="pagina2.html" class="">2 · Tablas y gráficos</a><a href="pagina3.html" class="activo">3 · Escalas y reparto</a><a href="pagina4.html" class="">4 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rada Tilly a escala</span><h1>Escalas y reparto proporcional</h1><p class="bajada">Del plano a la realidad, y un reparto justo de lo que ganamos en la feria.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>🗺️ ¿Qué es la escala?</h2>
+  <p>La <b>escala</b> es la razón entre una medida del dibujo y la medida real, <b>en la misma unidad</b>. En un plano 1 : 5 000, 1 cm del plano representa 5 000 cm = 50 m reales.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Reducción</strong><br>1 : 5 000 · 1 : 200 000 (planos y mapas). El dibujo es más chico que la realidad.</div>
+    <div class="clave teal"><strong>Ampliación</strong><br>15 : 1 (fotos de insectos, piezas pequeñas). El dibujo es más grande que la realidad.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>📏 Conversor de escalas</h2>
+  <div class="control"><label for="e-esc">Escala 1 :</label><input id="e-esc" type="text" inputmode="decimal" size="8" value="5000">
+    <label for="e-modo">Quiero pasar</label><select id="e-modo"><option value="plano">del plano a la realidad</option><option value="real">de la realidad al plano</option></select></div>
+  <div class="control"><label for="e-val" id="e-lab">Medida en el plano (cm):</label><input id="e-val" type="text" inputmode="decimal" size="8" value="12,5"><button class="btn" id="e-btn">Convertir</button></div>
+  <div id="e-res" aria-live="polite"></div>
+  <p><small>Desafío: la costanera de Rada Tilly tiene unos 3 km. ¿Entra en una hoja A4 (29,7 cm) con escala 1 : 5 000? ¿Y con 1 : 10 000?</small></p>
+</section>
+<section class="bloque">
+  <h2>🤝 Repartidor proporcional</h2>
+  <p>Escribí la cantidad a repartir y los números (de 2 a 4) a los que tiene que ser proporcional el reparto.</p>
+  <div class="control"><label for="r-total">Cantidad:</label><input id="r-total" type="text" inputmode="decimal" size="8" value="150000"></div>
+  <div class="control"><label for="r-p1">Números:</label><input id="r-p1" type="text" inputmode="decimal" size="6" value="12000" aria-label="Número 1"><input id="r-p2" type="text" inputmode="decimal" size="6" value="18000" aria-label="Número 2"><input id="r-p3" type="text" inputmode="decimal" size="6" value="30000" aria-label="Número 3"><input id="r-p4" type="text" inputmode="decimal" size="6" aria-label="Número 4 (opcional)"><button class="btn" id="r-btn">Repartir</button></div>
+  <div id="r-barra" style="display:flex;height:42px;border-radius:10px;overflow:hidden;margin:10px 0;border:2px solid var(--navy)"></div>
+  <div id="r-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

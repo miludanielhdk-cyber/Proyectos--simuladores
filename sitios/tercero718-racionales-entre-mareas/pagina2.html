@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De decimal a fracción · Racionales entre mareas</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: números racionales, expresión decimal y fraccionaria, recta, densidad y aproximación.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Reloj de restos</a><a href="pagina2.html" class="activo">2 · Decimal → fracción</a><a href="pagina3.html" class="">3 · Recta y densidad</a><a href="pagina4.html" class="">4 · Aproximar</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Racionales entre mareas</span><h1>De decimal a fracción</h1><p class="bajada">El camino de vuelta, paso a paso. Y un juego: ¡detective de errores!</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.per{display:inline-block;border-top:2px solid currentColor;border-radius:50% 50% 0 0/7px 7px 0 0;padding:0 .08em;line-height:1.1}
+.df input{width:90px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px}
+.paso-btn{cursor:pointer;font:inherit}</style>
+<section class="bloque">
+  <h2>🔧 El camino de vuelta</h2>
+  <div class="grid2">
+    <div><p><b>Finitas:</b> se leen y se simplifican. 0,075 = <span class="fr"><span>75</span><span>1000</span></span> = <span class="fr"><span>3</span><span>40</span></span></p>
+      <p><b>Periódicas puras:</b> el período va sobre tantos <b>9</b> como cifras tenga. 0,<span class="per">27</span> = <span class="fr"><span>27</span><span>99</span></span> = <span class="fr"><span>3</span><span>11</span></span></p>
+      <p><b>Periódicas mixtas:</b> número sin coma menos lo que no se repite; abajo, un <b>9</b> por cada cifra del período y un <b>0</b> por cada cifra del anteperíodo. 0,1<span class="per">6</span> = <span class="fr"><span>16 − 1</span><span>90</span></span> = <span class="fr"><span>1</span><span>6</span></span></p></div>
+    <div class="clave"><strong>¿Por qué funciona?</strong><br>Si x = 0,666…, entonces 10 · x = 6,666…<br>Restamos: 10x − x = 6,666… − 0,666…<br>Las colas iguales se cancelan: 9x = 6<br>x = <span class="fr"><span>6</span><span>9</span></span> = <span class="fr"><span>2</span><span>3</span></span> ✔</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧮 Convertidor paso a paso</h2>
+  <p>Escribí las partes del número. Si es finito, dejá vacío el período; si es periódico puro, dejá vacío el anteperíodo.</p>
+  <div class="control df"><label for="df-e">Parte entera</label><input id="df-e" inputmode="numeric" value="0"><label for="df-a">Anteperíodo</label><input id="df-a" inputmode="numeric" value="1"><label for="df-p">Período</label><input id="df-p" inputmode="numeric" value="6"><button class="btn" id="df-calc">Pasar a fracción</button></div>
+  <div id="df-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Cada resolución tiene <b>un paso equivocado</b>. Tocá el paso donde está el error y leé la explicación. ¡Los detectives no solo encuentran el error: también lo corrigen!</p>
+  <div class="control"><span class="marcador" id="de-num" style="position:static">Caso 1</span><span id="de-pts" style="font-weight:800" aria-live="polite">Casos resueltos: 0</span><button class="btn sec" id="de-reini">🔄 Empezar de nuevo</button></div>
+  <div id="de-caso"></div>
+  <p id="de-fb" aria-live="polite"></p>
+  <button class="btn navy" id="de-sig" style="display:none">Siguiente caso ➜</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

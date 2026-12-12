@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendiente y recta por dos puntos · Rectas en la costanera</title>
+<meta name="description" content="Función lineal para 3.er año: pendiente, ordenada al origen, recta por dos puntos, paralelas, perpendiculares y modelización, con simuladores, juego y escape room.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">Pendiente</a><a href="pagina2.html" class="">Paralelas y perpendiculares</a><a href="pagina3.html" class="">Modelizar</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rectas en la costanera</span><h1>Pendiente y recta por dos puntos</h1><p class="bajada">Cuánto sube la recta por cada paso. Atrapá rectas arrastrando puntos y calculá la recta que pasa por dos puntos.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect x="0" y="0" width="400" height="300" rx="24" fill="#E8F4FB"/><g stroke="#CBD5E1" stroke-width="1"><line x1="40" y1="20" x2="40" y2="280"/><line x1="80" y1="20" x2="80" y2="280"/><line x1="120" y1="20" x2="120" y2="280"/><line x1="160" y1="20" x2="160" y2="280"/><line x1="200" y1="20" x2="200" y2="280"/><line x1="240" y1="20" x2="240" y2="280"/><line x1="280" y1="20" x2="280" y2="280"/><line x1="320" y1="20" x2="320" y2="280"/><line x1="360" y1="20" x2="360" y2="280"/><line x1="20" y1="40" x2="380" y2="40"/><line x1="20" y1="80" x2="380" y2="80"/><line x1="20" y1="120" x2="380" y2="120"/><line x1="20" y1="160" x2="380" y2="160"/><line x1="20" y1="200" x2="380" y2="200"/><line x1="20" y1="240" x2="380" y2="240"/><line x1="20" y1="280" x2="380" y2="280"/></g><line x1="20" y1="200" x2="380" y2="200" stroke="#1E3A5F" stroke-width="3"/><line x1="120" y1="20" x2="120" y2="280" stroke="#1E3A5F" stroke-width="3"/><line x1="40" y1="260" x2="360" y2="60" stroke="#0E7C7B" stroke-width="6" stroke-linecap="round"/><path d="M200 160 h80 v-50" fill="none" stroke="#F59E0B" stroke-width="5" stroke-dasharray="10 6"/><text x="225" y="185" font-size="22" fill="#1E3A5F" font-weight="bold">Δx</text><text x="290" y="145" font-size="22" fill="#1E3A5F" font-weight="bold">Δy</text><circle cx="120" cy="210" r="0" fill="#F59E0B"/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>⛰️ La pendiente: cuánto sube por cada paso</h2>
+  <p>Si conocemos dos puntos de una recta, (x₁; y₁) y (x₂; y₂), la pendiente es el <b>cociente de incrementos</b>: cuánto cambia y dividido cuánto cambia x.</p>
+  <div class="grid2">
+    <div>
+      <p class="resultado">m = <span class="fr"><span>y₂ − y₁</span><span>x₂ − x₁</span></span></p>
+      <p>Ejemplo: por (1; 2) y (3; 8) → m = <span class="fr"><span>8 − 2</span><span>3 − 1</span></span> = <span class="fr"><span>6</span><span>2</span></span> = 3. Por cada paso a la derecha, la recta sube 3.</p>
+    </div>
+    <div class="clave"><strong>Lo que necesitamos conocer</strong><br>• m &gt; 0: la función es <b>creciente</b> ↗<br>• m &lt; 0: la función es <b>decreciente</b> ↘<br>• m = 0: la función es <b>constante</b> → (recta horizontal)<br>Para graficar y = <span class="fr"><span>2</span><span>3</span></span>x − 1: marcá (0; −1), avanzá 3 y subí 2.</div>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 Juego: «Atrapá la recta»</h2>
+  <p>Arrastrá los puntos <b style="color:var(--naranja)">A</b> y <b style="color:var(--coral)">B</b> (se ubican en la cuadrícula) hasta que la recta que pasa por ellos sea la del objetivo. Con el teclado: tocá el plano, elegí el punto con las teclas A o B y movelo con las flechas.</p>
+  <div class="control"><label for="ar-nivel-sel">Nivel:</label><select id="ar-nivel-sel"><option value="0">1 · Pendientes enteras</option><option value="1">2 · Pendientes fraccionarias</option><option value="2">3 · Contrarreloj</option></select>
+    <button class="btn sec" id="ar-otra">Otra recta</button> <span class="marcador" id="ar-puntos">Rectas atrapadas: 0</span> <b id="ar-reloj"></b></div>
+  <div class="grid2">
+    <svg id="ar-svg" tabindex="0" role="application" aria-label="Plano cartesiano con dos puntos arrastrables A y B" style="width:100%;max-width:440px;background:#fff;border-radius:12px;border:1px solid var(--borde);touch-action:none"></svg>
+    <div>
+      <p><small id="ar-nivel"></small></p>
+      <p class="resultado">Objetivo: <span id="ar-obj"></span></p>
+      <p id="ar-actual" aria-live="polite"></p>
+      <p id="ar-estado" aria-live="polite"></p>
+      <div class="clave teal"><strong>Estrategia</strong><br>Primero ubicá un punto en (0; b). Después usá la pendiente: avanzá el denominador y subí (o bajá) el numerador.</div>
+    </div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>📐 La recta que pasa por dos puntos</h2>
+  <p>Escribí las coordenadas de dos puntos (números enteros). El calculador muestra la pendiente, la ordenada al origen, la ecuación y la verificación, paso a paso.</p>
+  <div class="control">
+    <label for="dp-x1">Punto 1: x₁ =</label><input type="number" id="dp-x1" value="-2" style="width:70px"><label for="dp-y1">y₁ =</label><input type="number" id="dp-y1" value="7" style="width:70px">
+    <label for="dp-x2">Punto 2: x₂ =</label><input type="number" id="dp-x2" value="4" style="width:70px"><label for="dp-y2">y₂ =</label><input type="number" id="dp-y2" value="-2" style="width:70px">
+    <button class="btn" id="dp-calc">Calcular</button>
+  </div>
+  <div id="dp-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

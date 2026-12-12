@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El teorema de Pitágoras · Medir sin trepar</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: teorema de Pitágoras y razones trigonométricas para medir alturas y distancias en Rada Tilly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Pitágoras</a><a href="pagina2.html" class="">2 · Razones</a><a href="pagina3.html" class="">3 · Alturas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Medir sin trepar</span><h1>El teorema de Pitágoras</h1><p class="bajada">En todo triángulo rectángulo, el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><polygon points='150,190 250,190 150,115' fill='#fff' stroke='#1E3A5F' stroke-width='4'/><rect x='150' y='190' width='100' height='100' fill='#F59E0B' opacity='.45' stroke='#1E3A5F' stroke-width='2'/><rect x='75' y='115' width='75' height='75' fill='#0E7C7B' opacity='.45' stroke='#1E3A5F' stroke-width='2'/><polygon points='150,115 250,190 325,90 225,15' fill='#7C5CC4' opacity='.4' stroke='#1E3A5F' stroke-width='2'/><text x='200' y='245' text-anchor='middle' font-size='24' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>b²</text><text x='112' y='160' text-anchor='middle' font-size='24' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>a²</text><text x='238' y='110' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F' font-family='Nunito,sans-serif'>c²</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+select{max-width:100%;white-space:normal}
+.control select{flex:1 1 220px;min-width:0}
+.puzzle{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:center}
+.puzzle svg{width:300px;max-width:100%;height:auto;background:#fff;border-radius:16px;border:2px solid var(--borde)}
+.puzzle .pz{transition:transform 1.2s ease}
+.formula{font-size:1.35rem;font-weight:800;color:var(--navy);text-align:center;margin:8px 0}
+#p-res .pasos li{font-size:1.05rem}
+</style>
+<section class="bloque">
+  <h2>🟦 El teorema</h2>
+  <div class="grid2">
+    <div>
+      <p>En todo triángulo rectángulo de catetos <b>a</b> y <b>b</b> e hipotenusa <b>c</b>:</p>
+      <p class="formula">c² = a² + b²</p>
+      <p>El área del cuadrado construido sobre la hipotenusa es igual a la suma de las áreas de los cuadrados construidos sobre los catetos.</p>
+    </div>
+    <div class="clave teal"><strong>Dos fórmulas, un teorema</strong><br>
+      Para la <b>hipotenusa</b> sumamos: c = <math class="mat" displaystyle="true"><msqrt><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></msqrt></math><br>
+      Para un <b>cateto</b> restamos: a = <math class="mat" displaystyle="true"><msqrt><msup><mi>c</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></msqrt></math><br>
+      Control: la hipotenusa es siempre el lado mayor.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧩 El rompecabezas que lo demuestra</h2>
+  <p>Dentro de un cuadrado grande hay cuatro triángulos rectángulos iguales (catetos a y b). Tocá el botón: los triángulos se reacomodan y <b>el espacio libre</b> cambia de forma, pero no de área.</p>
+  <div class="puzzle">
+    <svg viewBox="0 0 140 140" role="img" aria-labelledby="pz-tit"><title id="pz-tit">Cuadrado de lado a + b con cuatro triángulos rectángulos iguales</title>
+      <rect x="0" y="0" width="140" height="140" fill="#EDE7FA"/>
+      <g id="pz-libre"></g>
+      <polygon class="pz" id="t1" points="0,0 60,0 0,80" fill="#F59E0B" stroke="#1E3A5F" stroke-width="1.5"/>
+      <polygon class="pz" id="t2" points="60,0 140,0 140,60" fill="#0E7C7B" stroke="#1E3A5F" stroke-width="1.5"/>
+      <polygon class="pz" id="t3" points="140,60 140,140 80,140" fill="#EF6F6C" stroke="#1E3A5F" stroke-width="1.5"/>
+      <polygon class="pz" id="t4" points="80,140 0,140 0,80" fill="#2E9E5B" stroke="#1E3A5F" stroke-width="1.5"/>
+      <text id="pz-txt" x="70" y="76" text-anchor="middle" font-size="16" font-weight="800" fill="#1E3A5F">c²</text>
+    </svg>
+    <div style="max-width:360px">
+      <p id="pz-exp" aria-live="polite">Ahora el espacio libre (violeta) es <b>un cuadrado de lado c</b>: su área es c².</p>
+      <button class="btn" id="pz-btn">🔄 Reacomodar los triángulos</button>
+    </div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧮 Calculadora de Pitágoras paso a paso</h2>
+  <p>Elegí qué querés calcular, escribí los datos y mirá cada paso. Si la raíz no es exacta, se aproxima al centésimo.</p>
+  <div class="control">
+    <label for="p-tipo">Busco:</label>
+    <select id="p-tipo"><option value="hip">la hipotenusa (conozco los dos catetos)</option><option value="cat">un cateto (conozco la hipotenusa y el otro cateto)</option></select>
+  </div>
+  <div class="control">
+    <label for="p-x" id="p-lx">Cateto a =</label><input type="number" id="p-x" min="0" step="any" value="9">
+    <label for="p-y" id="p-ly">Cateto b =</label><input type="number" id="p-y" min="0" step="any" value="12">
+    <button class="btn" id="p-calc">Calcular</button>
+  </div>
+  <div id="p-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 Desafío relámpago</h2>
+  <p>Resolvé en tu carpeta y escribí la respuesta (si no es exacta, redondeá al décimo).</p>
+  <p class="resultado" id="pd-enun"></p>
+  <div class="control"><label for="pd-x">Respuesta:</label><input type="number" id="pd-x" step="any"><button class="btn navy" id="pd-ver">Verificar</button><button class="btn sec" id="pd-nuevo">Otro desafío</button></div>
+  <p id="pd-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

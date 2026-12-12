@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Sombras en la costanera · Sombras en la costanera</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: segmentos proporcionales y teorema de Thales, con simuladores y escape room.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Thales</a><a href="pagina2.html" class="">2 · Triángulos</a><a href="pagina3.html" class="">3 · Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Sombras en la costanera</span><h1>Sombras en la costanera</h1><p class="bajada">¿Se puede medir la altura de un poste sin subirse? Tales de Mileto encontró la respuesta en las sombras.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='0' y='0' width='400' height='300' rx='24' fill='#E8F4FB'/><circle cx='330' cy='70' r='34' fill='#F59E0B'/><rect x='0' y='230' width='400' height='70' fill='#F3E3C3'/><path d='M0 230 Q100 215 200 230 T400 226 L400 240 L0 240 Z' fill='#0E7C7B' opacity='.35'/><line x1='90' y1='230' x2='90' y2='150' stroke='#1E3A5F' stroke-width='7'/><line x1='90' y1='230' x2='190' y2='230' stroke='#555' stroke-width='9' opacity='.55'/><line x1='90' y1='150' x2='190' y2='230' stroke='#F59E0B' stroke-width='3' stroke-dasharray='8 6'/><line x1='230' y1='230' x2='230' y2='190' stroke='#0E7C7B' stroke-width='6'/><line x1='230' y1='230' x2='280' y2='230' stroke='#555' stroke-width='9' opacity='.55'/><line x1='230' y1='190' x2='280' y2='230' stroke='#F59E0B' stroke-width='3' stroke-dasharray='8 6'/><text x='200' y='280' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='22' fill='#1E3A5F'>¿Cuánto mide el poste?</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.esc svg{width:100%;max-width:640px;height:auto;background:linear-gradient(#E8F4FB,#fff);border-radius:14px;border:2px solid var(--borde)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:var(--cielo);border-radius:999px;padding:4px 12px;font-weight:700;color:var(--navy);font-size:.92rem}
+</style>
+<section class="bloque">
+  <h2>🌅 Situación inicial de aprendizaje</h2>
+  <p>Es una tarde de sol en la costanera de Rada Tilly. Los postes de luz, los árboles y hasta nosotros proyectamos sombras sobre la vereda. Si medimos la sombra de un compañero y la de un poste <b>a la misma hora</b>, ¿podemos averiguar cuánto mide el poste sin subirnos?</p>
+  <div class="grid2">
+    <div>
+      <p>Pensá y anotá en tu carpeta:</p>
+      <ol>
+        <li>¿Todas las sombras miden lo mismo? ¿De qué depende su largo?</li>
+        <li>¿Qué tienen en común los rayos del sol que llegan al poste y a tu compañero?</li>
+        <li>Si tu sombra mide más que vos, ¿la del poste también medirá más que el poste?</li>
+      </ol>
+    </div>
+    <div class="clave"><strong>Una idea muy antigua 🏛️</strong><br>Hace más de 2500 años, Tales de Mileto midió la altura de las pirámides de Egipto comparando sus sombras con la suya. En esta secuencia vamos a descubrir por qué funciona: el <b>teorema de Thales</b>.</div>
+  </div>
+</section>
+
+<section class="bloque esc">
+  <h2>☀️ Calculadora de sombras</h2>
+  <p>Escribí la altura y la sombra de una varilla (o de una persona) y la sombra del objeto que querés medir. Como los rayos del sol llegan paralelos, se cumple:</p>
+  <p class="resultado" style="text-align:center"><span class="fr"><span>altura del objeto</span><span>sombra del objeto</span></span> = <span class="fr"><span>altura de la varilla</span><span>sombra de la varilla</span></span></p>
+  <div class="control">
+    <label for="s-h">Altura de la varilla (m)</label><input type="number" id="s-h" value="1.6" step="0.1" min="0.1">
+    <label for="s-s">Sombra de la varilla (m)</label><input type="number" id="s-s" value="2" step="0.1" min="0.1">
+    <label for="s-o">Sombra del objeto (m)</label><input type="number" id="s-o" value="15" step="0.5" min="0.1">
+    <button class="btn" id="s-calc">Calcular altura</button>
+  </div>
+  <div aria-live="polite" id="s-res"></div>
+  <svg id="s-svg" viewBox="0 0 640 260" role="img" aria-label="Dibujo a escala de la varilla, el objeto y sus sombras"></svg>
+  <div class="chips"><span>🧍 Persona: 1,6 m</span><span>💡 Poste: ¿?</span><span>🌳 Árbol: ¿?</span></div>
+</section>
+
+<section class="bloque">
+  <h2>🗺️ ¿Qué vas a encontrar en este sitio?</h2>
+  <div class="grid3">
+    <a class="tarjeta" href="pagina1.html" style="--c:var(--naranja)"><span class="emoji">🛤️</span><h3>Thales en movimiento</h3><p>Arrastrá paralelas y transversales y mirá cómo se mantienen las razones.</p></a>
+    <a class="tarjeta" href="pagina2.html" style="--c:var(--teal)"><span class="emoji">🔺</span><h3>Triángulos y partes iguales</h3><p>Un triángulo cortado por una paralela y un divisor de segmentos paso a paso.</p></a>
+    <a class="tarjeta" href="pagina3.html" style="--c:var(--coral)"><span class="emoji">🗝️</span><h3>Escape room</h3><p>«El secreto del faro»: cuatro candados que solo se abren con Thales.</p></a>
+  </div>
+  <p style="margin-top:14px">🦊 El zorro de la 718 te recomienda: primero pensá en tu carpeta y después usá los simuladores para comprobar.</p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+
+</body></html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La historia y su gráfico · Coordenadas en la costa</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: sistema de ejes cartesianos e interpretación de gráficos de situaciones reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Batalla naval</a><a href="pagina2.html" class="">2 · Leer gráficos</a><a href="pagina3.html" class="activo">3 · Historias</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Coordenadas en la costa</span><h1>La historia y su gráfico</h1><p class="bajada">Mirá cómo una bici dibuja su propio gráfico y armá tus propias historias.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='40' y='20' width='320' height='260' rx='22' fill='#E8F4FB'/><g stroke='#CBD5E1' stroke-width='1'><line x1='60' y1='30' x2='60' y2='270'/><line x1='90' y1='30' x2='90' y2='270'/><line x1='120' y1='30' x2='120' y2='270'/><line x1='150' y1='30' x2='150' y2='270'/><line x1='180' y1='30' x2='180' y2='270'/><line x1='210' y1='30' x2='210' y2='270'/><line x1='240' y1='30' x2='240' y2='270'/><line x1='270' y1='30' x2='270' y2='270'/><line x1='300' y1='30' x2='300' y2='270'/><line x1='330' y1='30' x2='330' y2='270'/><line x1='50' y1='30' x2='350' y2='30'/><line x1='50' y1='60' x2='350' y2='60'/><line x1='50' y1='90' x2='350' y2='90'/><line x1='50' y1='120' x2='350' y2='120'/><line x1='50' y1='150' x2='350' y2='150'/><line x1='50' y1='180' x2='350' y2='180'/><line x1='50' y1='210' x2='350' y2='210'/><line x1='50' y1='240' x2='350' y2='240'/><line x1='50' y1='270' x2='350' y2='270'/></g><line x1='50' y1='150' x2='350' y2='150' stroke='#1E3A5F' stroke-width='3'/><line x1='200' y1='30' x2='200' y2='270' stroke='#1E3A5F' stroke-width='3'/><polyline points='50,250 120,170 160,170 190,130 250,130 340,250' fill='none' stroke='#0E7C7B' stroke-width='6' stroke-linejoin='round'/><text x='175' y='115' font-size='40'>🚴</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.lienzo{width:100%;max-width:640px;background:#fff;border-radius:16px;box-shadow:var(--sombra);display:block;margin:0 auto}
+.lienzo text{font-family:Nunito,sans-serif}
+input.num{width:80px;font:inherit;padding:6px 8px;border:2px solid var(--borde);border-radius:10px}
+select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--borde)}
+input[type=range]{width:min(100%,420px)}
+.narra{background:var(--cielo);border-left:6px solid var(--teal);border-radius:12px;padding:10px 14px;min-height:3em;font-weight:700}
+.tramos li{margin:4px 0}
+</style>
+<section class="bloque">
+  <h2>🚴 La bici y su gráfico</h2>
+  <p>Tomi sale de su casa en Rada Tilly, pedalea hasta Punta del Marqués (a 6 km), hace dos paradas y vuelve. Tocá <b>«Reproducir»</b> y mirá cómo, mientras la bici avanza por la costa, el punto rojo <b>dibuja el gráfico</b> de la distancia a la casa según el tiempo.</p>
+  <svg id="bc-ruta" class="lienzo" viewBox="0 0 640 110" role="img" aria-label="Camino por la costa desde la casa de Tomi hasta Punta del Marqués"></svg>
+  <svg id="bc-svg" class="lienzo" viewBox="0 0 640 330" role="img" aria-label="Gráfico de la distancia a la casa según el tiempo" style="margin-top:12px"></svg>
+  <div class="control">
+    <button class="btn navy" id="bc-play">▶ Reproducir</button>
+    <label for="bc-t">Tiempo:</label><input type="range" id="bc-t" min="0" max="90" value="0">
+    <span id="bc-lect" class="resultado" aria-live="polite"></span>
+  </div>
+  <p class="narra" id="bc-narra" aria-live="polite"></p>
+  <div class="clave"><strong>Para mirar con atención</strong><br>Cuando Tomi se aleja, el gráfico <b>sube</b> (crece). Cuando está quieto, el gráfico es <b>horizontal</b> (constante). Cuando vuelve, el gráfico <b>baja</b> (decrece). ¿Te diste cuenta de que la bici va en línea recta pero el gráfico no?</div>
+</section>
+<section class="bloque">
+  <h2>🎬 Constructor de historias</h2>
+  <p>Armá tu propio recorrido agregando tramos. El simulador dibuja el gráfico y escribe la historia. Después, mostrale solo el gráfico a un compañero o una compañera: ¿puede contar tu historia?</p>
+  <div class="control">
+    <label for="ch-tipo">Tramo:</label>
+    <select id="ch-tipo"><option value="ale">me alejo de casa</option><option value="que">me quedo quieto</option><option value="vue">me acerco a casa</option></select>
+    <label for="ch-min">durante</label><input class="num" id="ch-min" inputmode="numeric" value="10"><span>min</span>
+    <span id="ch-wkm"><label for="ch-km">recorriendo</label><input class="num" id="ch-km" inputmode="decimal" value="2"><span>km</span></span>
+    <button class="btn" id="ch-add">➕ Agregar tramo</button><button class="btn sec" id="ch-borrar">🗑️ Empezar de nuevo</button>
+  </div>
+  <p id="ch-err" class="error" aria-live="polite"></p>
+  <svg id="ch-svg" class="lienzo" viewBox="0 0 640 330" role="img" aria-label="Gráfico del recorrido armado"></svg>
+  <h3>📖 Tu historia</h3>
+  <ol class="tramos" id="ch-hist" aria-live="polite"></ol>
+  <p id="ch-res" class="resultado" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

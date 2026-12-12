@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller de baldosas algebraicas · Álgebra con baldosas</title>
+<meta name="description" content="Expresiones algebraicas y polinomios para 3.er año con baldosas algebraicas, simuladores y un juego de detective de errores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Polinomios</a><a href="pagina2.html" class="activo">2 · Taller de baldosas</a><a href="pagina3.html" class="">3 · Detective</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Álgebra con baldosas</span><h1>Taller de baldosas algebraicas</h1><p class="bajada">Multiplicar polinomios es armar rectángulos. Mové los controles y mirá cómo aparece cada término.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#E6F4F3'/><rect x='90' y='40' width='130' height='130' fill='#1E3A5F'/><text x='155' y='115' fill='#fff' font-size='30' font-weight='800' text-anchor='middle'>x²</text><rect x='224' y='40' width='26' height='130' fill='#0E7C7B'/><rect x='254' y='40' width='26' height='130' fill='#0E7C7B'/><rect x='284' y='40' width='26' height='130' fill='#0E7C7B'/><rect x='90' y='174' width='130' height='26' fill='#0E7C7B'/><rect x='90' y='204' width='130' height='26' fill='#0E7C7B'/><rect x='224' y='174' width='26' height='26' fill='#F59E0B'/><rect x='254' y='174' width='26' height='26' fill='#F59E0B'/><rect x='284' y='174' width='26' height='26' fill='#F59E0B'/><rect x='224' y='204' width='26' height='26' fill='#F59E0B'/><rect x='254' y='204' width='26' height='26' fill='#F59E0B'/><rect x='284' y='204' width='26' height='26' fill='#F59E0B'/><text x='200' y='275' fill='#1E3A5F' font-size='22' font-weight='800' text-anchor='middle'>(x + 2)(x + 3) = x² + 5x + 6</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.taller{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+@media (max-width:760px){.taller{grid-template-columns:1fr}}
+#tb-svg{width:100%;max-width:440px;height:auto;background:#F8FAFC;border-radius:14px;border:2px solid var(--borde)}
+.cuenta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.cuenta label{display:flex;flex-direction:column;align-items:center;gap:4px;background:#FFF4DC;border-radius:12px;padding:8px;font-size:.95rem}
+.pol{font-size:1.3rem;font-weight:800;color:var(--navy);background:var(--cielo);border-radius:12px;padding:8px 12px;display:inline-block;margin:4px 0}
+.nov{display:inline-block;background:var(--teal);color:#fff;border-radius:999px;padding:3px 12px;font-weight:800;font-size:.85rem;margin-bottom:6px}
+</style>
+<section class="bloque">
+  <span class="nov">✨ Nuevo en esta secuencia</span>
+  <h2>🧱 Multiplicar es armar un rectángulo</h2>
+  <p>Usamos tres baldosas: la <b style="color:var(--navy)">grande</b> mide x por x (área x²), la <b style="color:var(--teal)">rectangular</b> mide x por 1 (área x) y la <b style="color:#B26B00">chica</b> mide 1 por 1 (área 1).</p>
+  <div class="clave"><strong>Producto de polinomios = área</strong><br>Un rectángulo de lados (x + 2) y (x + 3) se arma con 1 baldosa grande, 2 + 3 = 5 rectangulares y 2 · 3 = 6 chicas:<br><span class="pol" style="font-size:1.1rem">(x + 2) · (x + 3) = x² + 5x + 6</span><br>Es la propiedad distributiva hecha dibujo: x · x + 3x + 2x + 2 · 3.</div>
+</section>
+
+<section class="bloque">
+  <h2>🔧 Taller de baldosas algebraicas</h2>
+  <p>Elegí los números a y b. Contá las baldosas, escribí cuántas hay de cada tipo y comprobá. Después estirá la x: ¡el polinomio sigue valiendo para cualquier medida!</p>
+  <div class="taller">
+    <div>
+      <svg id="tb-svg" viewBox="0 0 440 440" role="img" aria-label="Rectángulo armado con baldosas algebraicas"></svg>
+    </div>
+    <div>
+      <div class="control"><label for="tb-modo">Modo:</label>
+        <select id="tb-modo"><option value="p">(x + a) · (x + b)</option><option value="c">Cuadrado: (x + a)²</option></select></div>
+      <div class="control"><label for="tb-a">a =</label><input type="range" id="tb-a" min="0" max="6" value="2"><b id="tb-av">2</b></div>
+      <div class="control" id="tb-bfila"><label for="tb-b">b =</label><input type="range" id="tb-b" min="0" max="6" value="3"><b id="tb-bv">3</b></div>
+      <div class="control"><label for="tb-x">Largo de x:</label><input type="range" id="tb-x" min="3" max="9" value="5"><b id="tb-xv">5</b></div>
+      <p class="resultado" id="tb-prod"></p>
+      <div class="cuenta">
+        <label>Grandes (x²)<input type="number" id="tb-n2" min="0"></label>
+        <label>Rectangulares (x)<input type="number" id="tb-n1" min="0"></label>
+        <label>Chicas (1)<input type="number" id="tb-n0" min="0"></label>
+      </div>
+      <div class="control"><button class="btn" id="tb-ver">Comprobar</button><button class="btn sec" id="tb-mostrar">Mostrar el polinomio</button></div>
+      <div id="tb-res" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🎯 Reto al revés: ¿qué rectángulo es?</h2>
+  <p>Te damos el polinomio. Mové a y b en el taller hasta armar un rectángulo con exactamente esas baldosas, y tocá «¿Lo armé?».</p>
+  <p class="resultado" id="rr-obj" style="font-size:1.5rem"></p>
+  <div class="control"><button class="btn navy" id="rr-ver">¿Lo armé?</button><button class="btn sec" id="rr-nuevo">Otro polinomio</button></div>
+  <p id="rr-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Álgebra con baldosas · Álgebra con baldosas</title>
+<meta name="description" content="Expresiones algebraicas y polinomios para 3.er año con baldosas algebraicas, simuladores y un juego de detective de errores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Polinomios</a><a href="pagina2.html" class="">2 · Taller de baldosas</a><a href="pagina3.html" class="">3 · Detective</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Álgebra con baldosas</span><h1>Álgebra con baldosas</h1><p class="bajada">Con letras y números describimos perímetros, áreas y tarifas para cualquier medida. ¡Empecemos por traducir y calcular!</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='0' y='0' width='400' height='300' rx='24' fill='#E6F4F3'/><rect x='60' y='50' width='150' height='150' fill='#1E3A5F'/><text x='135' y='135' fill='#fff' font-size='34' text-anchor='middle' font-weight='800'>x²</text><rect x='216' y='50' width='36' height='150' fill='#0E7C7B'/><rect x='258' y='50' width='36' height='150' fill='#0E7C7B'/><text x='234' y='131' fill='#fff' font-size='18' text-anchor='middle' font-weight='800'>x</text><text x='276' y='131' fill='#fff' font-size='18' text-anchor='middle' font-weight='800'>x</text><rect x='60' y='206' width='150' height='36' fill='#0E7C7B'/><text x='135' y='231' fill='#fff' font-size='20' text-anchor='middle' font-weight='800'>x</text><rect x='216' y='206' width='36' height='36' fill='#F59E0B'/><rect x='258' y='206' width='36' height='36' fill='#F59E0B'/><text x='320' y='130' fill='#1E3A5F' font-size='22' font-weight='800'>=</text><text x='200' y='285' fill='#1E3A5F' font-size='22' text-anchor='middle' font-weight='800'>(x + 2)(x + 1) = x² + 3x + 2</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.pol{font-size:1.35rem;font-weight:800;color:var(--navy);background:var(--cielo);border-radius:12px;padding:10px 14px;display:inline-block}
+.tabla-vn{border-collapse:collapse;margin:10px 0;min-width:260px}
+.tabla-vn th,.tabla-vn td{border:2px solid var(--borde);padding:6px 12px;text-align:center;font-weight:700}
+.tabla-vn th{background:var(--navy);color:#fff}
+.tabla-vn td.sel{background:#FFF4DC}
+.ops-tr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.ops-tr button{font:inherit;font-weight:800;font-size:1.15rem;padding:12px;border-radius:12px;border:2px solid var(--borde);background:#fff;cursor:pointer;color:var(--navy)}
+.ops-tr button:hover{background:var(--cielo)}
+.ops-tr button.bien{border-color:var(--verde);background:#E8F7EE}
+.ops-tr button.mal{border-color:var(--coral);background:#FDECEC}
+@media (max-width:520px){.ops-tr{grid-template-columns:1fr}}
+</style>
+<section class="bloque">
+  <h2>🧱 Situación inicial: los canteros de la costanera</h2>
+  <p>El municipio va a renovar los canteros rectangulares del paseo costero. Todos miden <b>3 m más de largo que de ancho</b>, pero hay de distintos tamaños. ¿Cómo escribimos su perímetro y su área <b>sin saber</b> cuánto mide el ancho?</p>
+  <div class="grid2">
+    <div>
+      <p>Llamamos <b>x</b> al ancho. Entonces:</p>
+      <ul>
+        <li>Largo: <span class="pol">x + 3</span></li>
+        <li>Perímetro: x + x + (x + 3) + (x + 3) = <span class="pol">4x + 6</span></li>
+        <li>Área: x · (x + 3) = <span class="pol">x² + 3x</span></li>
+      </ul>
+    </div>
+    <div class="clave"><strong>Lo que necesitamos conocer</strong><br>Una <b>expresión algebraica</b> combina números y letras con operaciones. La letra es la <b>variable</b>. Si reemplazamos la letra por un número y hacemos las cuentas, obtenemos el <b>valor numérico</b>.<br><br>🦊 El zorro de la costanera avisa: si el número es negativo, ¡va entre paréntesis! (−2)² = 4, pero −2² = −4.</div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🔢 Calculadora de valor numérico</h2>
+  <p>Elegí una expresión y mové el control para cambiar el valor de x. Mirá el reemplazo con paréntesis y la tabla de valores.</p>
+  <div class="control">
+    <label for="vn-exp">Expresión:</label>
+    <select id="vn-exp">
+      <option value="0">x² + 3x (área del cantero)</option>
+      <option value="1">4x + 6 (perímetro del cantero)</option>
+      <option value="2">3x² − 5x + 1</option>
+      <option value="3">−x³ + 2x</option>
+      <option value="4">(x + 5)²</option>
+      <option value="5">900x + 1 500 (remís)</option>
+    </select>
+  </div>
+  <div class="control">
+    <label for="vn-x">x =</label><input type="range" id="vn-x" min="-5" max="10" step="1" value="2"><span class="resultado" id="vn-xv">2</span>
+  </div>
+  <p class="resultado" id="vn-res" aria-live="polite"></p>
+  <div style="overflow-x:auto"><table class="tabla-vn" id="vn-tabla"></table></div>
+</section>
+
+<section class="bloque">
+  <h2>🗣️ Traductor: del lenguaje coloquial al simbólico</h2>
+  <p>Leé la frase y elegí la expresión que le corresponde. Son 8 frases.</p>
+  <p class="resultado" id="tr-frase" style="font-size:1.3rem"></p>
+  <div class="ops-tr" id="tr-ops"></div>
+  <p id="tr-fb" aria-live="polite"></p>
+  <div class="control"><button class="btn navy" id="tr-sig">Siguiente frase ➜</button><span class="marcador" id="tr-pts" style="position:static">Aciertos: 0</span></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+
+</body></html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Directa, inversa o ninguna? · Rumbo a Madryn</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: porcentaje, aumentos y descuentos, y proporcionalidad inversa, con el viaje a Puerto Madryn como hilo conductor.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Porcentajes</a><a href="pagina2.html" class="">2 · Inversa</a><a href="pagina3.html" class="activo">3 · Detective</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rumbo a Madryn</span><h1>¿Directa, inversa o ninguna?</h1><p class="bajada">Clasificá relaciones y cazá los errores escondidos en las resoluciones.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.caso{background:#fff;border:3px solid var(--navy);border-radius:16px;padding:16px}
+.paso-btn{display:block;width:100%;text-align:left;font:inherit;background:var(--cielo);border:2px solid transparent;border-radius:12px;padding:10px 12px;margin:8px 0;cursor:pointer}
+.paso-btn:hover{border-color:var(--naranja)}
+.paso-btn.mal{background:#FDECEC;border-color:var(--coral)}
+.paso-btn.bien{background:#E8F7EE;border-color:var(--verde)}
+.nivel{display:inline-block;background:var(--naranja);color:var(--navy);font-weight:800;border-radius:999px;padding:4px 12px;margin-right:8px}
+.lupa{font-size:2rem}
+</style>
+<section class="bloque">
+  <h2>🧪 Directa, inversa o ninguna</h2>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">📈</span><h3>Directa</h3><p>El <b>cociente</b> y : x es constante. Gráfico: semirrecta que pasa por el origen.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">📉</span><h3>Inversa</h3><p>El <b>producto</b> x · y es constante. Gráfico: hipérbola que no toca los ejes.</p></div>
+    <div class="tarjeta" style="--c:var(--coral)"><span class="emoji">🤷</span><h3>Ninguna</h3><p>Ni el cociente ni el producto son constantes (por ejemplo, edad y estatura).</p></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔬 Clasificador de tablas</h2>
+  <p>Escribí los valores de x y de y separados por punto y coma (podés usar decimales con coma). El clasificador calcula cocientes y productos y decide.</p>
+  <div class="control"><label for="t-x">x:</label><input type="text" id="t-x" value="2; 4; 5" style="font:inherit;padding:7px;border:2px solid var(--borde);border-radius:10px;width:180px"></div>
+  <div class="control"><label for="t-y">y:</label><input type="text" id="t-y" value="10; 5; 4" style="font:inherit;padding:7px;border:2px solid var(--borde);border-radius:10px;width:180px"><button class="btn" id="t-calc">Clasificar</button></div>
+  <div id="t-res" aria-live="polite" style="overflow-x:auto"></div>
+</section>
+<section class="bloque no-print">
+  <h2><span class="lupa">🕵️</span> Detective de errores</h2>
+  <p>Cada resolución tiene <b>un paso equivocado</b>. Tocá el paso que tiene el error. Si lo encontrás al primer intento, sumás 2 puntos; al segundo, 1. ¡Son 3 niveles!</p>
+  <p><span class="nivel" id="det-nivel">Nivel 1</span><span class="marcador" id="det-puntos" aria-live="polite">Puntos: 0</span></p>
+  <div class="caso" id="det-caso"></div>
+  <div id="det-fb" aria-live="polite" style="margin-top:10px"></div>
+  <div class="control"><button class="btn navy" id="det-sig" disabled>Siguiente caso ▶</button><button class="btn sec" id="det-reiniciar">🔄 Empezar de nuevo</button></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El reloj de restos · Racionales entre mareas</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: números racionales, expresión decimal y fraccionaria, recta, densidad y aproximación.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Reloj de restos</a><a href="pagina2.html" class="">2 · Decimal → fracción</a><a href="pagina3.html" class="">3 · Recta y densidad</a><a href="pagina4.html" class="">4 · Aproximar</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Racionales entre mareas</span><h1>El reloj de restos</h1><p class="bajada">¿Por qué algunas divisiones nunca terminan? Mirá los restos y lo vas a descubrir.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.per{display:inline-block;border-top:2px solid currentColor;border-radius:50% 50% 0 0/7px 7px 0 0;padding:0 .08em;line-height:1.1}
+#rr-svg{width:min(340px,90vw);height:auto;display:block;margin:0 auto}
+.rr-tabla{border-collapse:collapse;width:100%;font-size:.95rem}.rr-tabla th{background:var(--navy);color:#fff;padding:6px}.rr-tabla td{border-bottom:1px solid var(--borde);padding:5px;text-align:center}
+.rr-scroll{max-height:330px;overflow:auto}</style>
+<section class="bloque">
+  <h2>🤔 ¿Por qué algunas divisiones nunca terminan?</h2>
+  <p>Cuando dividimos, en cada paso queda un <b>resto</b>. Si dividimos por 7, los restos solo pueden ser 0, 1, 2, 3, 4, 5 o 6. Si aparece el 0, la división <b>termina</b>. Si no, tarde o temprano <b>un resto se repite</b>… y desde ahí todo vuelve a empezar igual: ¡aparece el período!</p>
+  <div class="clave teal"><strong>La idea clave</strong><br>Al dividir por <b>n</b>, hay a lo sumo <b>n − 1</b> restos distintos de 0. Por eso el período de una fracción con denominador n tiene <b>como máximo n − 1 cifras</b>. Por ejemplo, <span class="fr"><span>1</span><span>7</span></span> = 0,<span class="per">142857</span> tiene el período más largo posible: 6 cifras.</div>
+</section>
+<section class="bloque">
+  <h2>🕰️ El reloj de restos</h2>
+  <p>Elegí una división. Cada resto se marca en el reloj y una flecha une un resto con el siguiente. Cuando un resto se repite, el ciclo se cierra.</p>
+  <div class="control"><label for="rr-a">Dividendo</label><input type="number" id="rr-a" min="1" value="3"><label for="rr-d">Divisor (2 a 30)</label><input type="number" id="rr-d" min="2" max="30" value="7">
+    <button class="btn sec" id="rr-iniciar">Reiniciar</button><button class="btn" id="rr-sig">Siguiente paso</button><button class="btn navy" id="rr-animar">▶️ Animar</button></div>
+  <p class="resultado" id="rr-cociente" aria-live="polite"></p>
+  <div class="grid2">
+    <svg id="rr-svg" viewBox="0 0 320 320" role="img" aria-label="Reloj con los restos posibles de la división"></svg>
+    <div class="rr-scroll"><table class="rr-tabla" id="rr-tabla"></table></div>
+  </div>
+  <p id="rr-msg" aria-live="polite"></p>
+  <div class="clave"><strong>🔍 Para investigar</strong><br>Probá con 1 : 7, 2 : 7 y 3 : 7: ¿qué notás en sus períodos? Buscá divisores que den el período más largo posible (pista: probá 17, 19 y 23). ¿Qué pasa con 1 : 8 o 3 : 40?</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

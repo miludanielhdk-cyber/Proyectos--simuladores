@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recta y densidad · Racionales entre mareas</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: números racionales, expresión decimal y fraccionaria, recta, densidad y aproximación.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Reloj de restos</a><a href="pagina2.html" class="">2 · Decimal → fracción</a><a href="pagina3.html" class="activo">3 · Recta y densidad</a><a href="pagina4.html" class="">4 · Aproximar</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Racionales entre mareas</span><h1>Recta y densidad</h1><p class="bajada">Ubicá racionales en la recta y hacé zoom: siempre cabe uno más.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.per{display:inline-block;border-top:2px solid currentColor;border-radius:50% 50% 0 0/7px 7px 0 0;padding:0 .08em;line-height:1.1}
+#ub-svg,#zm-svg{width:100%;height:auto;display:block;cursor:crosshair;background:#F8FBFE;border-radius:12px}
+.zm input{width:110px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px}</style>
+<section class="bloque">
+  <h2>📏 Racionales en la recta</h2>
+  <div class="grid2">
+    <div><p>Para ubicar <span class="fr"><span>a</span><span>b</span></span>, dividimos cada unidad en <b>b partes iguales</b> y contamos <b>a</b> partes desde el 0 (hacia la derecha si es positivo, hacia la izquierda si es negativo).</p>
+      <p>Para <b>comparar</b>, conviene pasar todo a decimal o a fracciones con el mismo denominador: <span class="fr"><span>5</span><span>8</span></span> = 0,625 &gt; 0,6.</p></div>
+    <div class="clave"><strong>Una unidad conveniente</strong><br>Para ubicar <span class="fr"><span>1</span><span>3</span></span>, <span class="fr"><span>5</span><span>6</span></span> y 1,25 = <span class="fr"><span>5</span><span>4</span></span> en la misma recta, usá una unidad de <b>12 cuadraditos</b>: 12 es múltiplo de 3, 6 y 4.</div>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 ¿Dónde está?</h2>
+  <p>Tocá la recta donde creés que está este número: <span class="resultado" id="ub-obj"></span></p>
+  <svg id="ub-svg" viewBox="0 0 720 120" role="img" aria-label="Recta numérica de −2 a 2 para ubicar el número"></svg>
+  <div class="control"><button class="btn" id="ub-nuevo">Otro número</button><span id="ub-pts" style="font-weight:800">Aciertos: 0 de 0</span></div>
+  <p id="ub-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🔍 Zoom en la recta: siempre cabe uno más</h2>
+  <p>Entre dos naturales consecutivos, como 2 y 3, no hay ningún natural. Pero entre dos <b>racionales</b>… ¡siempre hay otro! Una forma segura de encontrarlo es el <b>promedio</b>: (a + b) : 2.</p>
+  <div class="control zm"><label for="zm-a">Desde</label><input id="zm-a" value="1,2"><label for="zm-b">Hasta</label><input id="zm-b" value="1,25"><button class="btn sec" id="zm-ok">Elegir</button><button class="btn" id="zm-medio">Buscar uno en el medio</button></div>
+  <svg id="zm-svg" viewBox="0 0 720 120" role="img" aria-label="Tramo de recta ampliado con el punto medio"></svg>
+  <div id="zm-res" aria-live="polite"></div>
+  <div class="clave teal"><strong>Densidad</strong><br>Entre dos números racionales distintos hay <b>infinitos</b> racionales. Por eso no existe «el siguiente» de 0,5: si alguien propone uno, entre los dos siempre hay otro.</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

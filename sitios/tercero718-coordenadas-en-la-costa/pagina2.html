@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detectives del gráfico · Coordenadas en la costa</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: sistema de ejes cartesianos e interpretación de gráficos de situaciones reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Batalla naval</a><a href="pagina2.html" class="activo">2 · Leer gráficos</a><a href="pagina3.html" class="">3 · Historias</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Coordenadas en la costa</span><h1>Detectives del gráfico</h1><p class="bajada">Dominio, imagen, ceros, máximos y mínimos con datos reales de Comodoro Rivadavia.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='40' y='20' width='320' height='260' rx='22' fill='#E8F4FB'/><g stroke='#CBD5E1' stroke-width='1'><line x1='60' y1='30' x2='60' y2='270'/><line x1='90' y1='30' x2='90' y2='270'/><line x1='120' y1='30' x2='120' y2='270'/><line x1='150' y1='30' x2='150' y2='270'/><line x1='180' y1='30' x2='180' y2='270'/><line x1='210' y1='30' x2='210' y2='270'/><line x1='240' y1='30' x2='240' y2='270'/><line x1='270' y1='30' x2='270' y2='270'/><line x1='300' y1='30' x2='300' y2='270'/><line x1='330' y1='30' x2='330' y2='270'/><line x1='50' y1='30' x2='350' y2='30'/><line x1='50' y1='60' x2='350' y2='60'/><line x1='50' y1='90' x2='350' y2='90'/><line x1='50' y1='120' x2='350' y2='120'/><line x1='50' y1='150' x2='350' y2='150'/><line x1='50' y1='180' x2='350' y2='180'/><line x1='50' y1='210' x2='350' y2='210'/><line x1='50' y1='240' x2='350' y2='240'/><line x1='50' y1='270' x2='350' y2='270'/></g><line x1='50' y1='150' x2='350' y2='150' stroke='#1E3A5F' stroke-width='3'/><line x1='200' y1='30' x2='200' y2='270' stroke='#1E3A5F' stroke-width='3'/><polyline points='50,200 110,230 170,120 230,60 290,110 350,190' fill='none' stroke='#F59E0B' stroke-width='6' stroke-linejoin='round'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.lienzo{width:100%;max-width:640px;background:#fff;border-radius:16px;box-shadow:var(--sombra);display:block;margin:0 auto}
+.lienzo text{font-family:Nunito,sans-serif}
+input.num{width:110px;font:inherit;padding:6px 8px;border:2px solid var(--borde);border-radius:10px}
+select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--borde)}
+.preg{background:var(--cielo);border-radius:14px;padding:10px 14px;margin:8px 0}
+.preg .fb{font-weight:800;margin-left:6px}
+input[type=range]{width:min(100%,420px)}
+</style>
+<section class="bloque">
+  <h2>🔎 ¿Qué nos dice un gráfico?</h2>
+  <p>En un gráfico de una situación, la <b>variable independiente</b> va en el eje x y la <b>variable dependiente</b> en el eje y. Por ejemplo, la temperatura <i>depende</i> del mes.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Lo que necesitamos conocer</strong><br>
+      • <b>Dominio</b>: los valores de x que tiene el gráfico (se leen en el eje x).<br>
+      • <b>Imagen</b>: los valores de y que alcanza (se leen en el eje y).<br>
+      • <b>Ceros</b>: los valores de x donde el gráfico corta al eje x.<br>
+      • <b>Positividad / negatividad</b>: dónde el gráfico está arriba / abajo del eje x.</div>
+    <div class="clave teal"><strong>Sube, baja y se queda</strong><br>
+      • <b>Crece</b>: cuando x aumenta, y aumenta.<br>
+      • <b>Decrece</b>: cuando x aumenta, y disminuye.<br>
+      • <b>Constante</b>: y no cambia.<br>
+      • <b>Máximo</b> y <b>mínimo</b>: el mayor y el menor valor de y, y dónde se alcanzan.<br>
+      Los intervalos se escriben con la notación de la Unidad 2: (6; 14), [0; 24].</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🌡️ Datos reales: la temperatura de Comodoro Rivadavia</h2>
+  <p>Temperatura media de cada mes en Comodoro Rivadavia (Servicio Meteorológico Nacional, estadísticas normales 1991-2020). Mové el deslizador para recorrer el año.</p>
+  <svg id="tc-svg" class="lienzo" viewBox="0 0 640 340" role="img" aria-label="Gráfico de la temperatura media mensual de Comodoro Rivadavia"></svg>
+  <div class="control"><label for="tc-mes">Mes:</label><input type="range" id="tc-mes" min="1" max="12" value="1"><button class="btn sec" id="tc-ext">Mostrar máximo y mínimo</button></div>
+  <p class="resultado" id="tc-res" aria-live="polite"></p>
+  <div class="clave">Fuente de los datos: Servicio Meteorológico Nacional, Estadísticas Climatológicas Normales 1991-2020 (estación Comodoro Rivadavia Aero).</div>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detectives del gráfico</h2>
+  <p>Cada vez que toques «Nuevo gráfico» aparece un gráfico distinto. Resolvé las preguntas y tocá «Corregir». Si un valor es negativo, escribilo con el signo menos (−3 o -3).</p>
+  <svg id="dg-svg" class="lienzo" viewBox="0 0 640 360" role="img" aria-label="Gráfico generado al azar para analizar"></svg>
+  <div class="preg"><label for="dg-max">a) ¿Cuál es el máximo (el mayor valor de y)?</label> <input class="num" id="dg-max" inputmode="decimal"><span class="fb" id="dg-fmax"></span></div>
+  <div class="preg"><label for="dg-min">b) ¿Cuál es el mínimo (el menor valor de y)?</label> <input class="num" id="dg-min" inputmode="decimal"><span class="fb" id="dg-fmin"></span></div>
+  <div class="preg"><label for="dg-ceros">c) ¿Cuáles son los ceros? Escribilos separados por punto y coma (por ejemplo: 2; 8) o escribí «no tiene».</label> <input class="num" id="dg-ceros" style="width:160px"><span class="fb" id="dg-fceros"></span></div>
+  <div class="preg"><label for="dg-tramo">d) En el intervalo <b id="dg-int"></b>, la función…</label> <select id="dg-tramo"><option value="">elegí</option><option value="crece">crece</option><option value="decrece">decrece</option><option value="constante">es constante</option></select><span class="fb" id="dg-ftramo"></span></div>
+  <div class="control"><button class="btn navy" id="dg-corr">✅ Corregir</button><button class="btn sec" id="dg-nuevo">🔄 Nuevo gráfico</button></div>
+  <p id="dg-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

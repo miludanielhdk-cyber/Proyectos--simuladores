@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de la recta · Equilibrio y límites en la costanera</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: ecuaciones e inecuaciones en ℚ, módulo e intervalos, con simuladores, tarjetas de repaso y autoevaluación.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Fracciones</a><a href="pagina2.html" class="">2 · Módulo</a><a href="pagina3.html" class="activo">3 · Intervalos</a><a href="pagina4.html" class="">4 · Tarjetas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Equilibrio y límites en la costanera</span><h1>Laboratorio de la recta</h1><p class="bajada">Probá valores, pintá la recta y construí intervalos: las soluciones de una inecuación son infinitas.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#EF6F6C' opacity='.15'/><line x1='40' y1='170' x2='360' y2='170' stroke='#1E3A5F' stroke-width='4'/><line x1='60' y1='162' x2='60' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='110' y1='162' x2='110' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='160' y1='162' x2='160' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='210' y1='162' x2='210' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='260' y1='162' x2='260' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='310' y1='162' x2='310' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='360' y1='162' x2='360' y2='178' stroke='#1E3A5F' stroke-width='3'/><polygon points='360,163 374,170 360,177' fill='#1E3A5F'/><text x='200' y='120' text-anchor='middle' font-size='44' font-weight='800' fill='#1E3A5F'>x ≥ −3</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.control input:not([type=range]),.control select{font:inherit;font-weight:700;padding:6px 8px;border:2px solid #CBD5E1;border-radius:8px;background:#fff;color:var(--navy)}.control input:not([type=range]):not([type=number]){width:5.5em}.control input[type=number]{width:5em}.control input:focus,.control select:focus{outline:3px solid var(--naranja);outline-offset:1px}</style>
+<section class="bloque">
+  <h2>🚦 Desigualdades e inecuaciones</h2>
+  <p>Una <b>inecuación</b> es una desigualdad con una incógnita (&lt;, &gt;, ≤, ≥). Se resuelve como una ecuación, con una regla nueva:</p>
+  <div class="clave coral"><strong>⚠️ Regla del cambio de sentido</strong><br>Si multiplicamos o dividimos los dos miembros por un <b>número negativo</b>, el sentido de la desigualdad <b>se invierte</b>. Ejemplo: −2x &lt; 6 → x &gt; −3.</div>
+</section>
+<section class="bloque">
+  <h2>🔬 Laboratorio de la recta</h2>
+  <p>Escribí una inecuación <b>a · x + b ? c</b>. Después probá valores: cada número que cumple se pinta en <span class="ok">verde arriba</span> y cada uno que no cumple, en <span class="error">rojo abajo</span>. ¿Dónde cambia el color? Al final, pedí la solución.</p>
+  <div class="control">
+    <label for="l-a">a =</label><input id="l-a" value="-2" size="4">
+    <label for="l-b">b =</label><input id="l-b" value="5" size="4">
+    <label for="l-op">signo</label><select id="l-op"><option>&lt;</option><option>≤</option><option>&gt;</option><option>≥</option></select>
+    <label for="l-c">c =</label><input id="l-c" value="11" size="4">
+  </div>
+  <p class="resultado">Inecuación: <span id="l-vista"></span></p>
+  <div class="control"><label for="l-x">x = <b id="l-x-v">0</b></label><input type="range" id="l-x" min="-10" max="10" step="0.5" value="0">
+    <button class="btn" id="l-probar">Probar este valor</button><button class="btn sec" id="l-barrer">Probar muchos valores</button>
+    <button class="btn navy" id="l-sol">Ver la solución</button><button class="btn sec" id="l-limpiar">Limpiar</button></div>
+  <svg id="l-svg" viewBox="0 0 600 90" role="img" aria-label="Recta numérica con los valores probados y el conjunto solución" style="width:100%;max-width:720px;display:block"></svg>
+  <p id="l-fb" aria-live="polite"></p>
+  <div id="l-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>📍 Intervalos en la recta</h2>
+  <p>Las soluciones de una inecuación se escriben con <b>intervalos</b>. El corchete [ ] y el punto lleno indican que el extremo <b>pertenece</b>; el paréntesis ( ) y el punto vacío, que <b>no pertenece</b>. Con −∞ y +∞ siempre va paréntesis.</p>
+  <div style="overflow-x:auto"><table class="tabla-act"><thead><tr><th>Desigualdad</th><th>Intervalo</th><th>Nombre</th></tr></thead><tbody>
+    <tr><td>−2 &lt; x &lt; 3</td><td>(−2; 3)</td><td>abierto</td></tr>
+    <tr><td>−2 ≤ x ≤ 3</td><td>[−2; 3]</td><td>cerrado</td></tr>
+    <tr><td>−2 ≤ x &lt; 3</td><td>[−2; 3)</td><td>semiabierto</td></tr>
+    <tr><td>x ≥ −2</td><td>[−2; +∞)</td><td>semirrecta</td></tr>
+  </tbody></table></div>
+  <h3>🛠️ Constructor de intervalos</h3>
+  <div class="control">
+    <label for="c-ti">Izquierda</label><select id="c-ti"><option value="num">un número</option><option value="inf">−∞</option></select>
+    <input type="number" id="c-vi" value="-2" min="-10" max="10" step="0.5" aria-label="Extremo izquierdo">
+    <select id="c-ci" aria-label="Extremo izquierdo lleno o vacío"><option value="c">[ punto lleno</option><option value="a">( punto vacío</option></select>
+  </div>
+  <div class="control">
+    <label for="c-td">Derecha</label><select id="c-td"><option value="num">un número</option><option value="inf">+∞</option></select>
+    <input type="number" id="c-vd" value="3" min="-10" max="10" step="0.5" aria-label="Extremo derecho">
+    <select id="c-cd" aria-label="Extremo derecho lleno o vacío"><option value="a">) punto vacío</option><option value="c">] punto lleno</option></select>
+  </div>
+  <svg id="c-svg" viewBox="0 0 600 90" role="img" aria-label="Recta numérica con el intervalo construido" style="width:100%;max-width:720px;display:block"></svg>
+  <div id="c-res" aria-live="polite"></div>
+  <div class="control"><button class="btn" id="c-nuevo">🎯 Pedir un reto</button><button class="btn navy" id="c-comprobar">Comprobar</button></div>
+  <p id="c-reto"></p><p id="c-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

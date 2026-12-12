@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polinomios: armar, ordenar y operar · Álgebra con baldosas</title>
+<meta name="description" content="Expresiones algebraicas y polinomios para 3.er año con baldosas algebraicas, simuladores y un juego de detective de errores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Polinomios</a><a href="pagina2.html" class="">2 · Taller de baldosas</a><a href="pagina3.html" class="">3 · Detective</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Álgebra con baldosas</span><h1>Polinomios: armar, ordenar y operar</h1><p class="bajada">Grado, coeficiente principal y término independiente. Sumamos y restamos juntando baldosas del mismo tipo.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#FFF4DC'/><text x='200' y='95' fill='#1E3A5F' font-size='34' font-weight='800' text-anchor='middle'>P(x) = 4x³ − 2x + 7</text><text x='110' y='170' fill='#0E7C7B' font-size='20' font-weight='800' text-anchor='middle'>grado 3</text><text x='290' y='170' fill='#F59E0B' font-size='20' font-weight='800' text-anchor='middle'>término indep. 7</text><rect x='70' y='200' width='60' height='60' fill='#1E3A5F' rx='4'/><rect x='140' y='200' width='18' height='60' fill='#0E7C7B' rx='3'/><rect x='164' y='200' width='18' height='60' fill='#0E7C7B' rx='3'/><rect x='192' y='242' width='18' height='18' fill='#F59E0B' rx='3'/><rect x='216' y='242' width='18' height='18' fill='#F59E0B' rx='3'/><text x='250' y='258' fill='#1E3A5F' font-size='26' font-weight='800'>+  −  ·</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.coefs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.coefs span{font-weight:800;color:var(--navy)}
+.pol{font-size:1.3rem;font-weight:800;color:var(--navy);background:var(--cielo);border-radius:12px;padding:8px 12px;display:inline-block;margin:4px 0}
+.ficha{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.ficha div{background:#FFF4DC;border-radius:12px;padding:10px;text-align:center}
+.ficha b{display:block;font-size:1.5rem;color:var(--navy)}
+@media (max-width:520px){.ficha{grid-template-columns:1fr}}
+.tiles{display:flex;flex-wrap:wrap;gap:4px;align-items:flex-end;min-height:56px;margin:6px 0}
+.t2{width:48px;height:48px;background:var(--navy);border-radius:4px}
+.t1{width:14px;height:48px;background:var(--teal);border-radius:3px}
+.t0{width:14px;height:14px;background:var(--naranja);border-radius:3px}
+.neg{opacity:.35;outline:2px dashed var(--coral)}
+</style>
+<section class="bloque">
+  <h2>📏 Las partes de un polinomio</h2>
+  <div class="grid2">
+    <div>
+      <p>Un <b>polinomio</b> es una suma de monomios. Por ejemplo:</p>
+      <p class="pol">P(x) = 4x³ − 2x + 7</p>
+      <ul>
+        <li><b>Grado</b>: el mayor exponente de x → 3.</li>
+        <li><b>Coeficiente principal</b>: el número que acompaña a la x de mayor exponente → 4.</li>
+        <li><b>Término independiente</b>: el que no tiene x → 7.</li>
+      </ul>
+    </div>
+    <div class="clave teal"><strong>Ordenado y completo</strong><br>Está <b>ordenado</b> si los exponentes van de mayor a menor. Está <b>completo</b> si aparecen todas las potencias, desde el grado hasta x⁰. Las que faltan se completan con coeficiente 0:<br><span class="pol" style="font-size:1.1rem">4x³ + 0x² − 2x + 7</span></div>
+  </div>
+  <div class="clave"><strong>Términos semejantes</strong>: tienen la misma letra con el mismo exponente (3x² y −x² sí; 3x² y 3x no). Solo ellos se pueden sumar: 3x² − x² = 2x². ¡El exponente no cambia!</div>
+</section>
+
+<section class="bloque">
+  <h2>🛠️ Armá tu polinomio</h2>
+  <p>Escribí los coeficientes (números enteros entre −20 y 20; 0 si el término no está). El simulador lo ordena, lo completa y te dice sus partes.</p>
+  <div class="coefs">
+    <input type="number" id="ap-4" value="0" aria-label="Coeficiente de x a la cuarta"><span>x⁴ +</span>
+    <input type="number" id="ap-3" value="4" aria-label="Coeficiente de x al cubo"><span>x³ +</span>
+    <input type="number" id="ap-2" value="0" aria-label="Coeficiente de x al cuadrado"><span>x² +</span>
+    <input type="number" id="ap-1" value="-2" aria-label="Coeficiente de x"><span>x +</span>
+    <input type="number" id="ap-0" value="7" aria-label="Término independiente">
+  </div>
+  <div class="control"><label for="ap-x">Valor numérico para x =</label><input type="number" id="ap-x" value="2"><button class="btn" id="ap-calc">Analizar</button></div>
+  <div id="ap-res" aria-live="polite"></div>
+</section>
+
+<section class="bloque">
+  <h2>➕ Sumadora y restadora de baldosas</h2>
+  <p>Cada polinomio es un montón de baldosas: <span class="t2" style="display:inline-block;width:18px;height:18px;vertical-align:middle"></span> x², <span class="t1" style="display:inline-block;width:7px;height:18px;vertical-align:middle"></span> x y <span class="t0" style="display:inline-block;vertical-align:middle"></span> 1. Las transparentes con borde rojo son negativas.</p>
+  <div class="coefs"><span>P(x) =</span>
+    <input type="number" id="sp-a2" value="3" aria-label="P: coeficiente de x al cuadrado"><span>x² +</span>
+    <input type="number" id="sp-a1" value="-2" aria-label="P: coeficiente de x"><span>x +</span>
+    <input type="number" id="sp-a0" value="5" aria-label="P: término independiente"></div>
+  <div class="coefs" style="margin-top:8px"><span>Q(x) =</span>
+    <input type="number" id="sp-b2" value="1" aria-label="Q: coeficiente de x al cuadrado"><span>x² +</span>
+    <input type="number" id="sp-b1" value="4" aria-label="Q: coeficiente de x"><span>x +</span>
+    <input type="number" id="sp-b0" value="-7" aria-label="Q: término independiente"></div>
+  <div class="control"><label for="sp-op">Operación:</label><select id="sp-op"><option value="+">P(x) + Q(x)</option><option value="-">P(x) − Q(x)</option></select><button class="btn" id="sp-calc">Calcular</button></div>
+  <div id="sp-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

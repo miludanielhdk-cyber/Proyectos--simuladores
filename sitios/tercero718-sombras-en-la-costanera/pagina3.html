@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El secreto del faro · Sombras en la costanera</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: segmentos proporcionales y teorema de Thales, con simuladores y escape room.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Thales</a><a href="pagina2.html" class="">2 · Triángulos</a><a href="pagina3.html" class="activo">3 · Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Sombras en la costanera</span><h1>El secreto del faro</h1><p class="bajada">Cuatro candados, cuatro problemas de Thales. ¿Tu equipo logra abrir el faro?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#1E3A5F'/><polygon points='200,95 380,40 380,150' fill='#FDE047' opacity='.35'/><rect x='0' y='250' width='400' height='50' fill='#F3E3C3'/><polygon points='170,250 230,250 218,110 182,110' fill='#fff'/><rect x='178' y='150' width='44' height='18' fill='#EF6F6C'/><rect x='174' y='200' width='52' height='18' fill='#EF6F6C'/><rect x='180' y='82' width='40' height='28' fill='#0E7C7B'/><circle cx='200' cy='96' r='9' fill='#FDE047'/><polygon points='176,82 224,82 200,58' fill='#F59E0B'/><text x='70' y='120' font-size='46'>🔒</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.faro{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.faro svg{width:150px;height:auto}
+.candados{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.candado{border:3px solid var(--borde);border-radius:16px;padding:14px 16px;background:#fff;position:relative}
+.candado h3{margin:0 0 6px}
+.candado.abierto{border-color:var(--verde);background:#E8F7EE}
+.candado .estado{position:absolute;top:10px;right:14px;font-size:1.7rem}
+.candado input{width:90px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px}
+.reloj{font:800 1.3rem "Baloo 2",sans-serif;color:var(--navy)}
+@media (max-width:700px){.candados{grid-template-columns:1fr}}
+</style>
+<section class="bloque">
+  <div class="faro">
+    <svg viewBox="0 0 150 220" aria-hidden="true">
+      <rect x="0" y="190" width="150" height="30" fill="#F3E3C3"/>
+      <polygon points="50,190 100,190 90,60 60,60" fill="#fff" stroke="#1E3A5F" stroke-width="4"/>
+      <rect x="57" y="95" width="36" height="16" fill="#EF6F6C"/><rect x="54" y="140" width="42" height="16" fill="#EF6F6C"/>
+      <rect x="55" y="38" width="40" height="22" fill="#1E3A5F"/>
+      <circle id="faro-luz" cx="75" cy="49" r="8" fill="#9CA3AF"/>
+      <polygon points="50,38 100,38 75,14" fill="#0E7C7B"/>
+    </svg>
+    <div style="flex:1;min-width:240px">
+      <h2>🗝️ El secreto del faro</h2>
+      <p>Una noche de viento en la costa, el faro se apagó y sus cuatro candados se trabaron. Cada candado se abre con un <b>código numérico</b>: el resultado de un problema de Thales. Trabajen en equipo, resuelvan en la carpeta y escriban el código. Cuando abran los cuatro, ¡el faro vuelve a encenderse!</p>
+      <div class="control"><span class="reloj" id="er-reloj">⏱️ 00:00</span><button class="btn navy" id="er-inicio">▶ Empezar</button><button class="btn sec" id="er-reini">🔄 Reiniciar</button></div>
+      <p id="er-prog" class="marcador" aria-live="polite">Candados abiertos: 0 de 4</p>
+    </div>
+  </div>
+</section>
+<section class="bloque">
+  <div class="candados" id="er-cand"></div>
+  <div id="er-fin" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

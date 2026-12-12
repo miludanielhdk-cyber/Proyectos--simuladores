@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El módulo es una distancia · Equilibrio y límites en la costanera</title>
+<meta name="description" content="Sitio de Matemática de 3.er año: ecuaciones e inecuaciones en ℚ, módulo e intervalos, con simuladores, tarjetas de repaso y autoevaluación.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N.º 718 «Libertad»<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3.er año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Fracciones</a><a href="pagina2.html" class="activo">2 · Módulo</a><a href="pagina3.html" class="">3 · Intervalos</a><a href="pagina4.html" class="">4 · Tarjetas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Equilibrio y límites en la costanera</span><h1>El módulo es una distancia</h1><p class="bajada">¿Qué números están a 5 unidades del 3? Las ecuaciones con módulo responden preguntas de distancias.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#0E7C7B' opacity='.15'/><line x1='40' y1='170' x2='360' y2='170' stroke='#1E3A5F' stroke-width='4'/><line x1='60' y1='162' x2='60' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='110' y1='162' x2='110' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='160' y1='162' x2='160' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='210' y1='162' x2='210' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='260' y1='162' x2='260' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='310' y1='162' x2='310' y2='178' stroke='#1E3A5F' stroke-width='3'/><line x1='360' y1='162' x2='360' y2='178' stroke='#1E3A5F' stroke-width='3'/><polygon points='360,163 374,170 360,177' fill='#1E3A5F'/><text x='200' y='120' text-anchor='middle' font-size='44' font-weight='800' fill='#1E3A5F'>|x − a| = d</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.control input:not([type=range]),.control select{font:inherit;font-weight:700;padding:6px 8px;border:2px solid #CBD5E1;border-radius:8px;background:#fff;color:var(--navy)}.control input:not([type=range]):not([type=number]){width:5.5em}.control input[type=number]{width:5em}.control input:focus,.control select:focus{outline:3px solid var(--naranja);outline-offset:1px}</style>
+<section class="bloque">
+  <h2>📏 El módulo es una distancia</h2>
+  <p>El <b>módulo</b> o valor absoluto de un número es su distancia al cero: |5| = 5 y |−5| = 5. Por eso <b>nunca es negativo</b>. Y |x − a| es la distancia entre x y a.</p>
+  <div class="grid3">
+    <div class="clave"><strong>d &gt; 0</strong><br>|x − a| = d tiene <b>dos soluciones</b>: x = a + d y x = a − d.</div>
+    <div class="clave teal"><strong>d = 0</strong><br>Una sola solución: x = a.</div>
+    <div class="clave coral"><strong>d &lt; 0</strong><br><b>Ninguna solución</b>: una distancia no puede ser negativa.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧭 Explorador de distancias</h2>
+  <p>Mové los deslizadores: el triángulo naranja es el centro y los puntos verdes son las soluciones.</p>
+  <div class="control"><label for="m-a">Centro a = <b id="m-a-v">3</b></label><input type="range" id="m-a" min="-6" max="6" step="0.5" value="3"></div>
+  <div class="control"><label for="m-d">Distancia d = <b id="m-d-v">5</b></label><input type="range" id="m-d" min="-2" max="6" step="0.5" value="5"></div>
+  <p class="resultado">Ecuación: <span id="m-ec"></span></p>
+  <svg id="m-svg" viewBox="0 0 600 90" role="img" aria-label="Recta numérica con el centro y las soluciones" style="width:100%;max-width:720px;display:block"></svg>
+  <div id="m-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🧮 Resolvedor de |m · x + b| = d</h2>
+  <p>Planteamos los dos casos: lo de adentro vale d o vale −d.</p>
+  <div class="control">
+    <label for="g-m">m =</label><input id="g-m" value="2" size="5">
+    <label for="g-b">b =</label><input id="g-b" value="1" size="5">
+    <label for="g-d">d =</label><input id="g-d" value="9" size="5">
+    <button class="btn" id="g-calc">Resolver</button>
+  </div>
+  <div id="g-res" aria-live="polite"></div>
+  <div class="clave teal"><strong>Conexión con las Ciencias Naturales</strong><br>Toda medición tiene un error. Si una balanza marca 2,4 kg con un error máximo de 0,05 kg, el peso real p está a 0,05 kg de 2,4 kg como máximo: los extremos son las soluciones de |p − 2,4| = 0,05, o sea 2,35 kg y 2,45 kg.</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -379,6 +379,8 @@ $("texto").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftK
 //  alta (síntesis de voz) y «Modo voz» con globo y ecualizador animados.
 // =====================================================================
 const Reconocimiento = window.SpeechRecognition || window.webkitSpeechRecognition;
+// En celulares y tablets el micrófono no se abre dos veces: el ecualizador usa una animación simulada.
+const ES_MOVIL = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
 const voz = { abierto:false, leerRespuestas:false, escuchando:false, hablando:false, pensando:false,
               rec:null, idioma:"es-AR", ultima:"", nivel:0, analizador:null, datos:null, flujo:null, ctx:null };
 
@@ -471,12 +473,13 @@ function escuchar(destino){            // destino: "voz" (modo voz) o "texto" (d
   detenerVoz();
   const rec = new Reconocimiento();
   rec.lang = voz.idioma; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
-  let final = "";
-  rec.onstart = () => { voz.escuchando = true; actualizarEstado(); if (destino === "voz") abrirMicrofono(); else $("btn-mic").classList.add("activo"); };
+  let final = "", ultimoParcial = "";
+  rec.onstart = () => { voz.escuchando = true; actualizarEstado(); if (destino === "voz"){ if (!ES_MOVIL) abrirMicrofono(); } else $("btn-mic").classList.add("activo"); };
   rec.onresult = (e) => {
     let parcial = ""; final = "";
     for (const r of e.results){ if (r.isFinal) final += r[0].transcript; else parcial += r[0].transcript; }
     const visible = (final + " " + parcial).trim();
+    if (visible) ultimoParcial = visible;
     if (destino === "voz") $("voz-dialogo").innerHTML = `<div class="preg">🗣️ ${escapar(visible)}</div>`;
     else $("texto").value = visible;
   };
@@ -487,7 +490,7 @@ function escuchar(destino){            // destino: "voz" (modo voz) o "texto" (d
   };
   rec.onend = async () => {
     voz.escuchando = false; cerrarMicrofono(); $("btn-mic").classList.remove("activo"); actualizarEstado();
-    const texto = final.trim();
+    const texto = (final.trim() || ultimoParcial).trim();   // Android: si no llegó el resultado final, se usa el último reconocido
     if (!texto) return;
     if (destino === "texto"){ $("texto").value = texto; enviar(); return; }
     voz.pensando = true; actualizarEstado();

@@ -20,9 +20,9 @@ const MAX_MENSAJES = 20;      // historial máximo que se envía a Gemini
 const MAX_CARACTERES = 2000;  // largo máximo de cada mensaje
 
 // Modos disponibles según el perfil
+// Albus es solo para estudiantes (dic 2026): el perfil docente quedó desactivado.
 const MODOS_POR_PERFIL = {
   estudiante: ["tutor"],
-  docente: ["tutor", "docente"],
 };
 
 // ---------- Modelos y tiempos ----------

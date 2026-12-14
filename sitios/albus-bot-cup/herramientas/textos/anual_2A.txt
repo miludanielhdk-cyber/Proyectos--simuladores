@@ -1,0 +1,1649 @@
+[Página 1]
+Colegio Universitario Patagónico
+“PROF. ADRIANA LIBRAND!I”
+=_rT
+Cuadernillo €
+2do año
+Departamento de Matemática
+a Orientaciones: ) D
+V Tecnicatura en Energías Renovables
+V Comunicación
+Y, Humanidades y Ciencias Sociales
+Compilado realizado por los profesores:
+Abregú Matías — Karlau Hugo — Segura Ailén
+
+[Página 2]
+ÍNDICE
+PRIMERA PARTE
+O ] ntroducción/Diagnóstico 4-6
+O 23 Números Enteros 7-25
+O 3 Álgebra 26-40
+BIBLIOGRAFÍA
+Effenberger, P. (2022). Matemática I. Primera Edición. Ciudad Autónoma de Buenos Aires:
+Estación Mandioca, Llaves Más.
+Effenberger, P. (2021). Matemática II. Primera Edición. Ciudad Autónoma de Buenos Aires:
+Estación Mandioca, Llaves Más.
+Abalsámo et al. (2020). Matemática 1: Dinámica. Boulogne: Puerto de Palos.
+Abalsámo et al. (2020). Matemática 1: Dinámica. Boulogne: Puerto de Palos.
+¿Listos para empezar?
+¡¡Éxitos!!
+
+[Página 3]
+ON Bienvenida
+¡Te damos la bienvenida al cuadernillo de
+Matemática de 2.* año!
+Este material está pensado para acompañarte en el
+repaso y profundización de contenidos trabajados
+en la escuela. A lo largo del cuadernillo encontrarás
+actividades que te invitarán a reflexionar, analizar y
+revisar lo aprendido.
+Ante cualquier duda o dificultad, recordá que contás
+con el acompañamiento de tus profesores, quienes
+estamos disponibles para ayudarte.
+
+[Página 4]
+DIAGNÓSTICO
+e Números naturales. Potencias y raíces.
+Propiedades.
+e Divisibilidad. Mínimo común múltiplo (MCM)
+y Máximo común divisor (MCD).
+e Geometría: Propiedades triangulares.
+Construccón con instrumentos de
+geometría.
+
+[Página 5]
+Números naturales - Potencias y raíces - Propiedades
+Resuelve los siguientes ejercicios combinados
+Completar con V o F, justificando con las propiedades correspondientes y realizando los cálculos para
+determinar si estas igualdades son verdaderas o falsas.
+Unir las expresiones equivalentes y luego, mencionar en la columna de la derecha, la propiedad que se aplica:
+Propiedad
+Divisibilidad - MCM y DCM
+El resultado de la multiplicación 4. 18 es múltiplo de 4 y de 18. Sin hacer las cuentas, responder:
+a) ¿Será cierto que ese resultado también es múltiplo de 2? ¿Y de 6? Justificar.
+b) Escribir todos los números que sean divisores de (4. 18)
+Un número de 3 cifras impares distintas es múltiplo de 5 y de 11. Si la suma de sus cifras es 17, ¿cuál es el número?
+Tres hermanos dan vueltas a un circuito en bicicleta. El mayor tarda 18 minutos en dar una vuelta; el del medio,
+24 minutos y el menor, 36 minutos. Si partieron todos al mismo tiempo, ¿después de cuánto tiempo se vuelven a
+encontrar en el punto de partida? ¿Cuántas vueltas dio cada uno?
+En medio de una invasión zombie, un grupo de estudiantes logró refugiarse en la biblioteca de la escuela. Para
+organizarse mejor, deben preparar kits de supervivencia iguales para repartir entre todos los sobrevivientes.
+Tienen disponibles: 72 botellas de agua, 90 barras de cereal y 108 vendas. Quieren armar la mayor cantidad
+posible de kits idénticos, sin que sobre ningún elemento.
+a) ¿Cuál es la máxima cantidad de kits que pueden armar?
+b) ¿Cuántos elementos de cada tipo tendrá cada kit?
+
+[Página 6]
+GEOMETRÍA
+8) Escribir las posibles longitudes del lado en cada triángulo.
+b) AC = BC
+o.cmMm<AB<
+mm. cm
+9) Calcular la amplitud de los ángulos de color en cada triángulo.
+b) EF = EG
+IS o
+5 ES
+lados y sus ángulos.
+10) Sin usar el transportador, indicar la amplitud de los ángulos coloreados. Luego clasificar los triángulos según sus
+11) Calcular la amplitud del ángulo €. Podés ayudarte empezando por los ángulos interiores del triángulo verde. Los
+segmentos marcados con una rayita son de igual longitud.
+
+[Página 7]
+NÚMEROS
+ENTEROS
+e Conceptualización: Situaciones que
+implican considerar números enteros.
+Orden en los enteros. Los enteros en la
+recta numérica. Módulo.
+* Operaciones: adición, sustracción,
+multiplicación, división, potenciación y
+radicación de números enteros.
+Propiedades de la potenciación y de la
+radicación. Cálculos combinados.
+
+[Página 8]
+Teoría
+e Los números naturales (N) se utilizan para contar y designar cantidades.
+e Pero, por ejemplo, para designar subsuelos de un edifico o deudas, no son su-
+ficientes y es necesario agregar los números negativos.
+e Los números naturales, el cero y los números negativos forman el conjunto de
+los números enteros (7).
+e El cero (0) no es negativo ni positivo, es el número que establece una referencia
+entre los positivos y los negativos.
+e Para registrar un saldo a favor o una deuda $ 500, se utiliza para el saldo a favor
+Para distinguir temperaturas de 5 *C sobre o bajo cero, se utiliza 10 *C y - 10 *C.
+Escribí un número entero que represente cada situación.
+. Un automóvil está estacionado en el tercer subsuelo. —
+. Un pájaro vuela a doce metros de altura. =>
+. Un submarino está a cien metros de profundidad. — |
+. Se depositan trescientos pesos en una cuenta bancaria. —
+. En un dia de invierno, la temperatura es de ocho grados bajo cero. —>
+Se pierden noventa pesos en una apuesta. —
+. Un hecho que ocurrió doscientos años antes de Cristo. —
+. El pico de una montaña está a tres mil metros de altura.
+
+[Página 9]
+2. Un ascensor está en el segundo piso.
+Pensá y respondé.
+a. ¿Cuántos pisos debe bajar para llegar al cuarto subsuelo?
+b. ¿Y cuántos debe subir desde ahí para llegar al quinto piso?
+3. Un pez está a nueve metros de profundidad.
+Pensá y respondé.
+a. ¿Cuántos metros debe bajar para llegar a catorce metros de profundidad?
+b. ¿Y cuántos debe subir desde ahí para estar a tres metros de profundidad?
+4. En una cuenta bancaria, hay $ 400.
+Pensá y respondé.
+a. ¿Cuál es el saldo si se retira $ 650?
+b. ¿Y cuál será si se retira $ 300 más?
+c. Si se realiza otra operación y ahora el saldo es de $ 300, ¿qué operación se realizó?
+5. Un frizer apagado tiene una temperatura interior de 12 “C. Se enciende a las 10:00, y a partir de
+ese momento, la temperatura desciende 1 *C cada minuto hasta ilegar a — 18 *C.
+Completá la tabla con las temperaturas y los horarios.
+ton 4 |
+? Para ubicar números enteros en una recta numérica, se marca el cero y los números
+positivos se colocan a la derecha y los negativos a la izquierda, siempre a la misma
+distancia uno de otro.
+> El orden de los números enteros depende de su ubicación en la recta numérica,
+cualquier número ubicado a la derecha es mayor que cualquiera ubicado a la
+izquierda.
+Cualquier número positivo es mayor que cualquier negativo. 1
+Cualquier negativo es menor que cualquier positivo. 0+
+El cero es mayor que cualquier negativo y menor que cualquier positivo. -1
+Cuando se representa una recta de manera vertical, los números
+positivos se colocan arriba del cero y los negativos, debajo. ,
+
+[Página 10]
+1. Ubicá los números — 12, — 9,— 5, —2,3 y 8 en la recta numérica.
+Ez.
+pr]
+[eS]
+fo)
+fa)
+mm»
+4. colocá<o> según corresponda.
+b s Cc 0 a 1 m
+a. sLJb c oLr e. 0OL]b e el ]s
+b. cia d. (Um f. m__ZJo h. cb
+Teoría
+Módulo de un entero. Números opuestos y consecutivos
+> El módulo o valor absoluto de un número entero es su distancia al O en la recta
+numérica y es siempre positivo.
+Al módulo de un número x se lo simboliza |x|.
+» Dos números enteros son opuestos cuando tienen distinto signo y están a la
+misma distancia del O en la recta numérica. Es decir, tienen el mismo módulo,
+pero distinto signo.
+|-6|=]6| —> — 6 y 6 son opuestos.
+? Un número y su siguiente o un número y su anterior se denominan consecutivos.
+Un número es el siguiente de otro cuando está inmediatamente a su derecha en la
+recta numérica; y es el anterior cuando está inmediatamente a su izquierda. 1 0
+— 2 es el siguiente de — 3 y — 4 es el anterior a — 3.
++ + -2y-30-3y-4 son números consecutivos.
+IN]
+
+[Página 11]
+1. colocá < o > según corresponda.
+2. Completá los casilleros para que los tres números resulten consecutivos.
+3. Escribí el número que cumple con cada condición.
+a. Es negativo y su módulo es nueve.
+b. Es el anterior a menos diez.
+c. Es el opuesto de siete.
+d. Es el siguiente de menos veinte.
+4, Colocá V (verdadero) o F (falso) según corresponda.
+a. El módulo de un número puede ser menor que cero.
+b. Los números opuestos son iguales.
+c. El siguiente de un número negativo es negativo.
+d. Si dos números distintos tienen igual módulo, son opuestos.
+e. Entre dos números, siempre es mayor el de mayor módulo.
+f. Si un número es mayor que otro, su módulo también lo es.
+g. El anterior de un número tiene mayor módulo que el número.
+g. El anterior de un número tiene mayor módulo que el número.
+
+[Página 12]
+> Si tienen distinto signo, al de mayor módulo se le resta el de menor módulo, y el
+resultado lleva el signo del número de mayor módulo.
+Adición y sustracción
+Para sumar y restar números enteros, hay que tener en cuenta los signos de cada
+número.
+> Si ambos son negativos, se suman sus módulos, y el resultado es negativo.
+Í. Resolvé las siguientes operaciones.
+2. Planteá el cálculo y resolvé.
+a. Una caja de ahorros tenía un saldo deudor b. Un submarino se encontraba a — 187 m
+de $ 278, y se hizo un depósito de $ 513. de profundidad y descendió 58 m. ¿A qué
+¿Cuál es el nuevo saldo? profundidad se encuentra ahora?
+3. Completá el signo y el número para que se cumplan las igualdades.
+
+[Página 13]
+Sumas algebraicas Teoría
+Una suma algebraica es una sucesión de sumas y restas; y para resolverla, a la suma de
+todos los números positivos se le resta la suma de todos los negativos.
+Cuando sea posible, se puede aplicar la propiedad cancelativa para simplificar la resolución.
+EA E |
+1. Observá cada suma algebraica y, sin resolverla, colocá P si el resultado es positivo o M si es
+negativo.
+2. Resolvé cada suma algebraica y aplicá la propiedad cancelativa cuando sea posible.
+3. Alas 00:00, la temperatura en una ciudad fue de — 8 C; a las 10:00, subió 9 “C; a las 14:00,
+subió 2 %C más; a las 18:00, descendió 7 *C; y a las 22:00, descendió otros 5 *C.
+Planteá la suma algebraica y calcula qué temperatura hizo a las 22:00.
+
+[Página 14]
+Teoría
+Para suprimir un paréntesis, se debe considerar el signo que está adelante.
+Supresión de paréntesis +;
+> Siel signo es un +, se suprime el paréntesis, y el o los signos dentro del paréntesis
+NO SE CAMBIAN.
+? Si el signo es un —, se suprime el paréntesis, y el o los signos dentro del paréntesis
+SE CAMBIAN por el signo contrario.
+1. Suprimí los paréntesis y resolvé.
+2. Resolvé las siguientes operaciones.
+3. Completá los casilleros y colocá paréntesis cuando sea necesario.
+4. Suprimí los paréntesis y resolvé cada suma algebraica.
+
+[Página 15]
+Teoria
+Multiplicación y división AAN
+Multiplicar o dividir dos números enteros
+> Silos signos de cada factor son distintos, el signo del producto o cociente es negativo.
+> Silos signos de cada factor son iguales, el signo del producto o cociente es positivo.
+Resolver más de dos multiplicaciones y/o divisiones seguidas
+Se debe respetar el orden de resolución de izquierda a derecha.
+1 e Resolvé las siguientes multiplicaciones y divisiones.
+2. Completá los casilleros, colocá paréntesis cuande sea necesario y resolvé.
+3. Completá los casilleros y colocá paréntesis cuando sea necesario.
+a 6. ooo".
+b.— ho: cn ES. ESE
+4. Resolvé los siguientes cálculos.
+
+[Página 16]
+5. Completá los casilleros y colocá paréntesis cuando sea necesario.
+6. Resolvé los siguientes cálculos combinados.
+
+[Página 17]
+Potenciación de > +
+números enteros +4
+La potenciación expresa una multiplicación de factores iguales y su resultado se denomina
+otencia. n — Exponent
+P a.d.a.d.a=a”" ' a”=1
+Cuando la base es un número negativo, el signo de la potencia dependerá del exponente
+Si el exponente es par, la potencia es positiva. | Si el exponente es impar, la potencia es negativa.
+Aclaración importante: (- 6) =-6
+1) Calcular las siguientes potencias
+2) “Colocar = 0 = según corresponda.
+Y Resolver los siguientes cálculos.
+
+[Página 18]
+Propiedades de
+la potenciación
+Teoría
+Propiedades Ejemplos En símbolos
+El producto de potencias de igual base es otra OLAS OOO OO qa. a=g"
+potencia de la misma base, cuyo exponente es SO ESO
+la suma de los exponentes dados. =243
+El cociente de potencias de igual base es otra | 3%:3%= (3.3.3):(3.3)| «:a =a”"
+potencia de la misma base, cuyo exponente es ON
+la resta de los exponentes dados. =10
+La potencia de una potencia es otra potencia (A (a)*= as
+de la misma base, cuyo exponente es igual al SÓLO ONO O
+producto de los exponentes dados. A (FAS)
+La potenciación es distributiva con respecto a | (2.6)?=2*.6%= 144 (a.b)=a".b”
+la multiplicación y la división. (12:4)? =12?:42=9 (a:by=a":b"
+1) Tengan en cuenta las propiedades y marquen con una X las igualdades correctas.
+e Eye: Ene = 7 [)
+2) Resuelvan aplicando propiedades.
+eres) -=1()
+gear = cas)
+f.[CSY : CS)P =
+
+[Página 19]
+Teoría
+Radicación de > y
+números enteros 4
+La radicación se define como: Índice — y a = b si se cumple que b" =a
+radical base
+Hay raíces como y-— 9 y Y- 16 que no tienen solución en el conjunto de los números enteros.
+1)Calcular las siguientes raíces.
+
+[Página 20]
+Propiedades de la 4 +
+Radicación +4
+Propiedad En símbolos
+Simplificación de índices 154 =*542= 5? = 25 Ya? ="X/a?? conb+0
+Amplificación de índices |  V27="Y2772= 729 =3 Va? ="Sa?
+Ralz:de:rafz NEl=%8T=Y81=3 | Ra-"Ya
+1) : Colocar V (verdadero) o F (falso) según corresponda.
+Did NS
+y ba DEl
+O JA =k Y dam
+Salad TN
+2) ' Resolver aplicando las propiedades.
+A (PO lp _
+b) yW625 = d E6:8= pg JvVós =
+3)Completen los espacios vacíos para que se verifiquen las igualdades.
+ut dlo p.m = 390 e 7 = On a. Y - Ojo:
+
+[Página 21]
+Calculos combinados +;
+
+[Página 22]
+Autoevaluación 4 +
+Unidad 1
+Bueno, ahora vamos a ver qué tanto NM
+aprendiste en esta unidad /
+¡Es momento de la autoevaluación!
+¡Éxitos! :
+la SOON ESOS O OOOO
+1) Escriban el número entero que representa cada situación.
+a. El avión se encuentra a mil metros sobre el nivel del mar.
+b. La temperatura de conservación de la verdura es de 12* C bajo cero.
+c. El estacionamiento se encuentra en el primer subsuelo del edificio.
+d. La altura de la montaña es de 200 metros por sobre el nivel del mar.
+2) Lean atentamente y resuelvan.
+a. Pitágoras nació en el año 585 a. C. y murió en el año 495 a. C. ¿Cuántos
+años vivió Pitágoras?
+b. En una estación de refugio de una montaña, la temperatura más alta ha
+sido 3 *C bajo cero y la más baja 15 *C bajo cero. ¿Cuál fue la diferencia
+de temperatura registrada en el día?
+3) Completen la tabla.
+m n p m.p m.n m.p:n m.n:p
+
+[Página 23]
+4) Completen la tabla con lo pedido. De ejemplo,
+tienen la primera fila resuelta.
+Cálculo Raíz Porque... Cálculo Raíz Porque...
+vVZ y pia YA
+v8 vo
+v25 YT2S
+YV-32 vV81
+5) Completen para que se cumpla la igualdad.
+a.(m?: m.m?% =m* d.ad.a :aó=a?
+Do O AER exz* ¿20 2
+6) Resuelvan aplicando propiedades de la radicación.
+
+[Página 24]
+Respuestas de la Autoevaluación
+> Y Unidad 1 +
+/ ¿Ya la pensaste? Ahora si, mirá la
+solución
+1) Escriban el número entero que representa cada situación.
+a. El avión se encuentra a mil metros sobre el nivel del mar.
+b. La temperatura de conservación de la verdura es de 12? C bajo cero.
+c. El estacionamiento se encuentra en el primer subsuelo del edificio.
+d. La altura de la montaña es de 200 metros por sobre el nivel del mar.
+2)Lean atentamente y resuelvan.
+a. Pitágoras nació en el año 585 a. C. y murió en el año 495 a. C. ¿Cuántos
+años vivió Pitágoras?
+b. En una estación de refugio de una montaña, la temperatura más alta ha
+sido 3 *C bajo cero y la más baja 15 *C bajo cero. ¿Cuál fue la diferencia
+de temperatura registrada en el día?
+3) Completen la tabla.
+m n p m.p m.n m.p:n m.n:p
+
+[Página 25]
+4) Completen la tabla con lo pedido.
+De ejemplo,
+tienen la primera fila resuelta.
+Cálculo Raíz
+Porque... Cálculo Raíz Porque...
+Va E 22=4 YA
+V8 YO
+5) Completen para que se cumpla la igualdad.
+a.(mi:m.m?%  =m* d.ad.a :af=a?
+Dx XLS e zaz = 20 z
+Eb" Bb? = B”, B*
+-6) Resuelvan aplicando propiedades de la radicación.
+«Felicitaciones! Be
+| inal de
+Llegaste al fina
+los números
+enteros.
+¡Gran trabajo!
+
+[Página 26]
+ÁLGEBRA
+Lenguaje coloquial y simbólico.
+Propiedades distributivas.
+Ecuaciones lineales y no lineales con
+números enteros.
+Resolución de problemas con ecuaciones,
+análisis y verificación de soluciones.
+
+[Página 27]
+Una expresión algebraica simboliza operaciones entre números y/o letras que
+representan números. Para expresar un número cualquiera, vamos a utilizar la letra x.
+| El doble de un número: 2.x=2x La tercera parte de un número: x: 3
+El siguiente de un número: x + 1 El cuadrado de un número: x?
+| El triple del anterior de un número: 3.(x—1)=3(x-— 1)
+Expresiones algebraicas
+La mitad de un número aumentado en siete unidades: (x +7): 2
+Para operar con expresiones algebraicas, se deben respetar las propiedades de las
+operaciones con números naturales.
+1. Expresá en lenguaje simbólico.
+a. El anterior del triple de un número:
+b. El doble del siguiente de un número:
+C. La mitad del cubo de un número:
+d. El siguiente del cuadrado de un número:
+e. La suma de tres números consecutivos:
+f. La diferencia entre un número y su cuarta parte:
+2. Colocá V (verdadero) o F (falso) según corresponda.
+a. 7x-x=7 L] e x.x.x=3x |) e. 7Xx.3=21x O e x.x=x LU
+i. Resolvé correctamente los que son falsos.
+
+[Página 28]
+Teoría
+Ecuaciones con números naturales +;
+Una ecuación es una igualdad donde hay, por lo menos, un valor desconocido llamado
+incógnita.
+Resolver una ecuación es hallar el valor de la incógnita que verifica la ecuación.
+5x = 45 —=xXx=9 porque b.9=45 x:7=5b==>x=35 porque 35:7=5
+Práctica
+1. Hallá mentalmente el valor de x en cada ecuación.
+Teoría
+Para resolver una ecuación, se aplica la propiedad uniforme y la cancelativa.
+Práctica Ji E
+2. Resolvé las siguientes ecuaciones.
+
+[Página 29]
+3. Traducíal lenguaje simbólico y hallá el número que cumple con cada condición.
+a. Su anterior es igual a la quinta parte de d. El anterior de su cuádruplo es cincuenta
+sesenta. y uno.
+b. El siguiente de su triplo es setenta y tres. e. El siguiente de su mitad es diecisiete.
+c. Su séxtuplo es igual a la tercera parte de f. La suma de su quíntuplo y su triplo es
+ciento ocho. doscientos.
+Teoría
+Para resolver algunas ecuaciones, es necesario aplicar la propiedad distributiva.
+Í. Resolvé las siguientes ecuaciones.
+2. Calculá el perímetro del cuadrado.
+7x-3 cm
+
+[Página 30]
+Teoría
+Ecuaciones con potencias y raíces +:
+Para resolver ecuaciones con potencias y raíces, hay que tener en cuenta dos propiedades
+de la potenciación y de la radicación que se cumplen para los números naturales (N).
+v5*=5 YT =7 Y3 =3 sn UxT=x AXEN
+Las ecuaciones con potencias y raíces se resuelven de la siguiente manera:
+1. Hallá mentalmente el valor de x en cada ecuación.
+2. Resolvé las siguientes ecuaciones.
+Teoría
+Ecuaciones con números enteros +:
+Las ecuaciones con números enteros se resuelven utilizando los mismos procedimientos
+que con los números naturales.
+Cuando es necesario, se aplica la propiedad distributiva.
+UE A IR AA AR A O
+
+[Página 31]
+1. Expresá en lenguaje simbólico y resolvé.
+a. La diferencia entre trece y veintinueve. d. El producto entre siete y el opuesto de tres.
+b. El opuesto del anterior de quince. e. La mitad de la diferencia entre cinco y trece.
+c. El siguiente del opuesto de doce. f. El triple de la suma entre dos y menos catorce.
+2. Hallá la mínima expresión.
+3. Hallá mentalmente el valor de x.
+4. Hallá el valor de x.
+
+[Página 32]
+5. Hallá el conjunto solución de cada ecuación.
+6. Hallá el valor de x.
+7. Hallá el conjunto solución de cada ecuación.
+
+[Página 33]
+8. Hallá el conjunto solución de cada ecuación.
+ecuaciones tienen
+solución? Veamos...
+A Es e) ret
+| Di x:x=2
+Hallá el conjunto solución de cada ecuación.
+ajx+1=1
+RE NIRO um |
+E A AN UN E E A O Y
+aljaojeal LI] Prado
+e a E ll Pa O dl: EOS UA E Po O ] a ATA TY T - E 0 PAS
+| | i A cm. sjecrlicad
+] | AA L AMPARADA
+IO APA] 18 [| uN
+PITT T11111])] + Ml IT]
+| E e A A | 0% 0 MO A A =) l ai 3 5 slam
+e)x:x=1
+
+[Página 34]
+Teoría
+Ecuaciones con raíces
+Si la incógnita está afectada por una raiz —> | (Vx) = Xx 4
+1. Hallá mentalmente el valor de x en cada ecuación.
+2. Hallá el conjunto solución de cada ecuación.
+4. Aplicá propiedades y hallá el conjunto solución.
+
+[Página 35]
+Ecuaciones con potencias +; Teoría
+7 x si n es impar
+Si la incógnita está afectada por una potencia —> yx"
+sy |x| si n es impar
+Ix]=7 E Ix]=3 x=2
+1. Hallá mentalmente el valor de x en cada ecuación.
+2. Hallá el conjunto solución de cada ecuación.
+3. Aplicá propiedades y hallá el conjunto solución.
+
+[Página 36]
+4. Resolvé las siguintes ecuaciones.
+Teoría
+Triángulos rectángulos. Teorema de Pitágoras +
+Un triángulo es rectángulo cuando tiene un
+ángulo recto.
+En los triángulos rectángulos, los lados que
+forman el ángulo recto se llaman catetos y el Hipotenusa
+opuesto al ángulo recto es la hipotenusa, que Cateto
+es el mayor de los tres lados.
+Los triángulos rectángulos pueden ser esca-
+lenos o isósceles, nunca equiláteros. a Cateto
+
+[Página 37]
+La suma de los ángulos agudos de un trián-
+gulo rectángulo es igual a 90%, es decir, son
+complementarios.
+¿QUÉ ANDA HAGENIO, PITAGORAS> )
+NADA, PENSANDO UN TEOREMA PARA
+COMPLCARLES LAWIDA A 1065 (micos
+DENTRO DE CIENTOS DE AÑOS...
+Propiedad pitagórica
+En todo triángulo rectángulo, el cuadrado
+de la medida de la hipotenusa es igual a la
+suma de los dos cuadrados de las medidas de C >
+los catetos. Esta relación se denomina relación a b
+pitagórica
+1 . Colocá una X en las ternas que pueden ser medida de los lados de un triángulo rectángulo.
+Expliquen la respuesta.
+2.8m5my7m (_) b.5m,4my3m
+2. 2an Un caracol sale todos los días de su escondite y va a comer los brotes
+tiernos de un árbol. Para ello se desplaza por el suelo durante 8 minutos y
+luego, sin variar su velocidad, trepa durante 6 minutos por el tronco.
+Pero un buen día se encuentra con que alguien ha colocado un tablón justo
+desde su guarida hasta la base de la copa del árbol.
+¿Cuánto crees que tardará si decide subir por cl
+tablón? Eso sí, él avanza, siempre, imperturba- 37
+ble, a la misma velocidad.
+
+[Página 38]
+3. Calculá la longitud del lado desconocido en cada triángulo.
+a. b. Cc.
+yr k 10 cm m
+o A pe Y 73
+7 Sl E y
+a Pp u 32 cm
+Resuelve los siguientes problemas de aplicación.
+a)  Halla la medida, en centímetros, de la hipotenusa de un triángulo rectángulo,
+cuyos catetos miden 5 y 12 centimetros.
+5 cm
+5 La hipotenusa mide cm.
+12 cm
+b)  Halla la medida, en metros, de la torre Eiffel sabiendo que proyecta una
+sombra de 400 m y la hipotenusa 500 m.
+La altura de la torre Eiffel es de m.
+c) Un operario quiere cambiar una bombilla de una pared
+situada a 8 metros del suelo. Debe apoyar la escalera, para no
+caerse a 6 m del suelo ya que debe salvar un obstáculo. ¿Cuánto
+debería medir la escalera?
+La escalera debe medir m
+d) Se desea comprar una rampa para favorecer la entrada a un edificio de las
+personas en silla de ruedas. Se debe salvar una altura de 20 cm y una distancia de la
+entrada de 48 cm. Averigua la longitud de la rampa que debe comprarse.
+20 cm
+Debemos comprar una rampa de cm de longitud 48 cm
+
+[Página 39]
+Autoevaluación +
+unidad 2 +
+or Bueno, ahora vamos a ver qué tanto
+/ aprendiste en esta unidad
+¡Es momento de la autoevaluación!
+¡Éxitos!
+1) Expresa en lenguaje simbólico y luego resolve.
+a) El triple de la suma entre nueve y el opuesto de veinte.
+b) El producto entre el anterior a trece y la mitad del opuesto de catorce.
+Expresa en lenguaje simbólico y halla la mínima expresión
+a) La diferencia entre el triple y el doble del anterior de un número.
+b) La suma entre un número y su consecutivo.
+Expresá en lenguaje coloquial.
+Halla el conjunto solución de cada ecuación.
+dWxi+5=-3
+Plantea la ecuación y resolyé los siguientes problemas.
+a) En un rectángulo, la base es 9 cm menor que el doble de la altura. Si el perimetro es 84 cm,
+¿Cuál es la longitud de cada lado?
+b) Si la suma entre tres números consecutivos es 84, ¿Cuáles son ese número?
+c) ¿Cuál es el número que, sumado al triple de su anterior, es igual a diecisiete?
+Teniendo en cuenta el teorema de Pitagóras, resolvé la siguiente situación.
+Una cancha de fútbol (rectangular como sabemos) mide 125 metros de largo. Si la longitud de sus
+diagonales es de 150 metros. ¿cuál es el ancho del campo de juego?
+
+[Página 40]
+Respuestas de la Autoevaluación
+unidad 2
+¿Ya la pensaste? Ahora si, mirá la
+solución
+Expresá en lenguaje simbólico y luego resolvé.
+a) El triple de la suma entre nueve y el opuesto de veinte. (Rta: — 33)
+b) El producto entre el anterior a trece y la mitad del opuesto de catorce. (Rta: — 84)
+Expresá en lenguaje simbólico y hallá la mínima expresión
+a) La diferencia entre el triple y el doble del anterior de un número. (Rta: x + 2)
+b) La suma entre un número y su consecutivo. (Rta: 2x + 1)
+Expresá en lenguaje coloquial.
+a)n—-1=15 => (Rta: El anterior de un número es igual a quince.)
+b)2n+1=39 > (Rta: El siguinte del doble de un número es igual a nueve)
+c) 3(n-— 1) = 18 > (Rta: El triple del anterior de un número es igual a dieciocho)
+Hallá el conjunto solución de cada ecuación.
+Planteá la ecuación y resolvé los siguientes problemas.
+a) En un rectángulo, la base es 9 cm menor que el doble de la altura. Si el perímetro es 84 cm,
+¿Cuál es la longitud de cada lado? Rta: ( Base: 25 cm — Altura: 17 cm)
+b) Si la suma entre tres números consecutivos es 84, ¿Cuáles son ese número? Rta: (27, 28 y 29)
+c) ¿Cuál es el número que, sumado al triple de su anterior, es igual a diecisiete? Rta: (5)
+Teniendo en cuenta el teorema de Pitágoras, resolvé la siguiente situación.
+Una cancha de fútbol (rectangular como sabemos) mide 125 metros de largo. Si la longitud de sus
+diagonales es de 150 metros. ¿cuál es el ancho del campo de juego?
+Rta: Ancho de la cancha de fútbol: Y 82,9 m
+
+[Página 41]
+ÍNDICE
+SEGUNDA PARTE
+O A Geometría y Medida 42-63
+Y 0 Números Racionales 64 - "70
+O 6 Probabilidad y Estadística 71-81
+BIBLIOGRAFÍA
+Effenberger, P. (2022). Matemática I. Primera edición. Ciudad Autónoma de Buenos
+Aires: Estación Mandioca, Llave más.
+Effenberger, P. (2023). Fl Matemática. Ciudad Autónoma de Buenos Aires: Estación
+Mandioca.
+Strahaman et al. (2024). Nuevo Dinámica Matemática 1. Boulogne: Puerto de Palos.
+Strahaman et al. (2024). Nuevo Dinámica Matemática 2. Boulogne: Puerto de Palos.
+
+[Página 42]
+Albus Bot
+Asistente virtual educativo para Matemática
+Albus Bot
+Albus Bot acompaña el aprendizaje de
+Matemática de los estudiantes del Ciclo
+Básico del Colegio Universitario Patagónico
+(CUP).
+Utiliza como referencia los cuadernillos,
+las actividades y los materiales elaborados
+por los docentes de Matemática, para
+mantener coherencia con lo trabajado
+en clase.
+No reemplaza al docente ni resuelve
+automáticamente las consignas. Su función
+es guiar, explicar, brindar pistas, proponer
+ejemplos, corregir procedimientos y
+acompañar paso a paso.
+Debe utilizarse con responsabilidad, ética
+y criterio. No es para copiar respuestas ni
+para presentar como propio un trabajo
+generado por lA.
+Como toda inteligencia artificial, puede
+AN cometer errores. Sus respuestas deben
+revisarse y, ante dudas, consultarse
+con el docente.
+Escaneá
+No compartir datos personales: nombres
+completos, contraseñas, domicilios, e
+teléfonos o fotográfías.
+para acceder
+a Albus Bot
+Su propósito es fortalecer el razonamiento
+matemático, el pensamiento crítico y el uso NA
+responsable de la inteligencia artificial.
+ESTUDIAMOS | 07 APRENDEMOS | PENSAMOS | | CRECEMOS
+
+[Página 43]
+GEOMETRÍA
+Y MEDIDA
+FIGURAS PLANAS - CUERPOS
+Triángulo: Puntos y rectas notables del triángulo
+Definición y construcciones.
+Ángulos determinados por dos rectas y una
+tranversal.
+Propiedades y construcción de polígonos.
+Circunferencia y círculo, Construcciones con
+regla y compás. GeoGebra.
+Perímetros, áreas y volúmenes.
+
+[Página 44]
+Teoría
+Puntos notables de un triángulo
+Los puntos notables de un triángulo son el circuncentro, el incentro,
+el baricentro y el ortocentro. ; > ) .
+Puntos notables de un triángulo
+Circuncentro - Es el punto intersección de las mediatrices de un triángulo. ]
+» Es el centro de la circunferencia circunscripta en el mismo.
+| - Los segmentos que tienen por extremos al circuncentro y
+¡a uno de los vértices del triángulo corresponden al radio
+| de la circunferencia.
+| + La circunferencia circunscripta pasa por los vértices del
+| triángulo.
+centro
+circunferencia:
+circunscripta
+Incentro » Es el punto intersección de las bisectrices de un triángulo.
+» Es el centro de la circunferencia inscripta en el mismo.
+» Los segmentos perpendiculares a los lados, con extremos
+en el incentro y un punto del lado, corresponden a los
+radios de la circunferencia.
+- La circunferencia inscripta es tangente (toca en un punto)
+a cada uno de los lados de este.
+circunferencia
+inscripta
+Baricentro c |» Es el punto intersección de las medianas de un triángulo.
+2/3 - Una mediana es el segmento que tiene un extremo en
+| el punto medio del lado de un triángulo y el otro en el
+P  |vértice del ángulo opuesto al lado respectivo.
+O » La distancia del baricentro a cualquier vértice del triángulo
+== b es igual a los 2 de la longítud de la mediana correspondiente.
+Ortocentro
+- Es el punta e
+intersección / m
+de las alturas m/
+de un triángulo. ortocentro
+a blo
+» fortocentro
+1. Respondan y expliquen las respuestas.
+a. En un triángulo rectángulo, ¿dónde se ubica el ortocentro? ¿Y el
+circuncentro?
+
+[Página 45]
+Realizá las
+construcciones en
+tu carpeta.
+ó (o
+5. Realicen lo pedido en cada caso. Si
+>, AE
+o a
+a. Tracen el ortocentro en cada uno de los triángulos. y SS
+2 Á Y
+N >. =C A Y
+a 4 AN a c
+a Cc
+c. Tracen el baricentro en cada uno de los triángulos.
+a Cc a Cc Cc
+d. Tracen la circunferencia inscripta en cada uno de los triángulos.
+b a b
+e c
+| DINÁMICAMENTE
+Tres pueblos se ubican como muestra la figura. as:
+Entre los tres municipios deciden construir un ?
+hospital comunitario y quieren ubicarlo en un A es
+punto que se encuentre a la misma distancia de o
+los tres pueblos. Indiquen en la figura, el punto
+donde deberían construir el hospital para que los
+tres pueblos se encuentren a la misma distancia. E
+¿Qué nombre recibe ese punto para el triángulo
+que tiene por vértices a cada uno de los pueblos?
+
+[Página 46]
+Criterios de congruencia +: Teoría
+Dos triángulos son congruentes si sus lados y E a :
+ángulos interiores correspondientes tienen las .
+mismas longitudes y medidas, respectivamente. b Ple”
+Si se consideran dos triángulos abc y a'b'c,,
+serán cangruentes si se cumplen:
++ ab=ab' +a=4' ES
+Para poder demostrar que dos triángulos son congruentes no es necesario
+comparar todos sus ángulos interiores y sus lados. Para ello existen criterios
+de congruencia que pueden asegurar que dos triángulos son congruentes.
+al8l
+Dos triángulos son congruentes cuando
+(EJE L.A.L.
+Tienen los tres lados respectivamente Tienen dos lados y el ángulo Ep
+congruentes. c q |respectivamente b
+ab = op b Pp COMPRIemEaS.
+bc > Pg ab = = E q
+ac = 0q be
+A.L.A. L.L.A.
+Tienen un lado y los Tienen dos lados y el ángulo opuesto al
+mayor de ellos, respectivamente con-
+ángulos adyacentes b Entes
+a" b P
+a ese lado, E =0p c q
+respectivamente ac = 6q
+congruentes. 6=p
+ab = op
+á == o a Oo
+3. Respondan y expliquen las respuestas.
+a. Si dos triángulos tienen los ángulos respectivamente congruentes, ¿son
+congruentes?
+b. Si se traza la diagonal de un rectángulo, ¿se generan dos triángulos
+congruentes? ¿Qué criterio se debe aplicar para demostrarlo?
+
+[Página 47]
+4. Determinen si los siguientes triángulos son congruentes. Indiquen el
+criterio utilizado en el caso que lo sean.
+j dá
+5. Teniendo en cuenta los datos, determinen lo pedido en cada caso.
+b c
+Pentágono regular abcde. En todo pentágono
+regular la medida de sus lados y ángulos
+interiores son congruentes.
+ad = 2y +7 cm
+a. Demuestren que los triángulos abe y ade
+son congruentes.
+b. Calculen los valores de las incógnitas x e y.
+
+[Página 48]
+Ángulos determinados por
+dos rectas y una tranversal. +
+Los ángulos determinados por dos rectas y una transversal (es la recta : .
+que las interseca) se pueden clasificar de la siguiente forma. .
+* Ángulos correspondientes: son los pares de ángulos no adyacentes que |,
+están en el mismo semiplano respecto de la secante, siendo uno interno
+y otro externo.
+*« Ángulos alternos: son los pares de ángulos (internos o externos) no
+adyacentes que están en distintos semiplanos respecto de la secante.
+« Ángulos conjugados: son los pares de ángulos (internos o externos) que
+están en el mismo semiplano respecto de la secante.
+La recta T es secante porque interseca a A y B; T divide el plano en dos
+semiplanos.
+AS -
+a y p son correspondientes.
+py $ son alternos internos.
+e y O son alternos externos.
+P y p son conjugados internos.
+S y T son conjugados externos.
+Externos
+Si las rectas A y B son paralelas, se cumplen
+las siguientes propiedades:
+» Los ángulos correspondientes son
+congruentes.
+* Los ángulos alternos son congruentes.
+» Los ángulos conjugados son suplementarios.
+A//B y T transversal.
+i= 5por ser correspondientes.
+i=7 por ser alternos externos.
+3 = 5por ser alternos internos.
+4+ 5s 180% por ser conjugados internos.
+2+7=1800 por ser conjugados externos.
+6. Respondan y expliquen las respuestas.
+a. ¿Qué significa que una recta sea secante a otras dos?
+b. Si Q y $ son alternos internos, y A = 30%, ¿cuánto mide f?2
+c. Si QU y B son conjugados externos, y B = 60%, ¿cuánto mide ú ? 48
+
+[Página 49]
+7. Hallen la amplitud de los ángulos señalados y expliquen sus +;
+respuestas.
+8. Escriban V (verdadero) o F (falso), según corresponda.
+a. Dos ángulos opuestos por el vértice son suplementarios.
+b. El suplemento de un ángulo obtuso es obtuso.
+c. El suplemento de un ángulo obtuso es agudo.
+d. El complemento de un ángulo agudo es agudo.
+e. Los ángulos alternos internos entre paralelas son suplementarios.
+9. Averigiijen la medida del y y expliquen cómo la hallaron.
+A//B; M//N
+
+[Página 50]
+10. Tracen en sus carpetas dos ángulos opuestos por el vértice y las AAN
+bisectrices de cada uno de ellos. ¿Qué ángulo forman entre sí las
+bisectrices de los ángulos opuestos por el vértice?
+11. Calculen la medida de los ángulos. Expliquen sus respuestas. SO
+13. A partir de la información dada en la figura indiquen si las rectas son
+paralelas. Expliquen sus respuestas.
+
+[Página 51]
+Unidades de longitud Teoría
+rl Teoría | SAS A PSSS 1
+La unidad de longitud es el metro (m). |
+| Regla práctica: para reducir una unidad de longitud, se multiplica o divide por 10 tantas |
+|, veces como sea necesario. |
+OA [Na Na ya yx sy
+km hm : dam ' m : dm cm h mm
+AA A A A A A A A J
+Superficies de poligonos
+rl Teoría | SA A E A e E E e e 1
+| La superficie de una figura es la extensión que ocupa en el plano.
+|. Se calcula comparando la superficie de una figura con otra que se |
+|, toma como unidad de medida.
+1 Si se considera cada cuadrado como la unidad de medida,
+I la supeficie de la figura es 16.
+I La figura de la derecha esta divida en 16 cuadrados. ]
+Unidades de longitud
+La unidad de superficie es el metro cuadrado (m'), que
+es la superficie de un cuadrado de un metro de lado.
+Cada metro cuadrado está dividido en 100 cuadrados
+de 1 dm de lado cuya superficie es 1 dm?,
+1dm*
+Los múltiplos del m? se obtienen dividiendo sucesivamente por 100; y los submultiplos,
+multiplicando sucesivamente por 100,
+km* hmi dami : mé dm! cm! mm
+ALEA AA A A AS
+Fórmula para calcular la superficie de algunas figuras
+b b
+Cuadrado: 1.1=Y Rectángulo: b.h
+Rombo: 414 Trapezoide simétrico: 21% Trapecio: PBp:n 51
+
+[Página 52]
+14. Escribí la superficie de cada figura en la unidad que se indica.
+a. b. | Cc.
+15. Completá con el número que corresponda.
+a. 4 mm?= dm? c. 1,3 hm? = dam
+16. Calculá la superficie de cada figura.
+a Cc. e
+> E E Y h
+> e y o ¡E
+SÍ y p $
+A El Ue
+b d. f.
+Gasca 048 dam, osas
+E í > NN ml
+IM » — AE
+id Y O.
+2 dm Pr 47 cm
+Leé con detenimiento la teoría, hacé las
+conversiones necesarias, tené en cuenta las
+fórmulas para calcular superficies y luego
+realizá la resolucón de cada actividad.
+
+[Página 53]
+Superficies de figuras circulares Teoria
+> El circulo es la región del plano delimitada por una circunferencia.
+Superficie: n. Y
+> El sector circular es la región de un círculo delimitada por dos de sus
+radios.
+ini. M.1?.Q
+Superficie: TIN
+circunferencias concéntricas.
+Superficie: m.(1?- 1?)
+> El trapecio circular es la región de una corona circular delimitada por
+dos radios.
+ja A
+Superficie: A
+> La corona circular es la región del plano delimitada por dos
+16. Calculá la superficie de cada figura de color.
+a. c.
+20 cm
+28 cm
+
+[Página 54]
+Superficies de poligonos regulares
+| | UTE O O O O O O O O A ¡MN
+—p[reoría)— —— — 1 O O
+La superficie de un polígono regular es la suma de la superficie
+de los n triángulos en que está dividido, y la apotema (Ap) es la
+altura de cada uno de ellos.
+E ES o a e
+| Superficie de cada triángulo: E e Pp | 7
+perímetro
+A ALA ímetro. Apot E
+Superficie del polígono: ale 2 p_ Peña > POLE Il
+Relación entre el lado, el radio y la apotema
+Por la propiedad pitagórica: 1? = Ap*+ ll
+far] ao E 1
+O E O E E A O
+hot alalo loneitud del radio y el lado del pentágono regular. > |
+17. Med
+iy,
+Falcu
+e pe b. Radio: |  Icm |
+átsipes cie del políg Ono
+| | IA A
+| AH o
+Calculá la superficie del hexágono regular de 30 cm de perímetro. ] ] TIT]
+
+[Página 55]
+18. calculá la su
+rficie de cadafigura.
+20 cm
+30 cm
+19. Calculá la longitud del contorno de cada figura.
+a. b.
+15 cm
+20. Calculá la superficie de las siguientes figuras.
+25 cm
+
+[Página 56]
+Cuerpos geométricos
+Poliedros
+Son cuerpos cuyas caras son polígonos y se clasifican en prismas y pirámides.
+| reoría | 1 RS A O O O O O A O A :
+> Un prisma tiene por bases dos polígonos paralelos e iguales, y las caras laterales
+son rectángulos.
+PAR
+Triangular Cuadrangular Rectangular Pentagonal Hexagonal
+> Una pirámide tiene por base un polígono regular, y las caras laterales son triángulos
+isósceles iguales que tienen en común un punto llamado cúspide.
+Triangular Cuadrangular Pentagonal Hexagonal
+po!
+Redondos
+Son cuerpos que tienen, al menos, una cara no plana y pueden rodar en alguna posición.
+Cilindro
+A A NS RN SÁ
+mbre!| de los.cierpos geo métricas ue fo iman estos che pos.
+21. Escribí el n
+
+[Página 57]
+Elementos de un poliedro Teoría
+¡rf Teoría )— Y O O A O SR A O A :
+| En un poliedro, se pueden identificar tres elementos.
+A > Las caras, que son los polígonos que lo delimitan.
+|. » Las aristas, que son los segmentos donde se unen dos caras.
+| > Los vértices, que son los puntos donde se unen dos o más aristas.
+! Propiedad de Euler
+l Entodo poliedro, se cumple que la suma de la cantidad de caras (C) C+V=A+2
+| |. yla de vértices (V) es dos unidades mayor que la cantidad de aristas (A). L
++ AAA AAA AAA PA PA
+Desarrollo plano
+Lippi]
+AIDA (SC PE O
+cel ' NL ¿LLL
++—| El desarrollo plano de un cuerpo es la figura |. -
+-— ] formada por todas las caras, y las líneas punte -
+¡indican que, si se pliega la figura por ellas, se — UY Li |
+' armar el cuerpo. '
+7 LL
+A Desarrollo del cubo L
+7 US A A A A A A O O SS IS SU US E O SS
+22. Escribí el ngmbreles! cuerpo pus comesppnde a cada amoo. | | | |
+a. b. Cc. d. e.
+23. Pintá Crd currienl del frisnal | | | | | | | | | | | |
+a. ¡| b. Es
+
+[Página 58]
+Poliedros regulares
+r [Teoría |— 0 O O A O A O A OS A A ]
+A Los poliedros regulares tienen todas las caras iguales, y solo hay cinco. >
+A] > Tetraedro Las caras son
+' 4 triángulos equiláteros.
+l > Hexaedro Las caras son A ES
+1 o cubo 6 cuadrados. _.
+Las caras son
+8 triángulos equiláteros.
+| > Octaedro
+- |. > Dodecaedro A a Las caras son
+— 12 pentágonos regulares.
+Las caras son
+20 triángulos equiláteros.
+> Icosaedro
+Superficie lateral de un cuerpo | |
+— a 8] A O A A O O QS O A
+| La superficie lateral de un cuerpo es la superficie de todas las caras laterales, y la l
+| l superficie total es la superficie de su desarrollo plano. |
+Lateral
+
+[Página 59]
+cie lateral de ca da cuerpo.
+24 cm
+25. 44 ála. sh
+a MA
+ie tae
+e tada cuerpo.
+Ca culá la superf ¡
+cuerpo.
+18 cm
+20 cm
+pop]
+26. La parte de abajo
+Calculá.
+. La superficie d
+e cartón hec
+de lacaj | sea
+esaria para construirla.
+rma de la misma man era que
+a parte de arriba.
+
+[Página 60]
+[mora] O US
+| La unidad de volumen es el metro cúbico (m?), que
+es el volumen de un cubo de un metro de arista.
+Unidades de volumen Teoria
+Los múltiplos y submúltiplos del m* se obtienen
+l dividiendo o multiplicando sucesivamente por 1 000.
+y A A A O 0 MU 20 O
+l km* hm?  damP m'
+1 MN MAS MLS MS
+Volumen de los cuerpos
+elo] EL Lo 1 pa j t Lio + Lt - ] t L ml
+> El volumen de un prisma o de un > El volumen de una pirámide o de un
+> El volumen de una pirámide es la tercera >» El volumen de un cono es la tercera parte
+parte del volumen de un prisma que tiene del volumen de un cilindro que tiene
+igual superficie en la base y altura. igual superficie en la base y altura.
+7 cilindro es igual al producto de la cono es la tercera parte del producto de o
+| superficie de la base por la altura. la superficie de la base por la altura. |
+| Volumen: Superficie de la base . Altura Volumen: 2 - Superficie de la base - Altura L_
+| h l
+1] IM
+1 mm, Bs 1
+1 v=a-b-h v=n-P-h 5¿-n- 4h |
+AA |
+o ds
+(TS
+TFT
+o e e
+cuatro veces el volumen del cono.
+> Si un cono tiene igual base que el círculo
+máximo de una esfera y su altura es igual al En,
+radio de la esfera, el volumen de la esfera es
+:T-T v zv
+ColHs
+Volumen de la esfera: 4.L.n-P-h=
+aL!
+km O SS OS O O O O O O E po
+
+[Página 61]
+27. Calculá el volumen de cada cuerpo en la unidad pedida.
+a. Del prisma cuadrangular en dm?, b. Del cilindro en hm?
+28. Calculá en m' el volumen de cada cuerpo. l |
+a. A A
+" Ob ervá la figura y respondé... 1 ] |
+a. ¿Qué parte. el volumen del cilindro representa el volumen de la esfera?
+ANN
+- b. ¿Cuál es el volumen del cilindro?
+-El perímetro de la base del cubo es 1,2 m |
+_Calculá en dm! el volumen del cuerpo |
+— AO PO O O A _
+Leé con detenimiento la teoría, hacé las
+conversiones necesarias, tené en cuenta las
+fórmulas para calcular superficies y luego
+realizá la resolucón de cada actividad.
+
+[Página 62]
+». Autoevaluación
+SS Y unidad 4 4
+— Bueno, ahora vamos a ver qué tanto
+Ml aprendiste en esta unidad /
+> ¡Es momento de la autoevaluación!
+¡Éxitos!
+NOA 555555 SS
+1) Observa la imagen y responde: 2) Hallá la amplitud de los ángulos señalados:
+Esta rosa de los vientos se encuentra a. $=11x — 11% $ = 3x + 212
+en el hall central de la Universidad
+de Quilmes.
+a. ¿Cuál es la medida de A?
+b. ¿Cómo son los segmentos ab y rs?
+c. ¿Cómo son los segmentos mn y rs?
+3) Calcula el contorno de la figura:
+12 cm
+28 cm
+5) Una pecera con forma de proisma cuadrangular se llena hasta el borde en un
+cuarto de hora con una canilla que arroja 48 litros de agua por minuto
+Calcula la altura de la pecera. 62
+
+[Página 63]
+Respuestas de la Autoevaluación
+/ ¿Ya la pensaste? Ahora si, mirá la
+solución
+1) Observa la imagen y responde: 2) Hallá la amplitud de los ángulos señalados:
+Esta rosa de los vientos se encuentra a. $=11x — 11% $ =3x + 219
+en el hall central de la Universidad
+de Quilmes. b
+A B Rta:
+a. ¿Cuál es la medida de ? Rta: 45?
+b. ¿Cómo son los segmentos ab y Is? Rta: Perpendicualres
+c. ¿Cómo son los segmentos mn y rs?
+Rta: Oblicuos y secantes
+3) Calcula el contorno de la figura:
+y unidad 4
+4) Calcula en kilolitros el agua del tanque.:
+12 cm
+28 cm
+5) Una pecera con forma de proisma cuadrangular se llena hasta el borde en un
+cuarto de hora con una canilla que arroja 48 litros de agua por minuto
+Rta: 60cm
+Calcula la altura de la pecera.
+Rta: 83,4 cm 05hm  Rta: 1413 kl
+
+[Página 64]
+NÚMEROS
+RACIONALES
+e Los racionales en la recta numérica.
+Fracciones equivalentes.
+e Operaciones: adición, sustracción,
+multiplicación, división.
+
+[Página 65]
+Teoría
+Fracciones
+Un número racional es una expresión de la forma -7, donde a y b son números enteros con b distinto de cero.
+Dos fracciones son equivalentes cuando representan el mismo número racional.
+E a
+Para obtener fracciones equivalentes se pueden usar los siguientes procedimientos.
+Amplificación Simplificación
+Se multiplica el numerador y el denominador  |Se divide el numerador y el denominador por
+por un mismo número natural distinto de cero. | un mismo número natural que sea divisor de
+los dos.
+Er S
+ooo
+Plw
+Una fracción es irreducible cuando el numerador y el denominador son coprimos.
+Una fracción es decimal cuando el denominador es 10, 100, 1000, etc.
+Práctica
+2. Pintá la fracción de la derecha para que sea equivalente a la de la izquierda y completá los
+casilleros.
+
+[Página 66]
+3. Completá la fracción equivalente y hallá la irreducible.
+El orden de los números racionales
+El orden entre fracciones
+> Si dos fracciones tienen igual denominador, es mayor la de mayor numerador.
+> Si tienen distinto denominador, se buscan fracciones equivalentes de igual denominador. |
+e ll dl dd dl |
+1.Encontrá y escribí una fracción que cumpla con cada condición.
+A boli 3 Cc1l¿3
+2. Representá cada húmero racional en la recta numérica. |
+3. Escriban la expresión fraccionaria que corresponde a la parte pintada.
+a. b. C. d.
+4. Marquen con una X las fracciones que se pueden expresar como fracción decimal.
+
+[Página 67]
+5. Completen con un número para que las fracciones sean equivalentes.
+Adición y sustracción
+Para sumar (o restar) fracciones con el mismo denominador, se suman (o restan) los numerado-
+res y se escribe el mismo denominador.
+Para sumar (o restar) fracciones con distinto denominador, se reemplazan las fracciones por frac-
+ciones equivalentes que tengan el mismo denominador.
+Para encontrar un denominador común, se busca el mínimo común múltiplo de los denominadores.
+SAS IDA
+6. Resuelvan
+Para sumar (o restar) fracciones, se deben buscar fracciones equivalentes a las dadas, cuyos deno-
+minadores sean el múltiplo común menor de los denominadores. Luego, se suman (o restan) los nume-
+radores y, de ser posible, se simplifica la fracción resultante.
+MN AAA 8 _14 OO
+E-2 ¿AO
+
+[Página 68]
+<> Para multiplicar dos fracciones, se multiplican entre sí
+los numeradores y los denominadores. Se debe tener
+en cuenta el signo de cada fracción para aplicar la regla
+de los signos. $
+3 5 dol 15 5 SAS O
+EE E
+<? Para dividir dos fracciones, se multiplica la primera por la fracción vs
+inversa de la segunda. Se debe tener en cuenta el signo de cada
+fracción para aplicar la regla de los signos. E
+CNAE O A áÁ— =E —— zz —
+A A A A
+2. Resolvé mentalmente las siguientes operaciones. | |
+a. 5,7_ boyL3 Cl 745. da
+3. Completá mentalmente con la fracción que corresponda. |
+a. 3 AA — b. e Cc. ”Mm-_ d 2
+4. Resolvé las siguientes operaciones. | |
+d.3,4,1- A EA lp
+Í Ml | | MIN |
+
+[Página 69]
+Autoevaluación +
+Unidad 5 +
+3 / Bueno, ahora vamos a ver qué tanto
+e aprendiste en esta unidad /
+¡Es momento de la autoevaluación!
+¡Éxitos!
+YAA ONO NN SS
+1) Complete los espacios en blanco de manera que se verifiquen las siguientes
+igualdades.
+lp QO:2 = 2 c-E : SS ze
+2) Unir con flechas cada operación con su resultado correcto.
+3) Analice el ejemplo y determine si el procedimiento realizado es correcto.
+Justifique su respuesta.
+ESE a A
+AZ A e
+a. ¿El procedimiento realizado es correcto? 0) (Sí / No)
+b. Si encontraste un error, explicá cuál es:
+c. Resolvé correctamente el cálculo:
+4) Resuelva el siguiente problema y muestre el procedimiento realizado.
+Para preparar una porción de una receta se necesitan el de taza de harina.
+Si Martina quiere preparar solamente + de esa receta, ¿qué cantidad de harina
+necesita?
+Procedimiento:
+Respuesta: Martina necesita de taza de harina.
+5) Verdadero o Falso — Justificá cada respuesta
+a. El producto de dos fracciones negativas es siempre positivo.
+Justificación:
+b. Al dividir una fracción por otra, el resultado siempre es positivo, sin importar los signos.
+Justificación:
+€: -+ dividido -+ es igual a 1.
+Justificación:
+
+[Página 70]
+Respuestas de la Autoevaluación
+Unidad 5 4 +
+¿Ya la pensaste? Ahora si, mirá la
+MW solución
+NSss SNA
+1) Complete los espacios en blanco de manera que se verifiquen las siguientes
+igualdades.
+2) Unir con flechas cada operación con su resultado correcto.
+| HE i |
+| ES us a )
+3) Analice el ejemplo y determine si el procedimiento realizado es correcto.
+Justifique su respuesta.
+A PE A
+a. El procedimiento NO es correcto.
+b. El error está en la regla de la división: para dividir dos fracciones hay que multiplicar la primera por la fracción inversa (recíproca) de la segunda, no por la
+misma fracción. La inversa de 1 es 2 (o simplemente 2), no me
+c.Cálculo correcto: 3 : + = + . 2 = £, que simplificado «E.
+4) Resuelva el siguiente problema y muestre el procedimiento realizado.
+Planteo: se necesita calcular 2 de + de taza, lo que equivale a multiplicar ambas fracciones.
+Cálculo: . Z = > , se simplifica dividiendo por +.
+Respuesta: Martina necesita | Ftaza | de harina.
+5) Verdadero o Falso — Justificá cada respuesta
+a. VERDADERO. Por la regla de los signos, "menos por menos" da "más". Al multiplicar dos fracciones negativas, los signos se cancelan y el resultado es
+positivo. Ejemplo: ch . ch =1
+b. FALSO. El resultado de una división depende de los signos de ambas fracciones, igual que en la multiplicación: si los signos son distintos, el resultado es
+negativo. Ejemplo: ES) A + = Y, que es negativo.
+Cc. VERDADERO. Cualquier número (distinto de 0) dividido por sí mismo da 1. Además, -+ 3 Ei, = - . (E) = 12 = 1.
+
+[Página 71]
+PROBABILIDAD Y
+ESTADÍSTICA
+e Probabilidad simple. Problemas de aplicación.
+e Población y muestra. Variables cualitativas y
+cuantitativas.
+e Recolección y organización  de- “datos.
+Encuestas. Tablas. Gráficos circulares y de
+barras. Porcentajes. Frecuencia absoluta y
+relativa.
+e Medidas de tendencia central: media,
+mediana y moda.
+
+[Página 72]
+Experimentos aleatorios. Probabilidad simple
+UNFOACTIVA, $
+Experimentos aleatorios 05
+Existen situaciones en donde no se puede anticipar cuál será el resultado. A este tipo de situa-
+ciones, que dependen del azar, se las llama experimentos aleatorios.
+Se denomina espacio muestral al conjunto formado por todos los resultados posibles de un
+experimento. Cada uno de los resultados que forman el espacio muestral se denomina suceso.
+Experimento: tirar un dado y observar el resultado.
+Espacio muestral: 1, 2, 3, 4, 5, 6.
+Para determinar el espacio muestral de un experimento aleatorio, se pueden usar, por ejemplo,
+diagramas de árbol y tablas.
+En una bolsa se colocaron fichas con números de tres cifras distintas formados por los dígi-
+tos 1, 2, 3. ¿Cuál es el espacio muestral?
+por los números: 123, 132, 231,
+Probabilidad simple
+En matemática se asigna un número a la probabilidad de que ocurra un suceso. Ese número
+puede ser O, 1 o cualquier número comprendido entre el 0 y el 1.
+El espacio muestral está formado
+número de casos favorables
+número de casos posibles
+Probabilidad de un suceso (P) =
+Se tira un dado:
+* Todas las caras de un dado tienen la misma probabilidad de salir.
+» Es más probable que salga un número par que un divisor de 3.
+* Es seguro que salga un número natural menor que 7.
+* Es imposible, por ejemplo, que salga el número 10.
+1. Marquen con una X los sucesos que son aleatorios:
+a) El número que saldrá al tirar un dado.
+b) Próximo partido de un campeonato.
+c) Que llueva dentro de dos días.
+d) Ganar la lotería.
+
+[Página 73]
+2. Escriban el espacio muestral en cada caso.
+a. Se tira un dado.
+b. Se tiran dos dados y se suman los puntos.
+c. Se lanzan dos monedas.
+d. Se lanza una moneda dos veces.
+3. Lean atentamente y calculen la probabilidad en cada caso.
+En la ruleta, los números van del O al 36 inclusive (el cero está pintado de color verde y del resto
+de los números, la mitad son rojos y la mitad, negros). Calculen la probabilidad de que al arrojar
+una bola resulte alguno de los siguientes casos.
+a. Un número par. |— d. Un múltiplo de 5. y
+b. Un número de color rojo. - e. Un número mayor que 40. -
+c. Un número menor que 22. E f. Un número menor o igual que 36. -
+4. Respondan.
+En la escuela están organizando un festival para recaudar fondos para una excursión. Los chicos
+prepararon un puesto de tiro al blanco con dos discos y los siguientes premios.
+DISCO A
+Oso peluche
+Pelota
+a. ¿Con cuál de los dos discos se tiene más posibilidades de ganar un oso de peluche?
+b. En el disco A, ¿cuál es la probabilidad de acertar en el color rojo?
+c. ¿En cuál de los dos discos es mayor la probabilidad de acertar en el color verde?
+5. Calculen la probabilidad de que una persona elegida al azar:
+a) Haya nacido en otoño. d) Mida 5 metros.
+b) Pese más de un kilogramo. e) Cumpla años un lunes.
+c) Sea de Géminis. f) Su DNI termine en 3.
+
+[Página 74]
+Estadística. Variables
+La estadística es una rama de la matemática que recopila, ordena, analiza y muestra
+datos sobre alguna característica que posea un determinado grupo de personas, animales u
+objetos.
+A ese grupo se lo denomina población, pero cuando es muy grande o imposible de analizar,
+se toma un grupo más pequeño y representativo de esa población denominado muestra.
+= Cada una de las características de esa población es una variable estadística que tiene
+diferentes valores.
+De los habitantes de una ciudad, se podrían analizar diferentes variables, como por
+ejemplo, la cantidad de hijos, los ingresos mensuales, las condiciones de la vivienda, el
+nivel educativo, etcétera.
+Para la cantidad de hijos, los valores serán 0, 1, 2, 3, 4, 5,.. etcétera.
+= Las variables estadísticas se clasifican en cuantitativas o cualitativas.
+Una variable es cualitativa cuando se expresa mediante una cualidad.
+Por ejemplo, el color de un automóvil, el medio de transporte, la opinión sobre un
+espectáculo, etcétera.
+Una variable es cuantitativa cuando se expresa mediante una cantidad.
+Si la cantidad es un número entero, es una variable discreta. Por ejemplo, la edad, la
+cantidad de hermanos, etcétera.
+Si la cantidad es un número dentro de un intervalo, es una variable continua. Por ejemplo, el
+peso, la altura, etcétera.
+La edad de los empleados de una empresa.
+Cantidad de hijos de las familias de cierto barrio. E
+Buscador de Internet que utilizan los alumnos de una escuela
+Modelo de automóvil más vendido durante el último año. ay
+Peso de cada uno de los jugadores de un equipo de fútbol.
+Película más vista durante el mes de febrero.
+2. Lean atentamente y respondan.
+Una empresa de programación de juegos para computadora quiere crear un nuevo producto. Para
+ello, realiza una encuesta entre los usuarios, de entre 12 y 20 años, registrados en su sitio web
+para saber qué tipo de juegos prefieren. Entre las opciones están los juegos de acción, de estrate-
+gia, de cartas, de búsqueda y de carreras. La encuesta fue respondida por 125 chicos de entre 12 y
+14 años, 132 chicos de entre 15 y 17 años y 93 chicos de entre 18 y 20 años.
+a. ¿Cuál es la población a la que estará destinado el juego? ¿Cuál fue la muestra?
+b. ¿Cuál es la variable en estudio? Clasifíquenla. 74
+
+[Página 75]
+Recolección y organización de datos. Tablas
+Para realizar un estudio estadístico, es necesario usar una serie de herramientas y técnicas que permitan
+recolectar la información necesaria. Entre los principales instrumentos de recolección de datos se encuentran
+las encuestas, los cuestionarios, las entrevistas. También se puede recolectar información mediante la
+observación directa o experimentos. Luego, los datos obtenidos se pueden organizar en tablas.
+Las tablas se utilizan para mostrar información sobre la relación entre dos o más datos.
+En la historia de los juegos olímpicos, la delegación argentina obtuvo un total de 70 medallas:
+18 de oro, 24 de plata y 28 de bronce. El deporte que más medallas obtuvo es el boxeo, con 24.
+En la siguiente tabla se muestra la cantidad de medallas obtenidas según el deporte.
+y a. ¿Qué datos aparecen en la tabla?
+10 34,3_| Lacantidad de medallas, el detalle del tipo
+a e : : : - => de medalla por deporte y el porcentaje de
+tletismo .
+Fátbol n 3 3 o 5,7 cada uno sobre el total de medallas.
+a . : : : = b. ¿Con qué criterio se ordenaron los
+ockey . 3 a Ñ
+Tenis 4 A . a 57 aeportes que obtuvieron la misma can
+Natación 3 1 1 1 4,3 tidad de medallas?
+Polo 2 2 0 0 2,9 Se tuvo en cuenta cuál deporte obtuvo
+Básquet 2 1 0 1 2.9_| más medallas de oro, luego más medallas
+ERA 7 n a = 14 de plata y finalmente, el que obtuvo más
+Taekwondo 1 1 o o 1,4 medallas de bronce.
+o : —— o e c. Si se suman los porcentajes de cada
+Vóley 7 0 0 1 1,4 deporte, ¿coincide con el total? ¿Por
+Esgrima 1 0 0 1 1,4 qué ocurre esto?
+1 Y 1 Si bien la suma de los porcentajes repre-
+senta el total de los datos (100%), no
+coincide porque los porcentajes de cada
+deporte están aproximados a los décimos.
+3.  Resuelvan.
+Martín hizo una encuesta entre sus compañeros de colegio acerca de cuál es el club favorito de
+fútbol de cada uno de ellos y obtuvo los siguientes datos.
+River, River, River, Boca, Boca, Racing, Independiente, Racing, River, Boca, River, River, Boca,
+Boca, San Lorenzo, Huracán, Racing, Independiente, Boca, San Lorenzo, Racing, San Lorenzo,
+Gimnasia, Vélez, River, River, Boca, San Lorenzo.
+a. Completen la tabla.
+River Boca | Racing | San Lorenzo | Independiente | otros
+b. ¿Cuál es la variable en estudio? Clasifíquenla.
+c. ¿Cuál es el club con mayor cantidad de simpatizantes?
+d. ¿Cuántos clubes tienen al menos tres simpatizantes? ¿Cuáles? 75
+
+[Página 76]
+Frecuencia absoluta, relativa y porcentual
+4. La tabla muestra la opinión de 75 espectadores de una película.
+Calculá la frecuencia relativa y la porcentual.
+elsa dardo dedos 5
+= La frecuencia absoluta (f,) es la cantidad de veces que se repite cada valor
+l de variable. íE
+"= La frecuencia relativa (f,) es el cociente entre la frecuencia absoluta y el £= 7
+total de valores (n).
+= La frecuencia porcentual (f,) es la frecuencia relativa multiplicada por 100 £.=1 100 ]
+y es el porcentaje de cada valor de variable. A
+Se les preguntó a 25 personas Cantidad de : G a
+la cantidad de hermanos que hermanos z 2 Z |
+tenían. Las respuestas fueron: 0 6 35 =0,24 24%
+<A ce
+| Opinión d A linsmtd t, ]
+Po Mala o 9 o 3)
+E Regular 24
+Buena 21
+. | Muybuena 15
+| Excelente | 6 l o '
+IC E O
+Completá la tabla con los valores que faltan.
+5. La tabla muestra los resultados de arrojar un dado 200 veces.
+Número £ f. F
+
+[Página 77]
+En muchas situaciones, los datos se pueden leer con mayor facilidad a través de gráficos. El tipo
+de gráfico puede variar según la información que se quiere brindar.
+Gráfico circular
+Los gráficos circulares o de secciones sirven para mostrar la distribución de respuestas en rela-
+ción con el total de resultados obtenidos.
+Se realizó una encuesta para conocer la opinión de 20 personas sobre un nuevo chocolate.
+excelente 10% Es un círculo dividido en sectores. Cada sector representa
+una parte del total de los datos. El ángulo central de cada sec-
+regular 20% tor se puede obtener, por ejemplo, usando una regla de tres:
+malo 20% 10% x= a =36"” Corresponde a excelente.
+Gráfico de barras
+Los gráficos de barras sirven para comparar la cantidad de datos que corresponden a cada valor
+de la variable. Para confeccionar un gráfico de barras, en el eje horizontal se representan los distintos
+valores de la variable y en el vertical, las frecuencias absolutas. Luego, se construyen rectángulos del
+mismo ancho cuya altura coincide con la frecuencia absoluta del valor de la variable.
+E O Por ejemplo, diez personas opinan que es
+dl bueno.
+0 [EXCELENTE BUENO REGULAR MALO
+OPINIÓN
+NP4ODON
+CANTIDAD DE PERSONAS
+6. Completen las oraciones teniendo en cuenta la relación entre los porcentajes, la fracción del totz
+y el ángulo central del gráfico de torta.
+a. El Mm se representa con la mitad de un círculo y su ángulo central es de O.
+b. El m7 se representa con la cuarta parte de un círculo y su ángulo central es de ().
+Cc. El O). se representa con la octava parte de un círculo y su ángulo central es de O.
+d. El Oj se representa con la décima parte de un círculo y su ángulo central es de O).
+7. Pinten según corresponda. Luego, escriban el porcentaje.
+al b, 1 e? d.2 O)
+Oj Oj | Oj
+8. . Resuelvan.
+Luego del estreno de una película se realizó una encuesta para conocer la opinión de los especta-
+dores. Las respuestas fueron las siguientes.
+Opinión Excelente | Muy buena Buena Regular Mala
+Cantidad de personas 20 15 10 15 5
+a. ¿De qué tipo de variable se trata? ¿A cuántas personas se encuestó?
+b. Realicen el gráfico circular con los datos de la tabla.
+
+[Página 78]
+omedio, moda y mediana ..
+O A A
+Hay ciertos parámetros que permiten conocer la distribución de un conjunto de valores.
+= El promedio o media aritmética (x) es el cociente de la suma entre todos los valores
+de una variable y la cantidad total de valores (n).
+= La moda (M.) es el valor de variable con mayor frecuencia absoluta y puede no ser única.
+= La mediana (M/,) es el valor central de los valores de una variable ordenados de menor a
+mayor si la cantidad de valores es impar, o el promedio de los dos valores centrales si la
+cantidad de valores es par.
+El peso en kilogramos de 9 personas es 98, 76, 85, 98, 81, 93, 78, 84 y 90.
+= La moda es pesar 98 kg, ya que es el valor con mayor frecuencia absoluta.
+" Si se ordenan de menor a mayor resulta:
+La mediana es 85 kg.
+= Promedio: 1 Rd Pr Aa - 283 = 07
+El peso promedio es 87 kg.
+«9. Calculá el promedio, la moda y la mediana de los siguientes grupos de datos. .
+10. Se averigua el precio de una pelota de fútbol en 5
+negocios distintos.
+Y El precio promedio es $ 234.
+Y El menor precio es $ 216 y el mayor, $ 249.
+Y” La moda de los precios es $ 230.
+Hallá el precio de la pelota en los cinco negocios.
+rr rro acarrean cocanpancancano
+
+[Página 79]
+11.  Observen los gráficos y respondan.
+Los gráficos muestran la cantidad de alumnos distribuidos por sexo en cada curso que hay en el
+último año.
+CURSO A
+CANTIDAD DE ALUMNOS
+V SEXO
+po]
+lo]
+CANTIDAD DE ALUMNOS
+a. ¿Cuántas mujeres hay en cada curso?
+b. ¿En qué curso hay menor diferencia entre la cantidad de varones y de mujeres?
+c. Entre los tres cursos, ¿cuántos varones hay? ¿Y en total cuántos alumnos hay?
+M V SEXO
+pa]
+CANTIDAD DE ALUMNOS
+12. Completen la tabla con los datos de sus compañeros de aula y realicen el gráfico de barras
+correspondiente.
+Mujeres
+Varones
+13. Resuelvan.
+a. Realicen el gráfico de barras de acuerdo con la información de la tabla.
+Perro 30
+Gato 24
+Peces 8
+Aves 10
+b. ¿A cuántas personas se encuestó para obtener la información anterior?
+
+[Página 80]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre conceptos básicos de
+Estadística y Probabilidad
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación: Probabilidad y Estadística
+Espacio Curricular: Matemática Curso: 2do año
+Instrucciones: resuelve cada ejercicio mostrando el procedimiento cuando corresponda. Expresa las probabilidades como
+fracción simplificada. Al final del documento encontrarás las soluciones para que verifiques tu trabajo.
+Ejercicio 1.
+Se lanza un dado común de 6 caras una sola vez. Calcula la probabilidad de obtener:
+a) un número par.
+b) un número mayor que 4.
+c) un número divisible por 7.
+Ejercicio 2.
+En una bolsa hay 5 bolas rojas, 3 azules y 2 verdes. Se extrae una bola al azar. Calcula la probabilidad de que:
+a) sea roja.
+b) sea roja o verde.
+c) no sea verde.
+Ejercicio 3.
+Se lanza una moneda y un dado al mismo tiempo. Responde:
+a) ¿Cuántos resultados posibles hay en total?
+b) ¿Cuál es la probabilidad de obtener "cara" y un número par?
+c) ¿Cuál es la probabilidad de obtener "sello" y un número menor que 3?
+Ejercicio 4.
+Las edades (en años) de 10 estudiantes de un curso son: 12, 13, 12, 14, 13, 12, 15, 13, 14, 13.
+a) Construye la tabla de frecuencias absolutas.
+b) Determina la moda del conjunto de datos.
+c) Calcula la media aritmética (redondea a un decimal).
+Ejercicio 5.
+Se preguntó a 20 estudiantes cuál era su fruta favorita. Las respuestas: Manzana 8, Banana 5, Naranja 4, Uva 3.
+a) Calcula la frecuencia relativa de "Banana" (como fracción y como porcentaje).
+b) ¿Qué porcentaje de estudiantes prefiere Naranja o Uva?
+c) Realiza el gráfico de barras y circular correspondientes.
+Ejercicio 6.
+Las calificaciones (sobre 10) de un grupo de estudiantes en una prueba fueron: 6, 7, 8, 6, 9, 10, 7, 8, 9, 6.
+a) Calcula el rango de los datos.
+b) Calcula la mediana.
+c) Calcula la media aritmética. 80
+
+[Página 81]
+Respuestas de la Autoevaluación
+y Estadística y Probabilidad
+4 ¿Ya la pensaste?
+Ahora sí,
+1. a) 1/2 mirá la solución
+3. a) 12 resultados
+Edad Frecuencia absoluta
+b) Moda = 13
+Cc) Media = 13.1
+c) Mostrar al docente para su corrección
+6. a) Rango = 4
+b) Mediana = 7.5
+c) Media = 7.6

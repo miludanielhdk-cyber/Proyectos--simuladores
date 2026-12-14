@@ -5,10 +5,7 @@ Versión propia de Albus Bot (antes GPT de ChatGPT y cuaderno de Gemini), hecha 
 
 ## Qué hace
 
-| Perfil | Qué puede hacer |
-|---|---|
-| Estudiante (elige 1.º, 2.º o 3.º año) | Tutor de Matemática con los modos de Albus: EXPLICAME, DAME UNA PISTA, PASO A PASO, PRACTIQUEMOS, CORREGÍ MI ACTIVIDAD, PREPARAME PARA LA EVALUACIÓN, DESAFÍO, ¿EN QUÉ MATERIAL ESTÁ? y NO ENTENDÍ (botones de atajo arriba del chat) |
-| Docente (con código) | Tutor de Matemática (resoluciones completas) y Asistente docente |
+Solo para estudiantes (desde el 14/12/2026 no tiene perfil docente). El estudiante elige 1.º, 2.º o 3.º año y trabaja con los modos de Albus: EXPLICAME, DAME UNA PISTA, PASO A PASO, PRACTIQUEMOS, CORREGÍ MI ACTIVIDAD, PREPARAME PARA LA EVALUACIÓN, DESAFÍO, ¿EN QUÉ MATERIAL ESTÁ? y NO ENTENDÍ (botones de atajo arriba del chat). Al corregir, Albus primero señala dónde está el error y deja que el estudiante lo rehaga.
 
 - **Hablar con Albus (Modo voz):** pantalla completa con Albus en el centro, halo de partículas y ecualizador. Albus respira en reposo, salta suave cuando escucha y se mueve al ritmo de la voz cuando responde. Las fórmulas se leen en lenguaje natural. Funciona mejor en Chrome y Edge (computadora y Android).
 - **Fuentes:** en cada consulta se buscan los fragmentos más relacionados de los materiales del CUP (dando prioridad al año que eligió el estudiante) y se envían a Gemini junto con las instrucciones de Albus.
@@ -17,8 +14,9 @@ Versión propia de Albus Bot (antes GPT de ChatGPT y cuaderno de Gemini), hecha 
 
 ## Fuentes cargadas (14/12/2026)
 
+- Cuadernillos anuales 2026 completos (14/12/2026): 1.º año primera parte (págs. 1 a 49), 1.º año segunda parte (págs. 50 a 114) y 2.º año (págs. 1 a 81). Como el texto de los PDF está dibujado como imagen, se pasó por OCR (`herramientas/ocr_cuadernillo.py`) con marcas [Página N] para citar la página. El OCR lee mal algunas fórmulas: las instrucciones le piden a Albus no copiarlas tal cual.
 - 26 cuadernillos del estudiante de las secuencias didácticas del CUP (Drive, carpeta "Secuencias didácticas – CUP (Matemática)"): 13 de 1.º año (CUP-1A) y 13 de 2.º año (CUP-2A).
-- Síntesis de los cuadernillos anuales 2026 de 1.º y 2.º año (segunda parte): índice y temas. **No** incluye el texto completo de esos cuadernillos: para sumarlo, exportar el PDF a texto y agregarlo como se indica abajo.
+- Síntesis de los cuadernillos anuales 2026 de 1.º y 2.º año (índice y temas).
 - 3.º año: todavía sin cuadernillos; Albus explica de forma general y lo aclara.
 - No se cargan las secuencias docentes ni las evaluaciones, para que Albus no tenga a mano las resoluciones ni los exámenes.
 
@@ -41,7 +39,7 @@ netlify.toml                                 configuración de Netlify
 ## Publicación en Netlify
 
 Proyecto **albus-bot-cup**, conectado a este repositorio con Base directory `sitios/albus-bot-cup`.
-Variables de entorno: `GEMINI_API_KEY` (obligatoria), `CODIGO_DOCENTE` (recomendada) y `GEMINI_MODEL` (opcional; por defecto `gemini-flash-lite-latest`, que responde en 1 a 3 s).
+Variables de entorno: `GEMINI_API_KEY` (obligatoria) y `GEMINI_MODEL` (opcional; por defecto `gemini-flash-lite-latest`, que responde en 1 a 3 s).
 Al guardar cambios en GitHub, Netlify vuelve a publicar solo.
 
 ## Actualizar
@@ -59,3 +57,4 @@ Al guardar cambios en GitHub, Netlify vuelve a publicar solo.
 
 - 14/12/2026: primera publicación con la clave de Gemini (plan Personal de Netlify).
 - 14/12/2026: voz propia de Albus (velocidad 0,92 y tono 1,15) y selectores de velocidad (lenta, normal, rápida) y de voz en español en el modo voz; cada dispositivo recuerda lo elegido.
+- 14/12/2026: solo estudiantes (sin perfil docente), leyenda "Sitio cocreado con inteligencia artificial por los docentes del espacio curricular", licencia Creative Commons BY-NC-SA 4.0 en el pie, corrección gradual y cuadernillos anuales completos como fuentes.

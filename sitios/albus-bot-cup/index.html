@@ -134,7 +134,15 @@
   #albus-voz{position:relative;height:88%;width:auto;filter:drop-shadow(0 10px 24px rgba(14,165,233,.45));
        transform-origin:50% 85%;will-change:transform}
   .acciones-voz button.principal{background:linear-gradient(135deg,#1d4ed8,#06b6d4)}
-  @media (max-width:560px){ header{padding:10px 12px} header h1{font-size:.95rem} header p{display:none} header .sello{min-width:38px;height:38px}
+  .ayuda-anio{margin:-4px 0 4px;color:var(--gris)}
+  .licencia{display:flex;gap:14px;align-items:center;max-width:760px;margin:6px auto 12px;padding:12px 14px;background:#fff;
+       border-radius:14px;box-shadow:var(--sombra);text-align:left}
+  .licencia p{margin:0;font-size:.8rem;line-height:1.45;color:#334155}
+  .licencia a{color:var(--acento)}
+  .cc{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;background:#1f2937;color:#fff!important;text-decoration:none;
+       border-radius:10px;padding:8px 12px;font-weight:700;font-size:.85rem;white-space:nowrap}
+  .cc-logo{display:inline-grid;place-items:center;width:24px;height:24px;border:2px solid #fff;border-radius:50%;font-size:.7rem;font-weight:800}
+  @media (max-width:560px){ .licencia{flex-direction:column;text-align:center} header{padding:10px 12px} header h1{font-size:.95rem} header p{display:none} header .sello{min-width:38px;height:38px}
     .portada{flex-direction:column;text-align:center} .portada img{width:120px} .anios{justify-content:center} }
 </style>
 </head>
@@ -150,7 +158,7 @@
 </header>
 
 <main>
-  <!-- 1. Inicio: presentación, perfil y año -->
+  <!-- 1. Inicio: presentación y año -->
   <section id="pantalla-inicio">
     <div class="portada">
       <img src="img/albus.webp" alt="Albus, el albatros del CUP, con gorra, antiparras y una tableta con el número pi">
@@ -160,33 +168,15 @@
         <p><small>No reemplazo a tus profes: soy una ayuda más para aprender.</small></p>
       </div>
     </div>
-    <h2>¿Quién va a usar a Albus?</h2>
-    <div class="tarjetas">
-      <button class="tarjeta" data-perfil="estudiante"><span class="ico">🎒</span>
-        <span><b>Soy estudiante</b><small>Explicaciones, pistas, práctica y corrección</small></span></button>
-      <button class="tarjeta" data-perfil="docente"><span class="ico">📘</span>
-        <span><b>Soy docente</b><small>Resoluciones comentadas y ayuda para planificar</small></span></button>
-    </div>
-    <div class="campo oculto" id="campo-anio">
-      <label>¿En qué año estás?</label>
+    <div class="campo" id="campo-anio">
+      <h2>¿En qué año estás?</h2>
+      <p class="ayuda-anio">Elegí tu año para empezar a trabajar con Albus.</p>
       <div class="anios">
         <button class="anio" data-anio="1" aria-pressed="false">1.º año</button>
         <button class="anio" data-anio="2" aria-pressed="false">2.º año</button>
         <button class="anio" data-anio="3" aria-pressed="false">3.º año</button>
       </div>
     </div>
-    <div class="campo oculto" id="campo-codigo">
-      <label for="codigo">Código docente</label>
-      <input type="password" id="codigo" autocomplete="off" placeholder="Ingresá el código del Departamento de Matemática">
-      <div style="margin-top:10px"><button class="boton" id="btn-codigo">Continuar</button></div>
-    </div>
-  </section>
-
-  <!-- 2. Modo (solo docentes) -->
-  <section id="pantalla-modo" class="oculto">
-    <button class="volver" data-ir="inicio">← Volver</button>
-    <h2>¿Qué necesitás?</h2>
-    <div class="tarjetas" id="lista-modos"></div>
   </section>
 
   <!-- 3. Chat -->
@@ -196,7 +186,7 @@
       <span class="espacio"></span>
       <button class="boton voz-btn" id="btn-modo-voz" title="Hablar con Albus">🎙️ Hablar con Albus</button>
       <button class="boton sec" id="btn-leer" title="Leer las respuestas en voz alta" aria-pressed="false">🔈 Leer en voz alta</button>
-      <button class="boton sec" id="btn-cambiar">Inicio</button>
+      <button class="boton sec" id="btn-cambiar">Cambiar de año</button>
       <button class="boton sec" id="btn-nueva">Nueva conversación</button>
     </div>
     <div class="atajos" id="atajos" aria-label="Formas de trabajar con Albus"></div>
@@ -246,16 +236,17 @@
   <div class="sin-voz oculto" id="sin-voz">Este navegador no permite dictar por voz. Probá con Google Chrome o Microsoft Edge (en computadora o Android). Igual podés escuchar las respuestas.</div>
 </div>
 
-<footer>Albus Bot · Departamento de Matemática · Colegio Universitario Patagónico "Profesora Adriana Librandi" · UNPSJB<br>🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</footer>
+<footer>
+  <div class="licencia">
+    <a class="cc" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener license" aria-label="Licencia Creative Commons BY-NC-SA 4.0">
+      <span class="cc-logo">cc</span> CC BY-NC-SA 4.0</a>
+    <p>Este material está bajo una <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener license">Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional</a>. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico "Profesora Adriana Librandi", sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</p>
+  </div>
+  Albus Bot · Departamento de Matemática · Colegio Universitario Patagónico "Profesora Adriana Librandi" · UNPSJB<br>🤖 Sitio cocreado con inteligencia artificial por los docentes del espacio curricular.
+</footer>
 
 <script>
 // ===================== Configuración =====================
-const MODOS = {
-  tutor:   { titulo:"Tutor de Matemática", icono:"➗",
-             doc:"Resoluciones comentadas, errores frecuentes y variantes de ejercicios." },
-  docente: { titulo:"Asistente docente", icono:"📝",
-             doc:"Planificaciones, consignas, actividades, rúbricas y adecuaciones." },
-};
 // Formas de trabajo de Albus (las mismas palabras que reconocen sus instrucciones)
 const ATAJOS = [
   ["EXPLICAME", "EXPLICAME: "], ["DAME UNA PISTA", "DAME UNA PISTA: "], ["PASO A PASO", "PASO A PASO: "],
@@ -264,55 +255,29 @@ const ATAJOS = [
   ["¿EN QUÉ MATERIAL ESTÁ?", "¿EN QUÉ MATERIAL ESTÁ? "], ["NO ENTENDÍ", "NO ENTENDÍ, explicámelo de otra forma."],
 ];
 function bienvenida(){
-  if (estado.perfil === "docente" && estado.modo === "tutor")
-    return "¡Hola! Puedo mostrarte resoluciones comentadas, errores frecuentes de los estudiantes y variantes de ejercicios, con la notación de los cuadernillos del CUP. ¿Con qué tema empezamos?";
-  if (estado.perfil === "docente")
-    return "¡Hola! ¿En qué te ayudo? Puedo armar una secuencia, actividades graduadas, una rúbrica o adecuaciones con el estilo de los cuadernillos del CUP. Indicame curso, tema y propósito.";
   return `¡Hola! Soy **Albus π**, tu asistente de Matemática${estado.anio ? " de " + estado.anio + ".º año" : ""}. Contame qué tema o ejercicio estás trabajando.\n\nPodés elegir cómo trabajamos con los botones de arriba:\n- **EXPLICAME**: te explico un tema con un ejemplo.\n- **DAME UNA PISTA** o **PASO A PASO**: para destrabar un ejercicio.\n- **PRACTIQUEMOS** o **DESAFÍO**: ejercicios para practicar.\n- **CORREGÍ MI ACTIVIDAD**: revisamos tu resolución.\n\n¿Por dónde empezamos?`;
 }
-function tituloModo(m){
-  return estado.perfil === "docente" ? MODOS[m].titulo + " · Docente" : "Tutor de Matemática" + (estado.anio ? " · " + estado.anio + ".º año" : "");
+function tituloModo(){
+  return "Tutor de Matemática" + (estado.anio ? " · " + estado.anio + ".º año" : "");
 }
 
 // ===================== Estado =====================
-const estado = { perfil:null, modo:null, anio:"", codigo:"", mensajes:[], enviando:false };
+const estado = { perfil:"estudiante", modo:"tutor", anio:"", mensajes:[], enviando:false };
 const $ = (id) => document.getElementById(id);
 
 // ===================== Navegación =====================
 function mostrar(pantalla){
-  ["inicio","modo","chat"].forEach(p => $("pantalla-"+p).classList.toggle("oculto", p !== pantalla));
+  ["inicio","chat"].forEach(p => $("pantalla-"+p).classList.toggle("oculto", p !== pantalla));
   window.scrollTo(0,0);
 }
 document.querySelectorAll("[data-ir]").forEach(b => b.addEventListener("click", () => mostrar(b.dataset.ir)));
 
-// 1. Perfil: estudiante elige el año; docente ingresa el código
-function elegirPerfil(p){
-  estado.perfil = p;
-  $("campo-anio").classList.toggle("oculto", p !== "estudiante");
-  $("campo-codigo").classList.toggle("oculto", p !== "docente");
-  if (p === "docente") $("codigo").focus();
-}
-document.querySelectorAll("[data-perfil]").forEach(b => b.addEventListener("click", () => elegirPerfil(b.dataset.perfil)));
+// 1. Año del estudiante (Albus es solo para estudiantes)
 document.querySelectorAll("[data-anio]").forEach(b => b.addEventListener("click", () => {
   estado.anio = b.dataset.anio;
   document.querySelectorAll("[data-anio]").forEach(x => x.setAttribute("aria-pressed", x === b));
-  estado.codigo = ""; estado.modo = "tutor"; iniciarChat();
+  iniciarChat();
 }));
-$("btn-codigo").addEventListener("click", () => { estado.codigo = $("codigo").value.trim(); estado.anio = ""; armarModos(); mostrar("modo"); });
-$("codigo").addEventListener("keydown", e => { if (e.key === "Enter") $("btn-codigo").click(); });
-
-// 2. Modos (docentes)
-function armarModos(){
-  const cont = $("lista-modos"); cont.innerHTML = "";
-  ["tutor","docente"].forEach(m => {
-    const d = MODOS[m];
-    const b = document.createElement("button");
-    b.className = "tarjeta";
-    b.innerHTML = `<span class="ico">${d.icono}</span><span><b>${d.titulo}</b><small>${d.doc}</small></span>`;
-    b.addEventListener("click", () => { estado.modo = m; iniciarChat(); });
-    cont.appendChild(b);
-  });
-}
 
 // 3. Chat
 ATAJOS.forEach(([rotulo, texto]) => {
@@ -330,13 +295,12 @@ function iniciarChat(){
   $("mensajes").innerHTML = "";
   $("error").classList.add("oculto");
   $("etq-perfil").textContent = tituloModo(estado.modo);
-  $("atajos").classList.toggle("oculto", estado.perfil !== "estudiante");
-  agregarBurbuja("asistente", bienvenida());
+    agregarBurbuja("asistente", bienvenida());
   mostrar("chat");
   $("texto").focus();
 }
 $("btn-nueva").addEventListener("click", iniciarChat);
-$("btn-cambiar").addEventListener("click", () => mostrar(estado.perfil === "docente" ? "modo" : "inicio"));
+$("btn-cambiar").addEventListener("click", () => mostrar("inicio"));
 
 // --- Formato seguro de las respuestas (Markdown básico + LaTeX) ---
 function escapar(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
@@ -393,7 +357,7 @@ async function enviar(textoDictado){
     const r = await fetch("/api/chat", {
       method:"POST", headers:{ "Content-Type":"application/json" },
       body: JSON.stringify({ perfil:estado.perfil, modo:estado.modo, anio:estado.anio,
-                             codigo:estado.codigo, mensajes:estado.mensajes })
+                             mensajes:estado.mensajes })
     });
     const datos = await r.json().catch(() => ({}));
     espera.remove();
@@ -401,7 +365,6 @@ async function enviar(textoDictado){
       estado.mensajes.pop(); burbujaUsuario.remove(); // se descarta el mensaje que falló
       $("texto").value = texto;                   // y se devuelve al cuadro para reintentar
       mostrarError(datos.error || "No se pudo obtener respuesta. Probá de nuevo.");
-      if (r.status === 403){ elegirPerfil("docente"); mostrar("inicio"); }
     } else {
       estado.mensajes.push({ rol:"asistente", texto:datos.respuesta });
       agregarBurbuja("asistente", datos.respuesta);

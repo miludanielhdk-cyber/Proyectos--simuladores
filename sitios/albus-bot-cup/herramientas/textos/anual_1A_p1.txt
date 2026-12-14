@@ -1,0 +1,919 @@
+[Página 1]
+Colegio Universitario Patagónico
+“PROF. ADRIANA LIBRAND!I”
+=_rT
+Cuadernillo É
+ter año
+Departamento de Matemática
+a Orientaciones: J S
+Tecnicatura en Energías Renovables
+Comunicación
+CIU
+Humanidades y Ciencias Sociales
+AS y
+Compilado realizado por los profesores: Abregú Matías
+- Karlau Hugo -— Colinamun Valeria - Perez Nadia
+
+[Página 2]
+ÍNDICE
+PRIMERA PARTE
+O 1 Estrategias de Aprendizaje 4-5
+O2 Números Naturales 6-14
+Potenciación y Radicación. Propiedades. 15 -25
+Divisibilidad. MCM y DCM 26 - 34
+O 3 Números Racionales (fracciones positivas) 35-49
+BIBLIOGRAFÍA
+Abalsámo et al. (2020). Matemática 1: Dinámica. Boulogne: Puerto de Palos.
+Effenberger, P. (2022). Matemática |. Primera Edición. Ciudad Autónoma de Buenos Aires:
+Estación Mandioca, Llaves Más.
+Effenberger, P. (2023). Fl Matemática. Buenos Aires: Mandioca.
+Strahaman et al. (2024). Nuevo Dinámica Matemática. Boulogne: Puerto de Palos.
+
+[Página 3]
+ON Bienvenida
+¡Te damos la bienvenida al cuadernillo de
+Matemática de 1.2 año!
+Este material está pensado para acompañarte en el
+repaso y profundización de contenidos trabajados
+en la escuela. A lo largo del cuadernillo encontrarás
+actividades que te invitarán a reflexionar, analizar y
+revisar lo aprendido.
+Ante cualquier duda o dificultad, recordá que contás
+con el acompañamiento de tus profesores, quienes
+estamos disponibles para ayudarte.
+
+[Página 4]
+ESTRATEGIAS DE APRENDIZAJE +;
+La siguiente tabla presenta algunas sugerencias dirigidas
+especialmente a los y las estudiantes de primer año para
+facilitar el estudio y la organización en el espacio curricular
+de Matemática.
+Algunas sugerencias a tener en cuenta
+Prestá atención a las explicaciones que brindan los/as
+, A profesores/as tanto en el pizarrón y de manera oral en el aula
+Observá y escuchá atentamente. Ñ ] - ]
+física, como los mensajes enviados y materiales propuestos a
+través del aula virtual y el correo institucional.
+Es de mucha ayuda realizar gráficos, tablas, y flechas en tu
+o, material de estudio para indicar aspectos importantes en las
+Esquematizá.
+diferentes situaciones problemáticas.
+Podés marcar y resaltar palabras y definiciones claves en tu
+aq carpeta, fotocopias y archivos digitales para que logres hacer
+Utilizá marcadores y resaltadores. p NN pras y UN s para q e
+un seguimiento de tus actividades.
+Organizá tu horario y completá una agenda para realizar tus
+, tareas y anotar cuestiones importantes del espacio curricular
+Establecé metas. ; NN .
+(exámenes, solicitud de materiales, entre otros). Esto te
+ayuda a mantenerte enfocado/a, y te permite llegar a los
+objetivos que te propongas.
+Ingresá y revisá periódicamente tu aula virtual en donde
+, . encontrarás videos, documentos, enlaces, y materiales
+Explorá el aula virtual. - : -
+hipermediales que te sirven para fortalecer los temas que se
+desarrollan en este espacio curricular.
+
+[Página 5]
+Organizá y tomá notas.
+Escribí las sugerencias que brindan los/as profesores/as y
+también las preguntas de tus compañeros/as. Esto te ayuda a
+fortalecer la comprensión de diferentes conceptos y a
+desarrollar habilidades de escritura. Asimismo, es muy
+importante que organices tus apuntes tanto en la carpeta o
+en un dispositivo digital para contar con esa información útil
+cuando la necesites.
+Hacé preguntas.
+Es relevante y necesario que formules y compartas preguntas
+para comprender mejor los temas. Esto te ayuda a resolver
+tus dudas, y quizás las de tus compañeros/as.
+Participá en discusiones.
+Hablando y proponiendo diferentes ideas con tus
+compañeros/as de clase y con los/as profesores/as también
+podés entender mejor los conceptos y superar obstáculos
+referidos al espacio curricular.
+En este espacio curricular es central que le dediques tiempo
+a la práctica en la resolución de ejercicios y situaciones
+problemáticas. De esta manera, fortalecés la comprensión, la
+Practicá. observación, y la representación para aprender Matemática.
+Aprendé a reconocer y celebrar tus logros y el de tus
+compañeros/as. Es muy valioso que puedas esforzarte en el
+Esforzate. p y que p
+estudio y avanzar a lo largo de todo el año cumpliendo con lo
+que te propongas.
+con atención
+
+[Página 6]
+NÚMEROS
+NATURALES
+* Operaciones: adición, sustracción,
+multiplicación, división, potenciación y
+radicación de números naturales.
+Propiedades de las operaciones
+e Divisibilidad. Múltiplo Común Menor
+(m.c.m) y Divisor Común Mayor (d.c.m).
+e Cálculos combinados.
+
+[Página 7]
+NÚMEROS NATURALES Teoría
+Un poquito de teoria
+SUMA Y RESTA
+Los números que intervienen en la suma y en la resta tienen nombres especiales.
+15 + 9= 24 —=> adición 12-2=10 ——= diferencia
+sumandos minuendo sustraendo
+PROPIEDADES
+Propiedad conmutativa de la suma: Cambiar el orden de los sumandos
+no altera la suma. Por ejemplo, 4+2= 2+4
+Observá que en la resta no se cumple la propiedad conmutativa
+Propiedad asociativa de la suma: La forma de agrupar los sumandos no
+cambia la suma. Por ejemplo, (2+3)+4=2+(3+4)
+Elemento neutro de la suma y la resta: La suma o la resta de cualquier
+número y el cero da como resultado el número original. Por ejemplo, 4+0=46
+fr, P. "
+Visualiza el siguiente video, donde se explican las = e
+propiedades anteriores, escaneando el código QR.
+Actividades Ma
+1) Responde= (igual) o + (desigual) según corresponda.
+
+[Página 8]
+NÚMEROS NATURALES Teoría
+Otro poco de teoría
+Sumas algebraicas
+Las sumas algebraicas son una sucesión de sumas y restas. Por ejemplo,
+Cualquier suma algebraica puede resolverse sumando términos que figuran
+sumando y restarle la suma de los términos que figuran restando:
+Nota: Hay que tener presente que, si en una suma algebraica se tiene el mismo
+número con signos opuestos, dichos términos pueden cancelarse.
+Ejemplo:
+Entonces,
+2) Realiza las siguientes sumas algebraicas. Haz cada cálculo en tu
+carpeta.
+
+[Página 9]
+NÚMEROS NATURALES
+3) Plantea y resuelve las siguientes situaciones problemáticas.
+1.) Antonio ya gastó $250 de sus ahorros y le quedan $70. ¿Cuánto dinero tenia ahorrado
+antes de gastar?
+(E GALLEGOS 2,355 KM)
+USHUAIA 3:100KkM Y
+3 ) Para el aniversario de una ciudad van a decorar las calles con banderines. La
+municipalidad encargó a tres talleres que confeccionan 4.000 banderines cada uno
+en cuátro semanas. ¿Cuánto banderines le falta confeccionar a cada taller en la
+última semana?
+(2 ) ¿A qué distancia está Rio Gallegos de Ushuaia?
+Semana Taller 1 Taller 2 Taller 3
+“4 ) DeUshuaia a La Quiaca
+Ushuaia es la ciudad ubicada más al sur de la Argentina, y La Quiaca, la que está más al norte
+de nuestro país. Dilan viajará desde Ushuaia hacia La Quiaca en auto. Este es el camino que
+recorrerá.
++ La distancia total es de 4.349 km. Dilan quiere recorrer todo el camino en
+50 horas y no quiere manejar más de 8 horas por día. ¿En cuántos días hará el
+recorrido?
++ El tercer día almorzará en Trelew, a 2.624 km de La Quiaca. ¿Cuántos
+kilómetros habrá recorrido hasta ese momento?
++ Cuando llegue a Metán, en la provincia de Salta, llevará recorridos 3.901 km.
+¿Cuántos kilómetros le faltará recorrer?
+
+[Página 10]
+NÚMEROS NATURALES Teoría
+MULTIPLICACIÓN Y DIVISIÓN
+Los números que intervienen en la multiplicación y en la división tienen nombres especiales.
+Multiplicación División
+producto dividendo divisor
+a.b=cCc D Id
+factores resto ry C cociente
+D=d-c+r
+E Propiedades de la multiplicación
+Asociativa: si se cambia el orden | Conmutativa: el orden de los
+de los paréntesis, el resultado no | factores no cambia el resultado. TIP
+(2013).5=2: (13.5) 6.8=8.6 Los paréntesis se colocan para indicar
+Disociativa: un factor se puede | Elemento neutro: el número1 que se resuelven primero las operaciones
+descomponer en otros factores. | como factor no cambia el resultado. — Ue ellos encierran.
+Propiedad distributiva de la multiplicación
+Propiedad distributiva de la división
+En la división solo se puede distribuir cuando la suma o la resta entre paréntesis se encuentra en el dividen-
+do. Cada término debe ser múltiplo del divisor.
+Visualiza los siguientes videos donde se ilustra lo indicado arriba,
+escaneando los códigos QR.
+
+[Página 11]
+NÚMEROS NATURALES
+Es de suma importancia que estudies y practiques las
+tablas de multiplicar del 1 al 10. Esto se tiene en cuenta
+como uno de los aspectos centrales a la hora de cerrar las
+calificaciones de cada bimestre.
+Actividades
+4) Resuelve mentalmente las operaciones.
+5) Piensa y responde si se sabe que 756: 9 = 84
+a. ¿Cuál es el resto de 760 : 9? d. ¿Y cuál, dividido 9 da 83?
+b. ¿Y cuál es el resto de 754: 97 e. ¿Cuál es el cociente de 770 : 9?
+C. ¿Qué número dividido 9 da 85? f. ¿Y cuál, el cociente de 736 : 9?
+6) Coloca Y (verdadero) o F (falso) según corresponda.
+ODOoO
+DODODO
+
+[Página 12]
+NÚMEROS NATURALES
+7) Piensa y completa los casilleros vacíos sin hacer la cuenta.
+8) Resuelve los siguientes cálculos.
+9) Plantea y resuelve las siguientes situaciones problemáticas.
+a) Lucas tiene $ 843 y compra tres c) Con un tambor de detergente de
+calculadoras iguales. Si le quedan $ 66, 3 500 litros se llenan bidones de 18 litros.
+¿cuánto cuesta cada calculadora? ¿Con cuántos tambores se llena una
+cantidad exacta de bidones?
+b) Un comerciante compra una docena de d) Un teatro tiene 34 filas con 52 asientos
+agendas, les recarga $ 37 a cada una y las cada una. Si 900 localidades cuestan $182 c/u
+vende a todas por $1 380. y las restantes, $236, ¿cuánto se recauda con
+¿Cuánto pagó cada agenda? el teatro lleno?
+
+[Página 13]
+Bueno, ahora vamos a ver qué tanto
+aprendiste en esta unidad
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación
+de operaciones
+con números
+naturales y_sus
+propiedades.
+
+[Página 14]
+NÚMEROS NATURALES
+Autoevaluación
+Tema: Operaciones con números naturales = Propiedal
+3) Aplicar propiedad distributiva y resolver.
+2) Plantear y resolwer:
+a) En una obra, acomodaron los ladrillos en 6 pilas de 9 ladrillos de alto y 4 de ancho.
+¿Cuántos ladrillos acomodaron?
+b) Lucas compró 7 resmas de papel a $96 cada una y 12 cajas de cartón a $178.
+¿Cuánto gastó en total?
+3) Resolver los siguientes cálculos.
+4) Si se sabe que 984: B = 123, responder:
+a) ¿Cuál es el resto de 990: 8?
+b) ¿Y cuál es el resto de 977: B?
+c] ¿Qué número dividido en 3 da 126?
+5) Coloca Y o F según corresponda. Justífica utilizando las propiedades.
+
+[Página 15]
+NÚMEROS NATURALES
+Soluciones
+POTENCIACIÓN
+d)F
+La potenciación es una operación que permite escribir en forma abreviada
+una multiplicación de factores iguales.
+misma base y se restan los
+exponentes.
+Propiedades de Exponente Potencia
+¡la potenciación Ejompian | |
+Para multiplicar dos po- .F=(3.3.3.3.3).(3.3)= Encino
+tencias de igual base, se 3 = 3 44—4.4.4=64
+escribe la misma base y se A
+suman los exponentes.
+Para dividir dos potencias | 7*:7*=(7.7.7.7):(7.7.7)= | Seles4 elevado a la 3
+de igual base, se escribe la PYA=TP=7
+otra potencia, se escribe la
+misma base y se multipli-
+can los exponentes.
+Para calcular la potencia de (SY = 5.5 = 59? = 5 = 51
+La potenciación es distri- (3.2) = 31.21 |(8: 4) = 8” : 42
+butiva con respecto a la 6' = 81.16 7 = 64:16
+multiplicación y la división. | 1296 = 1296 4=4
+
+[Página 16]
+) Teoría
+RADICACIÓN
+La radicación es la operación inversa a la potenciación.
+Propiedades de Ejemplos indice de la raiz
+la radicación P | '
+La radicación es dis- va.9=va4.va  |v16:4=v16.v4 </81 sE
+tributiva respecto de vY36=2.3 YVa=4:2 1
+la multiplicación y de | 6=6 2=2 Radicando
+A 4 Se lee raiz cuadrada
+Para multiplicar o V2.V8B=vV2.8  |vW27: Y3=v27:3 de 81
+dividir raices de igual - Y16 = va
+indice, se pueden aso- =4 =3
+ciar los radicandos y
+multiplicarlos o divi-
+dirlos en una raíz con
+el mismo índice. |
+Actividad 1: Escribir en forma de Potencia.
+e) nn=
+Actividad 2: Calcular las siguientes potencias.
+3. Colocá V (verdadero) o F (falso) según corresponda.
+
+[Página 17]
+Actividad 4: Unir con flechas las expresiones equivalentes teniendo en cuenta las
+propiedades.
+Actividad 5: Explicar si las siguientes igualdades son verdaderas, Justificar tu
+respuesta.
+Actividad 6: Calcular las siguientes raíces.
+a. yA f. YI6
+b. Y27 g. vI6
+
+[Página 18]
+Actividad 7:
+1. Aplicar la propiedad distributiva cuando sea posible, y resolver.
+8. Calculá de la manera más conveniente.
+9. Completá los casilleros vacíos.
+10. Respondan y expliquen las respuestas.
+a. La raíz cuadrada de un número natural ¿es siempre otro número natural?
+b. ¿Es cierto que 120 = 50?
+ec. Si23,2.25= 2*, entonces ¿x = 8?
+
+[Página 19]
+2. Escriban V (verdadero) o F (falso). Expliquen las respuestas. 4
+a S=5+5+5 f 5*'= 1, entonces x= 0
+3. Lean atentamente y resuelvan.
+a. Completen la tabla.
+a! a? a? a
+b. Realicen los cálculos utilizando los valores de la tabla anterior y las
+propiedades de la potenciación.
+af =
+4. Resuelvan teniendo en cuenta que el valor de cada casilla es el doble
+que el del casillero anterior.
+a. Completen el valor de cada casilla.
+b. Escriban cada casilla de la tabla anterior como una potencia de 2.
+c. Marquen con una X la fórmula que permite calcular el valor de cada
+casilla a partir de su posición (p = posición).
+
+[Página 20]
+OPERACIONES COMBINADAS Teoría
+. * Para resolver una operación combinando todas las operaciones, se ó
+. pueden seguir estos pasos: .
+2 3 32 — /81 :3 +25 a 29 = 1. Se separa en términos.
+. 16.9-9:3+32:8= 2. Se resuelven las potencias y las raíces
+(aplicando las propiedades).
+144 — 3 + 4 = 3. Se resuelven las multiplicaciones y las divisiones.
+= 145 4. Se resuelven las sumas y las restas.
+- Para resolver una operación combinada donde aparecen paréntesis, se
+pueden seguir los siguientes pasos:
+(3.4+10):11+(12-9):3= 2.Se resuelven las operaciones
+encerradas en los paréntesis
+(separando en términos).
+22:11+3:3= 3.Se resuelve respetando la
+2+1= jerarquía de las operaciones.
+- El siguiente problema se puede plantear con un cálculo combinado:
+Juan pone a calentar una sustancia que tiene una temperatura inicial
+de 5%. La temperatura aumenta 10% por minuto hasta alcanzar los 95.
+¿Cuánto tiempo tarda la sustancia en alcanzar los 95%
+A los 95” se le resta la temperatura inicial que es de 5” y a este resultado se lo divide
+por 10” que es la temperatura que aumenta por minuto.
+1. Respondan y expliquen las respuestas.
+a. ¿Cuál es el resultado de (3 + 2. 5)?
+
+[Página 21]
+2. Resuelvan las siguientes operaciones.
+3. Resuelvan aplicando, cuando sea posible, propiedades de la
+potenciación y de la radicación.
+4. Hallen el valor de la letra indicada.
+b.at.ab:ar=9 a= d. (Y = 64 X=
+5. María les obsequió golosinas a dos amigas. Cada amiga, a su vez, les
+regaló golosinas a otras dos y estas últimas les regalaron a dos amigas más.
+a. ¿Cuántas amigas recibieron golosinas? Escriban el resultado como suma
+de potencias de 2.
+b. Si cada una obsequió dos golosinas a las otras y además María recibió
+tres golosinas, ¿alcanzaron 31 golosinas?
+
+[Página 22]
++ 6. Luis investiga la huella de carbono que produce la descarga de
+un video. Sabe que se genera alrededor de 1 g de carbono cada 5 segundos
+de descarga.
+a ¿Cuánto tiempo duró la descarga de un video que generó 12 g de carbono?
+b. ¿Cuántos g de carbono genera un video que tarda 10 minutos en
+descargarse?
+c. ¿Cuántos g de carbono genera un video que tarda 1 hora en descargarse?
+7. Escriban el cálculo y resuelvan.
+a. El cuadrado de 5 disminuido en
+tres unidades.
+b. La diferencia entre el doble de 4
+y la mitad de 6.
+c. El cuadrado de la suma entre 7 y
+la mitad de 8.
+d. El doble de la resta entre la raíz
+cuadrada de 121 y el cubo de 2.
+e. El cociente entre la raíz cúbica
+de 27 y el siguiente de 2.
+f. La resta entre el cuadrado de la
+raíz cúbica de 64 y el cuadrado de 1.
+8. Marquen con una X el cálculo que corresponde a cada situación.
+a. El doble de la suma entre la raíz cúbica de 1 y el cuadrado de 10.
+b. El cuadrado de la diferencia entre 7 y el anterior de 4.
+
+[Página 23]
+Ahora vamos a ver qué tanto
+aprendiste sobre propiedades de
+potenciación, radicación y
+operaciones combinadas. £
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación sobre
+propiedades de
+potenciación, radicación
+y operaciones
+combinadas
+
+[Página 24]
+1. Resuelvan, de ser posible, de
+dos maneras diferentes.
+2. Agrupen con paréntesis para
+que el resultado sea el indicado.
++ 3, Escriban V (verdadero) o F
+" (falso). Expliquen las respuestas.
+Ñ box. xó=x0
+xx Xx |
+d.3xe+xe=4.x81
+ext xt=x6
+4. Encontrá el error que hay en cada cálculo y resolvé bien.
+5, Resolvé las siguientes operaciones combinadas aplicando propiedades.
+
+[Página 25]
+4 Respuestas de la
+Autoevaluación de
+SY + Propiedades de
+Potenciación, Radicación
+vd ¿Ya la pensaste? Ahora si, mirá la
+solución y Operaciones
+Combinadas
+C.x3.x3B=2.x3|F
+e.x*.x=x8|F
+(13?-22).54+3= mmm) Lapotencianoes distributiva con respecto a la resta
+La forma correcta de resolver seria:
+196—16:2=90 mmm)» Resuelve primero la resta. No respeta la separación en términos
+ni la jerarquía de las operaciones.
+La forma correcta de resolver sería:
+2 po
+
+[Página 26]
+DIVISIBILIDAD
+Como se explicó en la página 9, en toda división se cumple la siguiente .
+relación: a re .
+División .
+dividendo——, y divisor
+Bla”
+resto Y c —cociente
+D=d.c+r dx-0
+Cuando r = O, se dice que D es divisible por d, y se puede escribir así:
+También se dice que “D es múltiplo de d” o “d es divisor de D”. Por ejemplo:
+27 es divisible por 3, el cociente es 9 y el resto es O > 27 =3.9
+27 es múltiplo de 3 3 es divisor de 27
+Algunos criterios de divisibilidad
+Un número es divisible por: Ejemplo
+2, cuando es par. 896; 1570
+3, cuando la suma de sus cifras es un múltiplo de 3. 141; 3 015
+5, cuando termina en 0 o 5. 13 745; 12 860
+10, cuando termina en 0. 150; 2 700
+- Un número es primo cuando tiene solo dos divisores: el 1 y el mismo
+número.
+7 es primo, ya que tiene como divisores los números 1 y 7.
+*- Un número es compuesto cuando tiene más de dos divisores.
+16 es compuesto porque tiene como divisores los números 1, 2, 4, 8 y 16.
+1. Respondan y expliquen las respuestas.
+a. ¿El O es divisor de algún número?
+b. ¿Cuántos números primos hay entre el 3 y el 15?
+Cc. ¿Es cierto que si un número es múltiplo de 2 y de 3, también es
+múltiplo de 6?
+
+[Página 27]
+2. Escriban los números que cumplan con las siguientes condiciones.
+a. Los múltiplos de 7, mayores que 10 y menores que 30.
+b. Los múltiplos de 3, pares, menores que 23 y mayores que 7.
+c. Los divisores de 64.
+d. Los divisores de 13.
+e. Los divisores comunes de 40 y de 10.
+f. Los números primos mayores que 35 y menores que 50.
+3. Hallen todos los valores posibles de a, para que:
+a. 2 a74 sea divisible por 3.
+b. 13 47a sea divisible por 5.
+c. 51 a84 sea divisible por 6.
+Á.. Hallen los cinco primeros múltiplos de 5 y 7.
+5. Sabiendo que 8 es divisor de 424, sin hacer las cuentas, respondan:
+a. 8 ¿es divisor de 8487 c. 8 ¿es divisor de 420?
+b. 424 ¿es múltiplo de 4? d. 8 ¿es divisor de 428?
+6. Escriban V (verdadero) o F (falso), según corresponda.
+a. Si un número es múltiplo de 3 y de 2, también es múltiplo de 5.
+b. Si un número es divisible por 8, también lo es por 4.
+c. La suma de tres números consecutivos es siempre un múltiplo de 3.
+d. La suma entre el doble y el triple del mismo número es múltiplo de 5.
+e. Todos los múltiplos de 5 son también múltiplos de 10.
+f. Todos los múltiplos de 10 son también múltiplos de 5.
+7. Encuentren los valores posibles de x, sabiendo que x tiene un solo dígito.
+a. (2x + 1) : 5 tenga resto O. b. 2x + 4 sea divisible por 6. 27
+
+[Página 28]
+Factorización
+Un número compuesto se puede descomponer de manera única en
+factores primos. Esta descomposición se llama factorización. .
++ Para factorear un número se pueden utilizar los siguientes métodos. a
+Factoricen el número 24.
+1. Se divide 24 por un número primo (se recomienda 24 2
+empezar por el menor). El cociente se coloca debajo a a
+del 24 y se reitera el procedimiento hasta obtener 1. 6 2
+EDS 2
+2. Diagrama de árbol.
+* Para encontrar todos los divisores de un número, se puede realizar el
+siguiente procedimiento.
+24=3.2.2.2 1. Se factoriza el número.
+3.2 =6;3.4=-=12;3.8=-24;2.2-4;2.4=8  2.Se calculan todos los productos
+posibles.
+Divisores de 24: 1; 2; 3; 4; 6; 8; 12. 3. Se anotan los resultados
+obtenidos, los factores primos, el 1.
+1. Respondan y expliquen las respuestas.
+a. ¿La factorización del producto 25.8 es 52.3. 2?
+b. ¿Es cierto que 50 es divisor de 7 . 22. 52?
+C. ¿El factoreo en factores primos de 36 es 12 . 37?
+
+[Página 29]
+2. Completen y obtengan el factoreo del número indicado.
+a. b.
+EsS$ A a DS 25
+A e 'd
+q ME ==
+3. Completen la tabla.
+Cálculo Factoreo Número
+Á. Factoricen los números y obtengan todos sus divisores.
+a. 66 = divisores:
+b. 75 = divisores:
+c.54 = divisores:
+5. Lean atentamente y resuelvan.
+El producto de dos números es 432.
+a. Si uno de ellos es el triple del otro, ¿cuáles son los números?
+b. Escriban el número 432 factorizado.
+c. Marquen con X las respuestas correctas.
+16 es divisor de 432. 432 es múltiplo de 18. 432 es divisible por 32.
+
+[Página 30]
+El múltiplo común menor (mcm) entre dos o más números es el menor de
+los múltiplos que tienen en común esos números, sin tener en cuenta el O.
+* Para encontrar el mcm entre 4 y 6 se pueden buscar:
+Algunos múltiplos de 4 son: 4; 8; 12; 16; 20; 24; 28;.... 12 es el menor de los múltiplos comunes
+Algunos múltiplos de 6 son: 6; 12; 18; 24; 30;... mcm (4; 6) = 12
+* También se puede hallar factorizando:
+6 2 Para calcular el mcm, se multiplican los
+2 3 factores comunes y no comunes con su
+4 mayor exponente.
+El divisor común mayor (dcm) entre dos o más números es el mayor de
+los divisores que tienen en común esos números.
++ Para encontrar el dem entre 12 y 20 se pueden buscar:
+Los divisores de 12 son:1; 2; 3; 4; 6; 12;... 4 es el mayor de los divisores comunes.
+* También se puede hallar factorizando:
+Dos números son coprimos cuando su único divisor común es 1.
+15 y 28 son coprimos
+1. Respondan y expliquen las respuestas.
+a. ¿Es cierto que el dem de dos números primos es 1?
+b. ¿Los números 15 y 30 son coprimos? 30
+10 2 Para calcular el dcm, se multiplican los
+5 5 factores comunes con su menor exponente.
+US” — Teorí
+Múltiplo Común Menor y Divisor Común Mayor
+
+[Página 31]
+2. Hallen el mem y el dem de los siguientes números
+mem: mcm:
+dem: dem:
+mem: mcm:
+dem: dcm:
+mem: mcm:
+dem: dcm:
+3. Lean atentamente y respondan.
+a. El faro A emite señales luminosas cada 4 minutos y el faro B, cada
+5 minutos. Si ambos comienzan a emitir a las 20 h, ¿a qué hora del día
+lo hacen juntos por última vez?
+b. Luis tiene 20 libros rojos y 24 azules. Los guarda en cajas con igual
+cantidad de libros. Calculen la cantidad máxima de libros de un solo color
+que puede guardar en una caja y qué cantidad de cajas necesita para cada
+color.
+c. Ana compró biromes para distribuir entre sus empleados. Puede armar
+paquetes de 2, de 5 o de 9 y no sobra ninguna. Si son más de 300 y
+menos de 400, ¿cuántas biromes compró?
+Á. Escriban lo solicitado en cada caso.
+a. Todos los números coprimos mayores que 6 y menores que 20.
+b. Dos números cuyo dcm sea uno de ellos. 31
+
+[Página 32]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre divisibilidad,
+factorización, m.c.m y d.c.m /%
+¡Es momento de la autoevaluación!
+¡Éxitos!
+divisivilidad, factorización
+m.c.m y d.c.m
+
+[Página 33]
+1) Halla los valores solicitados en cada caso.
+a) Todos los múltiplos de 7 y de 5 comprendidos entre 30 y 150.
+b) El mayor número de 3 cifras distintas que sean múltiplo de 15.
+2) Hallaá los divisores de cada número usando el factoreo.
+3) Completa el diagrama de árbol y luego responde.
+a) 7 y 3 son divisores de: O IL
+b) 5 es divisor de: CS TO
+c) 105 es múltiplo de: ÁS
+4) Escribi V (verdadero) o F (falso) sin realizar las cuentas. Tené en cuanta que 36 l 4= 144
+a) 144 es múltiplo de 4 0) c) 32 es divisor de 144 0)
+b) 18 es divisor de 144 0) d) El resto de 144 :18 no es 0 0)
+5) Halla en cada caso.
+a) Los múltiplos comunes de 7 y 9 mayores que 60 y menores que 200.
+b) Los divisores comunes de 30 y 40.
+c) El mayor múltiplo común de 4 y de 9, menor que 145.
+d) El divisor común entre 32 y 48, mayor que 5.
+6) Planteá y resolvé las siguientes situaciones problemáticas.
+a) El gatito de Rocío está enfermo. El veterinario ha prescrito un tratamiento combinado de tres
+pastillas. La primera se toma cada 45 minutos, la segunda cada 72 minutos, y la tercera, cada
+dos horas. A las doce del mediodía, Rocío le da las tres pastillas. ¿A qué hora volverán a
+coincidir las tres?
+b) En una escuela hay 64 estudiantes de primer año y 80 estudiantes de segundo. Se quiere
+organizar a esos estudiantes en varios grupos, de forma que en cada grupo haya el mismo
+número de estudiantes de primer año y el mismo número de estudiantes de segundo año sin
+que sobre ningún estudiante.
+¿Qué tamaño puede tener como máximo cada grupo?
+¿Cuántos grupos de ese tamaño se pueden hacer?
+
+[Página 34]
+Respuestas de la Autoevaluación de 4
+divisivilidad,factorización m.c.m y d.c.m
+¿Ya la pensaste? Ahora si, mirá la
+WM solución
+SS SS
+1) Hallá los valores solicitados en cada caso.
+a) Todos los múltiplos de 7 y de 5 comprendidos entre 30 y 150. (Rta: 35, 70,105 y 140)
+b) El mayor número de 3 cifras distintas que sean múltiplo de 15. (Rta: 975)
+s! $2 Llegaste
+2) Halla los divisores de cada número usando el factoreo. ra awisibilidad,
+al fina
+1 factorización, mem AE
+3) Completa el diagrama de árbol y luego responde.
+a) 7y 3 son divisores de: (Rta: 21 y 105)
+b) 5 es divisor de: (Rta: 105)
+4) Escribi V (verdadero) o F (falso) sin realizar las cuentas. Tené en cuanta que 36.4= 144
+a) 144 es múltiplo de 4 | V ec) 32 es divisor de 144 | F
+b) 18 es divisor de 144 V d) El resto de 144 :18 no es 0| F
+5) Hallá en cada caso.
+a) Los múltiplos comunes de 7 y 9 mayores que 60 y menores que 200. (Rta: 63; 126 y 189)
+b) Los divisores comunes de 30 y 40. (Rta: 1; 3y 15)
+c) El mayor múltiplo común de 4 y de 9, menor que 145. (Rta: 144)
+d) El divisor común entre 32 y 48, mayor que 5. (Rta: 8)
+6) Planteá y resolvé las siguientes situaciones problemáticas.
+a) El gatito de Rocío está enfermo. El veterinario ha prescrito un tratamiento combinado de tres
+pastillas. La primera se toma cada 45 minutos, la segunda cada 72 minutos, y la tercera, cada
+dos horas. A las doce del mediodía, Rocío le da las tres pastillas. ¿A qué hora volverán a
+coincidir las tres? Rta: 18:00 horas (6 de la tarde)|
+b) En una escuela hay 64 estudiantes de primer año y 80 estudiantes de segundo. Se quiere
+organizar a esos estudiantes en varios grupos, de forma que en cada grupo haya el mismo
+número de estudiantes de primer año y el mismo número de estudiantes de segundo año sin
+que sobre ningún estudiante.
+¿Qué tamaño puede tener como máximo cada grupo?
+(Rta: 9 estudiantes (4 de primer año y 5 de segundo)) 34
+¿Cuántos grupos de ese tamaño se pueden hacer? (Rta: 16)
+
+[Página 35]
+NÚMEROS
+RACIONALES
+Fracciones y expresiones decimales
+positivas
+Representación de fracciones, número
+mixto, orden y comparación, fracciones
+equivalentes
+Operaciones con fracciones
+Potenciación y radicación de fracciones
+Cálculos combinados con fracciones
+
+[Página 36]
+Teoría
+Número Racional
+Se llama número racional a todo número que se puede expresar como fracción
+o expresión decimal. Se denomina fracción al cociente entre dos números
+enteros (con denominador distinto de 0).
+2 —=> numerador
+3 >» denominador
+Numerador: indica el número de partes que se toman del entero.
+Denominador: indica el número de partes iguales en que está dividido el entero.
+Fracciones propias
+Son aquellas en las que el numerador es menor que el denominador. Representan
+una cantidad menor que 1
+Dd :e
+Fracciones impropias
+Son aquellas en las que el numerador es mayor que el denominador. Representan
+una cantidad mayor que 1
+SO SO O
+Toda fracción mayor que un entero se puede expresar
+como número mixto.
+MID >> >
+¡Mirá este video!
+Aprendé a convertir:
+De número mixto a fracción
+impropia
+De fracción impropia a
+número mixto
+
+[Página 37]
+| sd"
+NUMERO MIXTO FRACCIÓN A 4
+— A FRACCIÓN - NÚMERO MIXTO '
+ROA A UTA 5
+1) Observa los gráficos y escribe la fracción representada
+
+[Página 38]
+2) Escriban la fracción que representa la parte pintada. > +
+3) Escriban como número mixto las fracciones de la actividad anterior.
+a) b) C)
+4) Escriban como fracciones los siguientes números mixtos.
+Teoría
+Fracciones equivalentes
+Las fracciones equivalentes son las
+que representan la misma parte del
+entero.
+Para obtener fracciones equivalentes, se multiplica o divide el numerador
+y el denominador de una fracción por un mismo número distinto de O.
+Sp ojo ma» win
+Una fracción es irreducible cuando no existe ningún número natural,
+distinto de 1, por el cual se puedan dividir el numerador y el denominador.
+Es decir, cuando el numerador y el denominador de la fracción son
+números coprimos. Son fracciones irreducibles: 1; 2; 3; 13,
+
+[Página 39]
+Orden y comparación de fracciones 5 2 3
+Si dos fracciones tienen igual denominador, g 8 12 á 12
+es mayor la que tiene mayor numerador.
+Si tienen distinto denominador, se pueden usar los siguientes métodos:
+Método A: se buscan fracciones equivalen- | Método B: se multiplican cruzado numera-
+tes de igual denominador. dores y denominadores, comenzando con
+el numerador de la primera fracción
+y luego se las compara.
+Para comparar 2 y 7
+3 5 15)>10<21, entonces: como 10 < 21, entonces:
+Esa | os. PEO
+1) Completen con < o >, según corresponda. 2 Práctica
+2) Lean atentamente y resuelvan.
+a. Andrés y Guillermo se entrenan todos los días para un maratón. Un
+día que estaban cansados, Andrés recorrió solamente 7] de la ruta
+habitual y Guillermo, -5. ¿Quién de los dos aguantó más?
+D, Con tiras de madera, nerd tres marcos de puerta. El primer marco
+requiere 0 de una tira; el segundo, 2. y el tercero, e ¿Cuál requiere
+más madera?
+C. Micaela tiene tres trozos de cinta: uno de color rojo que mide + m;
+otro amarillo, de = m y un tercero azul de 1 m. ¿Cuál es el trozo más
+pequeño?
+
+[Página 40]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre fracciones Lz
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación de
+fracciones
+
+[Página 41]
+1. Escriban la fracción que representa la parte sombreada.
+Cc.
+2. Escriban la fracción como número mixto.
+3. Escriban como fracciones los siguientes números mixtos.
+4. Escriban la fracción que representa la parte sombreada y luego
+exprésenla en forma irreducible.
+“OD "AAZ
+5. Completen con < o >, según corresponda.
+6. Lean atentamente y resuelvan.
+a. Julia comió 5 de una pizza y Pedro comió e ¿Quién comió más?
+b. Martín corrió An del recorrido y Ana corrió S ¿Quién corrió más?
+c. Lucía leyó 3 de un libro y Diego leyó z ¿Quién leyó más?
+d. Carlos tomó > Sofía ¿Y Lucas z Ordenen de menor a mayor.
+
+[Página 42]
+$ Respuestas de la Autoevaluación de fracciones
+¿Ya la pensaste? Ahora si, mirá la
+solución
+"SS
+1.Escriban la fracción que representa la parte sombreada.
+2. Escriban la fracción como número mixto.
+3. Escriban como fracciones los siguientes números mixtos.
+4. Escriban la fracción que representa la parte sombreada y luego
+exprésenla en forma irreducible.
+z Y Y "WN - UB A A NM TIT
+MV WV WVWV 6 3 MA 3023
+5. Completen con < o >, según corresponda.
+co |
+co lu
+6. Lean atentamente y resuelvan.
+a. Comparando E < - > Pedro comió más
+b. Comparando = < = > Ana corrió más
+c. Comparando Ml < A > Diego leyó más
+d. Solución: 30 < 30 < 30 > Carlos < Sofía < Lucas
+
+[Página 43]
+4 . . Teoría
+Operaciones con fracciones
+Adición y sustracción
+Para sumar o restar fracciones del mismo denominador, se suman
+o restan los numeradores y se deja el mismo denominador.
+Para sumar o restar fracciones de distinto denominador, se buscan
+fracciones equivalentes de igual denominador. Para encontrar el común
+denominador, se busca el múltiplo común menor entre los denominadores.
+Multiplicación y división
+Para multiplicar dos fracciones, —
+se multiplican los numeradores > —>
+y denominadores entre sí. Se
+simplifica el resultado final. 1 3 1. 3-3
+Para calcular una fracción de un entero, se debe multiplicar el número
+entero por el numerador y se lo divide por el denominador.
+Toda fracción distinta de O admite un inverso multiplicativo.
+El inverso multiplicativo de 2 es 5, porque 2 . 5 =1.
+Para dividir dos fracciones, se multiplica la primera fracción por el inverso
+multiplicativo de la segunda.
+1. Resuelvan mentalmente.
+
+[Página 44]
+2. Resuelvan. / 4
+ft. 8- f+r1j=
+3. Marquen con una X el cálculo que representa cada situación y respondan.
+a. Las tres quintas partes de una bandera son color rojo; la cuarta parte,
+azul y el resto, blanca. ¿Qué parte de la bandera es blanca?
+OS |
+ep Dry 493
+La parte blanca es |—.
+b. De una horma de queso, primero venden la tercera parte y luego, la
+cuarta parte. ¿Qué parte del queso queda?
+Queda — —|de queso.
+4. Simplifiquen y resuelvan.
+b93.1= dife de f9.5=
+5. Completen las siguientes ¡gualdades.
+
+[Página 45]
+6.Simplifiquen y resuelvan.
+7.Completen las siguientes igualdades.
+b. 8 = d SIR
+8. Escriban en lenguaje simbólico y resuelvan.
+a. La mitad de 180. d. El doble E
+b. La quinta parte de 500. e. El triple de +
+c. La sexta parte de 120. f. El cuádruple de $
+9. Lean atentamente y resuelvan.
+a. Valeria recorrió cinco octavas partes de un trayecto de 480 km.
+¿Cuántos km hizo? ¿Cuántos le faltan?
+b. Pedro usó 3 partes de la nafta de su auto, Si el tanque lleno tiene 50 l,
+¿cuántos l de nafta usó? ¿Cuántos le quedan?
+c. De su mensualidad de $84 000, Pía usa + en librería y + en transporte.
+¿Cuánto destina a esos dos conceptos? ¿Cuánto dinero le queda para
+otros gastos?
+
+[Página 46]
+9. Resuelvan.
+a. 20:4= dell Ds
+«dia FÉ 3:9=
+cj—|:L= id E o lA
+11. Escriban en cada problema el cálculo del recuadro que permita
+solucionarlo. Luego, resuélvanlo.
+Geles SÓ AED AD
+a. Renzo usó equitativamente + de la pintura que compró para pintar
+5 paredes. ¿Qué fracción usó en cada pared?
+b. Juan utiliza 2 | de pintura para cada habitación que pinta. Si tiene 3 l
+de pintura, ¿cuántas habitaciones puede pintar?
+c. Sara recibió un pedido de leche. Repartió + de esa leche en 5 botellas.
+¿Qué fracción del pedido de leche puso en cada botella?
+d. Priscilla tiene 6 kg de uvas y quiere envasarlos en bolsas de 74 kg.
+¿Cuántas bolsas necesita?
+
+[Página 47]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre operaciones con
+fracciones £
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación de
+operaciones con
+fracciones
+
+[Página 48]
+1. Resuelvan.
+tt)
+Ay -
+e Mjyo- 3 =
+2. Simplifiquen y resuelvan.
+3. Lean atentamente y resuelvan.
+a. Luis recorrió cuatro quintos partes de un trayecto
+de 150 km.
+¿Cuántos kilómetros recorrió? ¿Cuántos kilómetros
+le faltan?
+b. Mariana usó = partes del azúcar que tenia en un frasco.
+Si el frasco inicialmente tenía 180 g,
+¿cuántos gramos de azúcar usó? ¿Cuántos le quedan?
+4. Completen con una fracción que verifique la igualdad.
+5, Resuelve el siguiente problema
+Sofía usó
+pizza?
+2 Kg de harina para preparar 5 pizzas.
+¿Cuántos kg de harina uso para cada
+1 kg de harina equivale a 1000 gramos ¿Cuántos gramos de harina uso por cada pizza?
+
+[Página 49]
+Respuestas de la autoevaluación
+de operaciones con fracciones
+(A la pensaste? Ahora si, mirá la
+solución
+. Resuelvan.
+2 * UA Toa
+2. Simplifiquen y resuelvan.
+3. Lean atentamente y resuelvan.
+a. 5 150 = 4.30 = 120 , Luis recorrió 120 km y le faltan 30 km por recorrer
+6 180 = 3.30 = 90 ,Mariana usó 90 g de azucar y le quedan 90 g
+4. Completen con una fracción que verifique la igualdad.
+5. Resuelve el siguiente problema
+=-7 Sofía usó — kg de harina para cada pizza
+: 1000 = 250, Sofía usó 250 g de harina para cada pizza
+Bale +»]jo

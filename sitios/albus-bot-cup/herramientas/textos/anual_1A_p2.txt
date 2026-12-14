@@ -1,0 +1,1539 @@
+[Página 50]
+ÍNDICE
+SEGUNDA PARTE
+O 4 Probabilidad y Estadística s1-
+O5  CSeomertría Pág - Pág
+O6  Seometría 1 Pág - Pág
+O Algebra 96 - 107
+BIBLIOGRAFÍA
+Abalsámo et al. (2020). Matemática 1: Dinámica. Boulogne: Puerto de Palos.
+Effenberger, P. (2022). Matemática |. Primera Edición. Ciudad Autónoma de Buenos Aires:
+Estación Mandioca, Llaves Más.
+Effenberger, P. (2023). Fl Matemática. Buenos Aires: Mandioca.
+Strahaman et al. (2024). Nuevo Dinámica Matemática. Boulogne: Puerto de Palos.
+
+[Página 51]
+Albus Bot
+Asistente virtual educativo para Matemática
+El x=
+Albus Bot
+Albus Bot acompaña el aprendizaje de
+Matemática de los estudiantes del Ciclo
+Básico del Colegio Universitario Patagónico
+(CUP).
+Utiliza como referencia los cuadernillos,
+las actividades y los materiales elaborados
+por los docentes de Matemática, para
+mantener coherencia con lo trabajado
+en clase.
+No reemplaza al docente ni resuelve | > z C=2xr
+automáticamente las consignas. Su función E S , E A=xr?
+es guiar, explicar, brindar pistas, proponer
+ejemplos, corregir procedimientos y
+acompañar paso a paso.
+Debe utilizarse con responsabilidad, ética
+y criterio. No es para copiar respuestas ni
+para presentar como propio un trabajo
+generado por lA.
+Como toda inteligencia artificial, puede
+AN cometer errores. Sus respuestas deben
+revisarse y, ante dudas, consultarse
+con el docente.
+Escaneá
+No compartir datos personales: nombres
+completos, contraseñas, domicilios, e
+teléfonos o fotográfías.
+para acceder
+a Albus Bot
+Su propósito es fortalecer el razonamiento
+matemático, el pensamiento crítico y el uso NA
+responsable de la inteligencia artificial.
+ol, s Y rr
+([=[£)] ESTUDIAMOS | E APRENDEMOS | PENSAMOS | All CRECEMOS
+
+[Página 52]
+GEOMETRÍA 1
+ELEMENTOS FUNDAMENTALES
+e Punto, recta, plano.
+e Construcciones básicas de segmentos,
+semirrectas, rectas, y ángulos.
+e Sistema sexagesimal y operaciones.
+e Ángulos. Clasificación de ángulos.
+
+[Página 53]
+PUNTO, RECTA Y PLANO
+. Plano, recta y punto son los tres elementos fundamentales de la geometría. .
+A > Cada cara del prisma representa una a
+porción del plano, las aristas son segmentos
+. de rectas y los vértices son los puntos
+donde concurren tres o más aristas.
+Los elementos fundamentales se nombran de la siguiente forma:
+e Planos: con Letras del alfabeto griego. Por ejemplo: a, PB, y.
+e Rectas: con letras mayúsculas. Por ejemplo: A, B, C.
+e Puntos: con letras minúsculas. Por ejemplo: a, b, c.
+Dos rectas son coplanares cuando están incluidas en el mismo plano, y
+dos rectas son albeadas cuando no están incluidas en el mismo plano y
+no tienen puntos en común. Las rectas coplanares se clasifican, según
+su posición, en secantes y paralelas.
+Perpendiculares:
+e ti A e
+Secantes: tienen un se intersecan E
+punto en común. formando cuatro
+ángulos rectos. Ab
+Recetas Y B
+coplanares D
+Oblicuas
+A, B y D son coplanares.
+Paralelas: no tienen A y Bson paralelas. C y E son
+perpendiculares. A y D son
+puntos en común. oblicuas. D y E son alabeadas.
+Para nombrar los segmentos y las semirrectas se deben tener en cuenta
+dos puntos.
+pm: segmento pm.
+pn: semirrecta de origen p
+que contiene al punto n.
+TEST DE COMPRENSIÓN
+1. Respondan y expliquen las respuestas.
++ Por un punto, ¿se puede dibujar una Única recta que lo contenga?
+4 b. En el espacio, dos rectas que no se cortan en ningún punto ¿siempre son
+paralelas?
+
+[Página 54]
+PUNTO, RECTA Y PLANO
+11. Unan cada afirmación con el dibujo correspondiente.
+Un punto divide a la recta en
+dos semirrectas opuestas.
+Una recta está incluida
+en infinitos planos.
+Dos puntos determinan A
+una única recta. ¿éá— >
+Tres puntos no alineados R
+determinan un plano.
+12. Marquen lo solicitado en el cuerpo dibujado. 6 h
+a. Dos planos paralelos.
+b. Dos planos perpendiculares. j
+c. Dos rectas paralelas.
+d. Dos rectas alabeadas. d
+e. Una recta perpendicular a la recta ab OO
+que pase por b.
+f. Dos rectas perpendiculares a hc
+que pasen por c.
+13. Escriban V (verdadero) o F (falso). Expliquen las respuestas.
+a. Dos semirrectas que tienen el mismo origen siempre son opuestas. |
+b. Para determinar una recta se necesitan por lo menos dos puntos. |
+c. Dos rectas paralelas pueden no ser coplanares.
+
+[Página 55]
+Teoría
+SISTEMA SEXAGESIMAL
+Y OPERACIONES
+Un ángulo es la región del plano determinada por dos semirrectas de
+origen común. .
+a áángulo convexo
+PBángulo cóncavo
+Los ángulos se pueden medir en el sistema sexagesimal.
+» El grado: 1? = 1. 1R Si se divide el ángulo recto (R) en 90 partes
+90 iguales, cada parte mide 1? > 1R = 90",
+» El minuto: ? =_1_1% Si se divide el grado en 60 partes iguales, cada
+» El segundo: 1” =_1_ 1 Si se divide el minuto en 60 partes iguales,
+60 cada parte mide 1” > 1 = 60”,
+Operaciones con los ángulos
+Adición de dos ángulos Sustracción de dos ángulos
+Multiplicación de un ángulo
+por un número natural
+División de un ángulo
+por un número natural
+er 42
+Y Y
+VMIPREN |
+1. Respondan y expliquen las respuestas.
+a. El ángulo de 88% 120”, ¿es recto?
+b. ¿A cuántos segundos equivalen 5% 27”?
+Cc. La mitad de 35" 14” ¿es 17% 37”?
+
+[Página 56]
+SISTEMA SEXAGESIMAL Y OPERACIONES
+27. Resuelvan las siguientes operaciones.
+28. Resuelvan de dos maneras distintas. Pueden usar la propiedad distributiva.
+29. Lean atentamente y calculen. $
+a. El doble de 45* 30"
+b. La suma entre el doble de 35* y la mitad de 27.
+c. La mitad de la diferencia entre 54% 15” 20” y 30% 20* 10».
+30. Observen las figuras y calculen el valor de á en cada caso.
+Figura a. ab Lac Figura b. ab y ac son opuestas
+a Cc b a C
+
+[Página 57]
+Teoría
+ÁNGULOS
+CLASIFICACIÓN DE ÁNGULOS
+Para nombrar un ángulo, se pueden utilizar diferentes formas. s
+" » aób: se escribe el vértice en el medio .
+y un punto que pertenezca a cada lado. A
++ Ose escribe solo el vértice.
+» á se escribe una letra griega.
+Según su amplitud, los ángulos se clasifican en:
+Convexos
+Nulo Agudo Recto Obtuso Llano
+Cóncavos
++ Ángulos consecutivos: tienen solo un vértice
+y un lado en común.
++ Ángulos opuestos por el vértice: tienen el mismo
+vértice y sus lados son semirrectas opuestas. $
+ay PB son opuestos por el vértice.
+á=b las medidas de los ángulos son iguales.
+. Ángulos complementarios: la suma de sus medidas es 90".
+á+$= 90234 y $ son complementarios.
+4es el complemento de By Bes el complemento de á.
++ Ángulos suplementarios: la suma de sus medidas es 180".
+a+ f$= 180% > áy Bson suplementarios.
+áes el suplemento de fy fes el suplemento de á. a
+Si además son consecutivos, los ángulos son adyacentes.
+ay $son adyacentes. +
+¡Wi yu IN
+1. Respondan y expliquen las respuestas.
+a. Los ángulos complementarios ¿pueden ser consecutivos? 57
+b. ¿Cuál es el suplemento de un ángulo llano?
+
+[Página 58]
+ÁNGULOS. CLASIFICACIÓN DE ÁNGULOS
+31. Completen la tabla, cuando sea posible, con los ángulos solicitados.
+Medida de á ha | 20% 15 909
+Complemento de á4 | 459 |
+Suplemento deá4 | 125 15' 20”
+32. Escriban en cada caso un solo cálculo y resuélvanlo.
+a. La mitad del suplemento de 137".
+b. La diferencia entre el suplemento de 25% 15' y 120% 50”
+Cc. El suplemento del complemento de 70.
+d. El complemento de la mitad de 120* 15”.
+e. La suma entre el complemento de 47” y el suplemento de 135".
+33. Lean atentamente y completen.
+a. El suplemento de un ángulo obtuso es un ángulo
+b. La medida del ángulo adyacente a 120" 15” es
+c. El ángulo opuesto por el vértice al complemento de 35% mide
+d. El complemento de un ángulo nulo es un ángulo
+34. Marquen con una X los pares de ángulos consecutivos.
+
+[Página 59]
+NGULOS. CLASIFICACIÓN DE ÁNGULOS
+35. Observen la figura y escriban : b
+lo solicitado en cada caso. d
+a. Un ángulo consecutivo al aób.
+b. El opuesto por el vértice de fóa.
+c. El complemento de dóc.
+d. El adyacente a eód.
+36. Observen la figura anterior. Calculen las medidas de los ángulos
+solicitados. Tengan en cuenta que aób = 55.
+a. bód = c. eóf =
+b.eód=" d. aóf =
+Ñ B
+37. Encuentren los valores de los ángulos í y f. € a
+Expliquen las respuestas. Tengan en cuenta que T
+38. Planteen la ecuación y respondan.
+Si áy $ son ángulos complementarios y la medida de $ supera en 59
+al doble de la medida de á, ¿cuál es la medida de cada ángulo?
+
+[Página 60]
+MEDIATRÍZ
+40. Tracen las medialrices de los siguientes segmentos, Marguen el punla
+medio.
+4 Marauen tados loas puntas del pana que entidistan de a y b.
+42 Ubieten los puntos solicilacos en cada asa,
+e Los puntos que se encuentran bh. Un punto que esté a la misma
+adcmoadea y ode b. distancia de a, de b y de c.
+Expliquen cómo La resolvieron,
+
+[Página 61]
+BISECTRÍZ
+La bisectriz (Bz) es la semirrecta que divide al ángulo en otros dos
+ángulos congruentes, es decir, de igual medida.
+La bisectriz de un ángulo es el lugar
+geométrico de todos los puntos del plano
+que equidistan de los lados del ángulo,
+Para trazar la bisectriz se pueden seguir los siguientes pasos.
+1. Se hace centro con el
+compás en el vértice o y se
+traza Un arco que corte a los
+dos lados del ángulo.
+.-1y BZ 2. Con la misma abertura se
+apoya en a y se traza un arco;
+luego, se apoya en b y se traza
+otro arco que corte al anterior,
+por ejemplo, en p.
+3. Se dibuja la semirrecta op
+que es la bisectriz.
+TEST DE COMPRENSIÓN
+1. Respondan y expliquen las respuestas.
+a. La bisectriz de un ángulo lo divide en dos ángulos complementarios,
+¿Cuál es la medida del ángulo?
+b. Si cada ángulo que forma la bisectriz de b mide 28* 30% ¿la medida de
+bes 57%
+c. El punto a se encuentra a 3 cm de distancia de ab y a 4 cm de distancia
+de ac. ¿El punto a pertenece a la bisectriz de bác?
+
+[Página 62]
+BISECTRÍZ
+43, Tracen las bisecióces de los siguientes árgulas,
+angules congrientes.
+bo La bisectriz de la mitad den ángulo lana determina dos ángulos
+desos,| |
+La medida de un ángulo que ferma la bisectriz es de 35%, El valor del
+otra ángulo es de 34% 601
+d. La bisectriz de un ángulo abbase determina dos ángulos agudos,
+45, Ubiouen cres puntos del plane que sean equidistantes de ab y ac.
+Expliquen cómo la Pisieran.
+A] EA
+46. Dividan e árpulo dibujado en 4 partes cangruentes, Utilicen la bizectriz,
+
+[Página 63]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre conceptos básicos de
+geometría, Sistema sexagesimal y ángulos
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación de
+conceptos básicos de
+geomería, Sistema
+sexagesimal y ángulos
+
+[Página 64]
+1) Mide con el transportador cada ángulo de la siguiente figura y luego clasifícalo. 4
+XL =
+3) Seleccionar la/s opción/es correcta/s.
+a) El complemento de un ángulo de 30” es ...
+so []
+b) Los ángulos opuestos por el vértice son...
+adyacentes []
+consecutivos LJ]
+congruentes []
+El suplemento de un ángulo de 50" es...
+so*L]
+d) Dos ángulos adyacentes...
+Amplitud
+¡prices
+AU =E€
+distintos []
+Sólo comparten un lado O] comparten un lado y el vértice O Son suplementarios 0]
+Nn He
+IFA IA
+popo,o go0oo
+
+[Página 65]
+Respuestas de la Autoevaluación
+Geometría |
+¿Ya la pensaste? Ahora si, mirá la
+solución
+AS Amplitud ¡Felicitaciones! Él Llegaste
+al final de los
+conceptos básicos de
+| - Ye geometría tl
+| ¡Gran trabajo! £
+É 3 ge-
+Y 9e-
+ge?
+2) Indica el valor de cada ángulo en la siguiente figura..
+Ny _
+3) Seleccionar la/s opción/es correcta/s. aA=€
+a) El complemento de un ángulo de 30” es ...
+b) Los ángulos opuestos por el vértice son...
+adyacentes [] consecutivos Ll] congruentes A distintos []
+c) El suplemento de un ángulo de 50" es...
+d) Dos ángulos adyacentes
+Sólo comparten un lado O] comparten un lado y el vértice Á Son suplementarios ue
+
+[Página 66]
+| dis
+GEOMETRÍA Il
+FIGURAS PLANAS
+e Triángulos. Elementos y propiedades.
+e Construcción de triángulos.
+e Cuadriláteros. Elementos y propiedades.
+e Construcción de cuadriláteros.
+e Círculo y circunferencia. Elementos
+e Construcción de circunferencias.
+e Perímetro y área de figuras planas.
+
+[Página 67]
+FIGURAS PLANAS
+¿Por qué estudiamos geometría?
+Es posible observar figuras geométricas tanto en objetos cotidianos simples como en
+construcciones complejas. La naturaleza también las ofrece, como la espiral perfecta
+del caparazón del caracol o la estructura hexagonal de los panales de abeja.
+En la arquitectura o la ingeniería, la importancia de la geometría es clave. Por ejemplo, en
+la construcción de puentes, la estabilidad y resistencia de las formas triangulares las
+convierten en la elección ideal para armar estructuras que deben soportar grandes pesos
+sin deformarse.
+El estudio de la geometría permite comprender el orden y la belleza del universo, y
+conocer herramientas para crear objetos funcionales.
+Práctica
+Marquen con una X la respuesta correcta.
+1. No es posible construir un triángulo rectángulo
+cuyos ángulos interiores no rectos midan...
+2. ¿Qué tipo de triángulo se forma al unir los extremos
+de un segmento y un punto de su mediatriz?
+[_]Rectángulo [_] Equilátero [_] Isósceles
+3. A partir de un triángulo equilátero, ¿qué cuadrilátero
+se puede formar con otro triángulo igual?
+[ Rombo [_] Rectángulo [ ] Cuadrado
+4. A partir de un triángulo isósceles, ¿qué cuadrilátero
+se puede formar con otro triángulo igual?
+[_]Rectángulo [_] Romboide [_] Paralelogramo 67
+
+[Página 68]
+Práctica +
+FIGURAS PLANAS
+[3 1. Observen la imagen y resuelvan.
+. Emilia construyó los triángulos abc y jkl. Dividió cada lado en tres partes
+iguales, unió esos puntos y formó más triángulos. ¿Qué características
+comunes tienen los triángulos formados en abc? ¿Y los de jkl?
+. Marquen 5 cuadriláteros que reconozcan y escriban sus nombres.
+. Emilia elige una figura y hace una adivinanza para que sus amigos le
+digan cuál es: “Los cuatros lados de mi figura miden diferente y uno de
+sus lados es jp”. ¿De qué figura se trata?
+. Si hubiera elegido la figura cgsh, ¿qué pistas podría dar para que adivinen? 68
+
+[Página 69]
+TRIÁNGULOS. ELEMENTOS Y PROPIEDADES
+Los triángulos se pueden clasificar:
+Según sus lados Según sus ángulos a
++ Escaleno: todos sus lados son distintos. | - Acutángulo: tiene tres ángulos agudos.
+» Isósceles: tiene dos lados iguales. + Rectángulo: tiene un ángulo recto.
++ Equilátero: todos sus lados son iguales. | - Obtusángulo: tiene un ángulo obtuso.
+La altura es un segmento perpendicular al lado que pasa por el vértice
+opuesto.
+ch es la altura con respecto al lado ab
+A cada lado le corresponde una altura. <> +
+En todo triángulo se cumplen las siguientes propiedades: '
++ La medida de cada lado es menor que la AN YN A
+suma de los otros dos.
++ La suma de los ángulos interiores es igual a 180”. | 4 + b+ ¿=1809
++ Cada ángulo exterior es suplementario con el
+ángulo interior correspondiente.
+» La suma de los ángulos exteriores es igual a 360. |á + $ + $ = 360%
++ Cada ángulo exterior es igual a la suma de iré A
+dale á= b+é 5
+los dos interiores no adyacentes.
+Dos triángulos son congruentes o iguales cuando al superponerlos
+coinciden en todos sus puntos.
+Práctica
+1. Escriban V (verdadero) o F (falso). Expliquen las respuestas.
+a. Se puede construir un triángulo cuyos lados midan 5 cm, 3 cm y 1 cm.
+b. La suma de los ángulos interiores de un triángulo depende de la
+medida de sus lados. [|
+c. á= 2x + 109, á= 130% y á exterior correspondiente al á, entonces x = 20%.
+2. Calculen lo pedido en cada caso.
+a. La medida de cada ángulo interior de un triángulo equilátero.
+b. El valor de un ángulo exterior, si los dos exteriores miden 120 15' y 110". 69
+
+[Página 70]
+CONSTRUCCIÓN DE TRIÁNGULOS
+Construcción de un triángulo dados sus tres lados
+Datos: ab = 4 cm; ac = 3,5 cm y bc = 3 cm.
+pu”
+1. Se traza ab. Con centro
+en a y con una abertura
+igual al ac se traza un arco.
+2. Con centro en b y con
+una abertura igual a bc se
+traza un arco que corte al
+3. Se trazan los lados del
+triángulo.
+4 cm
+anterior en Cc.
+Construcción de un triángulo dados dos lados y el ángulo entre ellos
+Datos: ab = 4 cm; ac=3 cm y á= 80%.
+1. Se traza el á. Se traza un
+arco con centro en a y con
+radio igual a ab que corte
+uno de sus lados en b.
+2. Con centro en a y con
+una abertura igual a ac se
+traza un arco que corte el
+otro lado del ángulo en c.
+3. Se traza bc para formar
+el triángulo.
+a 4 cm b
+3 cm
+a 4 cm b
+Construcción de un triángulo dados un lado y los ángulos adyacentes a ese lado
+Datos: ab = 5 cm; á= 80" y b= 402
+1. Se traza á. Con centro en
+a se traza un arco, con un
+radio igual a ab que corte a
+uno de sus lados en b.
+2. Sobre b se traza b y se
+prolongan los lados de
+ambos ángulos.
+3. La intersección de las
+prolongaciones de los lados
+de los ángulos determinan
+el vértice c del triángulo.
+a 5 cm b
+a 5 cm lb
+5 cm
+1. Respondan y expliquen las respuestas.
+b. ¿Se puede construir un triángulo cuyos lados midan 5 cm, 5 cm y 11 cm?
+a. Un triángulo obtusángulo ¿puede tener un ángulo recto?
+
+[Página 71]
+CONSTRUCCIÓN DE TRIÁNGULOS
+3. Escriban V (verdadero) o F (falso). Expliquen las respuestas.
+a. Se puede construir un triángulo con dos ángulos rectos.
+b. La suma de los ángulos exteriores del triángulo es siempre cuatro rectos. | |
+c. Se puede construir un triángulo cuyos lados midan 5 cm y 2 cm, y
+tenga un perímetro de 10 cm. | |
+d. Se puede construir un triángulo rectángulo isósceles. | |
+e. El triángulo tiene tres alturas. | |
+4. Construyan, si es posible, lo solicitado en cada caso.
+a. Un triángulo rectángulo cuyos catetos
+midan 3 cm y 4 cm, respectivamente.
+d. Un triángulo abc, isósceles, con base ab
+de 3 cm y bác de 70*.
+b. Un triángulo equilátero con perímetro
+de 9 cm.
+c. Un triángulo cuyos lados midan 5 cm,
+7cmy1cm.
+e. Un triángulo rectángulo cuya base mida
+4 cm y tenga una hipotenusa de 5 cm.
+f. Un triángulo isósceles con base de 6 cm
+y altura de 4 cm.
+
+[Página 72]
+CONSTRUCCIÓN DE TRIÁNGULOS
+5. Resuelvan.
+a. Tracen la mediatriz de ab.
+b. Consideren un punto c que
+pertenezca a la mediatriz de ab.
+c. Llamen d al punto de intersección
+de la mediatriz con ab.
+d. Formen el triángulo abc.
+e. Clasifiquen el triángulo abc, según sus lados. Expliquen la respuesta.
+f. Respondan.
++ ¿Qué elemento del triángulo es cd? ¿Por qué?
+* ¿Cómo son entre sí las medidas de acd y dcb?
++ ¿Es cierto que cd es la bisectriz de acb? ¿Por qué?
+» La mediana es el segmento que une un vértice con el punto medio del
+lado opuesto. ¿Es cierto que cd es una mediana?
++ La altura, la mediana, la mediatriz y la bisectriz de ab coinciden.
+¿Ocurrirá lo mismo tomando los otros lados del triángulo como base?
+¿Por qué?
+6. Lean atentamente y respondan.
+En un triángulo isósceles un lado mide 5 cm y el perímetro, 19 cm. Hallen
+el valor de cada lado. ¿Cuántas posibilidades existen?
+La slo = y L3 = L 72
+
+[Página 73]
+CONSTRUCCIÓN DE TRIÁNGULOS
+7. Observen los triángulos y respondan.
+A B Cc
+a. Clasifiquen los triángulos según sus ángulos.
+b. Tracen las alturas correspondientes a los lados de cada triángulo.
+c. Marquen el ortocentro: punto de intersección de las alturas o de sus
+prolongaciones.
+d. ¿Es siempre un punto interior del triángulo?
+8. Calculen las medidas de lo pedido. Expliquen las respuestas.
+a. c c. El triángulo abc es equilátero y su
+perímetro mide 24 cm.
+perímetro: 24 cm
+Gal 7
+É= ab = Ll] 3x - 1cm
+b. El triángulo abc es isósceles. d.
+Cc , b
+
+[Página 74]
+Los cuadriláteros son figuras de cuatro lados que cumplen con las
+siguientes propiedades.
+Nombre Figura Lados Diagonales Ángulos
+Trapezoide E No tiene lados
+paralelos.
+El romboide tiene La principal es .
+omabold dos pares de lados mediatriz de la otra bi UA e
+Smbolós consecutivos iguales. | y bisectriz de los . h os opuestos
+uales.
+ángulos distintos. E
+Trapecio Los ángulos
+rectángulo Tienen un solo par no opuestos ni
+de lados opuestos No se cortan en el adyacentes a las bases
+Trapecio paralelos. punto medio. son suplementarios.
+isósceles En el trapecio En el trapecio En el trapecio
+isósceles los lados no | isósceles son iguales. | isósceles los ángulos
+Trapecio paralelos son iguales. adyacentes a las bases
+escaleno son iguales.
+Tiene cuatro lados .
+iBuales Vas ládos Son perpendiculares y ,
+Rombo E , se cortan en su punto | L-9S ángulos opuestos
+opuestos son medio son iguales.
+paralelos. Los ángulos
+Se cortan consecutivos son
+Paralelogramo . mutuamente en su suplementarios.
+Tienen dos pares a
+punto medio.
+de lados paralelos y
+, opuestos iguales. Son iguales y se cortan
+Rectángulo A .
+en su punto medio.
+; son m8 Tienen cuatro ángulos
+ndiculares y se
+Tiene los cuatro lados perpencicu y rectos.
+Cuadrado Y T | iguales y paralelos dos pie medición pain
+y? medio. Son bisectrices
+a dos. 4
+de los ángulos
+y opuestos.
+Práctica
+1. Respondan y expliquen las respuestas.
+a. Las diagonales del cuadrado ¿son perpendiculares?
+b. Todo rombo ¿es también un cuadrado?
+La suma de los ángulos interiores de un cuadrilátero es igual a 360".
+c. Un paralelogramo con un ángulo recto ¿es rectángulo?
+
+[Página 75]
+CUADRILÁTEROS. ELEMENTOS Y PROPIEDADES
+9. Observen los cuadriláteros y respondan.
+A B Cc
+a. Clasifiquen los cuadriláteros.
+b. Tracen una de las diagonales. +
+c. Marquen la respuesta correcta para: / 4
+La suma de los ángulos interiores en cualquier cuadrilátero es:
+11809 2.1809 Depende del cuadrilátero.
+10. Calculen los ángulos pedidos en cada caso.
+a. La figura abcd es un paralelogramo. c. La figura mnpq es un romboide.
+d c
+m p
+be! e an! e
+E a la b 19 =
+de | ds
+b. La figura defg es un trapecio rectángulo. d. La figura abcd es un paralelogramo.
+e c
+
+[Página 76]
+CONSTRUCCIÓN DE CUADRILÁTEROS
+estos pasos.
+Para construir un paralelogramo, conociendo la medida de sus lados
+diferentes y la medida del ángulo comprendido entre ellos, pueden seguir
+Datos: ab = 4 cm; ad = 2 cm y bád = 80".
+1. Se traza á y con centro en
+a se traza un arco con radio
+igual a ab que corte a uno
+2. Con centro en a y con una
+abertura igual a ac se traza
+un arco que corte al otro del
+3. Se traza una paralela a ab
+que pase por c. Se traza una
+paralela a ac que pase por b.
+de sus lados en b. ángulo en c. Queda determinado el punto
+d. Se trazan cd y bd para
+determinar el paralelogramo.
+3 cm
+a 4 cm b a 4 cm b
+seguir estos pasos.
+Datos: ac =6 cm; bd = 4 cm.
+Para construir un rombo conociendo la medida de sus diagonales, pueden
+1. Se traza la diagonal ac y
+se traza su mediatriz.
+2. Sobre la mediatriz se traza
+bd, tal que su punto medio
+coincida con el punto medio
+3. Se trazan los segmentos
+que forman el rombo.
+Mz (mediatriz
+de ac)
+d: Mz (mediatriz
+: de ac)
+de ac.
+'b lb
+2 cm
+2 cm
+a 3cm 0 3cm c la 3cm o 3cm c ax3cm [03cm_4c
+2 cm
+d : Mz (mediatriz
+' de ac)
+diagonales?
+1. Respondan y expliquen las respuestas.
+a. ¿Se puede construir un cuadrilátero que sea rectángulo y rombo?
+b. ¿Se puede construir un único romboide conociendo la medida de sus
+
+[Página 77]
+CONSTRUCCIÓN DE CUADRILÁTEROS
+11. Construyan los siguientes cuadriláteros.
+a. Un rectángulo con base de 5 cm c. Un cuadrado con diagonal de 3 cm.
+y diagonal de 7 cm.
+b. Un paralelogramo con 4 cm de base d. Un rectángulo con base de 6 cm
+y diagonales de 4 cm y 6 cm. y una altura que mide la mitad de la base
+disminuida en una unidad.
+PA era
+= AMIC/ 7 rr!
+- Construyan un paralelogramo abcd, con los siguientes datos: ab = 4 cm
+y ad = 3 cm.
++ ¿Se puede construir más de uno? Expliquen la respuesta.
+» Dibujen otros dos paralelogramos con las mismas medidas de los
+lados del abcd.
+
+[Página 78]
+CONSTRUCCIÓN DE CUADRILÁTEROS
+12. Lean atentamente y construyan las figuras pedidas.
+a. Romboide
+Datos: ab =3 cm; bc = 5 cm y bác = 1200.
+b. Paralelogramo
+Datos: una diagonal mide 6 cm; la otra,
+4 cm y forman un ángulo de 130".
+c. Trapecio rectángulo
+Datos: una base mide 5 cm; la otra, 3 cm
+y la altura mide 2 cm.
+d. Trapecio isósceles
+¡| Datos: la base mayor mide 7 cm, el lado no
+paralelo, 4 cm y el ángulo que forman la
+base y el lado mide 65".
+13. Construyan un paralelogramo con una base de 3,5 cm y 4 cm de altura.
+¿Existe una única posibilidad? Expliquen la respuesta.
+
+[Página 79]
+CÍRCULO Y CIRCUNFERENCIA
+Una circunferencia es Circunferencia Un círculo es el
+el lugar geométrico conjunto de todos *  ,
+de todos los puntos los puntos de la .
+radlo E ;
+del plano que se circunferencia y
+encuentran a la misma O R todos los interiores
+distancia de otro Círculo a esta.
+llamado centro.
+circunferencia
+Gc (o, R)
+centro o) T_— radio R
+Elementos de la circunferencia
++ Radio: segmento que une el centro con uno
+de los puntos de la circunferencia.
++ Cuerda: segmento que une dos puntos de la
+circunferencia.
++ Diámetro: es la mayor de las cuerdas, contiene
+el centro y equivale a dos radios.
++ Arco: parte de la circunferencia comprendida
+entre dos puntos.
+» Ángulo central: su vértice es el centro de la
+circunferencia.
+Posición relativa de dos circunferencias
+Tangentes Secantes Concéntricas
+Tienen un punto en común. | Se cortan en dos puntos. Tienen el mismo centro.
+_ Práctica >
+1. Respondan y expliquen las respuestas.
+a. El radio de la circunferencia ¿es una cuerda?
+b. Las circunferencias tangentes ¿pueden ser interiores?
+
+[Página 80]
+CÍRCULO Y CIRCUNFERENCIA
+24. Realicen lo solicitado en cada caso y respondan.
+a. Marquen dos diámetros perpendiculares.
+Luego, formen el cuadrilátero que tiene por
+vértices los extremos de esos diámetros.
+b. Respondan.
++ ¿Qué elemento de la circunferencia es cada lado?
++ ¿Cuál es el valor de cada ángulo central?
+* ¿Cómo son entre sí las diagonales de la figura? ¿Por qué?
++ ¿Cuál es el nombre del cuadrilátero?
+25. Resuelvan.
+a. Calculen el ángulo central correspondiente al aób. 4 +
+» aób cóncavo=___
+b. mnp triángulo equilátero
+
+[Página 81]
+CONSTRUCCIÓN DE CIRCUNFERENCIA
+Se puede construir una circunferencia a partir de diferentes datos sin
+utilizar una regla graduada. .
++ Dado el radio: se toma la medida del radio con el compás, se pincha en ,
+el centro y se traza la circunferencia.
++ Dado el diámetro: se encuentran el centro y el radio trazando la mediatriz
+del diámetro y luego se dibuja la circunferencia con el método anterior.
++ Dada una cuerda: se pueden seguir estos pasos.
+1. Se traza la mediatriz de la cuerda y 2. Se dibuja la circunferencia con centro en o
+sobre ella se marca un punto o cualquiera | y radio oa.
+(que será el centro de la circunferencia,
+porque todos los puntos de la mediatriz
+equidistan de sus extremos).
+Lo)
++. Dado un arco de circunferencia xi b
+abc: se trazan las cuerdas ab y HTA
+bc, se traza la mediatriz de cada ¿ Xx j
+una. El punto de intersección de N
+las mediatrices o es el centro
+de la circunferencia. Luego, se
+dibuja la circunferencia.
+Práctica ,
+1. Respondan y expliquen las respuestas. 4
+Mz de bc: “Mz de ab
+a. El centro de la circunferencia ¿pertenece siempre a la mediatriz de
+cualquier cuerda?
+b. ¿Se puede trazar una circunferencia conociendo tres de sus puntos? 81
+
+[Página 82]
+CONSTRUCCIÓN DE CIRCUNFERENCIA
+26. Construyan, en cada caso, una circunferencia que cumpla con las
+condiciones pedidas.
+a. o es el centro y c un punto de la c. Una circunferencia tangente a la
+circunferencia. siguiente, sabiendo que la distancia entre
+los centros es de 1 cm.
+b. Una circunferencia con centro o y un d. La circunferencia que pasa por los
+radio de 3 cm. vértices del triángulo abc.
+O a
+27. Observen atentamente la construcción de la actividad 26 d y
+completen con las respuestas correctas.
+El punto de intersección de las correspondientes a los
+lados del triángulo es el -—————————— de la circunferencia circunscripta al
+mismo. El es la distancia entre el centro y un
+del triángulo. A dicho punto se lo llama circuncentro.
+
+[Página 83]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre triángulos, cuadriláteros y
+circunferencia.
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación de
+triángulos, cuadriláteros y
+circunferencia.
+
+[Página 84]
+Marquen las respuestas correctas en cada caso. Justifiquen en
+todos los casos
+1) La altura correspondiente a la base de un triángulo ¿es también
+bisectriz del ángulo opuesto?
+A veces | Siempre Nunca Ml
+2) ¿Cuántos triángulos se pueden construir conociendo solo los valores
+de sus ángulos?
+Un único triángulo | Más de un triángulo | Ninguno | |
+3)¿Qué tipo de figura es un paralelogramo con un ángulo de 90* y con
+todos los lados de igual medida?
+Rombo | | Cuadrado Rectángulo
+4) ¿Cuántas diagonales pasan por un vértice de un polígono regular
+cuyo ángulo central mide 36%?
+5) Observen en la figura la distancia entre los centros de las
+circunferencias. ¿Esa distancia es menor, igual o mayor que 4 cm?
+1em F p
+rn '
+[és]
+A AN y cm )
+A N Pe
+pa A
+6) Miren la figura. ¿Cuál es el valor de x?
+d 3x +2 cm
+JA perímetro abcd = 30 cm
+A rd
+x+1cm4/ Fl
+PS A
+a b
+x=1cm x=2cm x=3cm
+
+[Página 85]
+Respuestas de la Autoevaluación
+? Geometría II (primera parte) +
+¿Ya la pensaste? Ahora si, mirá la <>
+solución S
+SIONES OOOO
+) La respuesta correcta es “a veces”. La altura correspondiente a la base de un
+triángulo isósceles coincide con la bisectríz del ángulo opuesto, aunque son
+objetos geométricos distintos. Recordar que en un triángulo isósceles con dos
+lados iguales y otro desigal, el lado desigual es al que llamamos base y en
+triángulo isósceles con tres lados iguales, es decir un triángulo equilátero,
+cualquiera de los lados puede ser considerado base.
+2) Se puede construir más de un triángulo. Solo hace falta aumentar o disminuir
+proporcionalmente la longitud de sus lados
+3 La figura es un cuadrado. Si el cuadrilátero tiene todos los lados iguales, puedo
+sospechar que es un rombo, pero la consigna dice que tiene un ángulo de 90,
+entonces el ángulo opuesto tambien mide 90” por propiedad del rombo y los
+angulos restantes también son congruentes e iguales a 90”. Por lo tanto el
+cuadilátero es un cuadrado.
+Para determinar la cantidad de diagonales que pasan por un vértice, primero
+debemos calcular el número de lados del polígono a partir de su ángulo central
+360:36=10. El polígono tiene 10 lados. Ahora usamos la fórmula para calcular la
+cantidad de diagolales por vértice y tenemos 10-3=7. La respuesta es 7 diagonales
+por vétice. Corresponde a un decágono.
+5 Sumando los dos radios, tenemos que la distancia entre los centros de las
+circunferencias es 4
+Como dice que el perímetro de abcd es 30 cm, x=3 verifica este dato porque
+
+[Página 86]
+PERÍMETRO Y ÁREA DE FIGURAS PLANAS
+Medir una longitud es compararla con otra cantidad determinada como
+unidad de medida. Se debe calcular cuántas veces está contenida la -
+unidad elegida en esa longitud. e
+Actualmente se usa el Sistema Métrico Decimal, en el que la unidad
+de medida es el metro. Para pasar de una unidad de longitud a otra
+inmediata se multiplica o se divide por 10.
+kilómetro | heciómetro | decámetro metro decimetro | centímetro | milímetro
+km hm dam m dm cm mm
+Perímetro y área
+El perímetro de una figura representa la longitud de su contorno.
+El área de una figura representa la superficie que queda encerrada por
+su contorno.
+Para calcular el perímetro y el área se utilizan las siguientes fórmulas.
+Fórmula del perímetro Fórmula del área
+P = suma de todos los lados A=b,h
+P=4.L A=L?
+P=2.(L,+L,) A=b.h
+P=2.(L,+L) A=b.h
+P=4.L a=4,D
+P = suma de todos los lados a-(B+blh
+P =n (cantidad de lados) . L a=2- JP
+P = 2nur A= nur
+Respondan y expliquen las respuestas. +
+¿Cuántos cm equivalen 2 m? ¿Cuántos cm? equivalen 2 m2?
+El perímetro de un cuadrado cuyo lado es “m”, ¿es igual a P = 4 m?
+¿El área de un rectángulo con b = 5 dm y h = 3 cm es A= 15 cm??
+
+[Página 87]
+PERÍMETRO Y ÁREA DE FIGURAS PLANAS
+1. Completen las tablas.
+a. km m cm | mm
+a Lo | |
+b. km? m2 cm? mm?
+os E UN =P -
+2. Juana compró 8 m de cinta celeste y blanca; Lucía, 60 dm y Ana, 7000 mm.
+Harán escarapelas para repartir entre los 136 estudiantes el 25 de Mayo.
+Si cada escarapela lleva 15 cm, ¿alcanza la cinta que compraron? ¿Sobra
+algo?
+3. Calculen el perímetro (cm) y el área (cm?) de cada figura. 4
+a. Triángulo rectángulo c. Rombo
+L1 h
+Perimetro = Área = Perímetro = Área =
+b. Rectángulo d. Círculo
+h É
+Perimetro=_____ Área=____ |Perímetro=_____ Área=____
+
+[Página 88]
+PERÍMETRO Y ÁREA DE FIGURAS PLANAS
+4. Calculen y escriban el resultado en mm.
+a. El lado de un cuadrado cuyo perímetro es igual a 6,2 cm.
+b. La altura de un paralelogramo de base 0,7 m y área igual a 14 dm?.
+c. El perímetro de un romboide, si el lado menor mide 12 cm y el mayor lo
+supera en 1 dm.
+d. El radio de un círculo cuyo perímetro es igual a 628 cm.
+5. Planteen y resuelvan.
+a. El área de un pentágono regular es de 50 cm? y el lado mide 50 mm. +, +4
+Calculen la apotema en metros.
+b. El área de un trapecio es igual 5 dm? y la altura mide lo mismo que la
+base menor. Sabiendo que la altura mide 200 mm, calculen el valor de
+la base mayor en cm.
+6. Calculen el perímetro de la figura.
+P= 15 cm P=
+12 cm
+10 cm 27 cm
+7. Calculen el área de la figura sombreada.
+pe P=__ o b. 3 cm 2 cm P=
+1cm
+8 cm 3 ena
+
+[Página 89]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre perímetro y área
+¡Es momento de la autoevaluación!
+¡Éxitos!
+Autoevaluación de
+perímetro y área de figuras
+planas
+
+[Página 90]
+1) ¿Cuál es el área de esta figura? 7 cm
+(La figura está formada por dos rectángulos).
+5 cm 3 cm
+10 cm
+9 cm
+2)¿Cuál es el perímetro de esta figura?
+(La figura está formada por un cuadrado
+y un rectángulo). 5 cm 5 cm
+(La figura está formada por un rectángulo y
+3) ¿Cuál es el área de esta figura? MA.
+un triángulo rectángulo).
+6 cm
+4) ¿Cuál es el perímetro de esta figura?
+(La figura está formada por dos rectángulos). e 6 cm
+j 3 cm
+5) ¿Cuánto mide la altura de un triángulo cuya base tiene 50 mm y su
+área es de 0,375 dm2?
+6) ¿cuánto mide la base menor de un trapecio cuya base mayor tiene
+0,20 m, su altura 1,2 dm y el área es ¡igual a 186 cm?
+12 cm | 14 dm nO0mm 08m
+7) ¿Cuántos m2 mide el área sombreada de
+la figura de la derecha?
+
+[Página 91]
+¿Ya la pensaste? Ahora
+si, mirá la solución
+SIS NN US
+1) ¿Cuál es el área de esta figura?
+(La figura está formada por dos rectángulos).
+7 cm
+(Paso 1: Divido la figura en dos rectángulos.
+Paso 2: Calculo el área de cada rectángulo.
++ Rectángulo grande: 7 cm x 5 cm = 35 cm?
++ Rectángulo pequeño: 3 cm x 2 cm = 6 cm*
+Paso 3: Sumo las áreas. 10 cm
+35m + 60m > [Han] p)36 cm Dart oa
+2) ¿Cuál es el perímetro de esta figura? 9 cm
+(La figura está formada por un cuadrado
+y un rectángulo).
+Paso 1: El cuadrado tiene lado de 5 cm.
+Paso 2: El rectángulo tiene 9 cm de largo y 5 cm de alto.
+Paso 3: El perímetro es la suma de todos los lados de
+la figura por fuera.
+3) ¿Cuál es el área de esta figura?
+5 cm 3 cm
+2 cm
+> 5 cm 5 cm
+bona o ol
+5 cm
+6 cm
+(La figura está formada por un rectángulo y PS
+un triángulo rectángulo). A
+4 cm : A
+Paso 1: Calculo el área del rectángulo. 1 la
+6 cm x 4 cm = 24 cm? A
+Paso 2: Calculo el área del triángulo rectángulo. ' nr”. -
++ La base del triángulo es: 10 cm — 6 cm = 4 cm pis
++» Área del triángulo = (base x altura) + 2 = (4 x 4) + 2 = 8 cm?
+Paso 3: Sumo las áreas. A) 28 cm* B) 32 cm* C) 36 cm* D) 40 cm*
+4) ¿Cuál es el perímetro de esta figura?
+(La figura está formada por dos rectángulos). 6 cm
+Paso 1: Identifico las medidas.
+* El rectángulo de la izquierda mide 6 cm de ancho y 6 cm de alto.
+* El rectángulo de la derecha mide 6 cm de ancho y 3 cm de alto.
+* La base total de la figura mide 12 cm.
+6 cm
+6 cm
+Paso 2: Recorro solo el contorno de la figura
+(sin contar la línea punteaa,.
+Sumo los lados que están alrededor de la figura:
+12 cm
+(Recordá: solo se cuentan los lados del contorno,
+Paso 3: Realizo la suma. no la línea punteada).
+Paso 4: Escribo la respuesta. A) 30 cm C) 36 cm D) 40 cr
+( El perímetro de la figura es | 32 cm
+
+[Página 92]
+5) ¿Cuánto mide la altura de un triángulo cuya base tiene 50 mm
+y su área es de 0,375 dm”?
+| Paso 1: Pongo el área en mm.
+Paso 2: Uso la fórmula del área del triángulo.
+El área de un triángulo se calcula así:
+Área = (base x altura) + 2
+En este caso:
+Paso 3: Primero, multiplico la base por la altura (lo que está entre paréntesis).
+50 x altura = 50 x altura
+Paso 4: Ahora, divido ese resultado entre 2. |
+Ésto significa: la mitad de (50 x altura) es 3 750.
+Paso 5: Para saber cuánto es (50 x altura), multiplico 3 750 por 2.
+Entonces: 50 x altura - 7500
+Paso 6: Para saber la altura, pienso:
+¿Qué número multiplicado por 50 da 7 500?
+La altura mide 150 mm.
+150 mm es lo mismo que 15 em,
+porque 1 cm = 10 mm.
+6) ¿Cuánto mide la base menor de un trapecio cuya base mayor tiene
+0,20 m, su altura 1,2 dm y el área es igual a 186 cm??
+Paso 1: Pongo todas las medidas en cm.
++ La base mayor: 0,20 m = 20 cm
++ La altura: 1,2 dm = 12 cm
++ El área ya está en cm”: 186 cm?
+( Paso 2: Escribo la fórmula del área del trapecio. ]
+[Área del trapecio = (base mayor + base menor) x altura + 2 |
+| En este caso:
+altura
+base mayor = 0,20 m
+Paso 3: Primero hago la división que está al final: 12 + 2.
+1Ada -
+Entonces queda así: | 186 = (20 + base menor) x 6
+Paso 4; Para deshacer la multiplicación por 6, divido 186 entre 6.
+Entonces: (20 + base menor = 31 ]
+Paso 5: Para encontrar la base menor, resto 20.
+La base menor mide 11 cm.
+[Paso 6: Verifico (opcional).
+Está bien.
+7) ¿Cuántos m? mide el área sombreada
+de la figura de la derecha?
+Paso 1: Observo la figura.
++ Es un cuadrado de 9 m de lado.
++ La parte sombreada está formada por
+un triángulo y un trapecio.
+Paso 2: Calculo el área del triángulo
+[ Area del triángulo = (base x altura) => 2 |
+Área del triángulo = (9 x 3) +2 = 27 +2 = (13,5 m*)
+Paso 3: Calculo el área del trapecio
+| Área del trapecio = (base mayor + base menor) x altura > 2 |
+Área del trapecio = (9 + 2)x6+2=11x6+2=66-+2=|33m"
+9m il 12m
+495m* [] Ninguna [ ]
+Paso 4: Sumo las áreas del triángulo y del trapecio.
+Área total = área del triángulo + área del trapecio
+Paso 5: Escribo la respuesta.
+Respuesta correcta:
+El área sombreada mide 46,5 m'.
+
+[Página 93]
+PROBABILIDAD Y
+ESTADÍSTICA
+e Encuestas. Tablas. Modos de organizar la
+información. Gráficos circulares . y de
+barras.
+Porcentajes mhrecuencia»»absolutamy
+relativa.
+e Probabilidad simple: Problemas de
+aplicación.
+
+[Página 94]
+[Teoría S
+ESTADÍSTICA
+Poblaciones, muestras y variables
+En estadística, se recopilan datos sobre alguna característica que posea un conjunto de
+individuos o de elementos, denominados población. Cuando la población es muy grande,
+se toma una muestra, que es una parte representativa de la población que se desea analizar.
+Cada una de las características que se analizan de una población se denomina variable
+estadística. Por ejemplo, el color de un automóvil o el número de la patente son variables
+estadísticas.
+Los valores de una variable son sus posibles resultados, por ejemplo, si se quiere conocer la
+cantidad de hijos de una familia, los valores podrán ser 0, 1, 2, 3, 4, 5, 6, etcétera.
+Las variables estadísticas pueden ser cualitativas o cuantitativas.
+e Son cualitativas cuando se refieren a alguna cualidad, por ejemplo, la opinión sobre una
+película.
+e Son cuantitativas cuando se refieren a una cantidad, por ejemplo, el peso de una persona.
+Teoría S
+Frecuencia absoluta, relativa y porcentual
+e La frecuencia absoluta es el número de veces que se repite el valor de una variable.
+e La frecuencia relativa es el cociente entre la frecuencia absoluta y el total.
+e El porcentaje de cada valor de variable es la frecuencia relativa multiplicada por 100.
+Se les preguntó a 50 personas sobre su estado civil y se registraron las respuestas en una tabla.
+e Frecuencia Frecuencia :
+Divorciado/a 8 S=35=016 16%
+Totales 50 1 100%
+
+[Página 95]
+A Indicar si la muestra elegida es adecuada o no para cada población. Colocar SÍo NO.
+a) Para conocer la temperatura promedio del país en un determinado día, se considera la
+temperatura de las capitales de todas las provincias.
+b)_ Para conocer los sueldos mensuales promedio de los empleados de una empresa, se
+consideran los sueldos de los gerentes de la empresa.
+c) Para conocer la altura promedio de los deportistas de un club, se considera a todos los
+deportistas que practican básquet en el club.
+d) Para conocer la cantidad promedio de personas que concurren a una obra teatral, se
+considera la cantidad de personas que asisten a una función cada día de una semana.
+e) Para conocer el color más elegido de un automóvil, se consideran los colores de todos los
+autos que pasan en una hora por una esquina.
+KA Marcar con una X las variables para una población de personas.
+a) Tener hermanos. L_ d) Pesar 70 kg... 1] 9) Tomar café,
+| e) Tener 150 años. | h) Usar anteojos.
+b)_ Medir 5 metros.
+c) Serde color verde. | | £) Comer madera. |] i) Tener dos patas.
+El Escribir por lo menos tres valores para cada una de las siguientes variables.
+a) El color de una flor. e) Una profesión u oficio.
+b) La opinión sobre una película. £) La cantidad de crías de un animal.
+c) La calificación de un examen. 9) Un medio de comunicación.
+d) lunlmedid.de transporte. Ml h)_ Un signo del zodíaco.
+Ja Escribir cuatro variables cualitativas y cuatro cuantitativas de una población de insectos.
+
+[Página 96]
+15! Completar la siguiente tabla. |
+Color primario | Frecuencia | Frecuencia
+preferido Ao relativa. | Porcentaje
+|] Rojo | |
+| Azul 0 Ñ Ñ Ñ | | MM tl
+| amarillo 14. Ml ¡O
+Se consultó a 25 personas sobre el transporte que utilizan para llegar al trabajo y las respuestas fueron:
+P=B-B-A-C-C-A-B-A-P-C-A-B-A-C-P-A-C-B-A-C-C-A-B-P
+Referencias: P (a pie), C (colectivo), B (bicicleta) y A (automóvil.
+Completar la tabla. | ¡A | UM Al]
+Medio de | Frecuencia || Frecuencia: 7/2 —
+HA q
+Apie | | |
+Colectivo o | | | — |
+Bicicleta | o |] | |
+Automóvil | o M | | | ||
+E pS [0 IE EH
+EIA, La frecuencia relativa de los chicos de un grado que no usan anteojos es 2 5 5» y hay 6 chicos que sí los
+usan. |
+Calcular. ¡A
+a) ¿Cuántos chicos hay en el grado? | b) ¿Qué porcentaje usa anteojos?
+
+[Página 97]
+Teoría +
+Gráficos de barras y de torta
+| Teoría >
+Los gráficos muestran en forma clara y rápida los datos obtenidos en un relevamiento.
+En la tabla, se registra la cantidad de personas que asisten a una fiesta según su edad.
+Frecuencia Frecuenci la
+Los gráficos de barras son rectángulos de igual Los gráficos de torta son círculos divididos en
+base, y la altura es la frecuencia absoluta. sectores circulares que muestran el porcentaje.
+Ángulo central = frecuencia relativa . 360%
+MAR ---
+NIÑOS ADOLESCENTES ADULTOS
+Práctica
+La) Se realizó una encuesta para conocer el género de películas preferido de los docentes de una escuela.
+caridad de
+Observar el gráfico y responder. Ses
+a) ¿Cuántos docentes hay en la escuela?
+b) ¿Cuántos prefieren las películas de acción?
+c) ¿Cuántos las comedias o el suspenso?
+d) ¿Cuántos no prefieren el drama?
+e) ¿Cuál es el género más elegido?
+£) ¿Qué género eligieron 11 docentes?
+9) ¿Cuál es la moda de los géneros?
+DRAMA COMEDIA CIENCIA SUSPENSO ACCIÓN — género
+FICCIÓN
+2 Enun quiosco, hay 96 alfajores de chocolate, dulce de leche y fruta. FRUTA
+Medir los ángulos del gráfico y calcular cuántos alfajores hay de
+cada sabor.
+DULCE DE
+LECHE
+
+[Página 98]
+Suceso aleatorio
+leo
+Probabilidad simple
+o Un suceso aleatorio es un hecho del cual no se puede anticipar su resultado, ya que
+depende del azar.
+Por ejemplo, cuando se realiza un sorteo o cuando se arroja un dado, no se puede saber con
+anterioridad el número que saldrá, por lo tanto, son sucesos aleatorios.
+e Elespacio muestral son los posibles resultados de un suceso aleatorio.
+Por ejemplo, cuando se arroja un dado, el espacio muestral es 1, 2, 3, 4, 5 y 6.
+Teoría:
+Probabilidad simple
+La probabilidad de que ocurra un suceso aleatorio se define como
+a — Cantidad de casos favorables
+ME = Cantidad de casos posibles
+La probabilidad se puede expresar mediante una fracción o un número decimal.
+Por ejemplo, si se gira la ruleta de colores, la probabilidad de que salga cada color es
+—CASOS FAVORABLE:
+S CASOS FAVORABLES 1
+Hltojo) _ 10 CASOS POSIBLES _ 2 _ pis
+q “Aso FAVORABLE 1
+P(verde) = Too 19 > 0,1
+Plazul) _ 4 CASOS FAVORABLES _ 2 _ 0 4
+10_ casos POSIBLES 5 ! .
+Para hallar el porcentaje de probabilidad, se multiplica el valor decimal por 100.
+Por ejemplo, la probabilidad de que el número sea rojo es del 50%; verde, del 10 %; y azul, del 40%.
+La probabilidad es siempre un número entre 0 y 1. Si la probabilidad es 0, el suceso es imposible;
+y si es 1, el suceso es seguro.
+b) Saber el nombre de la primera persona que entre en un negocio.
+c) Saber qué día será mañana si hoy es lunes.
+d) Saber de qué color será el próximo auto que pase.
+e) Saber cuál va a ser el tanteador de un partido de básquet.
+£) Saber cuántos años voy a tener dentro de veinte años.
+9) Saber de qué palo será una carta que se saque de un mazo mezclado.
+/10, Marcar con una X los sucesos aleatorios.
+a) Saber el número que va a salir en un tiro de ruleta.
+ODOODODOoODO
+
+[Página 99]
+E A
+Observar los papeles y responder.
+a) ¿Cuál es el espacio muestral de los números de
+los papeles?
+AA Escribir el espacio muestral de cada suceso.
+a) El resultado de arrojar una moneda.
+b) El número de una carta que se saca de un mazo
+¿1, Se colocan en una bolsa los siguientes papeles, se los mezcla y se saca uno sin mirar.
+: En a A 1
+b) ¿Y cuál el de los colores de los papeles?
+d) El valor de un billete que se saque de una
+billetera sin mirar.
+e) La terminación de la patente del próximo
+auto que pase.
+c) El signo del zodíaco de una persona elegida al
+azaf.
+£) El color del número que salga en un tiro de
+o ruleta.
+13 ¿ Unir cada suceso con la probabilidad de que ocurra.
+0) Que salga un 5 al arrojar un dado. 2 7
+b) Que la próxima persona que pase sea de céminis, 17]
+c) Sacar una carta española con el número 20, ¡
+3) | Queel último número de un sorteo sea 7. -
+e) Elegir una persona al azar y que mida menos de 5 m.
+14 En una caja, se colocan estos billetes y se saca uno sin mirar.
+Calculen la expresión decimal de la probabilidad de sacar un billete
+a. de $ 100. e. mayor que $ 100.
+b.de $ 200. f. menor que $ 1 000.
+c. de $ 500. £. que no sea de $ 200.
+4,5) En una bolsa, hay más de 12 pero menos de 20 bolitas iguales de color rojo o azul. Si la probabilidad de
+sacar una bolita azul sin mirar es del 75%, ¿cuántas bolitas de cada color hay en la bolsa?
+
+[Página 100]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre conceptos básicos de
+Estadística y Probabilidad
+¡Es momento de la autoevaluación!
+¡Éxitos!
+
+[Página 101]
+1. Un grupo de 20 estudiantes obtuvo las siguientes notas en un examen parcial de Matemática:
+1. Construya la tabla de frecuencias absolutas (f;), relativas (f,) y porcentuales (f,,).
+2. ¿Cuántos estudiantes obtuvieron una nota estrictamente menor que 7?
+3. ¿Qué porcentaje del total de alumnos obtuvo una nota igual o superior a 7?
+2. El siguiente gráfico de barras muestra la cantidad de horas semanales que dedican los estudiantes a realizar
+actividades extracurriculares:
+2hs 4 hs 6hs 8hs
+1. ¿Cuántos estudiantes fueron encuestados en total?
+2. ¿Cuál es la cantidad de horas extracurriculares que registra mayor frecuencia (moda)?
+3. ¿Qué porcentaje de los estudiantes dedica 6 horas semanales a estas actividades?
+3. Una urna contiene 5 bolitas rojas, 8 bolitas azules y 7 bolitas verdes. Se extrae una bolita al azar. Calcule la
+probabilidad de que:
+1. La bolita sea de color azul: P(Azul).
+2. La bolita no sea roja: P(No Roja).
+3. La bolita sea de color amarillo: P(Amarilla).
+4. Se lanzan dos dados no cargados de 6 caras simultáneamente.
+1. Escriba el número total de resultados posibles en el espacio muestral (82).
+2. Calcule la probabilidad de que la suma de los puntos sea igual a 7.
+3. Calcule la probabilidad de que ambos números obtenidos sean pares.
+
+[Página 102]
+5. De un mazo de cartas españolas de 40 naipes (dividido en 4 palos: Espadas, Bastos, Oros y Copas, del 1 al 7
+y del 10 al 12), se extrae una carta al azar. Calcule:
+1. La probabilidad de obtener un as (número 1): P(As).
+2. La probabilidad de obtener una carta que sea de Espadas: P(Espadas).
+3. La probabilidad de obtener una figura (10, 11 o 12) que sea del palo de Oros: P(Figura de Oros).
+Respuestas de la Autoevaluación
+Estadística y Probabilidad +4
+¿Ya la pensaste? Ahora si, mirá la Y
+ió S
+solución KS
+XIII; ASSSSSSS55553555555555555
+Solucionario y Resultados Clave (Para Autocontrol)
+» Ejercicio 1: b) 8 estudiantes obtuvieron nota < 7. c) El 60% obtuvo nota > 7 (12 de 20).
+* Ejercicio 2: a) Total = 10 + 15 + 20 + 5 = 50 estudiantes; b) 6 horas (Mo = 6); c) 20/50 = 40%.
+* Ejercicio 4: a) Total = 36 resultados; b) Suma 7: 6/36 = 1/6 = 0.167; c) Ambos pares: 9/36 = 1/4 = 0.25.
+
+[Página 103]
+ÁLGEBRA
+Introducción al lenguaje algebraico.
+Ecuaciones de primer grado con números
+naturales. Aplicaciones a la resolución de
+problemas geométricos y reales.
+
+[Página 104]
+ECUACIONES +
+El lenguaje coloquial es el que utiliza palabras y el lenguaje simbólico es el que utiliza símbolos.
+Lenguaje coloquial y simbólico
+Si nos encontramos con un cesto de residuos como este, no es necesario que
+diga Reciclables porque el símbolo que tiene ya lo indica; y el color verde,
+también, es un símbolo en sí mismo.
+Los símbolos reemplazan a las palabras (lenguaje coloquial) si se sabe lo que
+representan.
+En Matemática, los símbolos son los números, las operaciones y las relaciones de mayor, menor o igual.
+Lenguaje Lenguaje
+Coloquial Simbólico Coloquial Simbólico
+La suma entre tres y cuatro 3+4 El cubo de cinco 5
+La diferencia entre once y dos 1-2 La raíz cuadrada de nueve 49
+El producto entre seis y cuatro 6.4 El anterior a quince 15-1
+El cociente entre veinte y cinco 20:5 El siguiente de catorce 14 +1
+El triple de ocho 3.8 Siete es mayor que cinco 7>5
+La cuarta parte de cien 100:4 Nueve es igual a nueve 9=9
+Para operar
+con expresiones
+algebraicas escaneá
+el OR o ingresá a
+mandi.com.ar/Xr9c2R
+Asimismo, se utilizan letras que simbolizan a números en general.
+El doble de un número: 2a La tercera parte de un número: c:3
+El siguiente de un número: b +1 El cuadrado de un número: d?
+El triple del anterior de un número: 3(n — 1)
+La mitad de un número aumentado en siete unidades: (m +7) : 2
+Actividades
+Piensen y respondan.
+1. ¿Qué otros cinco símbolos no matemáticos conocen?
+2. ¿Pueden decir qué significa el símbolo * y dar algunos ejemplos donde se use?
+3. ¿Cuántos números distintos suman diez?
+4. ¿Se pueden escribir todos los números cuya diferencia es tres?
+
+[Página 105]
+A) conexion con Lengua DEN
+La comunicación no verbal es el tipo de lenguaje que realizamos,
+muchas veces, sin darnos cuenta con la mirada, la manera de movernos
+o los gestos que hacemos. DS y |
+¿Pueden dar ejemplos de acciones no verbales y decir qué significan? >
+- puan
+6. Coloquen una y en la expresión simbólica correcta.
+a. El doble del siguiente de cinco > R2.(5+[] A |]
+b.El anterior del triple de siete > 30-D[] E | ]
+c. La mitad del siguiente de ocho >  (8-1):2[] A [|]
+d.El anterior del cuadrado de nueve  — (9-1 [] o
+7. Expresen, en lenguaje coloquial, la expresión que no marcaron.
+e.Ena:
+f. Enb:
+8. En E
+h. En d:
+8. Coloquen V (verdadero) o F (falso) según corresponda.
+a.5m-m=5 dir:r=0
+9. Resuelvan correctamente las que son falsas.
+10. Hallen la minima expresión aplicando propiedades.
+a.Ba+a+5a=
+11. Sesabequea+b=15
+y quea-b=3.
+d.1(2a-—1)+8-6a= ¿Qué números son a y b?
+
+[Página 106]
+ECUACIONES CON NÚMEROS NATURALES
+Una ecuación es una igualdad donde hay, por lo menos, un valor desconocido llamado incógnita,
+al que, en general, lo designamos con la letra x.
+Resolver una ecuación es hallar el valor de la incógnita que verifica la igualdad.
+Para resolver una ecuación, se aplica la ley uniforme y la cancelativa.
+2x= 14 Para conocer
+2x:2=14:2 la ley uniforme y la
+x=7 cancelativa escaneá
+el OR o ingresá a
+mandi.com.ar/MPKwMr
+4x:4=36:4 IET =S RUI
+Y para resolver algunas ecuaciones, es necesario aplicar la propiedad distributiva.
+Actividades da Práctica
+Piensen y respondan.
+1. ¿Hay algún número natural que verifique la ecuación 4x = 15?
+2. ¿Y hay alguno que verifique la ecuación x + 1 = x + 3?
+3. ¿Es cierto que cualquier número verifica la ecuación 2X = X + x?
+4. ¿Se puede resolver la ecuación 3(x + 1) + 1 = 10 sin aplicar la propiedad distribntiva?
+
+[Página 107]
+5, Hallen mentalmente y escriban el valor de x en cada ecuación.
+6. Resuelvan las siguientes ecuaciones.
+7. Traduzcan al lenguaje simbólico y hallen el número que cumple con cada condición.
+a. Su siguiente es igual a la tercera parte c. La suma de su doble y su triplo es la cuarta
+de cincuenta y uno. parte de doscientos.
+b.El siguiente de su doble es la quinta parte d.La diferencia entre su séxtuplo y su doble
+de treinta y cinco. es el doble de veintiocho.
+8. Traten de resolver las siguientes ecuaciones.
+¿Qué conclusión sacan de los resultados obtenidos?
+
+[Página 108]
+9. Resuelvan las siguientes ecuaciones.
+[08 conexión con las Ciencias Sociales DY | -
+El Tren a las Nubes es un atractivo turístico de la provincia de Salta. Tiene dos
+recorridos: el primero, hasta San Antonio de los Cobres, es de 196 km; y
+el segundo, hasta el viaducto La Polvorilla.
+El primer recorrido es el cuádruplo, del segundo aumentado en 28 km.
+¿Pueden plantear la ecuación y calcular la distancia del segundo recorrido?
+11. Traduzcan al lenguaje simbólico y hallen el número que cumple con cada condición.
+a. El triple de su siguiente es cincuenta y siete. b.El doble de su anterior es sesenta y ocho.
+12. Busquen una manera de resolver la ecuación (7x — 1):4=x +5.
+
+[Página 109]
+13. Planteen la ecuación, resuélvanla y respondan.
+a. El triple del anterior de un número es igual  d.El séxtuplo del siguiente de un número es
+al número aumentado en trece. ¿De qué igual a su triple aumentado en dieciocho.
+número se trata? ¿Cuál es el número?
+b.El doble de la edad que tendrá Esteban e. En un rectángulo, la base es 6 cm más larga
+dentro de siete años es cuarenta y seis. que la altura; y su perímetro es de 32
+¿Qué edad tiene ahora? cm. ¿Cuánto mide la base y la altura del
+rectángulo?
+Cc. El cuádruplo del anterior de un númeroes  f. Si se disminuye en 7 cm los lados de un
+igual al doble de su siguiente aumentado en cuadrado, su perímetro es de 36 cm. ¿Cuál
+doce. ¿Cuál es el número? era el perímetro original del cuadrado?
+7x-15cm
+14. Calculen el perímetro del cuadrado.
+15. El perímetro del triángulo isósceles verde es 59 cm, y cada lado
+igual es 4 cm mayor que el lado desigual.
+Calculen la longitud de cada lado del triángulo.
+3x +2 cm
+
+[Página 110]
+ECUACIONES CON POTENCIAS Y RAICES
+Para resolver ecuaciones con potencias y raíces, hay que tener en cuenta que la ley uniforme
+también se aplica a la potenciación y radicación con los números naturales.
+Además, hay que aplicar dos propiedades de la potenciación y radicación que se cumplen para
+los números naturales (N).
+Ya”=a AaeN
+Otros ejemplos con ecuaciones más complejas:
+hcividades da Práctica
+Piensen y respondan.
+1. ¿Pueden calcular mentalmente el valor de x en la ecuación x* = 216?
+2. ¿Y el valor de x en la ecuación JX = 20?
+3. ¿Existe un valor exacto de x que verifique la ecuación x? = 607
+4. ¿Y existe un valor de a para que la ecuación yx =a no tenga un valor exacto?
+
+[Página 111]
+Hallen mentalmente el valor de x en cada ecuación. 4
+Resuelvan las siguientes ecuaciones.
+Traduzcan al lenguaje simbólico y hallen el número que cumple con cada condición.
+a. El doble del cubo de su siguiente es doscientos cincuenta.
+b. La raíz cuadrada del cuádruplo de su anterior es seis.
+Planteen y calculen de qué número se trata.
+El producto de un número y su siguiente, disminuido en ocho unidades, es igual al anterior
+de su cuadrado.
+
+[Página 112]
+Bueno, ahora vamos a ver qué tanto
+aprendiste sobre los conceptos básicos de
+Álgebra
+¡Es momento de la autoevaluación!
+¡Éxitos!
+
+[Página 113]
+Autoevaluación de
+Álgebra
+1. Expresen en lenguaje simbólico y resuelvan.
+a. La diferencia entre catorce y nueve.
+b. El siguiente de treinta y siete.
+c. El producto entre once y cuatro.
+d.El cubo de siete.
+e.El cociente entre sesenta y doce.
+f. La quinta parte de ochenta.
+g. La raíz cúbica de mil.
+h. El cuádruplo de diecisiete.
+2. Expresen en lenguaje simbólico.
+a. El anterior del triple de un número.
+b. El doble del siguiente de un número.
+c. La mitad del cubo de un número.
+d.El siguiente del cuadrado de un número.
+e. La suma de tres números consecutivos.
+f. La diferencia entre un número y su mitad.
+3. Hallen la mínima expresión.
+4. Resuelvan mentalmente cada ecuación.
+x mi
+h.Yx+2=3
+5. Losnúmeros A y B son consecutivos,
+y se sabe que A + 2B = B + 17.
+¿Cuáles son los números?
+6. Resuelvan las siguientes ecuaciones.
+7. Planteen la ecuación y resuelvan.
+a. La suma de dos números consecutivos es
+noventa y uno. ¿Cuáles son los números?
+b.El triple de la edad que tenía Santiago
+hace dos años era cincuenta y siete.
+¿Qué edad tiene ahora?
+c. Si a un número se lo aumenta en ocho
+unidades, se multiplica por siete, se le
+restan seis y se obtiene ciento cincuenta
+y cinco, ¿cuál es el número?
+d.Camila tiene 6 años más que Federico y
+la suma de sus edades es treinta y dos.
+¿Qué edad tiene cada uno?
+e. La suma de tres números consecutivos es
+setenta y dos. ¿Cuáles son los números?
+f. Nicolás pensó un número, lo dividió
+por?7, al resultado le sumó 7, a la suma
+la multiplicó por 7 y obtuvo 777. ¿Qué
+número pensó?
+
+[Página 114]
+JA *On.pP y»
+Qe op 39
+JRADADJO'»
+Respuestas de la Autoevaluación
+x—x:2
+RRE RR RI RRA
+Álgebra
+¿Ya la pensaste? Ahora si, mirá la
+solución
+5. Respuesta:
+A=8yB=9 a. x=8
+b.x=5
+Cc. x=7
+¡etctaciones Mesa? e. x=13
+Doro básicos de f. x=9
+¡oran trajo! 6 g. x=10
+Jj x=5
+a. Sea z el primer número, entonces el siguiente es x + 1
+Ecuación: x + (1 +1) = 91
+Respuesta: 45 y 46
+b. Sea zx la edad actual de Santiago
+Hace 2 años tenía x — 2
+Respuesta: 21 años
+c. Sea zx el número
+Respuesta: 15
+d. Sea z la edad de Federico, entonces Camila tiene x + 6
+Ecuación: x + (a +6) = 32
+Respuesta: Federico 13 años, Camila 19 años
+e. Sea z el primer número: 2,1 + 1,1 +2
+Respuesta: 23, 24 y 25

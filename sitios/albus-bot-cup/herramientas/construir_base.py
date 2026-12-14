@@ -6,7 +6,7 @@
 #      python3 herramientas/construir_base.py
 #
 #  Lee:
-#    herramientas/textos/indice.tsv      lista de cuadernillos (archivo<TAB>título)
+#    herramientas/textos/indice.tsv      lista de cuadernillos (archivo<TAB>título[<TAB>año])
 #    herramientas/textos/*.txt           texto de cada cuadernillo (exportado de Google Docs)
 #    herramientas/textos/sintesis_cuadernillos_anuales.txt
 #    netlify/functions/chat/instrucciones/albus.md
@@ -17,6 +17,8 @@
 #  Para sumar un cuadernillo nuevo: exportalo como texto (.txt),
 #  guardalo en herramientas/textos/, agregá una línea en indice.tsv
 #  con el formato "archivo.txt<TAB>CUP-1A-10 · Título" y volvé a correr el script.
+#  Para los cuadernillos anuales escaneados se usa herramientas/ocr_cuadernillo.py,
+#  que deja el texto con marcas [Página N] para que Albus pueda citar la página.
 # ============================================================
 import json
 import os
@@ -74,14 +76,19 @@ with open(os.path.join(TEXTOS, "indice.tsv"), encoding="utf-8") as f:
     for linea in f:
         if not linea.strip():
             continue
-        archivo, titulo = linea.rstrip("\n").split("\t")
-        anio = "1" if "-1A-" in titulo else "2" if "-2A-" in titulo else ""   # año según el código
+        columnas = linea.rstrip("\n").split("\t")
+        archivo, titulo = columnas[0], columnas[1]
+        # Año: tercera columna (si está) o según el código del título (CUP-1A / CUP-2A)
+        if len(columnas) > 2 and columnas[2].strip():
+            anio = columnas[2].strip()
+        else:
+            anio = "1" if "-1A-" in titulo else "2" if "-2A-" in titulo else ""
         with open(os.path.join(TEXTOS, archivo), encoding="utf-8", errors="ignore") as g:
             texto = limpiar(g.read())
         for p in fragmentar(texto):
             fragmentos.append({
                 "inst": "cup", "tipo": "cuadernillo", "anio": anio,
-                "fuente": f"Cuadernillo {titulo}",
+                "fuente": titulo if titulo.startswith("Cuadernillo") else f"Cuadernillo {titulo}",
                 "texto": p,
                 "etiquetas": f"cuadernillo {anio}.º año",
             })

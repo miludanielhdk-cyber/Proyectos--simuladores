@@ -8,8 +8,9 @@
 //  Variables de entorno (Netlify > Site configuration > Environment variables):
 //    GEMINI_API_KEY   (obligatoria) clave de Google AI Studio
 //    CODIGO_DOCENTE   (recomendada) código que deben ingresar los docentes
-//    GEMINI_MODEL     (opcional)    por defecto: gemini-flash-latest, con "pensamiento"
-//                                   corto y respaldo automático en gemini-flash-lite-latest
+//    GEMINI_MODEL     (opcional)    por defecto: gemini-flash-lite-latest (rápido). Si se elige
+//                                   otro (p. ej. gemini-flash-latest), usa "pensamiento" corto y,
+//                                   si tarda más de 20 s, responde con gemini-flash-lite-latest
 // ============================================================
 
 import { INSTITUCIONES } from "./conocimiento.mjs";
@@ -25,8 +26,9 @@ const MODOS_POR_PERFIL = {
 };
 
 // ---------- Modelos y tiempos ----------
-const MODELO_PRINCIPAL = "gemini-flash-latest";       // más completo (razona mejor)
-const MODELO_RESPALDO = "gemini-flash-lite-latest";   // más rápido, se usa si el principal tarda
+const MODELO_PRINCIPAL = "gemini-flash-lite-latest";  // rápido (1 a 3 s). Con gemini-flash-latest
+                                                     // las respuestas tardaban 17 a 22 s en el plan gratuito.
+const MODELO_RESPALDO = "gemini-flash-lite-latest";   // se usa si el modelo elegido en GEMINI_MODEL tarda
 const LIMITE_PRINCIPAL_MS = 20000;  // tiempo máximo de espera del modelo principal
 const LIMITE_RESPALDO_MS = 8000;    // tiempo máximo del respaldo (en total, menos de 30 s)
 

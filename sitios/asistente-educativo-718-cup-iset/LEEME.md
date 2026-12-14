@@ -39,7 +39,7 @@ netlify.toml                                 configuración de Netlify
 3. **Site configuration → Environment variables**, agregar:
    - `GEMINI_API_KEY` = la clave de Google AI Studio (obligatoria).
    - `CODIGO_DOCENTE` = un código para docentes, por ejemplo `docente2026` (recomendado; si no se carga, cualquiera puede entrar como docente).
-   - `GEMINI_MODEL` = opcional; por defecto `gemini-flash-latest` con "pensamiento" corto. Si tarda más de 20 s, la función responde automáticamente con `gemini-flash-lite-latest` (las funciones de Netlify se cortan a los 30 s).
+   - `GEMINI_MODEL` = opcional; por defecto `gemini-flash-lite-latest`, que responde en 1 a 3 s. Con `gemini-flash-latest` (más completo) las respuestas tardaban de 17 a 22 s; si se elige ese, usa "pensamiento" corto y, si tarda más de 20 s, responde automáticamente con `gemini-flash-lite-latest` (las funciones de Netlify se cortan a los 30 s).
 4. **Deploys → Trigger deploy**. Listo: se comparte el enlace del sitio.
 
 ## Actualizar la información

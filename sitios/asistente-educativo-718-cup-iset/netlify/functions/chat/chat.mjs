@@ -8,7 +8,8 @@
 //  Variables de entorno (Netlify > Site configuration > Environment variables):
 //    GEMINI_API_KEY   (obligatoria) clave de Google AI Studio
 //    CODIGO_DOCENTE   (recomendada) código que deben ingresar los docentes
-//    GEMINI_MODEL     (opcional)    por defecto: gemini-flash-latest
+//    GEMINI_MODEL     (opcional)    por defecto: gemini-flash-latest, con "pensamiento"
+//                                   corto y respaldo automático en gemini-flash-lite-latest
 // ============================================================
 
 import { INSTITUCIONES } from "./conocimiento.mjs";
@@ -22,6 +23,45 @@ const MODOS_POR_PERFIL = {
   estudiante: ["tutor", "info"],
   docente: ["tutor", "info", "docente"],
 };
+
+// ---------- Modelos y tiempos ----------
+const MODELO_PRINCIPAL = "gemini-flash-latest";       // más completo (razona mejor)
+const MODELO_RESPALDO = "gemini-flash-lite-latest";   // más rápido, se usa si el principal tarda
+const LIMITE_PRINCIPAL_MS = 20000;  // tiempo máximo de espera del modelo principal
+const LIMITE_RESPALDO_MS = 8000;    // tiempo máximo del respaldo (en total, menos de 30 s)
+
+// Pide a Gemini un "pensamiento" corto para que responda rápido.
+// Los modelos nuevos usan thinkingLevel y los anteriores thinkingBudget;
+// si un modelo no acepta una opción (error 400), se prueba la siguiente.
+const OPCIONES_PENSAMIENTO = [{ thinkingLevel: "low" }, { thinkingBudget: 512 }, null];
+
+// Hace la consulta a Gemini. Devuelve la respuesta (Response) o null si se agotó el tiempo.
+async function consultarGemini(clave, modelo, instrucciones, historial, temperatura, limiteMs) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`;
+  const fin = Date.now() + limiteMs;
+  const opciones = /lite/.test(modelo) ? [null] : OPCIONES_PENSAMIENTO;
+  let r = null;
+  for (const pensamiento of opciones) {
+    const restante = fin - Date.now();
+    if (restante <= 500) return null;
+    const generationConfig = { temperature: temperatura, maxOutputTokens: 4096 };
+    if (pensamiento) generationConfig.thinkingConfig = pensamiento;
+    try {
+      r = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": clave },
+        body: JSON.stringify({ systemInstruction: { parts: [{ text: instrucciones }] }, contents: historial, generationConfig }),
+        signal: AbortSignal.timeout(restante),
+      });
+    } catch (e) {
+      if (e && (e.name === "TimeoutError" || e.name === "AbortError")) return null;
+      throw e;
+    }
+    if (r.status !== 400 || !pensamiento) return r;   // solo se reintenta si la opción de pensamiento fue rechazada
+    console.error("Gemini rechazó", JSON.stringify(pensamiento), "en", modelo, ":", (await r.text()).slice(0, 300));
+  }
+  return r;
+}
 
 function responder(status, datos) {
   return new Response(JSON.stringify(datos), {
@@ -163,20 +203,24 @@ export default async (req) => {
   const ultimo = delUsuario[delUsuario.length - 1];
   const consulta = `${ultimo} ${ultimo} ${delUsuario[delUsuario.length - 2] || ""}`;
 
-  const modelo = process.env.GEMINI_MODEL || "gemini-flash-latest";
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`;
+  const modelo = process.env.GEMINI_MODEL || MODELO_PRINCIPAL;
+  const instrucciones = armarInstrucciones(institucion, inst, perfil, modo, consulta);
+  const temperatura = modo === "info" ? 0.1 : 0.4;
 
   try {
-    const r = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": clave },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: armarInstrucciones(institucion, inst, perfil, modo, consulta) }] },
-        contents: historial,
-        generationConfig: { temperature: modo === "info" ? 0.1 : 0.4, maxOutputTokens: 4096 },
-      }),
-    });
+    // 1) Modelo principal con "pensamiento" corto (más rápido). Si tarda demasiado,
+    //    se corta a los LIMITE_PRINCIPAL_MS y se responde con el modelo rápido de respaldo,
+    //    para no superar el tiempo máximo de las funciones de Netlify (30 s).
+    let r = await consultarGemini(clave, modelo, instrucciones, historial, temperatura, LIMITE_PRINCIPAL_MS);
+    if ((r === null || (!r.ok && r.status !== 429)) && modelo !== MODELO_RESPALDO) {
+      if (r !== null) console.error("Error de Gemini (modelo principal):", r.status, await r.text());
+      else console.error("El modelo principal superó el tiempo límite; se usa el de respaldo.");
+      r = await consultarGemini(clave, MODELO_RESPALDO, instrucciones, historial, temperatura, LIMITE_RESPALDO_MS);
+    }
 
+    if (r === null) {
+      return responder(504, { error: "El asistente tardó demasiado en responder. Probá de nuevo." });
+    }
     if (r.status === 429) {
       return responder(429, { error: "Se alcanzó el límite de consultas por el momento. Probá de nuevo en unos minutos." });
     }

@@ -39,7 +39,7 @@ netlify.toml                                 configuración de Netlify
 3. **Site configuration → Environment variables**, agregar:
    - `GEMINI_API_KEY` = la clave de Google AI Studio (obligatoria).
    - `CODIGO_DOCENTE` = un código para docentes, por ejemplo `docente2026` (recomendado; si no se carga, cualquiera puede entrar como docente).
-   - `GEMINI_MODEL` = opcional; por defecto `gemini-flash-latest`.
+   - `GEMINI_MODEL` = opcional; por defecto `gemini-flash-latest` con "pensamiento" corto. Si tarda más de 20 s, la función responde automáticamente con `gemini-flash-lite-latest` (las funciones de Netlify se cortan a los 30 s).
 4. **Deploys → Trigger deploy**. Listo: se comparte el enlace del sitio.
 
 ## Actualizar la información
@@ -56,6 +56,9 @@ Excluidos por presentar errores o estar incompletos: Calendario Académico 2026,
 Escuela 718 y CUP: 32 cuadernillos del estudiante (16 por institución) de 1.º y 3.º (718) y 1.º y 2.º (CUP).
 
 ## Cuidados
+
+- Claves de Gemini: desde mayo de 2026, AI Studio entrega claves que empiezan con `AQ.`; funcionan igual que las viejas `AIza...`.
+- No incluir el archivo `.env` en zips ni en GitHub: contiene la clave.
 
 - Plan gratuito de Gemini: tiene límite de consultas y Google puede usar las conversaciones para mejorar sus productos. Por eso la página pide no escribir datos personales.
 - Si el uso crece, conviene activar facturación en Google AI Studio y poner un tope de gasto.

@@ -94,6 +94,11 @@
   .acciones-voz button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:9px 16px;font:inherit;font-size:.85rem;cursor:pointer}
   .acciones-voz button.principal{background:linear-gradient(135deg,#7c3aed,#06b6d4);border:none;font-weight:600;padding:12px 26px;font-size:1rem;box-shadow:0 0 22px rgba(56,189,248,.45)}
   .sin-voz{font-size:.8rem;color:#fbbf24;text-align:center;max-width:520px}
+  .ajustes-voz{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center;font-size:.8rem;color:#cbd5e1}
+  .ajustes-voz label{display:flex;align-items:center;gap:6px}
+  .ajustes-voz select{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;
+       padding:6px 10px;font:inherit;font-size:.8rem;max-width:210px}
+  .ajustes-voz option{color:#111}
 </style>
 </head>
 <body>
@@ -178,6 +183,16 @@
     <button class="principal" id="voz-hablar">🎙️ Hablar</button>
     <button id="voz-callar">⏹️ Detener</button>
     <button id="voz-repetir">🔁 Repetir respuesta</button>
+  </div>
+  <div class="ajustes-voz" aria-label="Ajustes de la voz">
+    <label>Velocidad
+      <select id="voz-velocidad">
+        <option value="0.8">Lenta</option>
+        <option value="normal">Normal</option>
+        <option value="1.15">Rápida</option>
+      </select></label>
+    <label>Voz
+      <select id="voz-elegida"><option value="">Automática</option></select></label>
   </div>
   <div class="sin-voz oculto" id="sin-voz">Este navegador no permite dictar por voz. Probá con Google Chrome o Microsoft Edge (en computadora o Android). Igual podés escuchar las respuestas.</div>
 </div>
@@ -412,8 +427,29 @@ function paraVoz(t){
 }
 
 // ---- Síntesis de voz ----
+// Velocidad y tono propios de este asistente; cada dispositivo recuerda la velocidad y la voz elegidas.
+const VOZ_BASE = { velocidad: 0.95, tono: 1.0 };
+const CLAVE_AJUSTES = "asistente_ajustes_voz";
+const ajustesVoz = { velocidad: "normal", voz: "" };
+try { Object.assign(ajustesVoz, JSON.parse(localStorage.getItem(CLAVE_AJUSTES) || "{}")); } catch (e) {}
+function guardarAjustesVoz(){ try { localStorage.setItem(CLAVE_AJUSTES, JSON.stringify(ajustesVoz)); } catch (e) {} }
+function velocidadVoz(){ return ajustesVoz.velocidad === "normal" ? VOZ_BASE.velocidad : parseFloat(ajustesVoz.velocidad); }
+function vocesEspanol(){ return speechSynthesis.getVoices().filter(v => v.lang.replace("_","-").toLowerCase().startsWith("es")); }
+// Llena la lista de voces en español que tiene este dispositivo
+function cargarListaVoces(){
+  const sel = $("voz-elegida"); if (!sel || !("speechSynthesis" in window)) return;
+  const voces = vocesEspanol();
+  sel.innerHTML = '<option value="">Automática</option>' + voces.map(v =>
+    `<option value="${v.name.replace(/"/g, "&quot;")}">${v.name.replace(/</g, "&lt;")} (${v.lang})</option>`).join("");
+  sel.value = voces.some(v => v.name === ajustesVoz.voz) ? ajustesVoz.voz : "";
+  $("voz-velocidad").value = ajustesVoz.velocidad;
+}
 function elegirVoz(lang){
   const voces = speechSynthesis.getVoices();
+  if (lang.startsWith("es") && ajustesVoz.voz){
+    const elegida = voces.find(v => v.name === ajustesVoz.voz);
+    if (elegida) return elegida;
+  }
   const base = lang.slice(0,2);
   const orden = base === "es" ? ["es-AR","es-US","es-419","es-MX","es-ES","es"] : ["en-US","en-GB","en"];
   for (const o of orden){
@@ -438,7 +474,7 @@ function hablar(texto){
   const frases = limpio.match(/[^.!?¿¡:;]+[.!?:;]*/g) || [limpio];   // de a frases: Chrome corta textos largos
   frases.forEach((f, i) => {
     const u = new SpeechSynthesisUtterance(f.trim());
-    u.lang = lang; u.rate = 1.0; u.pitch = 1.0;
+    u.lang = lang; u.rate = velocidadVoz(); u.pitch = VOZ_BASE.tono;
     const v = elegirVoz(lang); if (v) u.voice = v;
     if (i === 0) u.onstart = () => { voz.hablando = true; actualizarEstado(); };
     if (i === frases.length - 1){ u.onend = u.onerror = () => { voz.hablando = false; actualizarEstado(); }; }
@@ -449,7 +485,13 @@ function detenerVoz(){
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   voz.hablando = false; actualizarEstado();
 }
-if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices();
+if ("speechSynthesis" in window){
+  speechSynthesis.onvoiceschanged = cargarListaVoces;
+  cargarListaVoces();
+  // Al cambiar la velocidad o la voz, se guarda y se escucha una frase de prueba
+  $("voz-velocidad").addEventListener("change", e => { ajustesVoz.velocidad = e.target.value; guardarAjustesVoz(); hablar("Hola, así suena mi voz."); });
+  $("voz-elegida").addEventListener("change", e => { ajustesVoz.voz = e.target.value; guardarAjustesVoz(); hablar("Hola, así suena mi voz."); });
+}
 
 // ---- Nivel del micrófono (para el ecualizador real) ----
 async function abrirMicrofono(){
@@ -530,7 +572,7 @@ function abrirModoVoz(){
   $("voz-hablar").classList.toggle("oculto", !Reconocimiento);
   $("voz-dialogo").innerHTML = "";
   $("modo-voz").classList.remove("oculto");
-  actualizarEstado(); animar();
+  cargarListaVoces(); actualizarEstado(); animar();
 }
 function cerrarModoVoz(){
   voz.abierto = false;

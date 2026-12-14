@@ -58,3 +58,4 @@ Al guardar cambios en GitHub, Netlify vuelve a publicar solo.
 ## Cambios
 
 - 14/12/2026: primera publicación con la clave de Gemini (plan Personal de Netlify).
+- 14/12/2026: voz propia de Albus (velocidad 0,92 y tono 1,15) y selectores de velocidad (lenta, normal, rápida) y de voz en español en el modo voz; cada dispositivo recuerda lo elegido.

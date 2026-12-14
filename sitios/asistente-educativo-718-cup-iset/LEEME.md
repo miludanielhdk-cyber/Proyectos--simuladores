@@ -66,3 +66,4 @@ Escuela 718 y CUP: 32 cuadernillos del estudiante (16 por institución) de 1.º 
 ## Cambios
 
 - Dic 2026: arreglo del modo voz en Android (en celulares no se abre el micrófono dos veces y, si Chrome no marca la frase como final, se envía el último texto reconocido).
+- Dic 2026: voz con velocidad 0,95 y selectores de velocidad (lenta, normal, rápida) y de voz en español en el modo voz; cada dispositivo recuerda lo elegido.

@@ -62,3 +62,7 @@ Escuela 718 y CUP: 32 cuadernillos del estudiante (16 por institución) de 1.º 
 
 - Plan gratuito de Gemini: tiene límite de consultas y Google puede usar las conversaciones para mejorar sus productos. Por eso la página pide no escribir datos personales.
 - Si el uso crece, conviene activar facturación en Google AI Studio y poner un tope de gasto.
+
+## Cambios
+
+- Dic 2026: arreglo del modo voz en Android (en celulares no se abre el micrófono dos veces y, si Chrome no marca la frase como final, se envía el último texto reconocido).

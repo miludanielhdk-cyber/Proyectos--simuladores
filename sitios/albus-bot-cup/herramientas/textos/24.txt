@@ -1,0 +1,381 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Comodoro en datos
+Secuencia didáctica: estadística, del dato al gráfico
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Unidad 5: Probabilidad y Estadística
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos, no solo el resultado: así podemos ver cómo pensaste.
+* Controlá siempre: las f suman el total, las fr suman 1, los porcentajes suman 100 % y los ángulos, 360°.
+* Usá el constructor de gráficos del sitio del curso para revisar tus cálculos.
+Clase 1: ¿Qué nos cuentan los datos?
+Presentar el método estadístico y distinguir población y muestra.
+Actividad 1. Estas son las etapas de una investigación estadística, pero están desordenadas. Escribí las letras en el orden correcto.
+a) Analizar e interpretar los resultados. b) Recolectar los datos. c) Plantear la pregunta o problema. d) Organizar los datos en tablas y gráficos. e) Comunicar las conclusiones.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. En cada estudio, indicá cuál es la población y cuál es la muestra.
+a) Para saber cuántas horas por día usan el celular los 180 estudiantes de 2.º año de una escuela de Comodoro, se encuesta a 45 elegidos al azar.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un parque eólico tiene 40 aerogeneradores. Para estimar cuántas horas por día funcionan, se registran los datos de 10 de ellos.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Para controlar el cloro del agua de una pileta, se analiza un frasco de agua. ¿Por qué no se analiza toda el agua?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Una vuelta más: ¿es buena la muestra?
+Para saber qué deporte prefieren los estudiantes de una escuela, se pregunta solo a quienes salen del entrenamiento de básquet. ¿Qué problema tiene esta muestra? Proponé una forma mejor de elegirla.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Variables: ¿qué medimos?
+Clasificar variables en cualitativas y cuantitativas discretas y continuas.
+Actividad 1. Clasificá cada variable: cualitativa, cuantitativa discreta o cuantitativa continua.
+Variable
+	Tipo de variable
+	Color de ojos
+	 
+	Cantidad de hermanos
+	 
+	Estatura
+	 
+	Medio de transporte para ir a la escuela
+	 
+	Velocidad del viento
+	 
+	Cantidad de mensajes recibidos en un día
+	 
+	Temperatura máxima del día
+	 
+	Barrio donde vive
+	 
+	Actividad 2. Para cada pregunta de encuesta, escribí la variable, su tipo y dos valores posibles.
+a) ¿Cuántos libros leíste este año?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto tiempo tardás en llegar a la escuela?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué orientación te gustaría elegir en el ciclo superior?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Dinámicamente: con tu grupo, escribí tres preguntas para una encuesta al curso: una con variable cualitativa, una con variable discreta y una con variable continua.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Del dato a la tabla
+Organizar datos en tablas de frecuencia absoluta e interpretarlas.
+Actividad 1. Se preguntó a 25 estudiantes cuántos hermanos tienen. Estas fueron las respuestas: 1, 2, 0, 1, 3, 2, 1, 1, 4, 2, 0, 1, 2, 3, 1, 0, 2, 1, 2, 4, 1, 3, 2, 0, 1. Completá la tabla.
+Cantidad de hermanos
+	Frecuencia absoluta (f)
+	0
+	 
+	1
+	 
+	2
+	 
+	3
+	 
+	4
+	 
+	Total
+	 
+	Actividad 2. Respondé con la tabla anterior.
+a) ¿Cuántos estudiantes tienen 2 hermanos o más?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos tienen menos de 2 hermanos?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué cantidad de hermanos es la más frecuente?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Se encuestó a 40 estudiantes sobre el medio de transporte que usan para ir a la escuela. Completá el dato que falta y explicá cómo lo calculaste.
+Medio de transporte
+	f
+	Colectivo
+	16
+	Auto
+	12
+	A pie
+	 
+	Bicicleta
+	4
+	Total
+	40
+	______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio.
+Durante 30 días se registró el viento en Comodoro: 6 días fueron de viento leve; los días de viento moderado fueron el doble que los de viento fuerte. ¿Cuántos días hubo de cada tipo? Planteá una ecuación.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Frecuencia relativa y porcentual
+Calcular frecuencias relativas y porcentuales, y usarlas para comparar muestras de distinto tamaño.
+Actividad 1. Completá la tabla de la encuesta sobre el medio de transporte (40 estudiantes). Escribí fr como fracción irreducible y como decimal.
+Medio de transporte
+	f
+	fr (fracción)
+	fr (decimal)
+	%
+	Colectivo
+	16
+	 
+	 
+	 
+	Auto
+	12
+	 
+	 
+	 
+	A pie
+	8
+	 
+	 
+	 
+	Bicicleta
+	4
+	 
+	 
+	 
+	Total
+	40
+	 
+	 
+	 
+	Actividad 2. Completá la tabla de la cantidad de hermanos (25 estudiantes).
+Cantidad de hermanos
+	f
+	fr (decimal)
+	%
+	0
+	4
+	 
+	 
+	1
+	9
+	 
+	 
+	2
+	7
+	 
+	 
+	3
+	3
+	 
+	 
+	4
+	2
+	 
+	 
+	Total
+	25
+	 
+	 
+	Actividad 3. Respondé y justificá con cálculos.
+a) En 2.º A, 9 de los 30 estudiantes van en colectivo; en 2.º B, 10 de los 40. ¿En qué curso es mayor la proporción de estudiantes que viajan en colectivo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Por qué la suma de las frecuencias relativas siempre es 1?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más.
+a) En una encuesta a 60 estudiantes, el 35 % eligió Humanidades como orientación preferida. ¿Cuántos estudiantes son?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) En otra encuesta, 18 personas representan el 45 % del total. ¿Cuántas personas se encuestaron?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Gráficos de barras (y gráficos que engañan)
+Construir e interpretar gráficos de barras y analizar críticamente su escala.
+Actividad 1. El gráfico muestra los días con ráfagas de más de 60 km/h registrados en una estación meteorológica de Comodoro (datos ilustrativos). Respondé.
+🖼️ Gráfico de barras: septiembre 6 días, octubre 12, noviembre 9 y diciembre 3 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿En qué mes hubo más días con ráfagas fuertes? ¿Cuántos?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos días con ráfagas fuertes hubo en total en los cuatro meses?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué porcentaje de esos días corresponde a noviembre?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Cuántas veces más días hubo en octubre que en diciembre?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. En papel cuadriculado, construí el gráfico de barras de la tabla de cantidad de hermanos (clase 3). No te olvides del título, del nombre de los ejes y de la escala.
+______________________________________________________________________
+Actividad 3. Gráficos que engañan. Dos medios publicaron el resultado de una votación entre las propuestas A (52 votos) y B (48 votos). Observá los dos gráficos.
+🖼️ Dos gráficos de barras con los mismos datos: uno con el eje desde 0 y otro con el eje desde 46 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) En el gráfico 2, el eje vertical empieza en 46. ¿Cuántas veces más alta se ve la barra A que la barra B?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántas veces más votos tuvo A que B en realidad? Expresalo como decimal.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál de los dos gráficos representa mejor los datos? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Gráficos circulares: ángulos que cuentan
+Construir gráficos circulares calculando el ángulo central (fr · 360°) y operar con ángulos en el sistema sexagesimal.
+Actividad 1. Calculá el ángulo central de cada sector para la encuesta de transporte y construí el gráfico circular con transportador.
+Medio de transporte
+	fr
+	Ángulo central (fr · 360°)
+	Colectivo
+	0,4
+	 
+	Auto
+	0,3
+	 
+	A pie
+	0,2
+	 
+	Bicicleta
+	0,1
+	 
+	Total
+	1
+	 
+	Actividad 2. Se preguntó a 60 estudiantes qué orientación les gustaría elegir. Completá la tabla y construí el gráfico circular.
+Orientación
+	f
+	fr
+	%
+	Ángulo central
+	Energías Renovables
+	27
+	 
+	 
+	 
+	Humanidades
+	18
+	 
+	 
+	 
+	Comunicación
+	15
+	 
+	 
+	 
+	Total
+	60
+	 
+	 
+	 
+	Actividad 3. Ángulos con minutos. Calculá el ángulo central de cada sector para la tabla de hermanos y expresalo en grados y minutos. Después sumá los cinco ángulos en el sistema sexagesimal y verificá que dan 360°.
+Cantidad de hermanos
+	fr
+	Ángulo (decimal)
+	Ángulo (° y ′)
+	0
+	0,16
+	 
+	 
+	1
+	0,36
+	 
+	 
+	2
+	0,28
+	 
+	 
+	3
+	0,12
+	 
+	 
+	4
+	0,08
+	 
+	 
+	Suma de los ángulos:
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: del gráfico a la tabla.
+En un gráfico circular sobre la fuente de energía preferida por 72 personas, el sector «eólica» mide 150° y el sector «solar», 120°. El resto corresponde a «otras». ¿Cuántas personas eligieron cada opción?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Mini investigación: nuestro curso en datos
+Aplicar el método estadístico completo con datos reales del curso y comunicar conclusiones.
+Actividad 1. Plan de la investigación. Completá con tu grupo.
+a) Pregunta de la encuesta:
+______________________________________________________________________
+b) Población y muestra:
+______________________________________________________________________
+c) Variable y tipo de variable:
+______________________________________________________________________
+Actividad 2. Completá la tabla con los datos de tu grupo (agregá filas si hace falta).
+Valor de la variable
+	f
+	fr
+	%
+	Ángulo central
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	Total
+	 
+	1
+	100 %
+	360°
+	Actividad 3. ¿Qué gráfico conviene? Respondé y justificá.
+a) Para mostrar cómo se reparte el total del curso entre los medios de transporte.
+______________________________________________________________________
+______________________________________________________________________
+b) Para comparar la cantidad de días ventosos de cada mes.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Se puede hacer un gráfico circular con las temperaturas máximas de cada día de una semana? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Escribí dos conclusiones de tu investigación usando porcentajes.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario · Ciclo lectivo 2026

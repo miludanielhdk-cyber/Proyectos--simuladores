@@ -1,0 +1,332 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Comodoro bajo cero
+Secuencia didáctica: números enteros — orden, recta numérica, adición y sustracción
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Unidad 1 · Números enteros
+	Duración
+	8 clases (módulos de 80 minutos)
+	Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos, no solo el resultado, e interpretá siempre el signo («−3 significa…»).
+* Si dudás, dibujá una recta numérica: los positivos avanzan a la derecha y los negativos, a la izquierda.
+* Cuando aparezca un − delante de un paréntesis, cambiá el signo de TODOS los términos de adentro.
+Clase 1: Números con signo en Comodoro
+Reconocer situaciones que requieren números negativos y escribirlas con enteros.
+Actividad 1. Escribí con un número entero cada situación.
+a) Una temperatura de 4 grados bajo cero
+______________________________________________________________________
+b) Un buzo a 12 m de profundidad
+______________________________________________________________________
+c) El 5.º piso de un edificio
+______________________________________________________________________
+d) El 2.º subsuelo de un estacionamiento
+______________________________________________________________________
+e) Una deuda de 800 pesos
+______________________________________________________________________
+f) Un depósito de 350 pesos
+______________________________________________________________________
+Actividad 2. Observá el perfil desde el cerro hasta el fondo del mar y completá la tabla con la altura de cada punto respecto del nivel del mar.
+🖼️ Perfil esquemático: punto A en el mirador a 150 m, B en un barrio a 40 m, C en la costanera a 5 m, D un buzo a 15 m bajo el nivel del mar y E el fondo a 38 m bajo el nivel del mar (la figura está en el cuadernillo Word y en el sitio del curso)
+Punto
+	Lugar
+	Altura (m)
+	A
+	Mirador del cerro
+	 
+	B
+	Barrio
+	 
+	C
+	Costanera
+	 
+	D
+	Buzo
+	 
+	E
+	Fondo del mar
+	 
+	¿Qué punto está más cerca del nivel del mar? ¿Y más lejos?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Inventá una situación de Comodoro que se represente con un número negativo y otra con su opuesto. Escribí ambos números.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: La recta numérica y el orden
+Representar enteros en la recta numérica, compararlos y ordenarlos, y reconocer anterior y siguiente.
+Actividad 1. ¿Qué número entero corresponde a cada letra?
+🖼️ Recta numérica de −8 a 8 con los puntos A, B, C, D, E y F marcados (la figura está en el cuadernillo Word y en el sitio del curso)
+A
+	B
+	C
+	D
+	E
+	F
+	 
+	 
+	 
+	 
+	 
+	 
+	______________________________________________________________________
+Actividad 2. Completá con <, > o =.
+a) −5 ☐ 2
+______________________________________________________________________
+b) −7 ☐ −3
+______________________________________________________________________
+c) 0 ☐ −4
+______________________________________________________________________
+d) −10 ☐ −12
+______________________________________________________________________
+e) 8 ☐ −9
+______________________________________________________________________
+f) −1 ☐ −1
+______________________________________________________________________
+Actividad 3. Observá el gráfico de temperaturas mínimas y respondé.
+🖼️ Gráfico de barras: lunes −2 °C, martes 3 °C, miércoles −5 °C, jueves 0 °C, viernes 1 °C, sábado −1 °C y domingo −3 °C (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Ordená las siete temperaturas de menor a mayor.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué día fue el más frío? ¿Y el menos frío?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuántos días la mínima fue bajo cero?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Anterior y siguiente. Respondé.
+a) Anterior y siguiente de −7
+______________________________________________________________________
+b) Anterior y siguiente de 0
+______________________________________________________________________
+c) Anterior y siguiente de −1
+______________________________________________________________________
+d) ¿Cuántos enteros hay entre −4 y 3 (sin contarlos a ellos)?
+______________________________________________________________________
+Clase 3: Módulo y opuestos
+Interpretar el módulo como distancia al cero y reconocer números opuestos.
+Actividad 1. Completá la tabla.
+Número
+	Opuesto
+	Módulo
+	7
+	 
+	 
+	−4
+	 
+	 
+	0
+	 
+	 
+	−15
+	 
+	 
+	23
+	 
+	 
+	−1
+	 
+	 
+	______________________________________________________________________
+Actividad 2. Calculá.
+a) |−5| + |3|
+______________________________________________________________________
+b) |−10| − |−4|
+______________________________________________________________________
+c) |−6| + |6|
+______________________________________________________________________
+d) −(−9)
+______________________________________________________________________
+Actividad 3. Respondé y explicá.
+a) ¿Qué números enteros tienen módulo 9?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué número está más lejos del cero, −12 u 8?
+______________________________________________________________________
+______________________________________________________________________
+c) Desafío: pensé un número entero. Su opuesto es menor que él y su módulo es 14. ¿Qué número pensé?
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Sumamos enteros
+Construir las reglas de la adición de enteros a partir de desplazamientos en la recta numérica.
+Actividad 1. ¿Qué suma representa cada recta? Escribila y calculá el resultado.
+🖼️ Recta A: Desde 0 un salto de 5 a la derecha y luego un salto de 8 a la izquierda, se llega a −3 (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Recta B: Desde 0 un salto de 2 a la izquierda y luego otro de 4 a la izquierda, se llega a −6 (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Resolvé. Si te ayuda, dibujá los saltos en una recta.
+a) (−6) + (−9)
+______________________________________________________________________
+b) 8 + (−3)
+______________________________________________________________________
+c) (−12) + 7
+______________________________________________________________________
+d) (−4) + 4
+______________________________________________________________________
+e) 15 + (−20)
+______________________________________________________________________
+f) (−7) + (−8) + 10
+______________________________________________________________________
+Actividad 3. Planteá la suma y respondé.
+a) A las 6 h la temperatura en Comodoro era de −4 °C. Al mediodía había subido 9 °C. ¿Qué temperatura hacía al mediodía?
+______________________________________________________________________
+______________________________________________________________________
+b) Un buzo está a 18 m bajo el nivel del mar y sube 7 m. ¿A qué altura queda?
+______________________________________________________________________
+______________________________________________________________________
+c) La tarjeta del colectivo de Sofía tenía un saldo de −120 pesos y cargó 500 pesos. ¿Cuál es el saldo ahora?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: completá el cuadrado mágico. Cada fila, cada columna y cada diagonal suman 0.
+Columna 1
+	Columna 2
+	Columna 3
+	−3
+	 
+	1
+	 
+	0
+	 
+	−1
+	 
+	3
+	______________________________________________________________________
+Clase 5: Restar es sumar el opuesto
+Comprender la sustracción de enteros como suma del opuesto y usarla para calcular variaciones y distancias.
+Actividad 1. Transformá cada resta en una suma y resolvé.
+a) 5 − 9
+______________________________________________________________________
+b) (−3) − 6
+______________________________________________________________________
+c) 4 − (−7)
+______________________________________________________________________
+d) (−8) − (−2)
+______________________________________________________________________
+e) (−10) − (−10)
+______________________________________________________________________
+f) 0 − (−5)
+______________________________________________________________________
+Actividad 2. La amplitud térmica es la diferencia entre la temperatura máxima y la mínima. Completá la tabla (datos ilustrativos).
+Día
+	Máxima (°C)
+	Mínima (°C)
+	Amplitud (°C)
+	Lunes
+	6
+	−2
+	 
+	Martes
+	3
+	−5
+	 
+	Miércoles
+	−1
+	−7
+	 
+	Jueves
+	8
+	1
+	 
+	______________________________________________________________________
+Actividad 3. Planteá la resta y respondé.
+a) La cima del Aconcagua está a unos 6961 m sobre el nivel del mar y la Laguna del Carbón (Santa Cruz), a 105 m bajo el nivel del mar. ¿Cuál es el desnivel entre los dos lugares?
+______________________________________________________________________
+______________________________________________________________________
+b) Un helicóptero vuela a 300 m de altura sobre el golfo y un submarino navega a 250 m de profundidad justo debajo. ¿Qué distancia los separa?
+______________________________________________________________________
+______________________________________________________________________
+c) Durante la noche, la temperatura bajó de 4 °C a −6 °C. ¿Cuántos grados bajó?
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Sumas algebraicas y paréntesis
+Resolver sumas algebraicas y suprimir paréntesis precedidos por + y por −.
+Actividad 1. Suprimí los paréntesis y resolvé.
+a) −5 + (3 − 8)
+______________________________________________________________________
+______________________________________________________________________
+b) 7 − (4 − 9)
+______________________________________________________________________
+______________________________________________________________________
+c) −(6 − 10) + 2
+______________________________________________________________________
+______________________________________________________________________
+d) 12 − (−3 + 5) − (2 − 7)
+______________________________________________________________________
+______________________________________________________________________
+e) −(−4 − 6) − (8 − 1)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Detective de errores 🔎: cada resolución tiene UN error. Encontralo y escribí la resolución correcta.
+a) 8 − (5 − 2) = 8 − 5 − 2 = 1
+______________________________________________________________________
+______________________________________________________________________
+b) −3 − 4 = 1
+______________________________________________________________________
+______________________________________________________________________
+c) (−9) + 5 = −14
+______________________________________________________________________
+______________________________________________________________________
+d) −(−2 + 6) = 2 + 6 = 8
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé las sumas algebraicas agrupando los positivos y los negativos.
+a) 15 − 8 + 3 − 12 + 6 − 1
+______________________________________________________________________
+______________________________________________________________________
+b) −20 + 7 − 5 + 13 − 4 + 9
+______________________________________________________________________
+______________________________________________________________________
+c) 18 − 7 − 15 + 9
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Problemas en la Patagonia
+Resolver problemas con temperaturas, altitudes y saldos que integren orden, adición y sustracción de enteros.
+Actividad 1. Completá la tabla de las cuentas del centro de estudiantes (montos en miles de pesos).
+Movimiento
+	Monto
+	Saldo
+	Saldo inicial
+	 
+	25
+	Venta de rifas
+	+18
+	 
+	Compra de materiales
+	−32
+	 
+	Pago del sonido
+	−14
+	 
+	Donación
+	+10
+	 
+	¿En qué momento el saldo fue negativo? ¿Qué significa?
+______________________________________________________________________
+Actividad 2. Planteá el cálculo y respondé.
+a) Un ascensor sale del 2.º subsuelo (−2), sube 9 pisos, baja 4 y después baja 6. ¿En qué piso termina?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un día de julio en Comodoro, la mínima fue de −5 °C y la máxima superó a la mínima en 12 °C. ¿Cuál fue la máxima?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) A las 22 h había 2 °C y la temperatura bajó 3 °C cada dos horas hasta las 6 h. ¿Qué temperatura había a las 6 h?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Conexión con la Historia 📜: los años antes de Cristo pueden pensarse como números negativos.
+Arquímedes nació alrededor del año 287 a. C. (−287) y murió en el 212 a. C. (−212). ¿Cuántos años vivió, aproximadamente?
+______________________________________________________________________
+______________________________________________________________________
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

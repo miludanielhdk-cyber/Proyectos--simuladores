@@ -1,0 +1,364 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Atajos en línea recta
+Secuencia didáctica: teorema de Pitágoras
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Unidad 3 · Geometría y medida · Pitágoras
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Hacé un dibujo y marcá el ángulo recto: así reconocés los catetos y la hipotenusa.
+* Para la hipotenusa se suman los cuadrados; para un cateto se restan. ¡Después, la raíz!
+* Escribí siempre la unidad de medida y respondé con una oración.
+* Si te trabás, usá el laboratorio y la calculadora paso a paso del sitio del curso.
+Clase 1: El triángulo rectángulo
+Reconocer los elementos del triángulo rectángulo y repasar cuadrados y raíces cuadradas.
+Actividad 1. En cada triángulo rectángulo, nombrá los catetos y la hipotenusa (usá las letras de los vértices).
+🖼️ A · triángulo pqr: Triángulo rectángulo pqr con el ángulo recto en q (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · triángulo mnt: Triángulo rectángulo mnt con el ángulo recto en t (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C · triángulo abc: Triángulo rectángulo abc con el ángulo recto en a, apoyado de punta (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Completá la tabla de cuadrados.
+n
+	6
+	9
+	11
+	13
+	20
+	25
+	n²
+	 
+	 
+	 
+	 
+	 
+	 
+	______________________________________________________________________
+Actividad 3. Calculá las raíces exactas. En las dos últimas, indicá entre qué números naturales consecutivos está la raíz.
+a) √49
+______________________________________________________________________
+b) √144
+______________________________________________________________________
+c) √225
+______________________________________________________________________
+d) √400
+______________________________________________________________________
+e) √50
+______________________________________________________________________
+f) √90
+______________________________________________________________________
+Actividad 4. ¿Verdadero o falso? Explicá por qué.
+a) La hipotenusa es siempre el lado más largo del triángulo rectángulo.
+______________________________________________________________________
+______________________________________________________________________
+b) Un triángulo puede tener dos ángulos rectos.
+______________________________________________________________________
+______________________________________________________________________
+c) Los dos ángulos agudos de un triángulo rectángulo suman 90°.
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Cuadrados sobre los lados
+Descubrir la relación pitagórica comparando áreas de cuadrados construidos sobre los lados.
+Actividad 1. Mirá el triángulo rectángulo de catetos 3 y 4 y los cuadrados construidos sobre sus lados. Contá los cuadraditos.
+🖼️ Triángulo rectángulo de catetos 3 y 4 en una cuadrícula, con un cuadrado construido sobre cada lado (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Área del cuadrado sobre el cateto de 3:
+______________________________________________________________________
+b) Área del cuadrado sobre el cateto de 4:
+______________________________________________________________________
+c) Área del cuadrado sobre la hipotenusa:
+______________________________________________________________________
+d) ¿Qué relación hay entre las tres áreas?
+______________________________________________________________________
+Actividad 2. Estos triángulos son rectángulos (a y b son los catetos, c la hipotenusa). Completá la tabla. ¿Se cumple siempre la relación?
+a
+	b
+	c
+	a²
+	b²
+	a² + b²
+	c²
+	6
+	8
+	10
+	 
+	 
+	 
+	 
+	5
+	12
+	13
+	 
+	 
+	 
+	 
+	8
+	15
+	17
+	 
+	 
+	 
+	 
+	9
+	12
+	15
+	 
+	 
+	 
+	 
+	______________________________________________________________________
+Actividad 3. Ahora un triángulo que NO es rectángulo: sus lados miden 4 cm, 5 cm y 6 cm. Calculá 4² + 5² y 6². ¿Se cumple la relación?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Escribí la relación de Pitágoras para cada triángulo rectángulo.
+a) Catetos m y n, hipotenusa h.
+______________________________________________________________________
+b) Triángulo pqr con el ángulo recto en p.
+______________________________________________________________________
+c) Triángulo rst con el ángulo recto en t.
+______________________________________________________________________
+Clase 3: Calcular la hipotenusa
+Calcular la hipotenusa a partir de los catetos.
+Actividad 1. Calculá la hipotenusa de cada triángulo rectángulo (los catetos están en cm).
+a) 9 y 12
+______________________________________________________________________
+______________________________________________________________________
+b) 12 y 16
+______________________________________________________________________
+______________________________________________________________________
+c) 7 y 24
+______________________________________________________________________
+______________________________________________________________________
+d) 9 y 40
+______________________________________________________________________
+______________________________________________________________________
+e) 10 y 24
+______________________________________________________________________
+______________________________________________________________________
+f) 15 y 20
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá la medida x en cada triángulo.
+🖼️ A: Triángulo rectángulo de catetos 35 cm y 12 cm; x es la hipotenusa (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Triángulo rectángulo de catetos 40 m y 30 m; x es la hipotenusa (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Triángulo rectángulo de catetos 21 dm y 20 dm; x es la hipotenusa (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. El mástil del club mide 12 m y el cable va desde la punta hasta una estaca a 5 m de la base. ¿Cuántos metros de cable se necesitan?
+🖼️ Mástil vertical de 12 m con un cable desde la punta hasta una estaca a 5 m de la base (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío. Una cancha rectangular mide 40 m de largo y 30 m de ancho. Juli va de una esquina a la opuesta en diagonal y Tomi por los bordes. ¿Cuántos metros camina menos Juli?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Calcular un cateto
+Calcular un cateto conociendo la hipotenusa y el otro cateto; detectar errores frecuentes.
+Actividad 1. Calculá el cateto que falta (c es la hipotenusa y a el cateto conocido; todo en cm).
+a) c = 13, a = 5
+______________________________________________________________________
+______________________________________________________________________
+b) c = 25, a = 7
+______________________________________________________________________
+______________________________________________________________________
+c) c = 17, a = 8
+______________________________________________________________________
+______________________________________________________________________
+d) c = 41, a = 9
+______________________________________________________________________
+______________________________________________________________________
+e) c = 50, a = 30
+______________________________________________________________________
+______________________________________________________________________
+f) c = 26, a = 24
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Detective de errores. Cada resolución tiene un error. Encontralo, explicalo y resolvé bien.
+a) Lucas (hipotenusa 10, cateto 6): x² = 10² + 6² = 136, x ≈ 11,7
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Martina (catetos 5 y 12): c = 5 + 12 = 17
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Santi (catetos 8 y 6): c² = 8² + 6² = 16 + 12 = 28
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Una escalera de bomberos de 25 m está apoyada en un edificio y su pie está a 7 m de la pared. ¿A qué altura llega?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. La diagonal de un rectángulo mide 29 cm y la base, 21 cm.
+a) ¿Cuánto mide la altura?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es su perímetro?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es su área?
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: ¿Es rectángulo? Recíproco y ternas
+Usar el recíproco del teorema para decidir si un triángulo es rectángulo y reconocer ternas pitagóricas.
+Actividad 1. ¿Es rectángulo el triángulo cuyos lados miden…? Si no lo es, indicá si es acutángulo u obtusángulo.
+a) 9, 40 y 41
+______________________________________________________________________
+______________________________________________________________________
+b) 6, 7 y 9
+______________________________________________________________________
+______________________________________________________________________
+c) 16, 30 y 34
+______________________________________________________________________
+______________________________________________________________________
+d) 5, 6 y 8
+______________________________________________________________________
+______________________________________________________________________
+e) 12, 35 y 37
+______________________________________________________________________
+______________________________________________________________________
+f) 10, 11 y 15
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Multiplicá la terna 3, 4, 5 por cada factor y comprobá que se obtiene otra terna pitagórica.
+Factor
+	a
+	b
+	c
+	a² + b²
+	c²
+	2
+	6
+	8
+	 
+	 
+	 
+	3
+	 
+	 
+	15
+	 
+	 
+	5
+	 
+	 
+	 
+	 
+	 
+	10
+	 
+	 
+	 
+	 
+	 
+	______________________________________________________________________
+Actividad 3. Con una cuerda de 12 tramos iguales se arma un triángulo de lados 3, 4 y 5 tramos.
+a) ¿Por qué ese triángulo tiene un ángulo recto?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Con una cuerda de 30 tramos, ¿qué triángulo rectángulo de lados enteros se puede armar?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Un albañil marca 60 cm sobre una pared y 80 cm sobre la otra, desde la esquina. Mide 100 cm entre las dos marcas.
+a) ¿Las paredes forman un ángulo recto?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y si hubiera medido 98 cm entre las marcas?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Diagonales y distancias
+Calcular diagonales, alturas y distancias en el plano cuadriculado, con resultados exactos o aproximados.
+Actividad 1. Calculá la distancia entre cada par de puntos. Si la raíz no es exacta, aproximá a los décimos.
+🖼️ Cuadrícula con los puntos a, b, c, d, e y f unidos de a pares con líneas punteadas (la figura está en el cuadernillo Word y en el sitio del curso)
+a) De a a b
+______________________________________________________________________
+______________________________________________________________________
+b) De c a d
+______________________________________________________________________
+______________________________________________________________________
+c) De e a f
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá la diagonal. Si la raíz no es exacta, aproximá a los décimos con la calculadora.
+a) Rectángulo de 8 cm por 6 cm
+______________________________________________________________________
+______________________________________________________________________
+b) Cuadrado de 5 cm de lado
+______________________________________________________________________
+______________________________________________________________________
+c) Rectángulo de 7 cm por 4 cm
+______________________________________________________________________
+______________________________________________________________________
+d) Pantalla de 32 cm por 24 cm
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. La altura de un triángulo isósceles lo divide en dos triángulos rectángulos iguales.
+🖼️ Triángulo isósceles de lados iguales de 10 cm y base de 12 cm, con su altura h dibujada (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá la altura h del triángulo de la figura.
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá su área.
+______________________________________________________________________
+______________________________________________________________________
+c) Calculá la altura de un triángulo equilátero de 6 cm de lado (aproximá a los décimos).
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío. ¿Entra un caño de 13 dm en una caja de 3 dm × 4 dm × 12 dm? Pista: primero calculá la diagonal del piso de la caja.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Pitágoras en Comodoro
+Resolver problemas en contexto aplicando el teorema y comunicar el procedimiento.
+Actividad 1. El dron del club sale de la base, vuela 600 m hacia el este y luego 800 m hacia el norte para fotografiar un aerogenerador.
+a) ¿A qué distancia en línea recta quedó de la base?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos metros se ahorra si vuelve en línea recta en lugar de deshacer el camino?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Para un mástil de 24 m se colocan cuatro cables, cada uno desde la punta hasta una estaca a 7 m de la base. ¿Cuántos metros de cable se necesitan en total?
+🖼️ Mástil de 24 m con cables desde la punta hasta estacas a 7 m de la base (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. La rampa de acceso al gimnasio salva una altura de 50 cm y ocupa 120 cm de largo sobre el piso. ¿Cuánto mide la rampa?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Las pulgadas de una pantalla indican la medida de su diagonal. Una pantalla mide 80 cm de ancho y 60 cm de alto.
+a) ¿Cuánto mide su diagonal?
+______________________________________________________________________
+______________________________________________________________________
+b) Si 1 pulgada ≈ 2,5 cm, ¿de cuántas pulgadas es, aproximadamente?
+______________________________________________________________________
+______________________________________________________________________
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

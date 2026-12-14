@@ -1,0 +1,316 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Rectas y ángulos en Comodoro
+Secuencia didáctica: punto, recta y plano, sistema sexagesimal, ángulos, mediatriz y bisectriz
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (A, B y C)
+	Docentes
+	Prof. y Mg. Hugo D. Karlau y Prof. y Esp. Nadia Y. Pérez
+	Unidad del programa
+	Geometría · Construcciones básicas de rectas y ángulos
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ______________________________ Fecha: ____________
+* Tené a mano regla, escuadra, transportador y compás en todas las clases.
+* Recordá la notación: puntos con minúsculas, rectas con mayúsculas y planos con letras griegas.
+* En el sistema sexagesimal, los minutos y los segundos siempre tienen que quedar menores que 60.
+* Escribí los cálculos, no solo el resultado, y revisá tus construcciones con el transportador.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: Punto, recta y plano
+Reconocer y nombrar los elementos fundamentales de la geometría con la notación del cuadernillo y usar los símbolos de pertenencia.
+Actividad 1. Observá la figura y respondé.
+🖼️ Plano alfa con las rectas A y B que se cortan en el punto p; sobre A están los puntos a y b; sobre B, el punto d; el punto c no está en ninguna recta (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cómo se llama el plano? ¿Y las rectas?
+______________________________________________________________________
+b) Nombrá tres puntos que pertenezcan a la recta A.
+______________________________________________________________________
+c) ¿Qué punto pertenece a la recta A y también a la recta B?
+______________________________________________________________________
+d) ¿Qué punto del plano no pertenece a ninguna de las dos rectas?
+______________________________________________________________________
+Actividad 2. Mirando la misma figura, completá con ∈ (pertenece) o ∉ (no pertenece).
+a) a ___ A
+______________________________________________________________________
+b) c ___ A
+______________________________________________________________________
+c) d ___ B
+______________________________________________________________________
+d) d ___ A
+______________________________________________________________________
+e) p ___ B
+______________________________________________________________________
+f) c ___ α
+______________________________________________________________________
+Actividad 3. Desafío. Marcá los puntos en tu carpeta y trazá todas las rectas posibles que pasen por dos de ellos.
+a) ¿Cuántas rectas quedan determinadas por 3 puntos no alineados?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y por 4 puntos, si nunca hay tres alineados?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuántas rectas pasan por un único punto?
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Rectas paralelas y perpendiculares, segmentos y semirrectas
+Identificar posiciones relativas de rectas, construir paralelas y perpendiculares con regla y escuadra, y trabajar con segmentos y semirrectas.
+Actividad 1. El plano muestra cuatro calles de un barrio representadas por las rectas A, B, C y D. Escribí la posición de cada par de rectas: paralelas (∥), perpendiculares (⊥) u oblicuas.
+🖼️ Rectas A y B horizontales y paralelas; la recta C es vertical y perpendicular a ambas; la recta D es oblicua y corta a A y a B (la figura está en el cuadernillo Word y en el sitio del curso)
+a) A y B
+______________________________________________________________________
+b) A y C
+______________________________________________________________________
+c) B y C
+______________________________________________________________________
+d) B y D
+______________________________________________________________________
+Actividad 2. Construcción. Trazá una recta M y marcá un punto p que no pertenezca a ella. Con regla y escuadra, trazá por p una recta N paralela a M y una recta P perpendicular a M. ¿Qué posición tienen N y P?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Los puntos a, b, c y d pertenecen a la recta R. Observá las medidas y respondé.
+🖼️ Recta R con los puntos a, b, c y d; de a a b hay 2 cm, de b a c hay 3 cm y de c a d hay 4 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuánto mide el segmento ac?
+______________________________________________________________________
+b) ¿Cuánto mide el segmento bd?
+______________________________________________________________________
+c) ¿Cuánto mide el segmento ad?
+______________________________________________________________________
+d) La semirrecta de origen b que pasa por c, ¿contiene al punto d? ¿Y al punto a?
+______________________________________________________________________
+Actividad 4. Observá el ángulo aôb y completá.
+🖼️ Ángulo aôb con vértice o y lados que pasan por a y por b (la figura está en el cuadernillo Word y en el sitio del curso)
+a) El vértice del ángulo es el punto…
+______________________________________________________________________
+b) Los lados del ángulo son las semirrectas…
+______________________________________________________________________
+Clase 3: El sistema sexagesimal: sumar y restar ángulos
+Comprender el sistema sexagesimal, realizar conversiones y sumar y restar medidas de ángulos.
+Actividad 1. Completá las equivalencias.
+a) 2° = ___′
+______________________________________________________________________
+b) 3′ = ___″
+______________________________________________________________________
+c) 1° = ___″
+______________________________________________________________________
+d) 90′ = ___° ___′
+______________________________________________________________________
+e) 150″ = ___′ ___″
+______________________________________________________________________
+f) 5° 20′ = ___′
+______________________________________________________________________
+Actividad 2. Sumá y expresá el resultado correctamente (minutos y segundos menores que 60).
+a) 25° 15′ 20″ + 32° 30′ 25″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 40° 35′ 50″ + 18° 40′ 30″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 67° 48′ 39″ + 22° 11′ 21″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Restá.
+a) 90° − 35° 20′
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 180° − 72° 45′ 30″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 58° 10′ 15″ − 23° 25′ 40″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Resolvé el problema.
+Un barco sale del puerto de Comodoro con un rumbo de 47° 35′ y después lo corrige girando 18° 40′ más. ¿Cuál es su nuevo rumbo? Si luego gira 10° 50′ en sentido contrario, ¿con qué rumbo queda?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Multiplicar y dividir ángulos
+Multiplicar y dividir medidas de ángulos por números naturales en el sistema sexagesimal.
+Actividad 1. Multiplicá y expresá el resultado correctamente.
+a) 3 · (15° 20′ 10″)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 4 · (22° 35′)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 2 · (45° 30′ 40″)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Dividí.
+a) (75° 30′) : 2
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 100° : 3
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) (128° 40′) : 4
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) (91° 15′) : 5
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Las aspas del molino son iguales y están ubicadas a la misma distancia unas de otras.
+🖼️ Aerogenerador de tres aspas con un signo de pregunta en el ángulo que forman dos aspas (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Qué ángulo forman dos aspas consecutivas?
+______________________________________________________________________
+______________________________________________________________________
+b) Una rosa de los vientos tiene 8 rumbos principales repartidos en partes iguales. ¿Qué ángulo hay entre dos rumbos consecutivos?
+______________________________________________________________________
+______________________________________________________________________
+c) Si la rosa tiene 32 rumbos, ¿qué ángulo hay entre dos rumbos consecutivos?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío. Calculá.
+La mitad de un ángulo recto más el triple de 12° 30′.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Clasificar, medir y construir ángulos
+Clasificar ángulos según su amplitud, y medirlos y construirlos con transportador.
+Actividad 1. Medí cada ángulo con el transportador, escribí su medida y clasificalo.
+🖼️ Cinco ángulos: alfa, beta, gama, delta y épsilon, para medir con transportador (la figura está en el cuadernillo Word y en el sitio del curso)
+a) α
+______________________________________________________________________
+b) β
+______________________________________________________________________
+c) γ
+______________________________________________________________________
+d) δ
+______________________________________________________________________
+e) ε
+______________________________________________________________________
+Actividad 2. Clasificá cada ángulo sin dibujarlo.
+a) 89° 59′
+______________________________________________________________________
+b) 90° 0′ 1″
+______________________________________________________________________
+c) 179° 30′
+______________________________________________________________________
+d) 181°
+______________________________________________________________________
+e) 0°
+______________________________________________________________________
+f) 90°
+______________________________________________________________________
+Actividad 3. Completá la tabla con el ángulo menor que forman las agujas del reloj en cada hora exacta y clasificalo.
+Hora
+	Ángulo entre las agujas
+	Clasificación
+	3:00
+	 
+	 
+	6:00
+	 
+	 
+	1:00
+	 
+	 
+	4:00
+	 
+	 
+	10:00
+	 
+	 
+	Actividad 4. Construí con el transportador, en tu carpeta, ángulos de 35°, 90°, 145° y 250°. Desafío: a las 12:30, ¿la aguja de las horas está justo sobre el 12? ¿Qué ángulo forman las agujas?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Ángulos que se relacionan
+Reconocer ángulos consecutivos, adyacentes, opuestos por el vértice, complementarios y suplementarios, y usar sus propiedades para calcular amplitudes.
+Actividad 1. Calculá.
+a) El complemento de 35°
+______________________________________________________________________
+______________________________________________________________________
+b) El complemento de 62° 30′
+______________________________________________________________________
+______________________________________________________________________
+c) El suplemento de 110°
+______________________________________________________________________
+______________________________________________________________________
+d) El suplemento de 45° 15′ 20″
+______________________________________________________________________
+______________________________________________________________________
+e) ¿Tiene complemento un ángulo de 120°? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Las rectas A y B se cortan en el punto o y α = 52°. Calculá β, γ y δ sin medir y explicá qué propiedad usaste.
+🖼️ Rectas A y B que se cortan en o formando los ángulos alfa de 52 grados, beta, gama y delta (la figura está en el cuadernillo Word y en el sitio del curso)
+a) β
+______________________________________________________________________
+______________________________________________________________________
+b) γ
+______________________________________________________________________
+______________________________________________________________________
+c) δ
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Los tres ángulos consecutivos forman un ángulo llano. ¿Cuánto mide θ?
+🖼️ Ángulo llano dividido en tres ángulos consecutivos de 40 grados, theta y 65 grados (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. ¿Verdadero o falso? Justificá con un ejemplo o un contraejemplo.
+a) Dos ángulos adyacentes siempre son suplementarios.
+______________________________________________________________________
+______________________________________________________________________
+b) Dos ángulos opuestos por el vértice son iguales.
+______________________________________________________________________
+______________________________________________________________________
+c) Dos ángulos agudos pueden ser suplementarios.
+______________________________________________________________________
+______________________________________________________________________
+d) Si dos ángulos son complementarios, los dos son agudos.
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Mediatriz y bisectriz
+Construir la mediatriz de un segmento y la bisectriz de un ángulo con regla y compás, y usarlas para resolver problemas.
+Actividad 1. Construí un segmento ab de 6 cm y trazá su mediatriz con regla y compás, como muestra la figura. Marcá el punto medio m.
+🖼️ Construcción de la mediatriz: arcos con centro en a y en b que se cortan en dos puntos; la recta que los une es la mediatriz y corta al segmento en m (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuánto mide el segmento am?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué ángulo forma la mediatriz con el segmento ab?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Construí con el transportador cada ángulo y trazá su bisectriz con compás, como muestra la figura. ¿Cuánto mide cada uno de los ángulos que quedan?
+🖼️ Construcción de la bisectriz de un ángulo con vértice o, con arcos de compás (la figura está en el cuadernillo Word y en el sitio del curso)
+a) 70°
+______________________________________________________________________
+______________________________________________________________________
+b) 125°
+______________________________________________________________________
+______________________________________________________________________
+c) 75° 20′ (sin construirlo, calculá)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Problema. Los puntos a y b representan dos clubes del barrio y la recta C, una avenida. Se quiere poner una parada de colectivo sobre la avenida que quede a la misma distancia de los dos clubes. Calcá la figura y encontrá el lugar con una construcción. Explicá qué hiciste.
+🖼️ Puntos a y b ubicados fuera de la recta C, que representa una avenida (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau y Prof. y Esp. Nadia Y. Pérez · Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau y Prof. y Esp. Nadia Y. Pérez · Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario · Ciclo lectivo 2026

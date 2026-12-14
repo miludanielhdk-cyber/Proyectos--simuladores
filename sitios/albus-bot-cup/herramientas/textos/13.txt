@@ -1,0 +1,333 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Letras con viento a favor
+Secuencia didáctica: lenguaje simbólico y expresiones algebraicas
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Unidad 2 · Álgebra
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Al reemplazar una letra por un número negativo, escribilo siempre entre paréntesis.
+* Solo se pueden sumar o restar términos semejantes: misma letra con el mismo exponente.
+* Controlá tus resultados con el valor numérico: probá con x = 1 o x = 2 en la expresión original y en la tuya.
+* En el sitio del curso tenés fichas algebraicas, simuladores y la clave de corrección de cada actividad.
+Clase 1: Del lenguaje coloquial al simbólico
+Traducir enunciados del lenguaje coloquial al simbólico y viceversa, y usar letras para expresar cantidades que varían.
+Actividad 1. Escribí en lenguaje simbólico. Llamá n al número.
+a) El doble de un número.
+______________________________________________________________________
+b) El triple de un número, disminuido en 5.
+______________________________________________________________________
+c) La mitad de un número.
+______________________________________________________________________
+d) El cuadrado de un número, aumentado en 1.
+______________________________________________________________________
+e) El consecutivo de un número.
+______________________________________________________________________
+f) El opuesto del doble de un número.
+______________________________________________________________________
+g) El doble de la suma entre un número y 7.
+______________________________________________________________________
+Actividad 2. Escribí en lenguaje coloquial cada expresión.
+a) 4n + 1
+______________________________________________________________________
+b) (n − 3)²
+______________________________________________________________________
+c) n + (n + 1)
+______________________________________________________________________
+d) 3 · (n − 2)
+______________________________________________________________________
+Actividad 3. En un parque eólico de la región, cada aerogenerador tiene 3 palas. Llamá m a la cantidad de aerogeneradores.
+a) Escribí una expresión para la cantidad total de palas.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántas palas hay si m = 14?
+______________________________________________________________________
+______________________________________________________________________
+c) Otro parque tiene 12 aerogeneradores más que este. Escribí una expresión para la cantidad de aerogeneradores del otro parque y para su cantidad de palas.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío del número pensado. Pensá un número, sumale 5, multiplicá el resultado por 2, restale 10 y dividí por 2. ¿Qué obtuviste? Probá con tres números distintos y explicá con álgebra por qué pasa.
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Patrones y expresiones algebraicas
+Generalizar patrones con fórmulas y reconocer los elementos de una expresión algebraica.
+Actividad 1. Observá el patrón: cada panel solar se enmarca con varillas de aluminio y los paneles vecinos comparten una varilla.
+🖼️ Patrón de paneles: 1 panel con 4 varillas, 2 paneles con 7 varillas, 3 paneles con 10 varillas (la figura está en el cuadernillo Word y en el sitio del curso)
+Paneles (n)
+	1
+	2
+	3
+	4
+	5
+	10
+	Varillas
+	4
+	7
+	10
+	 
+	 
+	 
+	a) Completá la tabla.
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí una fórmula para la cantidad de varillas que hacen falta para n paneles.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuántas varillas hacen falta para 40 paneles?
+______________________________________________________________________
+______________________________________________________________________
+d) Con 61 varillas, ¿cuántos paneles se pueden enmarcar?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Completá la tabla con el coeficiente y la parte literal de cada término.
+Término
+	Coeficiente
+	Parte literal
+	−5x²
+	 
+	 
+	3/4ab
+	 
+	 
+	a
+	 
+	 
+	−y³
+	 
+	 
+	7mn²
+	 
+	 
+	Actividad 3. Indicá cuántos términos tiene cada expresión y cuál es su término independiente.
+a) 3x² − 2x + 5
+______________________________________________________________________
+b) 7a − 4
+______________________________________________________________________
+c) −2xy + y² − x + 9
+______________________________________________________________________
+d) 6m³ − m
+______________________________________________________________________
+Actividad 4. Una vuelta más. Observá la secuencia 5, 9, 13, 17, …
+a) Escribí una fórmula para el término que ocupa el lugar n.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es el término número 50?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿El 100 pertenece a la secuencia? Justificá.
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Valor numérico
+Calcular el valor numérico de expresiones algebraicas con números enteros respetando la jerarquía y la regla de los signos.
+Actividad 1. Completá la tabla con el valor numérico de 3x − 7.
+x
+	4
+	0
+	−2
+	−5
+	3x − 7
+	 
+	 
+	 
+	 
+	Actividad 2. Calculá el valor numérico. Escribí el reemplazo con paréntesis.
+a) 2a² − 5, para a = −3
+______________________________________________________________________
+______________________________________________________________________
+b) −x² + 4x, para x = −1
+______________________________________________________________________
+______________________________________________________________________
+c) (b − 2)³, para b = −1
+______________________________________________________________________
+______________________________________________________________________
+d) 5m − 2n, para m = −2 y n = −3
+______________________________________________________________________
+______________________________________________________________________
+e) x² − 2xy + y², para x = 3 e y = −2
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En el paseo costero, alquilar una bicicleta cuesta $2 000 fijos más $1 500 por hora (precios ilustrativos). El costo, en pesos, es C = 2 000 + 1 500h, donde h es la cantidad de horas.
+a) ¿Cuánto se paga por 3 horas?
+______________________________________________________________________
+b) Si se pagaron $11 000, ¿cuántas horas se alquiló?
+______________________________________________________________________
+Actividad 4. Al subir una montaña, la temperatura baja aproximadamente 6 °C por cada kilómetro de altura. Si al pie hay 8 °C, la temperatura a k kilómetros por encima es T = 8 − 6k (en °C).
+a) ¿Qué temperatura hay a 2 km por encima del pie?
+______________________________________________________________________
+b) ¿Y a 3 km?
+______________________________________________________________________
+c) ¿A qué altura la temperatura es de −22 °C?
+______________________________________________________________________
+Clase 4: Términos semejantes y fichas algebraicas
+Identificar términos semejantes y reducir expresiones algebraicas con apoyo de las fichas algebraicas.
+Actividad 1. ¿Son términos semejantes? Respondé sí o no y justificá.
+a) 3x y −5x
+______________________________________________________________________
+b) 2x² y 2x
+______________________________________________________________________
+c) 4ab y −ba
+______________________________________________________________________
+d) 7y y 7
+______________________________________________________________________
+Actividad 2. Reducí cada expresión.
+a) 5x + 3x − 2x
+______________________________________________________________________
+b) 4a − 9a + a
+______________________________________________________________________
+c) 3x² + 5x − x² + 2x
+______________________________________________________________________
+d) 6m − 4 − 2m + 9
+______________________________________________________________________
+e) −2ab + 5a − 3ab − a
+______________________________________________________________________
+f) x² − 3x + 7 − 4x² + 3x − 10
+______________________________________________________________________
+Actividad 3. Mirá las fichas: hay que juntar todas las de la imagen. Escribí la expresión que representan y reducila formando pares nulos.
+🖼️ Fichas positivas: 2 cuadrados x², 3 barras x y 4 cuadraditos 1. Fichas negativas: 1 cuadrado −x², 5 barras −x y 1 cuadradito −1 (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Los lados de un triángulo miden 2x + 1, x + 4 y 3x − 2 (en cm).
+a) Escribí el perímetro y reducilo.
+______________________________________________________________________
+b) Calculá el perímetro si x = 5.
+______________________________________________________________________
+c) ¿Cuánto mide cada lado si x = 5? ¿Coincide la suma con el resultado anterior?
+______________________________________________________________________
+Clase 5: Propiedad distributiva
+Aplicar la propiedad distributiva, interpretarla con el modelo de área y suprimir paréntesis precedidos por un signo.
+Actividad 1. El rectángulo tiene altura 4 y está formado por dos partes, A y B.
+🖼️ Rectángulo de altura 4 formado por la parte A, de base x, y la parte B, de base 5 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Escribí el área total como un producto.
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí el área como la suma de las áreas de A y B.
+______________________________________________________________________
+______________________________________________________________________
+c) Calculá el área para x = 3 de las dos maneras.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Aplicá la propiedad distributiva.
+a) 3 · (x + 4)
+______________________________________________________________________
+b) −2 · (a − 5)
+______________________________________________________________________
+c) 5 · (2m − 3n + 1)
+______________________________________________________________________
+d) x · (x + 6)
+______________________________________________________________________
+e) −4y · (2y − 3)
+______________________________________________________________________
+f) (x + 2) · 3x
+______________________________________________________________________
+Actividad 3. Aplicá la propiedad distributiva y reducí.
+a) 2 · (x + 3) + 4 · (x − 1)
+______________________________________________________________________
+______________________________________________________________________
+b) 5a − 3 · (a − 2)
+______________________________________________________________________
+______________________________________________________________________
+c) −(2x − 7) + 3x
+______________________________________________________________________
+______________________________________________________________________
+d) 4 · (x² − x) − 2x · (x + 1)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Detective de errores. Lucas escribió: −3 · (x − 4) = −3x − 12. ¿Dónde está el error? Escribí la expresión correcta.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Factor común
+Extraer factor común como operación inversa de la propiedad distributiva y reconocer expresiones equivalentes.
+Actividad 1. Extraé factor común. Controlá aplicando la propiedad distributiva.
+a) 6x + 9
+______________________________________________________________________
+b) 10a − 15
+______________________________________________________________________
+c) x² + 7x
+______________________________________________________________________
+d) 12m² − 8m
+______________________________________________________________________
+e) 4ab + 6a
+______________________________________________________________________
+f) −5y − 20
+______________________________________________________________________
+g) 9x³ − 6x² + 3x
+______________________________________________________________________
+Actividad 2. Completá lo que falta para que la igualdad sea verdadera.
+a) 8x + 12 = 4 · (□ + 3)
+______________________________________________________________________
+b) 14a − 21 = □ · (2a − 3)
+______________________________________________________________________
+c) x² − 5x = x · (x − □)
+______________________________________________________________________
+Actividad 3. Un sector rectangular de la huerta solar tiene un área de 6x + 18 m² y uno de sus lados mide 6 m.
+a) ¿Cuánto mide el otro lado?
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí y reducí el perímetro del sector.
+______________________________________________________________________
+______________________________________________________________________
+c) Si x = 4, ¿cuánto miden el área y el perímetro?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Cálculo mental con factor común. Resolvé sin calculadora.
+a) 37 · 13 + 37 · 87
+______________________________________________________________________
+b) 25 · 48 − 25 · 8
+______________________________________________________________________
+Clase 7: Perímetros, áreas y detective de errores
+Integrar lo trabajado escribiendo y reduciendo expresiones de perímetros y áreas, y analizar errores frecuentes.
+Actividad 1. Escribí y reducí el perímetro de cada figura.
+🖼️ A · Rectángulo: Rectángulo de base 3a y altura a + 2 (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · Triángulo isósceles: Triángulo isósceles con lados iguales 2x − 1 y base x + 3 (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C · Hexágono regular: Hexágono regular de lado m + 2 (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Este es el plano del terreno en forma de L para la huerta solar (medidas en metros).
+🖼️ Terreno en forma de L formado por el rectángulo A, de x por 8, y el rectángulo B, de 5 por 4 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Escribí y reducí el área total.
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí y reducí el perímetro.
+______________________________________________________________________
+______________________________________________________________________
+c) Si x = 10, ¿cuántos metros cuadrados tiene y cuántos metros de alambre hacen falta para cercarlo?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Detective de errores. Cada resolución tiene un error. Explicá cuál es y escribí la versión correcta.
+a) 3x + 2x = 5x²
+______________________________________________________________________
+______________________________________________________________________
+b) 2 · (x + 6) = 2x + 6
+______________________________________________________________________
+______________________________________________________________________
+c) Si x = 3, entonces −x² = 9
+______________________________________________________________________
+______________________________________________________________________
+d) 4a + 3 = 7a
+______________________________________________________________________
+______________________________________________________________________
+e) 6x + 9 = 3 · (2x + 9)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Sofía dice que 2 · (x + 3) + x y 3 · (x + 2) son expresiones equivalentes. ¿Tiene razón? Probá con dos valores de x y justificá algebraicamente.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

@@ -1,0 +1,391 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Datos y azar en Comodoro
+Secuencia didáctica: estadística y probabilidad simple
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Probabilidad y Estadística
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna; los gráficos, en tu carpeta con regla y transportador.
+* Simplificá siempre las fracciones y controlá que la suma de las frecuencias dé el total.
+* Cuando mires un gráfico, fijate en el título, los ejes y desde dónde empieza la escala.
+* Usá el laboratorio de datos y la máquina del azar del sitio del curso para comprobar tus resultados.
+Clase 1: Preguntar para conocer: población, muestra y variables
+Reconocer población, muestra y variables en situaciones de encuesta, y clasificar variables.
+Actividad 1. Leé cada situación e indicá la población, la muestra y la variable estudiada.
+a) Para saber qué deporte prefieren los 450 estudiantes del colegio, se encuesta a 60 de ellos.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Para conocer cuántas horas por día usan el celular los chicos de 12 años de Comodoro, se pregunta a 200 chicos de esa edad.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Clasificá cada variable: cualitativa, cuantitativa discreta o cuantitativa continua.
+Variable
+	Tipo
+	Color de ojos
+	 
+	Cantidad de hermanos
+	 
+	Estatura
+	 
+	Barrio donde vivís
+	 
+	Velocidad del viento
+	 
+	Cantidad de mensajes que mandás por día
+	 
+	Actividad 3. ¿Población completa o muestra? Respondé y explicá.
+a) Para saber la opinión del curso (30 estudiantes) sobre el destino del viaje de fin de año.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Para saber qué radio escucha más la gente de Comodoro, una ciudad de unos 200 000 habitantes.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: escribí dos preguntas para la encuesta del curso, una con una variable cualitativa y otra con una variable cuantitativa. Indicá de qué tipo es cada una.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Encuestas y tablas: la frecuencia absoluta
+Organizar datos en tablas con conteo y frecuencia absoluta, y controlar que la suma coincida con el total.
+Actividad 1. En 1.º año se preguntó «¿Cómo venís al colegio?». C = colectivo, A = auto, P = a pie, B = bicicleta. Estas son las 30 respuestas: C A C P C A B C A C P A C C A P C B A C P A C C A P B C A P. Completá la tabla.
+Medio
+	Conteo
+	Frecuencia absoluta
+	Colectivo
+	 
+	 
+	Auto
+	 
+	 
+	A pie
+	 
+	 
+	Bicicleta
+	 
+	 
+	Total
+	 
+	 
+	Actividad 2. También se preguntó «¿Cuántos hermanos tenés?». Las respuestas fueron: 1 0 2 1 3 2 1 0 4 1 2 3 1 2 0 1 2 1 3 4 2 1 0 2 3 1 2 1 0 3. Completá la tabla y respondé.
+Cantidad de hermanos
+	Frecuencia absoluta
+	0
+	 
+	1
+	 
+	2
+	 
+	3
+	 
+	4
+	 
+	Total
+	 
+	a) ¿Cuál es la cantidad de hermanos más frecuente?
+______________________________________________________________________
+b) ¿Cuántos estudiantes tienen 2 hermanos o más?
+______________________________________________________________________
+c) ¿Cuántos estudiantes no tienen hermanos?
+______________________________________________________________________
+Actividad 3. Detective de errores: Sofía encuestó a 30 compañeros sobre su sabor de helado preferido y armó esta tabla. Encontrá el error y explicá qué pudo haber pasado.
+Sabor
+	Frecuencia absoluta
+	Chocolate
+	11
+	Dulce de leche
+	9
+	Frutilla
+	7
+	Limón
+	5
+	Total
+	30
+	______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Frecuencia relativa y porcentual
+Calcular frecuencias relativas como fracción y decimal, y frecuencias porcentuales, para comparar grupos de distinto tamaño.
+Actividad 1. Completá la tabla con los datos del transporte (clase 2). Escribí la frecuencia relativa como fracción irreducible.
+Medio
+	fa
+	fr (fracción)
+	fr (decimal)
+	%
+	Colectivo
+	12
+	 
+	 
+	 
+	Auto
+	9
+	 
+	 
+	 
+	A pie
+	6
+	 
+	 
+	 
+	Bicicleta
+	3
+	 
+	 
+	 
+	Total
+	30
+	 
+	 
+	 
+	Actividad 2. Se preguntó a 40 estudiantes de 1.º año cuál es su deporte preferido. Completá la tabla.
+Deporte
+	fa
+	fr (fracción)
+	fr (decimal)
+	%
+	Fútbol
+	14
+	 
+	 
+	 
+	Vóley
+	10
+	 
+	 
+	 
+	Básquet
+	8
+	 
+	 
+	 
+	Handball
+	6
+	 
+	 
+	 
+	Otros
+	2
+	 
+	 
+	 
+	Total
+	40
+	 
+	 
+	 
+	Actividad 3. Resolvé.
+a) ¿Cuánto da siempre la suma de todas las frecuencias relativas? ¿Y la de los porcentajes? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+b) En una muestra de 200 vecinos, el 15 % prefiere escuchar radio. ¿Cuántos vecinos son?
+______________________________________________________________________
+______________________________________________________________________
+c) En un colegio, 18 de 60 estudiantes van en bicicleta. ¿Qué porcentaje representan?
+______________________________________________________________________
+______________________________________________________________________
+d) En 1.º A, 12 de 30 estudiantes vienen en colectivo; en 1.º B, 10 de 20. ¿En qué curso es mayor la proporción?
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Gráficos de barras (y gráficos que engañan)
+Construir e interpretar gráficos de barras y analizar críticamente gráficos engañosos.
+Actividad 1. Con la tabla de la cantidad de hermanos (clase 2), construí en tu carpeta un gráfico de barras con título y nombre en cada eje. Describí cómo quedó.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Observá el gráfico de los días con ráfagas de viento de más de 60 km/h en Comodoro (datos ilustrativos) y respondé.
+🖼️ Gráfico de barras: agosto 9 días, septiembre 12, octubre 15, noviembre 18 y diciembre 6 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿En qué mes hubo más días con ráfagas fuertes? ¿Cuántos?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos días con ráfagas fuertes hubo en total en los cinco meses?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuántos días más tuvo noviembre que agosto?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Qué porcentaje del total corresponde a octubre?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Detective de gráficos: en la elección del centro de estudiantes, la Lista Azul obtuvo 52 votos y la Lista Naranja, 48. La Lista Azul pegó este afiche.
+🖼️ Gráfico de barras con el eje vertical que empieza en 46: la barra azul (52) parece tres veces más alta que la naranja (48) (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Por qué parece que la Lista Azul ganó por mucha diferencia?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué porcentaje de los 100 votos obtuvo cada lista?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cómo dibujarías un gráfico honesto?
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Gráficos circulares: el ángulo central
+Calcular el ángulo central de cada sector (fr · 360°), construir gráficos circulares con transportador e interpretarlos.
+Actividad 1. Calculá el ángulo central de cada sector con los datos del transporte y construí el gráfico circular con transportador.
+Medio
+	fr
+	Ángulo central
+	Colectivo
+	2/5
+	 
+	Auto
+	3/10
+	 
+	A pie
+	1/5
+	 
+	Bicicleta
+	1/10
+	 
+	Total
+	1
+	 
+	Actividad 2. Se encuestó a 60 vecinos del barrio Km 3 sobre cómo se informan. Observá el gráfico y respondé.
+🖼️ Gráfico circular: redes sociales 180°, radio 90°, televisión 60° y diario 30° (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Qué fracción del total representa cada sector?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos vecinos eligió cada medio?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué porcentaje de los vecinos se informa por radio?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Con la tabla de deportes de la clase 3 (40 estudiantes), calculá el ángulo central de cada sector y construí el gráfico circular.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: en un gráfico circular, un sector mide 72°.
+a) ¿Qué fracción y qué porcentaje del total representa?
+______________________________________________________________________
+______________________________________________________________________
+b) Si se encuestó a 150 personas, ¿cuántas están representadas en ese sector?
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: El azar entra en juego: experimentos y espacio muestral
+Distinguir experimentos aleatorios de deterministas, escribir espacios muestrales y reconocer sucesos seguros, posibles e imposibles.
+Actividad 1. ¿Es un experimento aleatorio o determinista? Explicá.
+a) Tirar un dado y anotar el número que sale.
+______________________________________________________________________
+b) Soltar una piedra desde la ventana y ver si cae.
+______________________________________________________________________
+c) Sacar sin mirar una bolita de una bolsa con bolitas de colores.
+______________________________________________________________________
+d) Calcular cuánto es 12 · 5.
+______________________________________________________________________
+e) Elegir por sorteo a un estudiante para pasar al pizarrón.
+______________________________________________________________________
+Actividad 2. Escribí el espacio muestral de cada experimento e indicá cuántos resultados tiene.
+a) Tirar un dado.
+______________________________________________________________________
+______________________________________________________________________
+b) Tirar una moneda.
+______________________________________________________________________
+______________________________________________________________________
+c) Tirar dos monedas (C = cara, X = ceca).
+______________________________________________________________________
+______________________________________________________________________
+d) Elegir al azar una letra de la palabra COMODORO.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Al tirar un dado, ¿cada suceso es seguro, posible o imposible?
+a) Sale un número menor que 7.
+______________________________________________________________________
+b) Sale el 8.
+______________________________________________________________________
+c) Sale un número par.
+______________________________________________________________________
+d) Sale un número mayor que 6.
+______________________________________________________________________
+Actividad 4. Desafío: se tira una moneda y un dado. Armá un diagrama de árbol y escribí el espacio muestral. ¿Cuántos resultados tiene?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: ¿Qué tan probable es? Probabilidad simple
+Calcular probabilidades simples como casos favorables sobre casos posibles, expresarlas como fracción, decimal y porcentaje, y compararlas con frecuencias relativas.
+Actividad 1. En una bolsa hay 3 bolitas rojas, 5 azules y 2 verdes. Se saca una sin mirar. Completá la tabla.
+Suceso
+	Casos favorables
+	Casos posibles
+	Probabilidad (fracción)
+	Decimal
+	%
+	Sale roja
+	 
+	 
+	 
+	 
+	 
+	Sale azul
+	 
+	 
+	 
+	 
+	 
+	Sale verde
+	 
+	 
+	 
+	 
+	 
+	No sale azul
+	 
+	 
+	 
+	 
+	 
+	Sale amarilla
+	 
+	 
+	 
+	 
+	 
+	Actividad 2. Se tira un dado. Calculá la probabilidad de cada suceso como fracción irreducible.
+a) Sale el 5.
+______________________________________________________________________
+b) Sale un número par.
+______________________________________________________________________
+c) Sale un múltiplo de 3.
+______________________________________________________________________
+d) Sale un número menor que 7.
+______________________________________________________________________
+e) Sale el 0.
+______________________________________________________________________
+Actividad 3. Se gira la ruleta (8 sectores iguales: 4 naranjas, 2 verde agua, 1 azul y 1 rojo). Calculá cada probabilidad como fracción y porcentaje.
+🖼️ Ruleta con 8 sectores iguales: 4 naranjas, 2 verde agua, 1 azul y 1 rojo (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Sale naranja.
+______________________________________________________________________
+b) Sale verde agua.
+______________________________________________________________________
+c) Sale azul.
+______________________________________________________________________
+d) No sale naranja.
+______________________________________________________________________
+Actividad 4. Teoría y experiencia: se tiró una moneda 50 veces y salió cara 28 veces.
+a) ¿Cuál es la frecuencia relativa de «cara» (fracción, decimal y %)?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es la probabilidad teórica de sacar cara?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Por qué no coinciden? ¿Qué esperás que pase si se tira 1 000 veces?
+______________________________________________________________________
+______________________________________________________________________
+Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

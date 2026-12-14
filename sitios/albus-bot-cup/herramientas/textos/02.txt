@@ -1,0 +1,296 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Comodoro en datos
+Secuencia didáctica: estadística, del dato al gráfico
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Unidad 5 · Probabilidad y Estadística
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos: la frecuencia relativa es fa dividido por el total (n).
+* Controlá siempre: las fr suman 1, los porcentajes suman 100 % y los ángulos suman 360°.
+* Si te trabás, usá la calculadora de frecuencias y la Fábrica de gráficos del sitio del curso.
+Clase 1: Preguntas que se responden con datos
+Presentar el método estadístico y los conceptos de población, muestra y censo.
+Actividad 1. En cada estudio, indicá la población y la muestra. Si es un censo, aclaralo.
+a) Para saber cuántas horas duermen los estudiantes del CUP, se encuesta a 60 estudiantes elegidos al azar de todos los cursos.
+______________________________________________________________________
+______________________________________________________________________
+b) Un grupo de estudiantes quiere conocer la opinión de los vecinos de Km 3 sobre una nueva bicisenda y consulta a 150 vecinos del barrio.
+______________________________________________________________________
+______________________________________________________________________
+c) Para elegir el destino del viaje de fin de año, se pregunta a los 28 estudiantes de 2.º A.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Ordená los pasos del método estadístico numerándolos del 1 al 5.
+Organizar los datos en tablas y gráficos. · Formular la pregunta. · Sacar conclusiones y comunicarlas. · Recolectar los datos. · Analizar los datos.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿La muestra es representativa? Respondé sí o no y justificá.
+a) Para saber cuál es el deporte favorito de los estudiantes del CUP, se pregunta solo a los integrantes del equipo de handball.
+______________________________________________________________________
+______________________________________________________________________
+b) Para conocer el tiempo de viaje al colegio, se pregunta a 5 estudiantes de cada curso, elegidos por sorteo.
+______________________________________________________________________
+______________________________________________________________________
+c) Para saber si a los comodorenses les gusta el viento, se encuesta a 20 personas en una competencia de kitesurf.
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Variables: ¿qué medimos?
+Clasificar variables estadísticas en cualitativas y cuantitativas discretas o continuas.
+Actividad 1. Completá la tabla: escribí si cada variable es cualitativa, cuantitativa discreta o cuantitativa continua.
+Variable
+	Tipo
+	Medio de transporte para llegar al colegio
+	 
+	Cantidad de hermanos
+	 
+	Estatura
+	 
+	Velocidad del viento (en km/h)
+	 
+	Barrio donde vive
+	 
+	Cantidad de mensajes que mandó ayer
+	 
+	Temperatura máxima del día
+	 
+	Color favorito
+	 
+	Actividad 2. Proponé una variable de cada tipo para estudiar en tu curso y escribí dos valores posibles de cada una.
+a) Cualitativa:
+______________________________________________________________________
+b) Cuantitativa discreta:
+______________________________________________________________________
+c) Cuantitativa continua:
+______________________________________________________________________
+Actividad 3. Pensá y respondé.
+La edad en años cumplidos, ¿es una variable discreta o continua? ¿Y la edad medida con toda exactitud (años, días, horas…)?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Recolectar y contar: la frecuencia absoluta
+Organizar datos sueltos en tablas de frecuencias absolutas mediante el conteo.
+Actividad 1. Estas son las respuestas de 25 estudiantes de 2.º A a la pregunta «¿Cómo llegás al colegio?» (C: colectivo, A: auto, P: a pie, B: bicicleta): C A P C C A B C A P C A C P A C B C A P A C A P C. Completá la tabla.
+Medio
+	Conteo (palotes)
+	Frecuencia absoluta (fa)
+	Colectivo
+	 
+	 
+	Auto
+	 
+	 
+	A pie
+	 
+	 
+	Bicicleta
+	 
+	 
+	Total
+	 
+	 
+	Actividad 2. Con la tabla de la actividad 1, respondé.
+a) ¿Cuál es el medio de transporte más usado?
+______________________________________________________________________
+b) ¿Cuántos estudiantes llegan sin usar un vehículo a motor?
+______________________________________________________________________
+c) ¿Cuántos estudiantes más usan colectivo que auto?
+______________________________________________________________________
+Actividad 3. Se preguntó a 20 estudiantes cuántos hermanos tienen. Estas fueron las respuestas: 0 1 2 1 3 1 0 2 1 2 1 0 4 1 2 1 3 2 1 0. Armá la tabla de frecuencias absolutas.
+Cantidad de hermanos
+	Frecuencia absoluta (fa)
+	0
+	 
+	1
+	 
+	2
+	 
+	3
+	 
+	4
+	 
+	Total
+	 
+	Clase 4: Frecuencia relativa y porcentual
+Calcular frecuencias relativas como fracción y decimal, y frecuencias porcentuales.
+Actividad 1. Completá la tabla de 2.º A. Escribí la frecuencia relativa como fracción irreducible y como decimal.
+Medio
+	fa
+	fr (fracción)
+	fr (decimal)
+	Porcentaje
+	Colectivo
+	10
+	 
+	 
+	 
+	Auto
+	8
+	 
+	 
+	 
+	A pie
+	5
+	 
+	 
+	 
+	Bicicleta
+	2
+	 
+	 
+	 
+	Total
+	25
+	 
+	 
+	 
+	Actividad 2. Resolvé.
+a) En una encuesta a 40 estudiantes, 14 eligieron el fútbol como deporte favorito. ¿Cuál es la frecuencia relativa (fracción irreducible y decimal) y el porcentaje?
+______________________________________________________________________
+______________________________________________________________________
+b) El 15 % de los 60 estudiantes de un curso practica natación. ¿Cuántos estudiantes son?
+______________________________________________________________________
+______________________________________________________________________
+c) En una muestra de 200 vecinos, la frecuencia relativa de la respuesta «sí» es 0,62. ¿Cuántos vecinos respondieron «sí»?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Detective de errores: en esta tabla de 30 estudiantes hay un porcentaje mal calculado. Encontralo, corregilo y explicá cómo te diste cuenta.
+Fruta favorita
+	fa
+	Porcentaje
+	Manzana
+	12
+	40 %
+	Banana
+	9
+	35 %
+	Naranja
+	6
+	20 %
+	Pera
+	3
+	10 %
+	______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Gráficos de barras
+Construir e interpretar gráficos de barras y comparar grupos con frecuencias relativas.
+Actividad 1. Construí en tu carpeta el gráfico de barras de la tabla de cantidad de hermanos (clase 3, actividad 3). No te olvides del título, los nombres de los ejes y una escala pareja.
+______________________________________________________________________
+Actividad 2. Observá el gráfico de la estación meteorológica escolar y respondé.
+🖼️ Gráfico de barras: días con ráfagas de más de 60 km/h. Julio 6, agosto 8, septiembre 10, octubre 12, noviembre 14, diciembre 11. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿En qué mes hubo más días con ráfagas fuertes? ¿Cuántos?
+______________________________________________________________________
+b) ¿Cuántos días con ráfagas fuertes hubo en total en los seis meses?
+______________________________________________________________________
+c) Noviembre tiene 30 días. ¿Qué fracción de los días de noviembre tuvo ráfagas fuertes? Escribila irreducible.
+______________________________________________________________________
+d) ¿Entre qué meses consecutivos la cantidad de días disminuyó? ¿En cuánto?
+______________________________________________________________________
+Actividad 3. En 2.º A (25 estudiantes) 10 practican un deporte en un club; en 2.º B (30 estudiantes) lo hacen 15. Respondé.
+a) ¿En qué curso hay más estudiantes que practican deporte en un club?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿En qué curso es mayor la proporción? Calculá los porcentajes.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Por qué para comparar los cursos conviene usar porcentajes y no la frecuencia absoluta?
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Gráficos circulares: el ángulo central
+Calcular ángulos centrales y construir e interpretar gráficos circulares.
+Actividad 1. Se preguntó a 40 estudiantes qué fuente de energía preferirían para el colegio. Completá la tabla y construí el gráfico circular con transportador.
+Energía
+	fa
+	fr
+	Porcentaje
+	Ángulo central
+	Eólica
+	18
+	 
+	 
+	 
+	Solar
+	12
+	 
+	 
+	 
+	Gas
+	6
+	 
+	 
+	 
+	Otra
+	4
+	 
+	 
+	 
+	Total
+	40
+	 
+	 
+	 
+	Actividad 2. Observá el gráfico circular y respondé.
+🖼️ Gráfico circular: cómo se informan 120 estudiantes. Redes sociales 50 %, televisión 25 %, diarios digitales 15 %, radio 10 %. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuántos estudiantes se informan por cada medio?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto mide el ángulo central de cada sector?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Del ángulo al dato: resolvé.
+a) Un sector de un gráfico circular mide 72°. ¿Qué porcentaje representa?
+______________________________________________________________________
+______________________________________________________________________
+b) Si ese gráfico representa a 50 personas, ¿cuántas personas corresponden al sector de 72°?
+______________________________________________________________________
+______________________________________________________________________
+c) En un gráfico de 200 encuestados, un sector mide 90°. ¿Cuántas personas representa?
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Lectura crítica de gráficos de los medios
+Analizar críticamente gráficos de los medios y comunicar conclusiones de una mini investigación.
+Actividad 1. Las dos versiones muestran los mismos datos: la Bicicletería Norte vendió 520 bicicletas y la Bicicletería Sur, 560. Respondé.
+🖼️ Dos gráficos de barras con los mismos datos: en la versión A el eje vertical empieza en 500; en la versión B empieza en 0. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) En la versión A, ¿cuántas veces más alta parece la barra de la Bicicletería Sur que la de la Norte?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántas veces mayor es realmente la venta de la Bicicletería Sur? Expresalo como fracción irreducible y como porcentaje de aumento.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué versión es más honesta? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Una cuenta de redes sociales publicó este gráfico. ¿Qué error tiene? ¿Cómo se podría mostrar correctamente la información?
+🖼️ Gráfico circular con sectores de 45 %, 35 % y 30 %. (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Mini investigación del curso. En grupos, completá la ficha.
+a) Pregunta que vamos a investigar:
+______________________________________________________________________
+______________________________________________________________________
+b) Población, muestra y variable (con su tipo):
+______________________________________________________________________
+______________________________________________________________________
+c) Tabla de frecuencias, gráfico elegido y por qué:
+______________________________________________________________________
+______________________________________________________________________
+d) Conclusión (dos oraciones) y una limitación del estudio:
+______________________________________________________________________
+______________________________________________________________________
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

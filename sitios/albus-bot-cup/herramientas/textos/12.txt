@@ -1,0 +1,322 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Triángulos que sostienen la ciudad
+Secuencia didáctica: triángulos y cuadriláteros, sus propiedades y construcciones
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Geometría · Figuras planas · Triángulos y cuadriláteros
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Tené a mano regla, compás, escuadra y transportador en todas las clases.
+* Escribí los cálculos de los ángulos, no solo el resultado.
+* Antes de construir, preguntate: ¿se podrá? Después, controlá midiendo.
+* Usá la notación del cuadernillo: puntos con minúsculas (a, b, c), lados con sus extremos (ab) y ángulos con acento (â).
+* Si te trabás, probá en el geoplano del sitio del curso.
+Clase 1: ¿Por qué triángulos?
+Reconocer los elementos de un triángulo y clasificarlos según sus lados y según sus ángulos, a partir de la pregunta por la rigidez de las estructuras.
+Actividad 1. Observá el triángulo abc y respondé.
+🖼️ Triángulo abc con sus vértices, lados y ángulos interiores marcados (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuáles son sus vértices?
+______________________________________________________________________
+b) Nombrá sus tres lados.
+______________________________________________________________________
+c) ¿Qué lado se opone al vértice a?
+______________________________________________________________________
+d) ¿Qué ángulo se opone al lado ab?
+______________________________________________________________________
+Actividad 2. Clasificá cada triángulo según sus lados y según sus ángulos. Las rayitas indican lados iguales y el cuadradito, un ángulo recto. Si dudás, medí con regla y transportador.
+🖼️ A: Triángulo con sus tres lados marcados como iguales (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Triángulo con un ángulo recto y tres lados distintos (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Triángulo alargado con dos lados marcados como iguales (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ D: Triángulo chato con dos lados marcados como iguales y un ángulo obtuso (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ E: Triángulo con un ángulo recto y los dos lados que lo forman marcados como iguales (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ F: Triángulo con tres lados distintos y un ángulo obtuso (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿Es posible dibujar un triángulo así? Si es posible, hacé un dibujo a mano alzada; si no, explicá por qué.
+a) Un triángulo rectángulo e isósceles.
+______________________________________________________________________
+______________________________________________________________________
+b) Un triángulo equilátero y obtusángulo.
+______________________________________________________________________
+______________________________________________________________________
+c) Un triángulo con dos ángulos rectos.
+______________________________________________________________________
+______________________________________________________________________
+d) Un triángulo escaleno y obtusángulo.
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: ¿Siempre se puede? La propiedad triangular
+Descubrir y aplicar la propiedad triangular, y construir triángulos dados sus tres lados con regla y compás.
+Actividad 1. ¿Se puede formar un triángulo con estas varillas? Completá la tabla.
+Varillas (cm)
+	Suma de las dos menores
+	¿Forman un triángulo?
+	4, 5 y 8
+	 
+	 
+	3, 4 y 8
+	 
+	 
+	6, 6 y 12
+	 
+	 
+	7, 7 y 7
+	 
+	 
+	2, 9 y 10
+	 
+	 
+	______________________________________________________________________
+Actividad 2. Para la maqueta de una torre tenemos dos varillas de 9 cm y 5 cm. ¿Qué medidas enteras (en cm) puede tener la tercera varilla para formar un triángulo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Construí con regla y compás el triángulo mnp con mn = 6 cm, np = 5 cm y pm = 4 cm. Escribí los pasos que seguiste.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio: con un alambre de 12 cm, sin que sobre nada, ¿qué triángulos de lados enteros se pueden armar? Encontralos todos.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Construcciones con transportador y alturas
+Construir triángulos dados dos lados y el ángulo comprendido, o un lado y los dos ángulos adyacentes, y trazar las alturas con escuadra.
+Actividad 1. Construí un triángulo con dos lados de 5 cm y 7 cm que formen un ángulo de 40°. Medí el tercer lado.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Construí un triángulo con un lado de 6 cm y los ángulos adyacentes a ese lado de 50° y 70°.
+a) ¿Cuánto mide el tercer ángulo? Medilo con el transportador.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto miden los otros dos lados? Medilos con la regla.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Joaquina quiere construir un triángulo con un lado de 5 cm y los dos ángulos adyacentes de 100° y 90°. Intentalo. ¿Qué pasa? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Trazá con la escuadra las tres alturas de cada triángulo y marcá el ortocentro. ¿Dónde quedó en cada caso: adentro, afuera o sobre el triángulo?
+🖼️ A · acutángulo: Triángulo acutángulo para trazar sus alturas (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · rectángulo: Triángulo rectángulo para trazar sus alturas (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C · obtusángulo: Triángulo obtusángulo para trazar sus alturas (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Los ángulos del triángulo: 180° y el ángulo exterior
+Justificar que los ángulos interiores de un triángulo suman 180° y usar la relación del ángulo exterior para calcular medidas sin medir.
+Actividad 1. Calculá el ángulo que falta en cada triángulo. Escribí el cálculo.
+a) Dos ángulos miden 65° y 45°.
+______________________________________________________________________
+______________________________________________________________________
+b) Es rectángulo y uno de sus ángulos agudos mide 38°.
+______________________________________________________________________
+______________________________________________________________________
+c) Dos ángulos miden 112° y 27°.
+______________________________________________________________________
+______________________________________________________________________
+d) Es isósceles y el ángulo desigual mide 40°.
+______________________________________________________________________
+______________________________________________________________________
+e) Es isósceles y uno de los ángulos iguales mide 35°.
+______________________________________________________________________
+______________________________________________________________________
+f) Es equilátero.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. En el triángulo abc, δ es el ángulo exterior en el vértice c. Calculá lo que se pide en cada caso.
+🖼️ Triángulo abc con el ángulo exterior δ en el vértice c, formado por el lado cb y la prolongación del lado ac (la figura está en el cuadernillo Word y en el sitio del curso)
+a) â = 48° y b̂ = 67°. Calculá δ y ĉ.
+______________________________________________________________________
+______________________________________________________________________
+b) δ = 130° y â = 75°. Calculá b̂ y ĉ.
+______________________________________________________________________
+______________________________________________________________________
+c) δ = 140° y â = b̂. Calculá â, b̂ y ĉ.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. 🔎 Detective de errores. Cada resolución tiene UN error. Encontralo, explicá qué está mal y corregilo.
+a) Sofía: «Un triángulo tiene ángulos de 72° y 48°. El tercero mide 180° − 72° − 48° = 50°».
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Tomás: «En un isósceles el ángulo desigual mide 50°, entonces cada uno de los otros mide 180° − 50° = 130°».
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Lara: «El ángulo exterior en c mide 120° y â = 70°, entonces b̂ = 120° + 70° = 190°».
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Benjamín: «Las varillas de 3 cm, 5 cm y 9 cm forman un triángulo porque 3 + 9 > 5».
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: un triángulo tiene ángulos interiores de 50°, 60° y 70°. Calculá un ángulo exterior en cada vértice y sumalos. Probá con otro triángulo. ¿Qué observás?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Cuadriláteros: elementos, 360° y familias
+Reconocer los elementos de un cuadrilátero, justificar que sus ángulos interiores suman 360° y clasificarlos según el paralelismo de sus lados.
+Actividad 1. Observá el cuadrilátero abcd y respondé.
+🖼️ Cuadrilátero abcd con sus dos diagonales punteadas (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Qué lado es opuesto a ab?
+______________________________________________________________________
+b) ¿Qué lados son consecutivos a ab?
+______________________________________________________________________
+c) ¿Qué ángulo es opuesto a â?
+______________________________________________________________________
+d) ¿Cuáles son sus diagonales?
+______________________________________________________________________
+Actividad 2. Trazá una diagonal del cuadrilátero abcd. ¿En cuántos triángulos queda dividido? ¿Cuánto suman entonces sus cuatro ángulos interiores? Explicá.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Calculá el ángulo que falta en cada cuadrilátero.
+a) 90°, 90° y 110°
+______________________________________________________________________
+______________________________________________________________________
+b) 75°, 105° y 75°
+______________________________________________________________________
+______________________________________________________________________
+c) 120°, 60° y 95°
+______________________________________________________________________
+______________________________________________________________________
+d) Sus cuatro ángulos son iguales.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Clasificá cada cuadrilátero: ¿es paralelogramo, trapecio o trapezoide? ¿Cuál es su nombre? Las flechitas indican lados paralelos; las rayitas, lados iguales; y el cuadradito, un ángulo recto.
+🖼️ Ocho cuadriláteros rotulados de la A a la H (la figura está en el cuadernillo Word y en el sitio del curso)
+a) A
+______________________________________________________________________
+b) B
+______________________________________________________________________
+c) C
+______________________________________________________________________
+d) D
+______________________________________________________________________
+e) E
+______________________________________________________________________
+f) F
+______________________________________________________________________
+g) G
+______________________________________________________________________
+h) H
+______________________________________________________________________
+Clase 6: Propiedades de los cuadriláteros
+Analizar las propiedades de lados, ángulos y diagonales de los paralelogramos, del trapecio isósceles y del romboide, y usarlas para calcular medidas.
+Actividad 1. Completá la tabla con «Sí» o «No».
+Propiedad
+	Paralelogramo propiamente dicho
+	Rectángulo
+	Rombo
+	Cuadrado
+	Dos pares de lados paralelos
+	 
+	 
+	 
+	 
+	Cuatro lados iguales
+	 
+	 
+	 
+	 
+	Cuatro ángulos rectos
+	 
+	 
+	 
+	 
+	Diagonales iguales
+	 
+	 
+	 
+	 
+	Diagonales perpendiculares
+	 
+	 
+	 
+	 
+	Diagonales que se cortan en su punto medio
+	 
+	 
+	 
+	 
+	______________________________________________________________________
+Actividad 2. Calculá los ángulos que faltan. Usá las propiedades.
+a) Paralelogramo abcd con â = 65°.
+______________________________________________________________________
+______________________________________________________________________
+b) Rombo con un ángulo de 130°.
+______________________________________________________________________
+______________________________________________________________________
+c) Trapecio isósceles con un ángulo agudo de 70°.
+______________________________________________________________________
+______________________________________________________________________
+d) Romboide en el que los ángulos que no son iguales miden 70° y 130°. ¿Cuánto mide cada uno de los iguales?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé estos problemas.
+a) Una señal de advertencia con forma de rombo tiene y 72 cm de perímetro. ¿Cuánto mide cada lado?
+______________________________________________________________________
+______________________________________________________________________
+b) Una huerta rectangular tiene 30 m de perímetro y uno de sus lados mide 9 m. ¿Cuánto mide el otro?
+______________________________________________________________________
+______________________________________________________________________
+c) Un paralelogramo tiene lados de 12 cm y 7 cm. ¿Cuál es su perímetro?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. ¿Verdadero o falso? Justificá cada respuesta.
+a) Todo cuadrado es un rombo.
+______________________________________________________________________
+______________________________________________________________________
+b) Todo rombo es un cuadrado.
+______________________________________________________________________
+______________________________________________________________________
+c) Todo rectángulo es un paralelogramo.
+______________________________________________________________________
+______________________________________________________________________
+d) Un trapecio puede tener cuatro ángulos rectos.
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Construimos cuadriláteros y juntamos todo
+Construir paralelogramos, rectángulos y rombos con instrumentos a partir de sus propiedades, e integrar lo trabajado en la secuencia.
+Actividad 1. Construí un rectángulo de 6 cm por 4 cm con regla y escuadra. Trazá sus diagonales y medilas. ¿Qué observás?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Construí un rombo cuyas diagonales midan 8 cm y 6 cm. Ayuda: las diagonales son perpendiculares y se cortan en su punto medio, así que cada mitad mide 1/2 de la diagonal. Medí el lado.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Construí un paralelogramo con lados de 5 cm y 3 cm que formen un ángulo de 60°. ¿Cuánto miden sus otros tres ángulos?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. 🎲 ¿Quién soy? Leé las pistas y escribí el nombre del cuadrilátero.
+a) Tengo dos pares de lados paralelos y mis diagonales son perpendiculares, pero no son iguales.
+______________________________________________________________________
+b) Tengo un solo par de lados paralelos y dos ángulos rectos.
+______________________________________________________________________
+c) No tengo lados paralelos y tengo dos pares de lados consecutivos iguales.
+______________________________________________________________________
+d) Mis diagonales son iguales y se cortan en su punto medio, pero no son perpendiculares.
+______________________________________________________________________
+Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

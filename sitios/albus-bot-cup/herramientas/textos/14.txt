@@ -1,0 +1,302 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Rumbo al Chenque: rectas y ángulos
+Secuencia didáctica: elementos fundamentales de la geometría, sistema sexagesimal, ángulos, mediatriz y bisectriz
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Geometría · Construcciones básicas de rectas y ángulos
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Trabajá con lápiz negro bien afilado: las construcciones con compás tienen que ser prolijas.
+* Antes de medir con el transportador, estimá: ¿es agudo, recto u obtuso?
+* En el sistema sexagesimal se canjea de a 60, no de a 10 ni de a 100.
+* Notación: puntos con minúsculas, rectas con mayúsculas y planos con letras griegas.
+* En el sitio del curso tenés un taller animado de regla y compás para repasar las construcciones.
+Clase 1: Punto, recta y plano
+Reconocer los elementos fundamentales de la geometría, su notación y las posiciones relativas de dos rectas.
+Actividad 1. Observá la figura y respondé.
+🖼️ Plano alfa con la recta A, que pasa por los puntos a y b, y la recta B, que pasa por c y b (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cómo se llama el plano?
+______________________________________________________________________
+b) ¿Qué puntos de la figura pertenecen a la recta A?
+______________________________________________________________________
+c) ¿El punto c pertenece a la recta A?
+______________________________________________________________________
+d) ¿En qué punto se cortan las rectas A y B?
+______________________________________________________________________
+Actividad 2. Pensá y respondé. Si te ayuda, dibujá en tu carpeta.
+a) ¿Cuántas rectas pasan por un punto?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántas rectas pasan por dos puntos distintos?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuántos extremos tiene un segmento? ¿Y una semirrecta?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Una recta tiene principio o fin?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En el mapa de un barrio de Comodoro hay calles rectas. Decidí si cada par de calles representa rectas paralelas, perpendiculares o secantes no perpendiculares (oblicuas).
+a) Dos calles que nunca se cruzan, aunque se prolonguen.
+______________________________________________________________________
+______________________________________________________________________
+b) Dos calles que se cruzan formando cuatro ángulos rectos.
+______________________________________________________________________
+______________________________________________________________________
+c) Dos calles que se cruzan sin formar ángulos rectos.
+______________________________________________________________________
+______________________________________________________________________
+d) Desafío: marcá 4 puntos de modo que nunca haya 3 alineados. ¿Cuántas rectas distintas podés trazar que pasen por 2 de esos puntos?
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Instrumentos de geometría y medición de ángulos
+Usar regla, escuadra, compás y transportador para construir segmentos, rectas paralelas y perpendiculares, y para medir y construir ángulos.
+Actividad 1. Estimá cuánto mide cada ángulo. Después medilo con el transportador y escribí la medida.
+🖼️ α: Ángulo alfa (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ β: Ángulo beta (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ γ: Ángulo gamma (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+Actividad 2. Construí en tu carpeta, con los instrumentos indicados.
+a) Un segmento ab de 5 cm (con regla) y un segmento cd congruente con ab, usando solo el compás para trasladar la medida.
+______________________________________________________________________
+______________________________________________________________________
+b) Una recta M, un punto p que no pertenezca a M, y la recta N perpendicular a M que pasa por p (con escuadra).
+______________________________________________________________________
+______________________________________________________________________
+c) La recta P paralela a M que pasa por p.
+______________________________________________________________________
+______________________________________________________________________
+d) Un ángulo de 65° y otro de 150°, con el transportador.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Ángulos que giran. Pensá en giros completos de 360°.
+a) Las 3 aspas de un aerogenerador están separadas en partes iguales. ¿Qué ángulo forman dos aspas consecutivas?
+______________________________________________________________________
+b) Si el aerogenerador tuviera 4 aspas, ¿qué ángulo formarían dos aspas consecutivas?
+______________________________________________________________________
+c) ¿Qué ángulo forman las agujas del reloj a las 3 en punto?
+______________________________________________________________________
+d) ¿Y a las 4 en punto?
+______________________________________________________________________
+e) ¿Y a las 6 en punto?
+______________________________________________________________________
+Clase 3: Sistema sexagesimal: sumar y restar ángulos
+Comprender el sistema sexagesimal, convertir unidades y sumar y restar ángulos con canjes de 60.
+Actividad 1. Convertí a la unidad indicada.
+a) 3° a minutos
+______________________________________________________________________
+b) 5′ a segundos
+______________________________________________________________________
+c) 2° a segundos
+______________________________________________________________________
+d) 420′ a grados
+______________________________________________________________________
+e) 150′ a grados y minutos
+______________________________________________________________________
+f) 3 725″ a grados, minutos y segundos
+______________________________________________________________________
+Actividad 2. Resolvé las sumas. Si hay 60″ o más, o 60′ o más, hacé el canje.
+a) 25° 40′ 35″ + 14° 30′ 50″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 48° 15′ + 31° 52′
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 102° 37′ 48″ + 45° 22′ 12″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé las restas. Si no alcanza, pedí prestado: 1° = 60′ y 1′ = 60″.
+a) 90° − 37° 25′
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 180° − 102° 47′ 30″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 65° 10′ 20″ − 28° 45′ 50″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Un dron que filma la costanera gira 47° 35′ hacia la derecha y después 28° 40′ más en el mismo sentido.
+a) ¿Cuánto giró en total?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto le falta para completar media vuelta (180°)?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Multiplicar y dividir ángulos
+Multiplicar y dividir ángulos por un número natural en el sistema sexagesimal.
+Actividad 1. Multiplicá y hacé los canjes.
+a) (12° 25′ 40″) · 3
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) (20° 18′ 15″) · 4
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) (15° 45′) · 6
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Dividí. Recordá: el resto de los grados se pasa a minutos, y el de los minutos, a segundos.
+a) 75° 36′ : 4
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 100° 20′ : 5
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 47° 12′ 30″ : 3
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé los problemas.
+a) Una rueda de bicicleta tiene 36 rayos ubicados a igual distancia. ¿Qué ángulo forman dos rayos consecutivos?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Una pizza redonda se corta en 8 porciones iguales. ¿Cuánto mide el ángulo de cada porción?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Un giro de 100° 30′ se reparte en 6 giros iguales. ¿Cuánto mide cada uno?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Clasificación de ángulos y ángulos opuestos por el vértice
+Clasificar ángulos según su amplitud y reconocer ángulos consecutivos, adyacentes y opuestos por el vértice.
+Actividad 1. Clasificá cada ángulo según su amplitud.
+a) 35°
+______________________________________________________________________
+b) 90°
+______________________________________________________________________
+c) 128°
+______________________________________________________________________
+d) 180°
+______________________________________________________________________
+e) 0°
+______________________________________________________________________
+f) 250°
+______________________________________________________________________
+Actividad 2. Las rectas M y N se cortan. Sin usar el transportador, calculá los ángulos β, γ y δ.
+🖼️ Rectas M y N que se cortan formando los ángulos alfa de 58 grados, beta, gamma y delta (la figura está en el cuadernillo Word y en el sitio del curso)
+a) β
+______________________________________________________________________
+b) γ
+______________________________________________________________________
+c) δ
+______________________________________________________________________
+Actividad 3. Resolvé.
+a) Dos ángulos son adyacentes y uno mide 74° 30′. ¿Cuánto mide el otro?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Dos rectas se cortan y uno de los ángulos mide 37° 15′. ¿Cuánto miden los otros tres?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Dos ángulos consecutivos son siempre adyacentes? Dibujá un ejemplo que justifique tu respuesta.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Ángulos complementarios y suplementarios
+Calcular complementos y suplementos de ángulos y resolver problemas con relaciones entre ángulos.
+Actividad 1. Completá la tabla.
+Ángulo
+	Complemento
+	Suplemento
+	30°
+	 
+	 
+	45° 20′
+	 
+	 
+	72° 15′ 40″
+	 
+	 
+	89° 59′
+	 
+	 
+	Actividad 2. ¿Verdadero o falso? Justificá con un ejemplo o un contraejemplo.
+a) El complemento de un ángulo agudo es agudo.
+______________________________________________________________________
+______________________________________________________________________
+b) Un ángulo obtuso tiene complemento.
+______________________________________________________________________
+______________________________________________________________________
+c) El suplemento de un ángulo recto es recto.
+______________________________________________________________________
+______________________________________________________________________
+d) Dos ángulos agudos pueden ser suplementarios.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Problemas de ingenio. Podés probar con una tabla de valores.
+a) Un ángulo es el doble de su complemento. ¿Cuánto mide?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Dos ángulos suplementarios se diferencian en 40°. ¿Cuánto mide cada uno?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) El suplemento de un ángulo es el triple de su complemento. ¿Cuánto mide el ángulo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Mediatriz, bisectriz y el tesoro del Chenque
+Construir la mediatriz de un segmento y la bisectriz de un ángulo con regla y compás, y usar sus propiedades para resolver un problema lúdico.
+Actividad 1. Trazá un segmento ab de 6 cm y construí su mediatriz con regla y compás.
+a) Marcá el punto medio m. ¿Cuánto mide am?
+______________________________________________________________________
+______________________________________________________________________
+b) Elegí un punto p sobre la mediatriz y medí pa y pb. ¿Qué observás?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué ángulo forma la mediatriz con el segmento ab?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Construí con el transportador un ángulo de 76° y trazá su bisectriz con regla y compás. Después respondé.
+a) ¿Cuánto mide cada uno de los dos ángulos que determina la bisectriz en el ángulo de 76°?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y si el ángulo midiera 125° 30′?
+______________________________________________________________________
+______________________________________________________________________
+c) La bisectriz de un ángulo forma con uno de sus lados un ángulo de 47° 20′. ¿Cuánto mide el ángulo?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. El tesoro del Chenque. Copiá el mapa en tu carpeta (o trabajá sobre la copia) y encontrá el tesoro con regla y compás.
+🖼️ Mapa del cerro Chenque con la antena a, el mirador b y dos caminos que salen del punto v (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Pista 1: el tesoro está a la misma distancia de la antena (a) que del mirador (b). ¿Qué línea tenés que trazar?
+______________________________________________________________________
+______________________________________________________________________
+b) Pista 2: el tesoro está a la misma distancia del camino 1 que del camino 2. ¿Qué línea tenés que trazar?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Dónde está el tesoro? Marcalo con una ✗.
+______________________________________________________________________
+______________________________________________________________________
+Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

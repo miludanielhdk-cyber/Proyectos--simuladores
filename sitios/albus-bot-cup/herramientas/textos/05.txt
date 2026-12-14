@@ -1,0 +1,376 @@
+﻿CUADERNILLO DE ACTIVIDADES
+El Paseo del Viento
+Secuencia didáctica: polígonos, circunferencia y círculo; perímetros y áreas
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Unidad 3 · Geometría y medida
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí siempre la fórmula, el reemplazo, el resultado y la unidad (cm, m, cm² o m²).
+* Usá π ≈ 3,14 y redondeá a los centésimos cuando haga falta.
+* Antes de calcular, fijate si el dato es el radio o el diámetro.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: Polígonos y diagonales
+Reconocer los elementos de los polígonos, clasificarlos y descubrir una regla para contar sus diagonales.
+Actividad 1. Para cada cantero del plano, escribí su nombre según el número de lados e indicá si es convexo o cóncavo y si es regular o irregular.
+🖼️ A: Pentágono con lados y ángulos iguales (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Hexágono con una punta hacia adentro (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Cuadrilátero de lados distintos (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ D: Octógono con lados y ángulos iguales (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Completá la tabla. Ayudate dibujando las diagonales desde un vértice.
+Polígono
+	Lados (n)
+	Diagonales desde un vértice
+	Total de diagonales
+	Triángulo
+	3
+	 
+	 
+	Cuadrilátero
+	4
+	 
+	 
+	Pentágono
+	5
+	 
+	 
+	Hexágono
+	6
+	 
+	 
+	Octógono
+	8
+	 
+	 
+	Decágono
+	10
+	 
+	 
+	Actividad 3. Resolvé usando la fórmula del total de diagonales.
+a) ¿Cuántas diagonales tiene un polígono de 12 lados?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un polígono tiene 14 diagonales. ¿Cuántos lados tiene? ¿Cómo se llama?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Desafío: en el Paseo del Viento hay 6 faroles en los vértices de un hexágono. Se quiere unir cada par de faroles con un sendero recto. ¿Cuántos senderos hacen falta?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Ángulos de los polígonos
+Deducir la suma de los ángulos interiores de un polígono y calcular los ángulos de los polígonos regulares.
+Actividad 1. Completá la tabla de polígonos regulares.
+Lados (n)
+	Suma de ángulos interiores
+	Ángulo interior
+	Ángulo exterior
+	3
+	 
+	 
+	 
+	4
+	 
+	 
+	 
+	5
+	 
+	 
+	 
+	6
+	 
+	 
+	 
+	8
+	 
+	 
+	 
+	10
+	 
+	 
+	 
+	12
+	 
+	 
+	 
+	Actividad 2. Planteá una ecuación y hallá los ángulos.
+a) Un pentágono tiene cuatro ángulos de 100°, 110°, 95° y 120°. ¿Cuánto mide el quinto ángulo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Los ángulos de un cuadrilátero miden 2x, 3x, 2x + 20° y x + 20°. Hallá x y cada ángulo.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Los ángulos de un hexágono miden x, x + 10°, x + 20°, x + 30°, x + 40° y x + 50°. Hallá x y cada ángulo.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Pensá y justificá.
+a) ¿Qué polígono regular tiene un ángulo interior de 140°?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Existe un polígono regular con un ángulo interior de 130°? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Desafío de las baldosas: alrededor de un vértice, ¿cuántos triángulos equiláteros, cuadrados, pentágonos o hexágonos regulares entran sin dejar huecos? ¿Cuáles sirven para embaldosar?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Circunferencia, círculo y el número π
+Reconocer los elementos de la circunferencia y del círculo, las posiciones relativas con una recta, y descubrir π midiendo objetos reales.
+Actividad 1. Observá la figura y escribí el nombre de cada elemento marcado con un número.
+🖼️ Circunferencia de centro O con seis elementos numerados: un radio, un diámetro, una cuerda, un arco, una recta tangente y una recta secante (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Elemento 1
+______________________________________________________________________
+b) Elemento 2
+______________________________________________________________________
+c) Elemento 3
+______________________________________________________________________
+d) Elemento 4
+______________________________________________________________________
+e) Elemento 5
+______________________________________________________________________
+f) Elemento 6
+______________________________________________________________________
+Actividad 2. Completá.
+a) Si el radio mide 7 cm, el diámetro mide…
+______________________________________________________________________
+b) Si el diámetro mide 25 m, el radio mide…
+______________________________________________________________________
+c) La cuerda más larga de una circunferencia se llama…
+______________________________________________________________________
+Actividad 3. Una circunferencia tiene 5 cm de radio. Indicá la posición de cada recta según su distancia al centro.
+a) Distancia al centro: 3 cm
+______________________________________________________________________
+b) Distancia al centro: 5 cm
+______________________________________________________________________
+c) Distancia al centro: 8 cm
+______________________________________________________________________
+Actividad 4. Laboratorio de π. Un grupo midió estos objetos. Calculá el cociente C : d (redondeá a los centésimos) y después agregá en tu carpeta tres objetos medidos por vos.
+Objeto
+	Diámetro d (cm)
+	Contorno C (cm)
+	C : d
+	Tapa de frasco
+	8
+	25,1
+	 
+	Taza
+	9
+	28,3
+	 
+	Plato
+	24
+	75,4
+	 
+	Rueda de bicicleta
+	66
+	207,3
+	 
+	¿Qué observás en la última columna? ¿Depende del tamaño del objeto?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: La longitud de la circunferencia
+Calcular la longitud de una circunferencia y de un arco a partir del radio o del diámetro.
+Actividad 1. Calculá la longitud de cada circunferencia (usá π ≈ 3,14).
+a) r = 5 cm
+______________________________________________________________________
+______________________________________________________________________
+b) d = 12 m
+______________________________________________________________________
+______________________________________________________________________
+c) r = 2,5 m
+______________________________________________________________________
+______________________________________________________________________
+d) d = 40 cm
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Resolvé los problemas.
+a) La fuente del Paseo del Viento tiene 6 m de diámetro. ¿Cuántos metros de tira LED hacen falta para rodear su borde?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) La rueda de una bicicleta tiene 70 cm de diámetro. ¿Cuántos metros avanza en 100 vueltas?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Una pista circular mide 314 m de longitud. ¿Cuál es su radio?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Calculá la longitud de cada arco.
+a) Arco de 90° en una circunferencia de 10 cm de radio.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Arco de 60° en una circunferencia de 6 m de radio.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Desafío: perímetro de una ventana con forma de semicírculo de 10 cm de diámetro (arco más diámetro).
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Perímetros y áreas de polígonos
+Calcular perímetros y áreas de triángulos, cuadriláteros y polígonos regulares, usando la apotema y el teorema de Pitágoras.
+Actividad 1. Completá la tabla con la fórmula y el área de cada figura.
+Figura
+	Datos
+	Fórmula
+	Área
+	Rectángulo
+	b = 8 cm; h = 5 cm
+	 
+	 
+	Triángulo
+	b = 10 cm; h = 6 cm
+	 
+	 
+	Paralelogramo
+	b = 9 cm; h = 4 cm
+	 
+	 
+	Rombo
+	D = 12 cm; d = 7 cm
+	 
+	 
+	Trapecio
+	B = 10 cm; b = 6 cm; h = 5 cm
+	 
+	 
+	Actividad 2. Calculá el perímetro y el área de cada polígono regular.
+a) Hexágono regular de 6 cm de lado y 5,2 cm de apotema.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Pentágono regular de 8 m de lado y 5,5 m de apotema.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Un terreno rectangular mide 30 m por 20 m. ¿Cuántos metros de alambre hacen falta para cercarlo y cuántos m² de césped para cubrirlo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un cantero del Paseo tiene forma de hexágono regular de 4 m de lado. Observá la figura y respondé.
+🖼️ Hexágono regular de lado 4 m con la apotema marcada y un triángulo rectángulo de hipotenusa 4 m y cateto 2 m (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá la apotema con el teorema de Pitágoras (redondeá a los centésimos).
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el área del cantero.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: El área del círculo
+Justificar y usar la fórmula del área del círculo; calcular áreas de sectores y coronas circulares.
+Actividad 1. Calculá el área de cada círculo (π ≈ 3,14).
+a) r = 10 cm
+______________________________________________________________________
+______________________________________________________________________
+b) r = 3 m
+______________________________________________________________________
+______________________________________________________________________
+c) d = 8 cm
+______________________________________________________________________
+______________________________________________________________________
+d) r = 0,5 m
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá el área de cada sector y de la corona.
+a) Sector de 90° en un círculo de 6 m de radio.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Sector de 120° en un círculo de 3 cm de radio.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Corona entre dos circunferencias de 5 cm y 3 cm de radio.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé los problemas.
+🖼️ Fuente circular de 6 m de diámetro rodeada por un camino de 1 m de ancho (la figura está en el cuadernillo Word y en el sitio del curso)
+a) La fuente del Paseo (6 m de diámetro) está rodeada por un camino de 1 m de ancho. ¿Cuál es el área del camino?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Una pizza de 30 cm de diámetro se corta en 8 porciones iguales. ¿Cuál es el área de cada porción?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Desafío: ¿qué tiene más superficie, una pizza de 30 cm de diámetro o dos pizzas de 20 cm de diámetro?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Figuras compuestas y el plano del Paseo
+Integrar lo aprendido calculando áreas y perímetros de figuras compuestas y sombreadas, y detectar errores frecuentes.
+Actividad 1. Calculá el área de la parte sombreada de cada figura (π ≈ 3,14).
+🖼️ A: cuadrado de 10 cm de lado: Cuadrado de 10 cm de lado con un círculo inscripto; está sombreado lo que queda fuera del círculo (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: rectángulo de 20 m por 10 m y dos semicírculos: Rectángulo de 20 m por 10 m con un semicírculo de 10 m de diámetro en cada extremo, todo sombreado (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: círculo de 6 cm de radio: Círculo de 6 cm de radio con un cuadrado inscripto; está sombreado lo que queda fuera del cuadrado (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Detective de errores: cada resolución tiene un error. Encontralo, explicalo y corregilo.
+a) Martina, área de un círculo de 5 cm de radio: A = 3,14 · 5 · 2 = 31,4 cm².
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Tomás, longitud de una circunferencia de 10 cm de diámetro: L = 2 · 3,14 · 10 = 62,8 cm.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Sofía, suma de los ángulos interiores de un heptágono: 180° · 7 = 1 260°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. El plano del Paseo del Viento: es un cuadrado de 40 m de lado. En el centro hay una fuente circular de 3 m de radio y en cada esquina, un cantero con forma de triángulo rectángulo de catetos 6 m y 6 m. El resto es césped.
+a) Área de la fuente.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Área de los cuatro canteros.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Área de césped.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

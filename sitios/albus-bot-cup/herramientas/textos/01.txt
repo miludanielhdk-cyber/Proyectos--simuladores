@@ -1,0 +1,386 @@
+﻿CUADERNILLO DE ACTIVIDADES
+Datos al viento
+Secuencia didáctica: medidas de tendencia central y probabilidad
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Unidad 5 · Probabilidad y Estadística
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Antes de calcular la mediana, ordená siempre los datos de menor a mayor.
+* Para la regla de Laplace, contá primero los casos posibles y después los favorables.
+* Simplificá las fracciones y revisá que la probabilidad quede entre 0 y 1.
+* Si te trabás, usá los simuladores del sitio del curso para comprobar.
+Clase 1: El promedio: repartir en partes iguales
+Comprender la media aritmética como reparto equitativo y como punto de equilibrio de los datos, y usarla para resolver problemas.
+Actividad 1. Calculá la media (promedio) de cada conjunto de datos. Escribí la suma y la división.
+a) Goles de un equipo de fútbol del barrio en 6 partidos: 2, 0, 3, 1, 4, 2
+______________________________________________________________________
+______________________________________________________________________
+b) Velocidad del viento al mediodía (km/h) durante 5 días: 32, 45, 28, 51, 44
+______________________________________________________________________
+______________________________________________________________________
+c) Notas de Lara en el trimestre: 7, 8, 6, 9, 10
+______________________________________________________________________
+______________________________________________________________________
+d) Precio de un alfajor en 4 kioscos: $900, $1 100, $1 000, $1 200
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Resolvé los problemas. Pensá primero cuál es el total.
+a) El promedio de las 4 pruebas de Tomás es 7. En tres de ellas sacó 6, 8 y 5. ¿Cuánto sacó en la cuarta?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) La media de 5 números es 12. Se agrega un sexto número, el 18. ¿Cuál es la nueva media?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Desafío: escribí 5 números enteros cuya media sea 10, sin que ninguno de ellos sea 10.
+Mis 5 números son:
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Mediana, moda y datos atípicos
+Calcular la mediana y la moda de datos sueltos y analizar cómo un valor atípico afecta a cada medida.
+Actividad 1. Ordená los datos de menor a mayor. Después hallá la mediana y la moda.
+a) 3, 7, 5, 7, 9
+______________________________________________________________________
+______________________________________________________________________
+b) 12, 14, 11, 15, 18, 15
+______________________________________________________________________
+______________________________________________________________________
+c) 2, 4, 4, 6, 6, 9
+______________________________________________________________________
+______________________________________________________________________
+d) 21, 25, 23, 28, 30
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Siete estudiantes registraron cuántos minutos tardan en llegar a la escuela en colectivo: 10, 12, 15, 12, 14, 13 y 50. Observá el gráfico y respondé.
+🖼️ Gráfico de puntos con seis datos entre 10 y 15 minutos y un dato en 50 minutos (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá la media.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá la mediana.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es la moda?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Qué medida representa mejor el tiempo de viaje del grupo? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un local de Comodoro vendió estos talles de zapatillas en una mañana: 37, 38, 38, 39, 40, 38, 41, 39.
+a) ¿Cuál es la moda?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es la mediana?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué medida le sirve al comerciante para decidir qué talle reponer primero? Explicá.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Rango y tablas de frecuencias
+Usar el rango para comparar la dispersión de dos conjuntos con la misma media y calcular las medidas a partir de tablas de frecuencias.
+Actividad 1. Temperaturas máximas (°C) de una semana de julio. Comodoro: 8, 6, 9, 5, 7, 10, 4. Localidad de la meseta: 12, 2, 9, −1, 7, 14, 6.
+a) Calculá la media de cada lugar.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el rango de cada lugar.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿En qué lugar las temperaturas variaron más? ¿Cómo te das cuenta?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Se preguntó a 20 estudiantes cuántos hermanos tienen. Completá la tabla y respondé.
+Hermanos (x)
+	Frecuencia (f)
+	x · f
+	0
+	3
+	 
+	1
+	7
+	 
+	2
+	5
+	 
+	3
+	3
+	 
+	4
+	2
+	 
+	Total
+	 
+	 
+	a) ¿Cuál es la media?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es la moda?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es la mediana? (Ayuda: con 20 datos, mirá los lugares 10 y 11.)
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Cuál es el rango?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Desafío: encontrá 5 números enteros que cumplan todas las pistas.
+La media es 6, la mediana es 5, la moda es 4 y el rango es 6.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Experimentos aleatorios y espacio muestral
+Distinguir experimentos aleatorios de deterministas, escribir espacios muestrales y clasificar sucesos.
+Actividad 1. ¿Es un experimento aleatorio o determinista? Escribí A o D.
+a) Tirar un dado y anotar el número que sale.
+______________________________________________________________________
+b) Calcular el área de un cuadrado de 3 cm de lado.
+______________________________________________________________________
+c) Sacar sin mirar una carta de un mazo.
+______________________________________________________________________
+d) Soltar una piedra desde un balcón y ver si cae.
+______________________________________________________________________
+e) Sortear quién lleva la bandera en el acto.
+______________________________________________________________________
+Actividad 2. Escribí el espacio muestral E de cada experimento y cuántos resultados tiene.
+a) Tirar un dado.
+______________________________________________________________________
+______________________________________________________________________
+b) Tirar una moneda.
+______________________________________________________________________
+______________________________________________________________________
+c) Girar una ruleta con 8 sectores iguales numerados del 1 al 8.
+______________________________________________________________________
+______________________________________________________________________
+d) Tirar dos monedas (llamá C a cara y X a ceca).
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Se tira un dado. Clasificá cada suceso en imposible, posible o seguro.
+a) Sale un 7.
+______________________________________________________________________
+b) Sale un número menor que 7.
+______________________________________________________________________
+c) Sale un número par.
+______________________________________________________________________
+d) Sale un múltiplo de 3.
+______________________________________________________________________
+e) Sale 0.
+______________________________________________________________________
+Clase 5: La regla de Laplace
+Calcular probabilidades con la regla de Laplace y expresarlas como fracción, decimal y porcentaje.
+Actividad 1. En una bolsa hay 5 bolitas rojas, 3 azules y 2 verdes. Se saca una sin mirar. Calculá cada probabilidad como fracción (simplificada si se puede), decimal y porcentaje.
+a) P(roja)
+______________________________________________________________________
+b) P(azul)
+______________________________________________________________________
+c) P(verde)
+______________________________________________________________________
+d) P(no azul)
+______________________________________________________________________
+e) P(amarilla)
+______________________________________________________________________
+Actividad 2. Se tira un dado. Calculá la probabilidad de cada suceso como fracción simplificada.
+a) Sale un número par.
+______________________________________________________________________
+b) Sale un número mayor que 4.
+______________________________________________________________________
+c) Sale un múltiplo de 3.
+______________________________________________________________________
+d) Sale un número menor que 7.
+______________________________________________________________________
+Actividad 3. Completá la tabla con las tres formas de escribir cada probabilidad.
+Fracción
+	Decimal
+	Porcentaje
+	1/4
+	 
+	 
+	 
+	0,6
+	 
+	 
+	 
+	15 %
+	3/8
+	 
+	 
+	______________________________________________________________________
+Actividad 4. La ruleta tiene 8 sectores iguales: 3 azules (Az), 4 amarillos (Am) y 1 rojo (R). Se la hace girar una vez.
+🖼️ Ruleta de 8 sectores iguales: 3 azules, 4 amarillos y 1 rojo (la figura está en el cuadernillo Word y en el sitio del curso)
+a) P(azul)
+______________________________________________________________________
+b) P(amarillo)
+______________________________________________________________________
+c) P(rojo)
+______________________________________________________________________
+d) P(no rojo)
+______________________________________________________________________
+Clase 6: Dos dados y juegos justos
+Construir el espacio muestral de experimentos compuestos con tablas de doble entrada y usarlo para decidir si un juego es justo.
+Actividad 1. Se tiran dos dados y se suman los puntos. Completá la tabla con todas las sumas posibles.
++
+	1
+	2
+	3
+	4
+	5
+	6
+	1
+	2
+	3
+	4
+	5
+	6
+	7
+	2
+	 
+	 
+	 
+	 
+	 
+	 
+	3
+	 
+	 
+	 
+	 
+	 
+	 
+	4
+	 
+	 
+	 
+	 
+	 
+	 
+	5
+	 
+	 
+	 
+	 
+	 
+	 
+	6
+	 
+	 
+	 
+	 
+	 
+	 
+	a) ¿Cuántos resultados posibles hay?
+______________________________________________________________________
+b) P(suma 7)
+______________________________________________________________________
+c) P(suma 2)
+______________________________________________________________________
+d) P(suma mayor que 9)
+______________________________________________________________________
+e) P(suma par)
+______________________________________________________________________
+f) ¿Qué suma es la más probable?
+______________________________________________________________________
+Actividad 2. ¿El juego es justo? Calculá la probabilidad de ganar de cada jugador y explicá.
+a) Juego A. Se tira un dado: Ana gana si sale par; Beto, si sale impar.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Juego B. Se tiran dos dados: Ana gana si la suma es 6, 7 u 8; Beto gana con cualquier otra suma.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Juego C. Se tiran dos monedas: Ana gana si salen iguales; Beto, si salen distintas.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Se tira una moneda y un dado al mismo tiempo.
+a) Escribí el espacio muestral. ¿Cuántos resultados tiene?
+______________________________________________________________________
+______________________________________________________________________
+b) P(cara y número par)
+______________________________________________________________________
+______________________________________________________________________
+c) P(ceca y 5)
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Probabilidad experimental y teórica
+Comparar la frecuencia relativa obtenida al repetir un experimento con la probabilidad teórica y estimar probabilidades a partir de datos.
+Actividad 1. Un dado se tiró 100 veces. Completá la tabla con la frecuencia relativa de cada cara y respondé.
+Cara
+	Frecuencia absoluta
+	Frecuencia relativa
+	Probabilidad teórica
+	1
+	15
+	 
+	1/6 ≈ 0,17
+	2
+	18
+	 
+	1/6 ≈ 0,17
+	3
+	16
+	 
+	1/6 ≈ 0,17
+	4
+	17
+	 
+	1/6 ≈ 0,17
+	5
+	14
+	 
+	1/6 ≈ 0,17
+	6
+	20
+	 
+	1/6 ≈ 0,17
+	a) ¿Qué cara salió más veces? ¿Y menos?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Quiere decir que el dado está «cargado»? ¿Qué harías para averiguarlo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Con tu pareja, lanzá una moneda 20 veces y registrá los resultados.
+a) ¿Cuántas caras salieron? ¿Cuál es la frecuencia relativa de cara?
+______________________________________________________________________
+______________________________________________________________________
+b) Juntá los resultados de todo el curso. ¿La frecuencia relativa total está más cerca de 0,5 que la de tu pareja?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Estimá probabilidades a partir de datos.
+a) Se tiró una tachuela 600 veces y cayó con la punta hacia arriba 360 veces. Estimá la probabilidad de que caiga con la punta hacia arriba.
+______________________________________________________________________
+______________________________________________________________________
+b) Con esa estimación, ¿cuántas veces esperarías que caiga con la punta hacia arriba en 1 000 lanzamientos?
+______________________________________________________________________
+______________________________________________________________________
+c) Un club de kitesurf registró que en 84 de 120 días de verano hubo viento fuerte (datos ilustrativos). Estimá la probabilidad de un día de viento fuerte.
+______________________________________________________________________
+______________________________________________________________________
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

@@ -1,0 +1,19 @@
+SÍNTESIS DE LOS CUADERNILLOS ANUALES 2026 DE MATEMÁTICA DEL CUP (1.º y 2.º año, segunda parte)
+Esta es una síntesis del índice y de los temas de los cuadernillos anuales. No contiene el texto completo, las actividades ni las respuestas de las autoevaluaciones.
+
+Bibliografía que usan los cuadernillos: Effenberger, P. (2023). F1 Matemática. Buenos Aires: Mandioca. Strahaman et al. (2024). Nuevo Dinámica Matemática. Boulogne: Puerto de Palos. Abalsámo et al. (2020). Matemática 1: Dinámica. Boulogne: Puerto de Palos. Effenberger, P. (2022). Matemática I. CABA: Estación Mandioca.
+
+CUADERNILLO DE 1.º AÑO (A, B y C), SEGUNDA PARTE (páginas 50 a 114)
+Diseño: secciones "Teoría" y "Práctica". La mascota es el albatros del CUP. Incluye una página de Albus Bot, asistente virtual educativo para Matemática. Cada bloque termina con una "Autoevaluación" y sus "Respuestas de la Autoevaluación". También tiene las secciones "Dinámicamente" y "Test de comprensión".
+Índice de la segunda parte: 04 Probabilidad y Estadística. 05 Geometría I. 06 Geometría II. 07 Álgebra.
+Geometría I, elementos fundamentales: punto, recta y plano (notación: rectas con mayúsculas, puntos con minúsculas y planos con letras griegas); construcciones básicas de segmentos, semirrectas, rectas y ángulos; sistema sexagesimal y operaciones; ángulos y su clasificación; mediatriz; bisectriz. La autoevaluación pide medir con transportador y hallar valores de ángulos en figuras.
+Geometría II, figuras planas: triángulos, elementos y propiedades; construcción de triángulos; cuadriláteros, elementos y propiedades; construcción de cuadriláteros; círculo y circunferencia (elementos, posiciones relativas, construcción por tres puntos); perímetro y área de figuras planas (SIMELA de longitud y de superficie, fórmulas, figuras compuestas, área sombreada).
+Probabilidad y Estadística: población, muestra y variables; frecuencia absoluta, relativa y porcentual; gráficos de barras y de torta (ángulo central = frecuencia relativa · 360°); suceso aleatorio, espacio muestral y probabilidad simple expresada como fracción, decimal y porcentaje.
+Álgebra: lenguaje coloquial y simbólico; ecuaciones con números naturales; ecuaciones con potencias y raíces.
+
+CUADERNILLO DE 2.º AÑO (A, B y C), SEGUNDA PARTE (páginas 41 a 81)
+Mismo diseño del CUP: secciones "Teoría" y "Práctica", el albatros y autoevaluaciones con respuestas.
+Índice: 04 Geometría y Medida. 05 Números Racionales. 06 Probabilidad y Estadística.
+Geometría y Medida: puntos y rectas notables del triángulo; criterios de congruencia; ángulos entre dos rectas y una transversal; polígonos; circunferencia y círculo; GeoGebra; perímetros, áreas y volúmenes; cuerpos y desarrollo plano.
+Números Racionales: fracciones equivalentes, orden, representación en la recta numérica y las cuatro operaciones con signos.
+Probabilidad y Estadística: experimentos aleatorios y probabilidad simple (espacio muestral, regla de Laplace, sucesos imposibles y seguros); estadística y variables; recolección y organización de datos en tablas; frecuencia absoluta, relativa y porcentual; gráficos circulares (ángulo central) y de barras; promedio, moda y mediana. La autoevaluación trabaja con dados, bolsas con bolitas, ruleta, rango, media y mediana.

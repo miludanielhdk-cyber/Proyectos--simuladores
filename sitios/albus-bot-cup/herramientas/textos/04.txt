@@ -1,0 +1,263 @@
+﻿CUADERNILLO DE ACTIVIDADES
+La fábrica de envases del Golfo
+Secuencia didáctica: cuerpos geométricos, desarrollo plano, área y volumen
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	2.º año (A, B y C)
+	Equipo
+	Departamento de Matemática
+	Unidad del programa
+	Unidad 3 · Geometría y medida · Cuerpos
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos y las unidades (cm, cm², cm³, L): las unidades también cuentan.
+* Usá π ≈ 3,14 y redondeá a los centésimos cuando haga falta.
+* Si te trabás, usá el plegador 3D y las calculadoras del sitio del curso.
+Clase 1: Poliedros y cuerpos redondos
+Clasificar cuerpos geométricos y reconocer sus elementos.
+Actividad 1. Observá los envases de la fábrica. Para cada uno, escribí si es un poliedro o un cuerpo redondo y qué cuerpo geométrico representa.
+🖼️ Seis envases: A dado, B lata, C pelota, D pirámide, E caja de leche, F cucurucho (la figura está en el cuadernillo Word y en el sitio del curso)
+a) A (dado)
+______________________________________________________________________
+b) B (lata)
+______________________________________________________________________
+c) C (pelota)
+______________________________________________________________________
+d) D (pirámide)
+______________________________________________________________________
+e) E (caja de leche)
+______________________________________________________________________
+f) F (cucurucho)
+______________________________________________________________________
+Actividad 2. Completá la tabla contando caras (C), vértices (V) y aristas (A). Si te ayuda, mirá el visor de poliedros del sitio.
+Cuerpo
+	C
+	V
+	A
+	Cubo
+	 
+	 
+	 
+	Prisma triangular
+	 
+	 
+	 
+	Pirámide cuadrangular
+	 
+	 
+	 
+	Prisma hexagonal
+	 
+	 
+	 
+	Actividad 3. Desafío. ¿Puede existir un poliedro con solo 3 caras? Explicá tu respuesta.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: La relación de Euler
+Descubrir, verificar y usar la relación de Euler C + V = A + 2.
+Actividad 1. Completá la tabla y verificá la relación de Euler.
+Poliedro
+	C
+	V
+	A
+	C + V
+	A + 2
+	Tetraedro
+	4
+	4
+	6
+	 
+	 
+	Prisma pentagonal
+	7
+	10
+	15
+	 
+	 
+	Pirámide hexagonal
+	7
+	7
+	12
+	 
+	 
+	Octaedro
+	8
+	6
+	12
+	 
+	 
+	Actividad 2. Usá la relación de Euler para hallar el dato que falta. Planteá la ecuación.
+a) Un poliedro tiene 12 caras y 30 aristas. ¿Cuántos vértices tiene?
+______________________________________________________________________
+______________________________________________________________________
+b) Un poliedro tiene 6 vértices y 12 aristas. ¿Cuántas caras tiene?
+______________________________________________________________________
+______________________________________________________________________
+c) Un poliedro tiene 9 caras y 9 vértices. ¿Cuántas aristas tiene?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Generalizá. Un prisma tiene como base un polígono de n lados.
+a) ¿Cuántas caras, vértices y aristas tiene, en función de n?
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá C, V y A para un prisma de base decagonal (n = 10) y verificá Euler.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Y una pirámide cuya base tiene n lados?
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Desarrollos planos
+Reconocer, construir e interpretar desarrollos planos de cuerpos.
+Actividad 1. ¿Cuáles de estos desarrollos se pueden plegar para formar un cubo? Escribí «sí» o «no» debajo de cada uno.
+🖼️ A: Seis cuadrados en forma de cruz (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Cuatro cuadrados en fila, uno abajo a la izquierda y uno arriba a la derecha (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Seis cuadrados en dos filas de tres (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ D: Seis cuadrados en forma de escalera de dos en dos (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+Actividad 2. ¿Qué cuerpo se arma con cada desarrollo?
+🖼️ A: Un rectángulo y dos círculos iguales (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Un sector circular y un círculo (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Un cuadrado con cuatro triángulos iguales (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ D: Tres rectángulos y dos triángulos (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+Actividad 3. Resolvé. Usá π ≈ 3,14.
+a) La fábrica arma un cubo de 5 cm de arista. ¿Cuántos cm² de cartón tiene su desarrollo (sin pestañas)?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) El desarrollo de una lata de radio 3 cm tiene un rectángulo. ¿Cuánto mide su largo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Área de prismas y pirámides
+Calcular el área lateral y total de prismas y pirámides a partir de su desarrollo.
+Actividad 1. Calculá el área lateral (AL) y el área total (AT) de cada prisma.
+a) Caja de alfajores: prisma rectangular de 20 cm de largo, 10 cm de ancho y 5 cm de alto (la base es de 20 cm × 10 cm).
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Cubo de 8 cm de arista.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Prisma de 10 cm de altura cuya base es un triángulo rectángulo de lados 3 cm, 4 cm y 5 cm.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. La fábrica arma una pirámide regular de base cuadrada de 6 cm de lado y 4 cm de altura.
+🖼️ Pirámide de base cuadrada de 6 cm de lado y 4 cm de altura, con la apotema marcada (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá la apotema con el teorema de Pitágoras.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el área lateral y el área total.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Desafío. Una pirámide regular de base cuadrada tiene 10 cm de lado y 13 cm de apotema. ¿Cuál es su área total? ¿Cuál es su altura?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Área de cilindros y conos
+Calcular el área lateral y total de cilindros y conos.
+Actividad 1. Calculá el área lateral y el área total de cada cilindro. Usá π ≈ 3,14.
+a) Lata de 4 cm de radio y 10 cm de altura.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Tanque de agua de 1 m de radio y 2 m de altura.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Un cono de tránsito tiene 3 cm de radio y 4 cm de altura (en la maqueta de la fábrica).
+🖼️ Cono de radio 3 cm y altura 4 cm con la generatriz g marcada (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá la generatriz.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el área lateral y el área total. Usá π ≈ 3,14.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé. Usá π ≈ 3,14.
+Un cucurucho (cono sin tapa) tiene 3 cm de radio y 10 cm de generatriz. ¿Cuánto cartón lleva?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Volumen de prismas y cilindros
+Calcular el volumen de prismas y cilindros y relacionar unidades de volumen y de capacidad.
+Actividad 1. Calculá el volumen y expresalo también en litros o mililitros. Usá π ≈ 3,14.
+a) Caja de 20 cm × 10 cm × 5 cm.
+______________________________________________________________________
+______________________________________________________________________
+b) Pecera de 50 cm × 30 cm × 40 cm.
+______________________________________________________________________
+______________________________________________________________________
+c) Lata de 4 cm de radio y 10 cm de altura.
+______________________________________________________________________
+______________________________________________________________________
+d) Tanque de 1 m de radio y 2 m de altura.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Completá las equivalencias.
+Volumen
+	Capacidad
+	3 500 cm³
+	 
+	2 m³
+	 
+	 
+	0,75 L
+	 
+	4 500 L
+	Actividad 3. Resolvé.
+a) Un tanque cisterna con forma de prisma rectangular mide 2 m × 1,5 m × 1 m. ¿Cuántos litros de agua puede guardar?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Desafío. Una caja de base cuadrada de 10 cm de lado debe contener 1,5 L. ¿Qué altura tiene que tener?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Volumen de pirámides y conos
+Calcular el volumen de pirámides, conos y cuerpos compuestos.
+Actividad 1. Calculá el volumen. Usá π ≈ 3,14.
+a) Pirámide de base cuadrada de 6 cm de lado y 4 cm de altura.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Cono de 3 cm de radio y 4 cm de altura.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Cucurucho de 3 cm de radio y 10 cm de altura.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Un silo tiene forma de cilindro de 2 m de radio y 6 m de altura, con un techo cónico de 3 m de altura. Usá π ≈ 3,14.
+🖼️ Silo: cilindro de radio 2 m y altura 6 m con un cono de 3 m de altura encima (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá el volumen de la parte cilíndrica.
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el volumen del techo cónico.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es el volumen total del silo?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Desafío. Con 1,884 L de helado, ¿cuántos cucuruchos de 94,2 cm³ se pueden llenar (al ras)?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.
+Matemática 2.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.

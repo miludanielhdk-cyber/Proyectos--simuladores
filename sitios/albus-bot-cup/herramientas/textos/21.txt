@@ -1,0 +1,381 @@
+﻿CUADERNILLO DE ACTIVIDADES
+La plaza del viento
+Secuencia didáctica: circunferencia y círculo, polígonos, perímetro y área de figuras planas
+Institución
+	Colegio Universitario Patagónico «Profesora Adriana Librandi» — Comodoro Rivadavia · Nivel secundario
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (A, B y C)
+	Docentes
+	Prof. y Mg. Hugo D. Karlau y Prof. y Esp. Nadia Y. Pérez
+	Unidad del programa
+	Geometría · Polígonos · Área y perímetro de figuras planas
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Tené a mano regla, compás, transportador y calculadora.
+* Escribí siempre la unidad: no es lo mismo 5 m que 5 m².
+* Usá π ≈ 3,14 en todos los cálculos.
+* Si te trabás, usá los simuladores del sitio del curso y después corroborá con «Ver respuestas».
+Clase 1: La circunferencia y el círculo
+Reconocer los elementos de la circunferencia y del círculo, y construir la circunferencia que pasa por tres puntos.
+Actividad 1. Observá la figura y escribí el nombre de cada elemento señalado con un número.
+🖼️ Circunferencia de centro o con seis elementos numerados: centro, radio om, diámetro ab, cuerda cd, un arco y un sector circular (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Elemento 1
+______________________________________________________________________
+b) Elemento 2
+______________________________________________________________________
+c) Elemento 3
+______________________________________________________________________
+d) Elemento 4
+______________________________________________________________________
+e) Elemento 5
+______________________________________________________________________
+f) Elemento 6
+______________________________________________________________________
+Actividad 2. Completá la tabla con las medidas de los objetos circulares de la plaza.
+Objeto de la plaza
+	Radio
+	Diámetro
+	Fuente
+	3 m
+	 
+	Cantero redondo
+	 
+	4 m
+	Base del molino
+	1,5 m
+	 
+	Mesa de piedra
+	 
+	1,2 m
+	Actividad 3. En la plaza hay tres árboles, ubicados en los puntos a, b y c (no alineados). Queremos una senda circular que pase por los tres. Marcá tres puntos en tu hoja, trazá con regla y compás las mediatrices de ab y de bc, y llamá o al punto donde se cortan. Trazá la circunferencia de centro o que pasa por a.
+¿Por qué la circunferencia pasa también por b y por c?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: respondé y explicá.
+a) ¿Cuántas cuerdas pasan por el centro de una circunferencia? ¿Cómo se llaman?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es la cuerda más larga? ¿Cuánto mide si el radio es de 7 cm?
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Posiciones relativas
+Determinar la posición relativa de puntos, rectas y circunferencias comparando distancias con radios.
+Actividad 1. La circunferencia tiene centro o y radio de 5 cm. Completá la posición de cada punto: interior, exterior o pertenece a la circunferencia.
+Punto
+	Distancia al centro
+	Posición
+	a
+	3 cm
+	 
+	b
+	5 cm
+	 
+	c
+	7,5 cm
+	 
+	d
+	4,9 cm
+	 
+	Actividad 2. Una circunferencia tiene radio de 4 cm. Indicá si cada recta es exterior, tangente o secante, y cuántos puntos tiene en común con la circunferencia.
+a) La recta R está a 6 cm del centro.
+______________________________________________________________________
+b) La recta S está a 4 cm del centro.
+______________________________________________________________________
+c) La recta T está a 2 cm del centro.
+______________________________________________________________________
+Actividad 3. Dos circunferencias tienen radios de 3 cm y 2 cm. Según la distancia entre sus centros, escribí su posición relativa. Dibujá cada caso con compás.
+a) Distancia entre centros: 7 cm
+______________________________________________________________________
+______________________________________________________________________
+b) Distancia entre centros: 5 cm
+______________________________________________________________________
+______________________________________________________________________
+c) Distancia entre centros: 3 cm
+______________________________________________________________________
+______________________________________________________________________
+d) Distancia entre centros: 1 cm
+______________________________________________________________________
+______________________________________________________________________
+e) Distancia entre centros: 0 cm
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: un aspersor riega un círculo de 4 m de radio. Otro, ubicado a 6 m del primero, riega un círculo de 3 m de radio.
+a) ¿Hay una zona del césped que recibe agua de los dos aspersores? Explicá usando las posiciones relativas.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿A qué distancia deberían estar para que las zonas solo se toquen en un punto (por fuera)?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Polígonos regulares
+Distinguir polígonos regulares e irregulares y construir polígonos regulares inscriptos en una circunferencia.
+Actividad 1. Para cada figura, escribí su nombre según la cantidad de lados y si es un polígono regular o irregular.
+🖼️ Seis polígonos: A triángulo equilátero, B rectángulo, C hexágono regular, D rombo, E pentágono regular, F pentágono irregular (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Figura A
+______________________________________________________________________
+b) Figura B
+______________________________________________________________________
+c) Figura C
+______________________________________________________________________
+d) Figura D
+______________________________________________________________________
+e) Figura E
+______________________________________________________________________
+f) Figura F
+______________________________________________________________________
+Actividad 2. Completá la tabla de polígonos regulares. Recordá: ángulo central = 360° : número de lados.
+Polígono regular
+	N.º de lados
+	Ángulo central
+	Triángulo equilátero
+	3
+	 
+	Cuadrado
+	4
+	 
+	Pentágono regular
+	5
+	 
+	Hexágono regular
+	6
+	 
+	Octógono regular
+	 
+	 
+	Dodecágono regular
+	 
+	 
+	Actividad 3. Construí un hexágono regular inscripto: trazá una circunferencia de 4 cm de radio y, sin cambiar la abertura del compás, marcá seis arcos consecutivos sobre ella. Uní los seis puntos.
+a) ¿Cuánto mide cada lado del hexágono? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto mide su perímetro?
+______________________________________________________________________
+______________________________________________________________________
+c) Si unís los vértices de a uno sí y uno no, ¿qué polígono se forma?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: construí un cuadrado inscripto en una circunferencia de 3 cm de radio trazando dos diámetros perpendiculares.
+¿Qué ángulo central forman los diámetros? ¿Cuánto mide cada diagonal del cuadrado?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: La importancia de las medidas: SIMELA
+Realizar equivalencias entre unidades de longitud y de superficie del SIMELA y elegir unidades adecuadas.
+Actividad 1. Completá las equivalencias de longitud.
+a) 3 km = … m
+______________________________________________________________________
+b) 250 cm = … m
+______________________________________________________________________
+c) 4,5 m = … cm
+______________________________________________________________________
+d) 1 200 m = … km
+______________________________________________________________________
+e) 35 mm = … cm
+______________________________________________________________________
+f) 7 dam = … m
+______________________________________________________________________
+Actividad 2. Completá las equivalencias de superficie. Recordá que cada escalón multiplica o divide por 100.
+a) 1 m² = … dm²
+______________________________________________________________________
+b) 5 m² = … cm²
+______________________________________________________________________
+c) 300 dm² = … m²
+______________________________________________________________________
+d) 2 km² = … hm²
+______________________________________________________________________
+e) 45 000 cm² = … m²
+______________________________________________________________________
+f) 1 ha = … m²
+______________________________________________________________________
+Actividad 3. La plaza del viento es un rectángulo de 0,08 km de largo y 50 m de ancho.
+a) Expresá el largo en metros.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos metros de cerco hacen falta para rodearla?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es su superficie en m²?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Y en hectáreas?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Elegí la unidad más adecuada para expresar cada medida.
+a) El ancho de una hoja de la carpeta
+______________________________________________________________________
+b) La distancia entre Comodoro Rivadavia y Rada Tilly
+______________________________________________________________________
+c) La superficie del piso del aula
+______________________________________________________________________
+d) La superficie de la provincia del Chubut
+______________________________________________________________________
+e) La superficie de una baldosa
+______________________________________________________________________
+Clase 5: Perímetro y el número π
+Calcular perímetros de polígonos y descubrir experimentalmente el número π para calcular la longitud de la circunferencia.
+Actividad 1. Calculá el perímetro de cada polígono.
+a) Un cuadrado de 7,5 cm de lado.
+______________________________________________________________________
+______________________________________________________________________
+b) Un hexágono regular de 4 cm de lado.
+______________________________________________________________________
+______________________________________________________________________
+c) Un rectángulo de 12 m de largo y 8,5 m de ancho.
+______________________________________________________________________
+______________________________________________________________________
+d) Un triángulo isósceles con dos lados de 9 cm y la base de 6 cm.
+______________________________________________________________________
+______________________________________________________________________
+e) Un pentágono regular tiene 45 cm de perímetro. ¿Cuánto mide cada lado?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Laboratorio de π. Un grupo midió estos objetos. Calculá el cociente L : d redondeado a los centésimos. Después agregá tres objetos medidos por vos.
+Objeto
+	Contorno L (cm)
+	Diámetro d (cm)
+	L : d
+	Tapa de frasco
+	25,1
+	8
+	 
+	Lata
+	31,4
+	10
+	 
+	Plato
+	69,1
+	22
+	 
+	Balde
+	94,2
+	30
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	¿Qué observás en la última columna?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Calculá la longitud de cada circunferencia con L = 2 · π · r o L = π · d (π ≈ 3,14).
+a) El borde de la fuente, de 3 m de radio.
+______________________________________________________________________
+______________________________________________________________________
+b) Un cantero redondo de 5 m de diámetro.
+______________________________________________________________________
+______________________________________________________________________
+c) El contorno de un reloj de 10 cm de radio.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Resolvé los problemas (π ≈ 3,14).
+a) La rueda de una bicicleta tiene 60 cm de diámetro. ¿Cuánto avanza en una vuelta? ¿Y en 100 vueltas? Expresá el último resultado en metros.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Desafío: la senda circular de la plaza mide 62,8 m de contorno. ¿Cuánto mide su radio?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Área de triángulos y cuadriláteros
+Construir el sentido de las fórmulas de área de triángulos, cuadriláteros y polígonos regulares, y usarlas en problemas.
+Actividad 1. Calculá el área de cada figura. Escribí la fórmula que usás.
+🖼️ Seis figuras con medidas: A rectángulo de 7 por 4 cm, B cuadrado de 5 cm, C triángulo de base 8 y altura 5 cm, D paralelogramo de base 9 y altura 4 cm, E rombo de diagonales 10 y 6 cm, F trapecio de bases 12 y 6 cm y altura 5 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Figura A
+______________________________________________________________________
+b) Figura B
+______________________________________________________________________
+c) Figura C
+______________________________________________________________________
+d) Figura D
+______________________________________________________________________
+e) Figura E
+______________________________________________________________________
+f) Figura F
+______________________________________________________________________
+Actividad 2. Calculá el área de cada polígono regular con la fórmula: área = perímetro · apotema : 2.
+a) Un cantero con forma de hexágono regular de 6 m de lado y 5,2 m de apotema.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Una baldosa con forma de pentágono regular de 10 cm de lado y 6,9 cm de apotema.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé los problemas.
+a) Un cantero rectangular mide 6 m por 2,5 m. Cada bolsa de semillas de césped alcanza para 5 m². ¿Cuántas bolsas hacen falta?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) El patio de la plaza mide 4 m por 3 m y se cubre con baldosas cuadradas de 50 cm de lado. ¿Cuántas baldosas se necesitan?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: un rectángulo y un cuadrado tienen el mismo perímetro, 20 cm. El rectángulo mide 8 cm de largo.
+a) ¿Cuánto mide el ancho del rectángulo? ¿Y el lado del cuadrado?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál de las dos figuras tiene mayor área?
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Área del círculo y figuras compuestas
+Calcular el área del círculo y de figuras compuestas, incluidas zonas sombreadas.
+Actividad 1. Calculá el área de cada círculo con A = π · r² (π ≈ 3,14).
+a) La pista de una calesita de 10 m de radio.
+______________________________________________________________________
+______________________________________________________________________
+b) Un posavasos de 3 cm de radio.
+______________________________________________________________________
+______________________________________________________________________
+c) Una pizza de 8 cm de diámetro (¡cuidado: dato en diámetro!).
+______________________________________________________________________
+______________________________________________________________________
+d) Las aspas del molino de la plaza miden 20 m. ¿Qué superficie barren al girar?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá el área de la parte pintada de cada figura (π ≈ 3,14). A: rectángulo con un semicírculo; B: cuadrado sin el círculo; C: corona circular.
+🖼️ A: Rectángulo de 10 m por 6 m con un semicírculo de 6 m de diámetro pegado al lado corto (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Cuadrado de 10 cm de lado con un círculo inscripto en blanco; las esquinas están pintadas (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Corona circular entre una circunferencia de 6 cm de radio y otra de 4 cm de radio con el mismo centro (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. La plaza del viento mide 40 m por 25 m. En el centro tiene una fuente circular de 3 m de radio y el resto es césped.
+a) ¿Cuál es la superficie de césped?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos metros de borde de piedra tiene la fuente?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío: compará los círculos.
+Calculá el área de un círculo de 1 m de radio y la de uno de 2 m de radio. Si se duplica el radio, ¿qué pasa con el área?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau y Prof. y Esp. Nadia Y. Pérez · Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau y Prof. y Esp. Nadia Y. Pérez · Matemática 1.º año · Colegio Universitario Patagónico «Profesora Adriana Librandi» · Nivel secundario · Ciclo lectivo 2026

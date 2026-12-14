@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albus Bot · Asistente de Matemática del CUP</title>
+<meta name="description" content="Albus Bot: asistente de Matemática con inteligencia artificial para estudiantes del Ciclo Básico del Colegio Universitario Patagónico.">
+<link rel="icon" href="img/albus_cabeza.webp">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<script defer src="vendor/katex/katex.min.js"></script>
+<script defer src="vendor/katex/contrib/auto-render.min.js"></script>
+<style>
+  :root{
+    --acento:#37474f; --acento-suave:#eceff1;
+    --texto:#1f2933; --gris:#6b7280; --fondo:#f5f7fa; --blanco:#fff;
+    --radio:14px; --sombra:0 2px 10px rgba(0,0,0,.08);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:var(--fondo);color:var(--texto);
+       min-height:100vh;display:flex;flex-direction:column}
+  header{background:var(--acento);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px}
+  header .sello{min-width:46px;height:46px;padding:3px;border-radius:10px;background:#fff;display:flex;align-items:center;
+       justify-content:center;overflow:hidden;flex-shrink:0;color:var(--acento);font-weight:800;font-size:.8rem;text-align:center;line-height:1}
+  header .sello img{height:100%;width:auto;max-width:110px;object-fit:contain}
+  header h1{font-size:1.05rem;margin:0}
+  header p{margin:2px 0 0;font-size:.82rem;opacity:.9}
+  main{flex:1;width:100%;max-width:820px;margin:0 auto;padding:18px}
+  h2{font-size:1.15rem;margin:6px 0 14px}
+  .tarjetas{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .tarjeta{background:var(--blanco);border:2px solid transparent;border-radius:var(--radio);box-shadow:var(--sombra);
+       padding:16px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;gap:12px;align-items:center;transition:.15s}
+  .tarjeta:hover,.tarjeta:focus{border-color:var(--c, var(--acento));outline:none;transform:translateY(-2px)}
+  .tarjeta .ico{width:52px;height:52px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+       background:var(--c, var(--acento));color:#fff;font-weight:800;font-size:.85rem;overflow:hidden;text-align:center;line-height:1.05}
+  .tarjeta .ico.logo{background:#fff;border-radius:10px;width:84px;padding:4px}
+  .tarjeta .ico img{width:100%;height:100%;object-fit:contain}
+  .tarjeta b{display:block;margin-bottom:3px}
+  .tarjeta small{color:var(--gris)}
+  .volver{background:none;border:none;color:var(--acento);font:inherit;cursor:pointer;padding:4px 0;margin-bottom:8px;font-weight:600}
+  .campo{margin-top:14px;background:var(--blanco);border-radius:var(--radio);box-shadow:var(--sombra);padding:14px}
+  .campo label{font-weight:600;display:block;margin-bottom:6px}
+  input[type=password],textarea{width:100%;font:inherit;padding:10px 12px;border:1.5px solid #cfd8dc;border-radius:10px}
+  .boton{background:var(--acento);color:#fff;border:none;border-radius:10px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}
+  .boton:disabled{opacity:.5;cursor:default}
+  .boton.sec{background:var(--acento-suave);color:var(--acento)}
+  .aviso{font-size:.82rem;color:var(--gris);background:#fff8e1;border-left:4px solid #ffb300;padding:8px 12px;border-radius:8px;margin:12px 0}
+  .error{color:#b71c1c;font-size:.9rem;margin-top:8px}
+  /* Chat */
+  #pantalla-chat{display:flex;flex-direction:column;height:calc(100vh - 150px);min-height:420px}
+  .barra{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+  .etiqueta{background:var(--acento-suave);color:var(--acento);border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:600}
+  .barra .espacio{flex:1}
+  .barra button{font-size:.82rem;padding:6px 12px}
+  #mensajes{flex:1;overflow-y:auto;background:var(--blanco);border-radius:var(--radio);box-shadow:var(--sombra);padding:14px;display:flex;flex-direction:column;gap:10px}
+  .msj{max-width:88%;padding:10px 14px;border-radius:14px;line-height:1.5;overflow-wrap:anywhere}
+  .msj.usuario{align-self:flex-end;background:var(--acento);color:#fff;border-bottom-right-radius:4px;white-space:pre-wrap}
+  .msj.asistente{align-self:flex-start;background:var(--acento-suave);border-bottom-left-radius:4px}
+  .msj.asistente p{margin:.3em 0}
+  .msj.asistente ul,.msj.asistente ol{margin:.3em 0;padding-left:1.3em}
+  .msj.asistente h4{margin:.5em 0 .2em;font-size:1rem}
+  .msj.asistente code{background:#fff;padding:1px 5px;border-radius:5px}
+  .msj .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
+  .escribiendo{color:var(--gris);font-style:italic}
+  .entrada{display:flex;gap:8px;margin-top:10px}
+  .entrada textarea{resize:none;height:56px}
+  footer{text-align:center;font-size:.75rem;color:var(--gris);padding:10px 14px 16px}
+  .oculto{display:none!important}
+  @media (max-width:560px){ #pantalla-chat{height:calc(100vh - 130px)} .msj{max-width:95%} }
+  /* ===== Voz ===== */
+  .voz-btn{background:linear-gradient(135deg,#6d28d9,#0891b2);font-size:.82rem;padding:6px 12px}
+  #btn-leer[aria-pressed="true"]{background:var(--acento);color:#fff}
+  .mic{font-size:1.2rem;padding:0 14px}
+  .mic.activo{background:#dc2626;color:#fff;animation:latido 1s infinite}
+  @keyframes latido{50%{transform:scale(1.08)}}
+  #modo-voz{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+    background:radial-gradient(ellipse at 50% 40%,#16213e 0%,#0a0e1f 55%,#03040a 100%);color:#e2e8f0;padding:18px 16px 22px;overflow:hidden}
+  #modo-voz.oculto{display:none}
+  #modo-voz .arriba{width:100%;max-width:820px;display:flex;align-items:center;gap:10px}
+  #modo-voz .arriba img{height:38px;background:#fff;border-radius:8px;padding:3px}
+  #modo-voz .arriba .t{flex:1;font-size:.85rem;opacity:.85;line-height:1.25}
+  #modo-voz .cerrar{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;
+    width:42px;height:42px;font-size:1.2rem;cursor:pointer}
+  #modo-voz .idioma{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.8rem}
+  .escena{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+  #orbe{width:min(78vw,340px);height:min(78vw,340px)}
+  #ecualizador{width:min(86vw,420px);height:70px}
+  .estado-voz{font-size:1.05rem;letter-spacing:.04em;text-align:center;min-height:1.4em;text-shadow:0 0 12px rgba(56,189,248,.6)}
+  .dialogo{width:100%;max-width:820px;max-height:30vh;overflow-y:auto;background:rgba(15,23,42,.6);border:1px solid rgba(148,163,184,.25);
+    border-radius:16px;padding:12px 14px;font-size:.95rem;line-height:1.5;backdrop-filter:blur(6px)}
+  .dialogo:empty{display:none}
+  .dialogo .preg{color:#7dd3fc;margin-bottom:6px}
+  .dialogo .resp p{margin:.25em 0}
+  .dialogo .resp ul,.dialogo .resp ol{margin:.25em 0;padding-left:1.3em}
+  .dialogo .katex{color:#fff}
+  .acciones-voz{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .acciones-voz button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:9px 16px;font:inherit;font-size:.85rem;cursor:pointer}
+  .acciones-voz button.principal{background:linear-gradient(135deg,#7c3aed,#06b6d4);border:none;font-weight:600;padding:12px 26px;font-size:1rem;box-shadow:0 0 22px rgba(56,189,248,.45)}
+  .sin-voz{font-size:.8rem;color:#fbbf24;text-align:center;max-width:520px}
+  /* ===== Identidad de Albus Bot (colores del CUP) ===== */
+  :root{ --acento:#1e3a8a; --acento-suave:#e8effc; --celeste:#0ea5e9; }
+  header{background:linear-gradient(90deg,#1e3a8a,#1d4ed8 60%,#0284c7)}
+  header .sello{background:#fff}
+  header .avatar{width:46px;height:46px;border-radius:50%;background:#fff;overflow:hidden;flex-shrink:0;border:2px solid rgba(255,255,255,.7)}
+  header .avatar img{width:100%;height:100%;object-fit:cover}
+  header .crece{flex:1}
+  /* Portada */
+  .portada{display:flex;gap:18px;align-items:center;background:linear-gradient(135deg,#eff6ff,#e0f2fe);border-radius:20px;
+       padding:14px 18px;box-shadow:var(--sombra);margin-bottom:16px;overflow:hidden}
+  .portada img{width:150px;height:auto;flex-shrink:0;filter:drop-shadow(0 6px 10px rgba(30,58,138,.25));animation:flotar 4s ease-in-out infinite}
+  .portada h2{margin:0 0 6px;font-size:1.35rem;color:var(--acento)}
+  .portada p{margin:0 0 6px;line-height:1.45}
+  @keyframes flotar{50%{transform:translateY(-6px)}}
+  .anios{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 4px}
+  .anio{border:2px solid var(--acento);background:#fff;color:var(--acento);border-radius:999px;padding:8px 18px;font:inherit;font-weight:700;cursor:pointer}
+  .anio[aria-pressed="true"]{background:var(--acento);color:#fff}
+  /* Atajos de modos de trabajo */
+  .atajos{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
+  .atajo{flex-shrink:0;border:1.5px solid #bfdbfe;background:#fff;color:var(--acento);border-radius:999px;padding:5px 11px;
+       font:inherit;font-size:.78rem;font-weight:700;cursor:pointer;letter-spacing:.02em}
+  .atajo:hover{background:var(--acento-suave)}
+  .msj.asistente{position:relative;margin-left:34px}
+  .msj.asistente::before{content:"";position:absolute;left:-36px;top:0;width:28px;height:28px;border-radius:50%;
+       background:#fff url(img/albus_cabeza.webp) center/cover;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+  .voz-btn{background:linear-gradient(135deg,#1e3a8a,#0ea5e9)}
+  /* Albus en el Modo voz */
+  #modo-voz{background:radial-gradient(ellipse at 50% 40%,#12306e 0%,#0a1a3f 55%,#030a1c 100%)}
+  .albus-escena{position:relative;width:min(80vw,360px);height:min(80vw,360px);display:flex;align-items:center;justify-content:center}
+  .albus-escena #orbe{position:absolute;inset:0;width:100%;height:100%}
+  #albus-voz{position:relative;height:88%;width:auto;filter:drop-shadow(0 10px 24px rgba(14,165,233,.45));
+       transform-origin:50% 85%;will-change:transform}
+  .acciones-voz button.principal{background:linear-gradient(135deg,#1d4ed8,#06b6d4)}
+  @media (max-width:560px){ header{padding:10px 12px} header h1{font-size:.95rem} header p{display:none} header .sello{min-width:38px;height:38px}
+    .portada{flex-direction:column;text-align:center} .portada img{width:120px} .anios{justify-content:center} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="avatar"><img src="img/albus_cabeza.webp" alt="Albus"></div>
+  <div class="crece">
+    <h1>Albus Bot · Asistente de Matemática</h1>
+    <p>Colegio Universitario Patagónico "Profesora Adriana Librandi" · Ciclo Básico</p>
+  </div>
+  <div class="sello"><img src="img/logo_cup.png" alt="Logo del CUP"></div>
+</header>
+
+<main>
+  <!-- 1. Inicio: presentación, perfil y año -->
+  <section id="pantalla-inicio">
+    <div class="portada">
+      <img src="img/albus.webp" alt="Albus, el albatros del CUP, con gorra, antiparras y una tableta con el número pi">
+      <div>
+        <h2>¡Hola! Soy Albus π</h2>
+        <p>Soy el asistente de Matemática del CUP. Te acompaño con los temas de los cuadernillos de 1.º, 2.º y 3.º año: te explico, te doy pistas, practicamos y revisamos juntos tus resoluciones.</p>
+        <p><small>No reemplazo a tus profes: soy una ayuda más para aprender.</small></p>
+      </div>
+    </div>
+    <h2>¿Quién va a usar a Albus?</h2>
+    <div class="tarjetas">
+      <button class="tarjeta" data-perfil="estudiante"><span class="ico">🎒</span>
+        <span><b>Soy estudiante</b><small>Explicaciones, pistas, práctica y corrección</small></span></button>
+      <button class="tarjeta" data-perfil="docente"><span class="ico">📘</span>
+        <span><b>Soy docente</b><small>Resoluciones comentadas y ayuda para planificar</small></span></button>
+    </div>
+    <div class="campo oculto" id="campo-anio">
+      <label>¿En qué año estás?</label>
+      <div class="anios">
+        <button class="anio" data-anio="1" aria-pressed="false">1.º año</button>
+        <button class="anio" data-anio="2" aria-pressed="false">2.º año</button>
+        <button class="anio" data-anio="3" aria-pressed="false">3.º año</button>
+      </div>
+    </div>
+    <div class="campo oculto" id="campo-codigo">
+      <label for="codigo">Código docente</label>
+      <input type="password" id="codigo" autocomplete="off" placeholder="Ingresá el código del Departamento de Matemática">
+      <div style="margin-top:10px"><button class="boton" id="btn-codigo">Continuar</button></div>
+    </div>
+  </section>
+
+  <!-- 2. Modo (solo docentes) -->
+  <section id="pantalla-modo" class="oculto">
+    <button class="volver" data-ir="inicio">← Volver</button>
+    <h2>¿Qué necesitás?</h2>
+    <div class="tarjetas" id="lista-modos"></div>
+  </section>
+
+  <!-- 3. Chat -->
+  <section id="pantalla-chat" class="oculto">
+    <div class="barra">
+      <span class="etiqueta" id="etq-perfil"></span>
+      <span class="espacio"></span>
+      <button class="boton voz-btn" id="btn-modo-voz" title="Hablar con Albus">🎙️ Hablar con Albus</button>
+      <button class="boton sec" id="btn-leer" title="Leer las respuestas en voz alta" aria-pressed="false">🔈 Leer en voz alta</button>
+      <button class="boton sec" id="btn-cambiar">Inicio</button>
+      <button class="boton sec" id="btn-nueva">Nueva conversación</button>
+    </div>
+    <div class="atajos" id="atajos" aria-label="Formas de trabajar con Albus"></div>
+    <div id="mensajes" aria-live="polite"></div>
+    <div class="error oculto" id="error"></div>
+    <form class="entrada" id="formulario">
+      <button class="boton sec mic" id="btn-mic" type="button" title="Dictar por voz" aria-label="Dictar por voz">🎤</button>
+      <textarea id="texto" maxlength="2000" placeholder="Escribí o dictá tu consulta…" aria-label="Tu consulta"></textarea>
+      <button class="boton" id="btn-enviar" type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <p class="aviso" id="aviso-privacidad">🔒 No escribas datos personales (nombre completo, DNI, teléfono, dirección). Albus usa inteligencia artificial y puede equivocarse: revisá siempre las respuestas y, ante dudas, consultá con tu docente. El dictado por voz lo procesa el servicio de voz de tu navegador.</p>
+</main>
+
+<!-- ===== Modo voz ===== -->
+<div id="modo-voz" class="oculto" role="dialog" aria-label="Hablar con Albus">
+  <div class="arriba">
+    <img src="img/logo_cup.png" alt="Logo del CUP">
+    <div class="t" id="voz-titulo">Albus Bot</div>
+    <button class="cerrar" id="voz-cerrar" aria-label="Cerrar modo voz">✕</button>
+  </div>
+  <div class="escena" id="escena" aria-label="Tocá a Albus para hablar">
+    <div class="albus-escena">
+      <canvas id="orbe"></canvas>
+      <img id="albus-voz" src="img/albus.webp" alt="Albus">
+    </div>
+    <canvas id="ecualizador"></canvas>
+    <div class="estado-voz" id="estado-voz">Tocá a Albus y hablá</div>
+  </div>
+  <div class="dialogo" id="voz-dialogo" aria-live="polite"></div>
+  <div class="acciones-voz">
+    <button class="principal" id="voz-hablar">🎙️ Hablar</button>
+    <button id="voz-callar">⏹️ Detener</button>
+    <button id="voz-repetir">🔁 Repetir respuesta</button>
+  </div>
+  <div class="sin-voz oculto" id="sin-voz">Este navegador no permite dictar por voz. Probá con Google Chrome o Microsoft Edge (en computadora o Android). Igual podés escuchar las respuestas.</div>
+</div>
+
+<footer>Albus Bot · Departamento de Matemática · Colegio Universitario Patagónico "Profesora Adriana Librandi" · UNPSJB<br>🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</footer>
+
+<script>
+// ===================== Configuración =====================
+const MODOS = {
+  tutor:   { titulo:"Tutor de Matemática", icono:"➗",
+             doc:"Resoluciones comentadas, errores frecuentes y variantes de ejercicios." },
+  docente: { titulo:"Asistente docente", icono:"📝",
+             doc:"Planificaciones, consignas, actividades, rúbricas y adecuaciones." },
+};
+// Formas de trabajo de Albus (las mismas palabras que reconocen sus instrucciones)
+const ATAJOS = [
+  ["EXPLICAME", "EXPLICAME: "], ["DAME UNA PISTA", "DAME UNA PISTA: "], ["PASO A PASO", "PASO A PASO: "],
+  ["PRACTIQUEMOS", "PRACTIQUEMOS: "], ["CORREGÍ MI ACTIVIDAD", "CORREGÍ MI ACTIVIDAD: "],
+  ["PREPARAME PARA LA EVALUACIÓN", "PREPARAME PARA LA EVALUACIÓN: "], ["DESAFÍO", "DESAFÍO: "],
+  ["¿EN QUÉ MATERIAL ESTÁ?", "¿EN QUÉ MATERIAL ESTÁ? "], ["NO ENTENDÍ", "NO ENTENDÍ, explicámelo de otra forma."],
+];
+function bienvenida(){
+  if (estado.perfil === "docente" && estado.modo === "tutor")
+    return "¡Hola! Puedo mostrarte resoluciones comentadas, errores frecuentes de los estudiantes y variantes de ejercicios, con la notación de los cuadernillos del CUP. ¿Con qué tema empezamos?";
+  if (estado.perfil === "docente")
+    return "¡Hola! ¿En qué te ayudo? Puedo armar una secuencia, actividades graduadas, una rúbrica o adecuaciones con el estilo de los cuadernillos del CUP. Indicame curso, tema y propósito.";
+  return `¡Hola! Soy **Albus π**, tu asistente de Matemática${estado.anio ? " de " + estado.anio + ".º año" : ""}. Contame qué tema o ejercicio estás trabajando.\n\nPodés elegir cómo trabajamos con los botones de arriba:\n- **EXPLICAME**: te explico un tema con un ejemplo.\n- **DAME UNA PISTA** o **PASO A PASO**: para destrabar un ejercicio.\n- **PRACTIQUEMOS** o **DESAFÍO**: ejercicios para practicar.\n- **CORREGÍ MI ACTIVIDAD**: revisamos tu resolución.\n\n¿Por dónde empezamos?`;
+}
+function tituloModo(m){
+  return estado.perfil === "docente" ? MODOS[m].titulo + " · Docente" : "Tutor de Matemática" + (estado.anio ? " · " + estado.anio + ".º año" : "");
+}
+
+// ===================== Estado =====================
+const estado = { perfil:null, modo:null, anio:"", codigo:"", mensajes:[], enviando:false };
+const $ = (id) => document.getElementById(id);
+
+// ===================== Navegación =====================
+function mostrar(pantalla){
+  ["inicio","modo","chat"].forEach(p => $("pantalla-"+p).classList.toggle("oculto", p !== pantalla));
+  window.scrollTo(0,0);
+}
+document.querySelectorAll("[data-ir]").forEach(b => b.addEventListener("click", () => mostrar(b.dataset.ir)));
+
+// 1. Perfil: estudiante elige el año; docente ingresa el código
+function elegirPerfil(p){
+  estado.perfil = p;
+  $("campo-anio").classList.toggle("oculto", p !== "estudiante");
+  $("campo-codigo").classList.toggle("oculto", p !== "docente");
+  if (p === "docente") $("codigo").focus();
+}
+document.querySelectorAll("[data-perfil]").forEach(b => b.addEventListener("click", () => elegirPerfil(b.dataset.perfil)));
+document.querySelectorAll("[data-anio]").forEach(b => b.addEventListener("click", () => {
+  estado.anio = b.dataset.anio;
+  document.querySelectorAll("[data-anio]").forEach(x => x.setAttribute("aria-pressed", x === b));
+  estado.codigo = ""; estado.modo = "tutor"; iniciarChat();
+}));
+$("btn-codigo").addEventListener("click", () => { estado.codigo = $("codigo").value.trim(); estado.anio = ""; armarModos(); mostrar("modo"); });
+$("codigo").addEventListener("keydown", e => { if (e.key === "Enter") $("btn-codigo").click(); });
+
+// 2. Modos (docentes)
+function armarModos(){
+  const cont = $("lista-modos"); cont.innerHTML = "";
+  ["tutor","docente"].forEach(m => {
+    const d = MODOS[m];
+    const b = document.createElement("button");
+    b.className = "tarjeta";
+    b.innerHTML = `<span class="ico">${d.icono}</span><span><b>${d.titulo}</b><small>${d.doc}</small></span>`;
+    b.addEventListener("click", () => { estado.modo = m; iniciarChat(); });
+    cont.appendChild(b);
+  });
+}
+
+// 3. Chat
+ATAJOS.forEach(([rotulo, texto]) => {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "atajo"; b.textContent = rotulo;
+  b.addEventListener("click", () => {
+    const t = $("texto");
+    t.value = texto + t.value.replace(/^[A-ZÁÉÍÓÚÜÑ¿?\s]+:\s*/, "");
+    t.focus(); t.setSelectionRange(t.value.length, t.value.length);
+  });
+  $("atajos").appendChild(b);
+});
+function iniciarChat(){
+  estado.mensajes = [];
+  $("mensajes").innerHTML = "";
+  $("error").classList.add("oculto");
+  $("etq-perfil").textContent = tituloModo(estado.modo);
+  $("atajos").classList.toggle("oculto", estado.perfil !== "estudiante");
+  agregarBurbuja("asistente", bienvenida());
+  mostrar("chat");
+  $("texto").focus();
+}
+$("btn-nueva").addEventListener("click", iniciarChat);
+$("btn-cambiar").addEventListener("click", () => mostrar(estado.perfil === "docente" ? "modo" : "inicio"));
+
+// --- Formato seguro de las respuestas (Markdown básico + LaTeX) ---
+function escapar(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function enLinea(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/`([^`]+)`/g,"<code>$1</code>");
+}
+function formatear(texto){
+  const lineas = escapar(texto).split("\n");
+  let html = "", lista = null;
+  const cerrar = () => { if (lista){ html += `</${lista}>`; lista = null; } };
+  for (const l of lineas){
+    let m;
+    if ((m = l.match(/^\s*[-*•]\s+(.*)/))){ if (lista !== "ul"){ cerrar(); html += "<ul>"; lista = "ul"; } html += `<li>${enLinea(m[1])}</li>`; }
+    else if ((m = l.match(/^\s*\d+[.)]\s+(.*)/))){ if (lista !== "ol"){ cerrar(); html += "<ol>"; lista = "ol"; } html += `<li>${enLinea(m[1])}</li>`; }
+    else if ((m = l.match(/^#{1,6}\s+(.*)/))){ cerrar(); html += `<h4>${enLinea(m[1])}</h4>`; }
+    else if (l.trim() === ""){ cerrar(); }
+    else { cerrar(); html += `<p>${enLinea(l)}</p>`; }
+  }
+  cerrar();
+  return html;
+}
+function renderMatematica(el){
+  if (window.renderMathInElement){
+    renderMathInElement(el, { delimiters:[
+      {left:"$$",right:"$$",display:true},{left:"\\[",right:"\\]",display:true},
+      {left:"$",right:"$",display:false},{left:"\\(",right:"\\)",display:false}],
+      throwOnError:false });
+  }
+}
+function agregarBurbuja(rol, texto){
+  const d = document.createElement("div");
+  d.className = "msj " + rol;
+  if (rol === "asistente"){ d.innerHTML = formatear(texto); renderMatematica(d); }
+  else d.textContent = texto;
+  $("mensajes").appendChild(d);
+  $("mensajes").scrollTop = $("mensajes").scrollHeight;
+  return d;
+}
+
+// Envía una consulta (escrita o dictada). Devuelve el texto de la respuesta o null si falló.
+async function enviar(textoDictado){
+  const texto = (typeof textoDictado === "string" ? textoDictado : $("texto").value).trim();
+  if (!texto || estado.enviando) return null;
+  let respuesta = null;
+  estado.enviando = true; $("btn-enviar").disabled = true;
+  $("error").classList.add("oculto");
+  $("texto").value = "";
+  const burbujaUsuario = agregarBurbuja("usuario", texto);
+  estado.mensajes.push({ rol:"usuario", texto });
+  const espera = agregarBurbuja("asistente", "Pensando…"); espera.classList.add("escribiendo");
+
+  try{
+    const r = await fetch("/api/chat", {
+      method:"POST", headers:{ "Content-Type":"application/json" },
+      body: JSON.stringify({ perfil:estado.perfil, modo:estado.modo, anio:estado.anio,
+                             codigo:estado.codigo, mensajes:estado.mensajes })
+    });
+    const datos = await r.json().catch(() => ({}));
+    espera.remove();
+    if (!r.ok || !datos.respuesta){
+      estado.mensajes.pop(); burbujaUsuario.remove(); // se descarta el mensaje que falló
+      $("texto").value = texto;                   // y se devuelve al cuadro para reintentar
+      mostrarError(datos.error || "No se pudo obtener respuesta. Probá de nuevo.");
+      if (r.status === 403){ elegirPerfil("docente"); mostrar("inicio"); }
+    } else {
+      estado.mensajes.push({ rol:"asistente", texto:datos.respuesta });
+      agregarBurbuja("asistente", datos.respuesta);
+      respuesta = datos.respuesta;
+      if (voz.leerRespuestas && !voz.abierto) hablar(datos.respuesta);
+    }
+  } catch {
+    espera.remove(); estado.mensajes.pop(); burbujaUsuario.remove(); $("texto").value = texto;
+    mostrarError("Sin conexión. Revisá internet y probá de nuevo.");
+  }
+  estado.enviando = false; $("btn-enviar").disabled = false;
+  if (!voz.abierto) $("texto").focus();
+  return respuesta;
+}
+function mostrarError(t){ $("error").textContent = t; $("error").classList.remove("oculto"); }
+
+$("formulario").addEventListener("submit", e => { e.preventDefault(); detenerVoz(); enviar(); });
+$("texto").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); enviar(); } });
+
+// =====================================================================
+//  VOZ: dictado (reconocimiento de voz del navegador), lectura en voz
+//  alta (síntesis de voz) y "Modo voz" con Albus y ecualizador animados.
+// =====================================================================
+const Reconocimiento = window.SpeechRecognition || window.webkitSpeechRecognition;
+const voz = { abierto:false, leerRespuestas:false, escuchando:false, hablando:false, pensando:false,
+              rec:null, idioma:"es-AR", ultima:"", nivel:0, analizador:null, datos:null, flujo:null, ctx:null };
+
+// ---- Texto apto para leer en voz alta (sin LaTeX ni Markdown) ----
+function paraVoz(t){
+  let s = String(t || "");
+  const pot = (n) => n === "2" ? "al cuadrado" : n === "3" ? "al cubo" : "elevado a la " + n;
+  // (−3)² ≠ −3²: la base entre paréntesis se lee explícitamente
+  s = s.replace(/\(([^()]+)\)\s*\^\s*\{?(\w+)\}?/g, (m, a, n) => ` ${a} entre paréntesis, ${pot(n)} `);
+  s = s.replace(/(^|[\s$(=+*\/])[-−]\s*(\d)/g, "$1 menos $2");
+  for (let i = 0; i < 4; i++) s = s.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, " $1 sobre $2 ");
+  s = s.replace(/\\sqrt\[3\]\{([^{}]*)\}/g, " raíz cúbica de $1 ")
+       .replace(/\\sqrt\{([^{}]*)\}/g, " raíz cuadrada de $1 ")
+       .replace(/\^\{?2\}?/g, " al cuadrado ").replace(/\^\{?3\}?/g, " al cubo ")
+       .replace(/\^\{([^{}]*)\}/g, " elevado a la $1 ").replace(/\^(\w)/g, " elevado a la $1 ")
+       .replace(/\\cdot|\\times/g, " por ").replace(/\\div/g, " dividido ")
+       .replace(/\\leq?/g, " menor o igual que ").replace(/\\geq?/g, " mayor o igual que ")
+       .replace(/\\neq/g, " distinto de ").replace(/\\pi/g, " pi ")
+       .replace(/\\left|\\right|\\,|\;|\\!/g, " ").replace(/\\[a-zA-Z]+/g, " ")
+       .replace(/\$+/g, " ").replace(/[{}]/g, " ")
+       .replace(/\*\*|__|`|#+\s/g, "").replace(/^\s*[-*•]\s+/gm, "").replace(/^\s*(\d+)[.)]\s+/gm, "$1. ")
+       .replace(/(\d)\s*\/\s*(\d)/g, "$1 sobre $2")
+       .replace(/\s=\s|=/g, " igual a ").replace(/(\d)\s*\+\s*(\d)/g, "$1 más $2")
+       .replace(/\s[-−]\s/g, " menos ").replace(/\(\s*[-−]\s*(\d)/g, "(menos $1").replace(/[−]/g, " menos ")
+       .replace(/^[-−]\s*(\d)/, "menos $1").replace(/[()]/g, " ")
+       .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, "")
+       .replace(/[<>]/g, " ").replace(/\s+/g, " ");
+  return s.trim();
+}
+
+// ---- Síntesis de voz ----
+function elegirVoz(lang){
+  const voces = speechSynthesis.getVoices();
+  const base = lang.slice(0,2);
+  const orden = base === "es" ? ["es-AR","es-US","es-419","es-MX","es-ES","es"] : ["en-US","en-GB","en"];
+  for (const o of orden){
+    const v = voces.filter(x => x.lang.replace("_","-").toLowerCase().startsWith(o.toLowerCase()));
+    if (v.length) return v.find(x => /natural|online|google/i.test(x.name)) || v[0];
+  }
+  return null;
+}
+function detectarIdioma(t){
+  return "es-AR";   // Albus responde siempre en español
+  const en = (t.match(/\b(the|is|are|you|your|and|what|this|have|has|can|my|do|does)\b/gi) || []).length;
+  const es = (t.match(/\b(el|la|los|las|que|es|son|de|para|con|una|un|y)\b/gi) || []).length;
+  return en > es ? "en-US" : "es-AR";
+}
+function hablar(texto){
+  if (!("speechSynthesis" in window)) return;
+  detenerVoz();
+  voz.ultima = texto;
+  const limpio = paraVoz(texto);
+  if (!limpio) return;
+  const lang = detectarIdioma(texto);
+  const frases = limpio.match(/[^.!?¿¡:;]+[.!?:;]*/g) || [limpio];   // de a frases: Chrome corta textos largos
+  frases.forEach((f, i) => {
+    const u = new SpeechSynthesisUtterance(f.trim());
+    u.lang = lang; u.rate = 1.0; u.pitch = 1.0;
+    const v = elegirVoz(lang); if (v) u.voice = v;
+    if (i === 0) u.onstart = () => { voz.hablando = true; actualizarEstado(); };
+    if (i === frases.length - 1){ u.onend = u.onerror = () => { voz.hablando = false; actualizarEstado(); }; }
+    speechSynthesis.speak(u);
+  });
+}
+function detenerVoz(){
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  voz.hablando = false; actualizarEstado();
+}
+if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices();
+
+// ---- Nivel del micrófono (para el ecualizador real) ----
+async function abrirMicrofono(){
+  try{
+    voz.flujo = await navigator.mediaDevices.getUserMedia({ audio:true });
+    voz.ctx = voz.ctx || new (window.AudioContext || window.webkitAudioContext)();
+    const fuente = voz.ctx.createMediaStreamSource(voz.flujo);
+    voz.analizador = voz.ctx.createAnalyser(); voz.analizador.fftSize = 128;
+    voz.datos = new Uint8Array(voz.analizador.frequencyBinCount);
+    fuente.connect(voz.analizador);
+  }catch{ voz.analizador = null; }
+}
+function cerrarMicrofono(){
+  if (voz.flujo) voz.flujo.getTracks().forEach(t => t.stop());
+  voz.flujo = null; voz.analizador = null;
+}
+
+// ---- Reconocimiento de voz ----
+function escuchar(destino){            // destino: "voz" (modo voz) o "texto" (dictado en el cuadro)
+  if (!Reconocimiento || voz.escuchando || estado.enviando) return;
+  detenerVoz();
+  const rec = new Reconocimiento();
+  rec.lang = voz.idioma; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+  let final = "";
+  rec.onstart = () => { voz.escuchando = true; actualizarEstado(); if (destino === "voz") abrirMicrofono(); else $("btn-mic").classList.add("activo"); };
+  rec.onresult = (e) => {
+    let parcial = ""; final = "";
+    for (const r of e.results){ if (r.isFinal) final += r[0].transcript; else parcial += r[0].transcript; }
+    const visible = (final + " " + parcial).trim();
+    if (destino === "voz") $("voz-dialogo").innerHTML = `<div class="preg">🗣️ ${escapar(visible)}</div>`;
+    else $("texto").value = visible;
+  };
+  rec.onerror = (e) => {
+    if (e.error === "not-allowed" || e.error === "service-not-allowed")
+      alertaVoz("Necesito permiso para usar el micrófono. Revisá el candado de la barra de direcciones.");
+    else if (e.error === "no-speech") alertaVoz("No te escuché. Tocá a Albus y probá de nuevo.");
+  };
+  rec.onend = async () => {
+    voz.escuchando = false; cerrarMicrofono(); $("btn-mic").classList.remove("activo"); actualizarEstado();
+    const texto = final.trim();
+    if (!texto) return;
+    if (destino === "texto"){ $("texto").value = texto; enviar(); return; }
+    voz.pensando = true; actualizarEstado();
+    const resp = await enviar(texto);
+    voz.pensando = false; actualizarEstado();
+    if (resp){
+      const d = $("voz-dialogo");
+      d.innerHTML = `<div class="preg">🗣️ ${escapar(texto)}</div><div class="resp">${formatear(resp)}</div>`;
+      renderMatematica(d); d.scrollTop = 0;
+      hablar(resp);
+    } else {
+      alertaVoz($("error").textContent || "No pude obtener respuesta. Probá de nuevo.");
+    }
+  };
+  voz.rec = rec;
+  try { rec.start(); } catch {}
+}
+function alertaVoz(t){ if (voz.abierto) $("estado-voz").textContent = t; else mostrarError(t); }
+
+function actualizarEstado(){
+  if (!voz.abierto) return;
+  $("estado-voz").textContent =
+    voz.escuchando ? "Te escucho…" :
+    voz.pensando  ? "Pensando…" :
+    voz.hablando  ? "Respondiendo…" : (Reconocimiento ? "Tocá a Albus y hablá" : "Escribí tu consulta en el chat");
+  $("voz-hablar").textContent = voz.escuchando ? "⏹️ Terminar" : "🎙️ Hablar";
+}
+
+// ---- Modo voz: abrir / cerrar ----
+function abrirModoVoz(){
+  voz.abierto = true;
+  $("voz-titulo").innerHTML = `<b>Albus Bot</b><br>${tituloModo(estado.modo)}`;
+  $("sin-voz").classList.toggle("oculto", !!Reconocimiento);
+  $("voz-hablar").classList.toggle("oculto", !Reconocimiento);
+  $("voz-dialogo").innerHTML = "";
+  $("modo-voz").classList.remove("oculto");
+  actualizarEstado(); animar();
+}
+function cerrarModoVoz(){
+  voz.abierto = false;
+  if (voz.rec) try { voz.rec.abort(); } catch {}
+  detenerVoz(); cerrarMicrofono();
+  $("modo-voz").classList.add("oculto");
+}
+$("btn-modo-voz").addEventListener("click", abrirModoVoz);
+$("voz-cerrar").addEventListener("click", cerrarModoVoz);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && voz.abierto) cerrarModoVoz(); });
+const alternarEscucha = () => { if (voz.escuchando){ try { voz.rec.stop(); } catch {} } else escuchar("voz"); };
+$("escena").addEventListener("click", alternarEscucha);
+$("voz-hablar").addEventListener("click", alternarEscucha);
+$("voz-callar").addEventListener("click", () => { if (voz.rec) try { voz.rec.abort(); } catch {} detenerVoz(); });
+$("voz-repetir").addEventListener("click", () => { if (voz.ultima) hablar(voz.ultima); });
+$("btn-mic").addEventListener("click", () => { if (voz.escuchando){ try { voz.rec.stop(); } catch {} } else escuchar("texto"); });
+$("btn-leer").addEventListener("click", () => {
+  voz.leerRespuestas = !voz.leerRespuestas;
+  $("btn-leer").setAttribute("aria-pressed", voz.leerRespuestas);
+  $("btn-leer").textContent = voz.leerRespuestas ? "🔊 Leyendo en voz alta" : "🔈 Leer en voz alta";
+  if (!voz.leerRespuestas) detenerVoz();
+});
+if (!Reconocimiento) $("btn-mic").classList.add("oculto");
+if (!("speechSynthesis" in window)) $("btn-leer").classList.add("oculto");
+
+
+// ---- Animación: Albus con halo de partículas + ecualizador ----
+// Albus "respira" en reposo, se mueve al ritmo de la voz cuando habla y
+// late suave cuando escucha. Alrededor gira un anillo de partículas.
+const PARTICULAS = Array.from({ length: 140 }, (_, i) => ({
+  a: Math.random() * 6.283,                 // ángulo inicial
+  r: 0.36 + Math.random() * 0.12,           // radio relativo
+  v: 0.002 + Math.random() * 0.006,         // velocidad de giro
+  t: 0.8 + Math.random() * 1.8,             // tamaño
+  f: Math.random() * 6.283,                 // fase del brillo
+}));
+let fase = 0, animando = false;
+const barras = new Array(40).fill(0);
+function colorEstado(){
+  if (voz.escuchando) return [56,189,248];      // celeste: te escucha
+  if (voz.pensando)   return [129,140,248];     // índigo: piensa
+  if (voz.hablando)   return [34,211,238];      // turquesa: habla
+  return [59,130,246];                          // azul del CUP en reposo
+}
+function animar(){
+  if (animando) return; animando = true;
+  const cv = $("orbe"), eq = $("ecualizador"), img = $("albus-voz");
+  const paso = () => {
+    if (!voz.abierto){ animando = false; return; }
+    const dpr = window.devicePixelRatio || 1;
+    for (const c of [cv, eq]){
+      const w = c.clientWidth * dpr, h = c.clientHeight * dpr;
+      if (c.width !== w || c.height !== h){ c.width = w; c.height = h; }
+    }
+    // Nivel de sonido (micrófono real si está disponible; si no, animación suave)
+    let objetivo = 0, espectro = null;
+    if (voz.escuchando && voz.analizador){
+      voz.analizador.getByteFrequencyData(voz.datos);
+      espectro = voz.datos;
+      objetivo = voz.datos.reduce((a, b) => a + b, 0) / voz.datos.length / 255 * 2.2;
+    } else if (voz.escuchando){
+      objetivo = 0.22 + 0.18 * Math.abs(Math.sin(fase * 2.4));
+    } else if (voz.hablando){
+      objetivo = 0.35 + 0.3 * Math.abs(Math.sin(fase * 3.1)) * Math.abs(Math.sin(fase * 1.7 + 1));
+    } else if (voz.pensando){
+      objetivo = 0.15 + 0.1 * Math.sin(fase * 4);
+    } else objetivo = 0.05 + 0.03 * Math.sin(fase * 1.5);
+    voz.nivel += (Math.min(objetivo, 1) - voz.nivel) * 0.18;
+    fase += 0.03;
+
+    // Albus: respiración, balanceo al hablar y pequeño salto al escuchar
+    let escala = 1 + 0.015 * Math.sin(fase * 1.6), giro = 0, sube = 0;
+    if (voz.hablando){ escala += voz.nivel * 0.06; giro = Math.sin(fase * 5) * 2.2 * voz.nivel; sube = -voz.nivel * 8; }
+    else if (voz.escuchando){ escala += voz.nivel * 0.05; sube = -Math.abs(Math.sin(fase * 3)) * 4; }
+    else if (voz.pensando){ giro = Math.sin(fase * 2) * 3; }
+    img.style.transform = `translateY(${sube.toFixed(1)}px) rotate(${giro.toFixed(2)}deg) scale(${escala.toFixed(3)})`;
+
+    // Halo y anillo de partículas
+    const g = cv.getContext("2d"), W = cv.width, H = cv.height, R = Math.min(W, H);
+    const [cr, cg, cb] = colorEstado();
+    g.clearRect(0, 0, W, H);
+    const halo = g.createRadialGradient(W/2, H/2, R * 0.12, W/2, H/2, R * 0.55);
+    halo.addColorStop(0, `rgba(${cr},${cg},${cb},${0.20 + voz.nivel * 0.30})`);
+    halo.addColorStop(1, "rgba(0,0,0,0)");
+    g.fillStyle = halo; g.fillRect(0, 0, W, H);
+    g.globalCompositeOperation = "lighter";
+    for (const p of PARTICULAS){
+      p.a += p.v * (1 + voz.nivel * 4) * (voz.pensando ? 2.5 : 1);
+      const rr = R * p.r * (1 + voz.nivel * 0.10 * Math.sin(p.a * 6 + fase * 5));
+      const x = W/2 + Math.cos(p.a) * rr, y = H/2 + Math.sin(p.a) * rr * 0.92;
+      const brillo = 0.35 + 0.65 * Math.abs(Math.sin(fase * 2 + p.f));
+      g.fillStyle = `rgba(${cr},${cg},${cb},${brillo})`;
+      g.beginPath(); g.arc(x, y, p.t * dpr * (1 + voz.nivel * 0.8), 0, 6.283); g.fill();
+    }
+    g.globalCompositeOperation = "source-over";
+
+    // Ecualizador
+    const e = eq.getContext("2d"), EW = eq.width, EH = eq.height, n = barras.length, ancho = EW / n;
+    e.clearRect(0, 0, EW, EH);
+    for (let i = 0; i < n; i++){
+      let v;
+      if (espectro) v = espectro[Math.floor(i / n * espectro.length * 0.7)] / 255;
+      else v = voz.nivel * (0.45 + 0.55 * Math.abs(Math.sin(fase * 5 + i * 0.55) * Math.cos(fase * 2.3 + i * 0.21)));
+      barras[i] += (v - barras[i]) * 0.3;
+      const h = Math.max(2 * dpr, barras[i] * EH * 0.95);
+      const grad = e.createLinearGradient(0, EH/2 - h/2, 0, EH/2 + h/2);
+      grad.addColorStop(0, `rgba(${cr},${cg},${cb},0.95)`); grad.addColorStop(1, "rgba(30,58,138,0.85)");
+      e.fillStyle = grad;
+      e.fillRect(i * ancho + ancho * 0.2, EH/2 - h/2, ancho * 0.6, h);
+    }
+    requestAnimationFrame(paso);
+  };
+  requestAnimationFrame(paso);
+}
+</script>
+</body>
+</html>

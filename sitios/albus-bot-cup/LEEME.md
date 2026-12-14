@@ -54,3 +54,7 @@ Al guardar cambios en GitHub, Netlify vuelve a publicar solo.
 - Las condiciones de la API de Gemini piden usuarios de 18 años o más; Albus está destinado a estudiantes de 13 años o más. Es una decisión institucional a revisar (Botito718 usa la API de Claude por este motivo).
 - Plan gratuito de Gemini: tiene límite de consultas y Google puede usar las conversaciones para mejorar sus productos. Por eso la página pide no escribir datos personales.
 - No incluir el archivo `.env` en zips ni en GitHub: contiene la clave.
+
+## Cambios
+
+- 14/12/2026: primera publicación con la clave de Gemini (plan Personal de Netlify).

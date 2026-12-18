@@ -8,7 +8,7 @@
 #
 #  Requiere: pdftoppm (poppler-utils) y tesseract con el idioma "spa".
 #  Después: agregar una línea en herramientas/textos/indice.tsv, por ejemplo
-#      anual_1A_p1.txt<TAB>Cuadernillo anual de 1.º año 2026 (primera parte)<TAB>1
+#      anual_1A_p1.txt<TAB>Cuadernillo anual de 1º año 2026 (primera parte)<TAB>1
 #  y correr herramientas/construir_base.py.
 #
 #  Aviso: el OCR lee bien el texto común, pero suele leer mal fracciones,

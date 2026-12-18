@@ -164,7 +164,7 @@
       <img src="img/albus.webp" alt="Albus, el albatros del CUP, con gorra, antiparras y una tableta con el número pi">
       <div>
         <h2>¡Hola! Soy Albus π</h2>
-        <p>Soy el asistente de Matemática del CUP. Te acompaño con los temas de los cuadernillos de 1.º, 2.º y 3.º año: te explico, te doy pistas, practicamos y revisamos juntos tus resoluciones.</p>
+        <p>Soy el asistente de Matemática del CUP. Te acompaño con los temas de los cuadernillos de 1º, 2º y 3º año: te explico, te doy pistas, practicamos y revisamos juntos tus resoluciones.</p>
         <p><small>No reemplazo a tus profes: soy una ayuda más para aprender.</small></p>
       </div>
     </div>
@@ -172,9 +172,9 @@
       <h2>¿En qué año estás?</h2>
       <p class="ayuda-anio">Elegí tu año para empezar a trabajar con Albus.</p>
       <div class="anios">
-        <button class="anio" data-anio="1" aria-pressed="false">1.º año</button>
-        <button class="anio" data-anio="2" aria-pressed="false">2.º año</button>
-        <button class="anio" data-anio="3" aria-pressed="false">3.º año</button>
+        <button class="anio" data-anio="1" aria-pressed="false">1º año</button>
+        <button class="anio" data-anio="2" aria-pressed="false">2º año</button>
+        <button class="anio" data-anio="3" aria-pressed="false">3º año</button>
       </div>
     </div>
   </section>
@@ -255,10 +255,10 @@ const ATAJOS = [
   ["¿EN QUÉ MATERIAL ESTÁ?", "¿EN QUÉ MATERIAL ESTÁ? "], ["NO ENTENDÍ", "NO ENTENDÍ, explicámelo de otra forma."],
 ];
 function bienvenida(){
-  return `¡Hola! Soy **Albus π**, tu asistente de Matemática${estado.anio ? " de " + estado.anio + ".º año" : ""}. Contame qué tema o ejercicio estás trabajando.\n\nPodés elegir cómo trabajamos con los botones de arriba:\n- **EXPLICAME**: te explico un tema con un ejemplo.\n- **DAME UNA PISTA** o **PASO A PASO**: para destrabar un ejercicio.\n- **PRACTIQUEMOS** o **DESAFÍO**: ejercicios para practicar.\n- **CORREGÍ MI ACTIVIDAD**: revisamos tu resolución.\n\n¿Por dónde empezamos?`;
+  return `¡Hola! Soy **Albus π**, tu asistente de Matemática${estado.anio ? " de " + estado.anio + "º año" : ""}. Contame qué tema o ejercicio estás trabajando.\n\nPodés elegir cómo trabajamos con los botones de arriba:\n- **EXPLICAME**: te explico un tema con un ejemplo.\n- **DAME UNA PISTA** o **PASO A PASO**: para destrabar un ejercicio.\n- **PRACTIQUEMOS** o **DESAFÍO**: ejercicios para practicar.\n- **CORREGÍ MI ACTIVIDAD**: revisamos tu resolución.\n\n¿Por dónde empezamos?`;
 }
 function tituloModo(){
-  return "Tutor de Matemática" + (estado.anio ? " · " + estado.anio + ".º año" : "");
+  return "Tutor de Matemática" + (estado.anio ? " · " + estado.anio + "º año" : "");
 }
 
 // ===================== Estado =====================

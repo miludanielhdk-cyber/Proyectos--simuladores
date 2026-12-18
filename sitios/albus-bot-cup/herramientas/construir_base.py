@@ -34,7 +34,7 @@ def limpiar(t):
     # Quita marcas que no aportan al contenido y normaliza espacios
     t = t.replace("﻿", "").replace("\f", "\n")
     t = re.sub(r"📄 Para imprimir, usá el Word[^\n]*", "", t)   # aviso técnico del Google Doc
-    t = re.sub(r"(?m)^Matemática \d\.º año · Colegio Universitario[^\n]*$", "", t)   # pie de página
+    t = re.sub(r"(?m)^Matemática \d\.?º año · Colegio Universitario[^\n]*$", "", t)   # pie de página
     t = re.sub(r"(?m)^[^\n]*Material diseñado con inteligencia artificial[^\n]*$", "", t)
     t = re.sub(r"(?m)^Nombre y apellido:[^\n]*$", "", t)
     t = re.sub(r"_{4,}[_ \t]*", "____ ", t)                      # renglones para completar
@@ -90,26 +90,26 @@ with open(os.path.join(TEXTOS, "indice.tsv"), encoding="utf-8") as f:
                 "inst": "cup", "tipo": "cuadernillo", "anio": anio,
                 "fuente": titulo if titulo.startswith("Cuadernillo") else f"Cuadernillo {titulo}",
                 "texto": p,
-                "etiquetas": f"cuadernillo {anio}.º año",
+                "etiquetas": f"cuadernillo {anio}º año",
             })
 
 # 2) Síntesis de los cuadernillos anuales (índice y temas), separada por año:
 #    cada parte se guarda con su año para que Albus solo la use con ese año.
 with open(os.path.join(TEXTOS, "sintesis_cuadernillos_anuales.txt"), encoding="utf-8") as f:
     sintesis = limpiar(f.read())
-# Encabezado común (todo lo que está antes del primer "CUADERNILLO DE N.º AÑO")
-bloques = re.split(r"(?m)^(?=CUADERNILLO DE \d\.º AÑO)", sintesis)
+# Encabezado común (todo lo que está antes del primer "CUADERNILLO DE Nº AÑO")
+bloques = re.split(r"(?m)^(?=CUADERNILLO DE \d\.?º AÑO)", sintesis)
 encabezado = bloques[0].strip()
 for bloque in bloques[1:]:
-    anio = re.match(r"CUADERNILLO DE (\d)\.º AÑO", bloque).group(1)
+    anio = re.match(r"CUADERNILLO DE (\d)\.?º AÑO", bloque).group(1)
     # El título general nombra los dos años: se reemplaza por uno propio de cada año
-    titulo = f"SÍNTESIS DEL CUADERNILLO ANUAL 2026 DE MATEMÁTICA DEL CUP ({anio}.º año)"
+    titulo = f"SÍNTESIS DEL CUADERNILLO ANUAL 2026 DE MATEMÁTICA DEL CUP ({anio}º año)"
     texto = re.sub(r"^[^\n]*\n", titulo + "\n", encabezado, count=1) + "\n\n" + bloque.strip()
     for p in fragmentar(texto, tam=1400, solape=0):
         fragmentos.append({
             "inst": "cup", "tipo": "cuadernillo", "anio": anio,
-            "fuente": f"Síntesis del cuadernillo anual de {anio}.º año del CUP",
-            "texto": p, "etiquetas": f"cuadernillo anual {anio}.º año índice temas autoevaluación",
+            "fuente": f"Síntesis del cuadernillo anual de {anio}º año del CUP",
+            "texto": p, "etiquetas": f"cuadernillo anual {anio}º año índice temas autoevaluación",
         })
 
 # Control: ningún fragmento puede quedar sin año (el buscador filtra por año)
@@ -135,5 +135,5 @@ with open(os.path.join(FUNC, "instrucciones.mjs"), "w", encoding="utf-8") as f:
 
 for a in ("1", "2", "3"):
     mats = sorted(set(x["fuente"] for x in fragmentos if x["anio"] == a))
-    print(f"{a}.º año: {sum(1 for x in fragmentos if x['anio'] == a)} fragmentos de {len(mats)} materiales")
+    print(f"{a}º año: {sum(1 for x in fragmentos if x['anio'] == a)} fragmentos de {len(mats)} materiales")
 print(f"Listo: {len(fragmentos)} fragmentos en total.")

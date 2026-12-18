@@ -61,7 +61,7 @@ const PROM = DOCS.reduce((s, d) => s + d.largo, 0) / N;
  * @param {string} consulta
  * @param {{tipo?: "cuadernillo"|"doc", k?: number, maxCaracteres?: number, anio?: string}} op
  *   anio: año del estudiante ("1", "2" o "3"). Si se indica, SOLO se buscan fragmentos de
- *         ese año: un estudiante de 1.º nunca recibe material de 2.º, y viceversa.
+ *         ese año: un estudiante de 1º nunca recibe material de 2º, y viceversa.
  */
 export function buscar(inst, consulta, { tipo = "doc", k = 8, maxCaracteres = 12000, anio = "" } = {}) {
   const q = tokens(expandir(consulta));

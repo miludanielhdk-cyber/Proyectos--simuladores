@@ -88,19 +88,19 @@ function instruccionesDelAnio(anio) {
 }
 
 function armarInstrucciones(perfil, modo, anio, consulta) {
-  const datoAnio = `\nDATO DE LA SESIÓN: el/la estudiante cursa ${anio}.º año. Trabajá SOLO con el material de ${anio}.º año: ` +
+  const datoAnio = `\nDATO DE LA SESIÓN: el/la estudiante cursa ${anio}º año. Trabajá SOLO con el material de ${anio}º año: ` +
     `no menciones ni uses materiales, páginas, clases ni actividades de otros años.\n`;
 
   // Estudiante: instrucciones de Albus para su año + fragmentos de los materiales de ese año solamente
   if (perfil === "estudiante") {
     const frs = buscar("cup", consulta, { tipo: "cuadernillo", k: 4, maxCaracteres: 6500, anio });
     return instruccionesDelAnio(anio) + "\n" + datoAnio +
-      bloqueFragmentos(`FRAGMENTOS DE LOS MATERIALES DE ${anio}.º AÑO DEL CUP RELACIONADOS CON LA CONSULTA`, frs);
+      bloqueFragmentos(`FRAGMENTOS DE LOS MATERIALES DE ${anio}º AÑO DEL CUP RELACIONADOS CON LA CONSULTA`, frs);
   }
 
   // Docente
   const comunes = `
-Sos Albus Bot, asistente de Matemática del Colegio Universitario Patagónico (CUP) "Profesora Adriana Librandi" (UNPSJB), Comodoro Rivadavia, Ciclo Básico (1.º a 3.º año).
+Sos Albus Bot, asistente de Matemática del Colegio Universitario Patagónico (CUP) "Profesora Adriana Librandi" (UNPSJB), Comodoro Rivadavia, Ciclo Básico (1º a 3º año).
 Estás hablando con un/a docente del Departamento de Matemática. Respondés en español rioplatense con voseo, con trato cordial, claro y profesional.
 Reglas: no inventes datos institucionales, normativa ni diseños curriculares; verificá rigurosamente cada resultado (signos, jerarquía de operaciones, exponentes, radicales, fracciones).
 Formato matemático: LaTeX entre $...$ o $$...$$; fracciones SIEMPRE con \\frac{numerador}{denominador}, nunca a/b; \\cdot o \\times para multiplicar; \\sqrt{} con todo el radicando; coma decimal. No uses tablas Markdown con barras verticales: usá listas.
@@ -138,7 +138,7 @@ export default async (req) => {
 
   if (!MODOS_POR_PERFIL[perfil]) return responder(400, { error: "Perfil no válido." });
   if (!MODOS_POR_PERFIL[perfil].includes(modo)) return responder(400, { error: "Modo no válido para este perfil." });
-  if (perfil === "estudiante" && !anio) return responder(400, { error: "Elegí tu año (1.º, 2.º o 3.º) para empezar." });
+  if (perfil === "estudiante" && !anio) return responder(400, { error: "Elegí tu año (1º, 2º o 3º) para empezar." });
 
   if (perfil === "docente") {
     const codigoReal = process.env.CODIGO_DOCENTE;

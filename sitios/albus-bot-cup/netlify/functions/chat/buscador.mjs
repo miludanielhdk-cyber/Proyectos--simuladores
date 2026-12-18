@@ -60,7 +60,8 @@ const PROM = DOCS.reduce((s, d) => s + d.largo, 0) / N;
  * @param {string} inst  "718" | "cup" | "iset"
  * @param {string} consulta
  * @param {{tipo?: "cuadernillo"|"doc", k?: number, maxCaracteres?: number, anio?: string}} op
- *   anio: año del estudiante ("1", "2" o "3"); los fragmentos de ese año pesan más.
+ *   anio: año del estudiante ("1", "2" o "3"). Si se indica, SOLO se buscan fragmentos de
+ *         ese año: un estudiante de 1.º nunca recibe material de 2.º, y viceversa.
  */
 export function buscar(inst, consulta, { tipo = "doc", k = 8, maxCaracteres = 12000, anio = "" } = {}) {
   const q = tokens(expandir(consulta));
@@ -71,6 +72,7 @@ export function buscar(inst, consulta, { tipo = "doc", k = 8, maxCaracteres = 12
   for (const d of DOCS) {
     if (d.f.inst !== inst) continue;
     if ((d.f.tipo || "doc") !== tipo) continue;
+    if (anio && d.f.anio !== anio) continue;   // solo el material del año del estudiante
     let s = 0;
     for (const t of q) {
       const n = d.tf.get(t);
@@ -80,8 +82,6 @@ export function buscar(inst, consulta, { tipo = "doc", k = 8, maxCaracteres = 12
     }
     // Bonus: la consulta nombra exactamente la unidad curricular del fragmento
     if (s > 0 && d.nombre && qNorm.includes(" " + d.nombre + " ")) s *= 3;
-    // Bonus: el fragmento es del mismo año que cursa el estudiante
-    if (s > 0 && anio && d.f.anio === anio) s *= 1.6;
     if (s > 0) puntajes.push([s, d.f]);
   }
   puntajes.sort((a, c) => c[0] - a[0]);

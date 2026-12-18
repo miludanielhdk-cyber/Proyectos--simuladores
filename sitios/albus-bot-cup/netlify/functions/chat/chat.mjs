@@ -79,14 +79,23 @@ function bloqueFragmentos(titulo, fragmentos) {
 }
 
 // ---------- Instrucciones según perfil y modo ----------
-function armarInstrucciones(perfil, modo, anio, consulta) {
-  const datoAnio = anio ? `\nDATO DE LA SESIÓN: el/la estudiante indicó que cursa ${anio}.º año.\n` : "";
+// Deja en las instrucciones solo el bloque [SOLO N] del año del estudiante
+// y quita los de los otros años (así Albus no conoce el temario de otros años).
+function instruccionesDelAnio(anio) {
+  return INSTRUCCIONES_ALBUS
+    .replace(/\[SOLO (\d)\]\n?([\s\S]*?)\[\/SOLO \1\]\n?/g, (_, n, bloque) => (n === anio ? bloque : ""))
+    .replace(/\n{3,}/g, "\n\n");
+}
 
-  // Estudiante: instrucciones completas de Albus + fragmentos de los cuadernillos
+function armarInstrucciones(perfil, modo, anio, consulta) {
+  const datoAnio = `\nDATO DE LA SESIÓN: el/la estudiante cursa ${anio}.º año. Trabajá SOLO con el material de ${anio}.º año: ` +
+    `no menciones ni uses materiales, páginas, clases ni actividades de otros años.\n`;
+
+  // Estudiante: instrucciones de Albus para su año + fragmentos de los materiales de ese año solamente
   if (perfil === "estudiante") {
     const frs = buscar("cup", consulta, { tipo: "cuadernillo", k: 4, maxCaracteres: 6500, anio });
-    return INSTRUCCIONES_ALBUS + "\n" + datoAnio +
-      bloqueFragmentos("FRAGMENTOS DE LOS MATERIALES DEL CUP RELACIONADOS CON LA CONSULTA", frs);
+    return instruccionesDelAnio(anio) + "\n" + datoAnio +
+      bloqueFragmentos(`FRAGMENTOS DE LOS MATERIALES DE ${anio}.º AÑO DEL CUP RELACIONADOS CON LA CONSULTA`, frs);
   }
 
   // Docente
@@ -129,6 +138,7 @@ export default async (req) => {
 
   if (!MODOS_POR_PERFIL[perfil]) return responder(400, { error: "Perfil no válido." });
   if (!MODOS_POR_PERFIL[perfil].includes(modo)) return responder(400, { error: "Modo no válido para este perfil." });
+  if (perfil === "estudiante" && !anio) return responder(400, { error: "Elegí tu año (1.º, 2.º o 3.º) para empezar." });
 
   if (perfil === "docente") {
     const codigoReal = process.env.CODIGO_DOCENTE;

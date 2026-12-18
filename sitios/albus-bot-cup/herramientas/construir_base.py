@@ -93,14 +93,29 @@ with open(os.path.join(TEXTOS, "indice.tsv"), encoding="utf-8") as f:
                 "etiquetas": f"cuadernillo {anio}.º año",
             })
 
-# 2) Síntesis de los cuadernillos anuales (índice y temas)
+# 2) Síntesis de los cuadernillos anuales (índice y temas), separada por año:
+#    cada parte se guarda con su año para que Albus solo la use con ese año.
 with open(os.path.join(TEXTOS, "sintesis_cuadernillos_anuales.txt"), encoding="utf-8") as f:
-    for p in fragmentar(limpiar(f.read()), tam=1400, solape=0):
+    sintesis = limpiar(f.read())
+# Encabezado común (todo lo que está antes del primer "CUADERNILLO DE N.º AÑO")
+bloques = re.split(r"(?m)^(?=CUADERNILLO DE \d\.º AÑO)", sintesis)
+encabezado = bloques[0].strip()
+for bloque in bloques[1:]:
+    anio = re.match(r"CUADERNILLO DE (\d)\.º AÑO", bloque).group(1)
+    # El título general nombra los dos años: se reemplaza por uno propio de cada año
+    titulo = f"SÍNTESIS DEL CUADERNILLO ANUAL 2026 DE MATEMÁTICA DEL CUP ({anio}.º año)"
+    texto = re.sub(r"^[^\n]*\n", titulo + "\n", encabezado, count=1) + "\n\n" + bloque.strip()
+    for p in fragmentar(texto, tam=1400, solape=0):
         fragmentos.append({
-            "inst": "cup", "tipo": "cuadernillo", "anio": "",
-            "fuente": "Síntesis de los cuadernillos anuales 2026 del CUP (1.º y 2.º año)",
-            "texto": p, "etiquetas": "cuadernillo anual índice temas autoevaluación",
+            "inst": "cup", "tipo": "cuadernillo", "anio": anio,
+            "fuente": f"Síntesis del cuadernillo anual de {anio}.º año del CUP",
+            "texto": p, "etiquetas": f"cuadernillo anual {anio}.º año índice temas autoevaluación",
         })
+
+# Control: ningún fragmento puede quedar sin año (el buscador filtra por año)
+sin_anio = [fr["fuente"] for fr in fragmentos if fr["anio"] not in ("1", "2", "3")]
+if sin_anio:
+    raise SystemExit("Hay materiales sin año asignado (revisá indice.tsv): " + ", ".join(sorted(set(sin_anio))))
 
 # Numera los fragmentos y los guarda como módulo JavaScript
 for i, fr in enumerate(fragmentos):
@@ -118,4 +133,7 @@ with open(os.path.join(FUNC, "instrucciones.mjs"), "w", encoding="utf-8") as f:
     f.write("// Archivo generado por herramientas/construir_base.py a partir de instrucciones/albus.md: no editar a mano.\n")
     f.write("export default " + json.dumps(instrucciones, ensure_ascii=False) + ";\n")
 
-print(f"Listo: {len(fragmentos)} fragmentos de {len(set(x['fuente'] for x in fragmentos))} materiales.")
+for a in ("1", "2", "3"):
+    mats = sorted(set(x["fuente"] for x in fragmentos if x["anio"] == a))
+    print(f"{a}.º año: {sum(1 for x in fragmentos if x['anio'] == a)} fragmentos de {len(mats)} materiales")
+print(f"Listo: {len(fragmentos)} fragmentos en total.")

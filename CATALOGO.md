@@ -130,7 +130,7 @@ Estos sitios conservan el nombre que Netlify asigna por defecto. Conviene abrirl
 | `sitios/tercero718-medir-sin-trepar/` | Secuencia 08 de 3.º año, Escuela 718: «Medir sin trepar». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
 | `sitios/tercero718-coordenadas-en-la-costa/` | Secuencia 09 de 3.º año, Escuela 718: «Coordenadas en la costa». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
 | `sitios/tercero718-rectas-en-la-costanera/` | Secuencia 10 de 3.º año, Escuela 718: «Rectas en la costanera». Sitio estático del motor de secuencias (usa `sitios/motor-secuencias/registro.json`). Proyecto creado en Netlify; falta la primera subida. | 12/12/2026 |
-| `sitios/iset812-gracias-2026/` | Flyer interactivo de fin de año del ISET N° 812 (CeRET): bandera de tela que flamea, agradecimiento a docentes, Bedelía y personal auxiliar, saludo de fiestas y fuegos artificiales. Página única con logos del CeRET y del Ministerio embebidos. | 17/12/2026 |
+| `sitios/iset812-gracias-2026/` | Flyer interactivo de fin de año del ISET N° 812 (CeRET): bandera de tela que flamea, agradecimiento a docentes, Bedelía y personal auxiliar, saludo de fiestas y fuegos artificiales. Página única con logos del CeRET y del Ministerio embebidos. Proyecto creado en Netlify; falta la primera subida. | 17/12/2026 |
 
 ## Logos institucionales
 

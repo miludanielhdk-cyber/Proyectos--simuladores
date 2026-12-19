@@ -148,3 +148,10 @@ La carpeta raíz conserva el proyecto previo «MathMaster AI» sin cambios.
 |---|---|
 | sitios/motor-secuencias | `comun.js` de las secuencias interactivas (CUP 1.º y 2.º, Escuela 718 1.º y 3.º) con registro del estudiante, descarga en PDF y botón "Enviar a mi docente" a Google Sheets (30/11/2026) |
 
+
+## Bancos de recursos de Matemática (motor v3, desde el 19/12/2026)
+
+| Sitio | Carpeta en el repo | Estado |
+|---|---|---|
+| banco-matematica-cup | sitios/banco-matematica-cup | Portal creado; se suman las secuencias de 1°, 2° y 6° año a medida que se revisan. Falta crear el sitio en Netlify (importar desde GitHub). |
+| banco-matematica-718 | sitios/banco-matematica-718 | Portal creado; se suman las secuencias de 1° y 3° año a medida que se revisan. Falta crear el sitio en Netlify (importar desde GitHub). |

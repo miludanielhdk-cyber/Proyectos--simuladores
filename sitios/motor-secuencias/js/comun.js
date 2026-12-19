@@ -73,11 +73,11 @@ function iniciarClave() {
 
 /* ---------- registro del estudiante y descarga en PDF (pedido de Hugo, 30/11/2026) ----------
    - En Inicio: nombre, apellido, fecha y curso.
-   - En las páginas con actividades (y en el examen de práctica): un recuadro «Mi respuesta» por ítem
+   - En las páginas con actividades (y en el examen de práctica): un recuadro "Mi respuesta" por ítem
      y casilleros en las tablas para completar.
    - En la autoevaluación: se registran las respuestas elegidas y el puntaje de cada intento.
-   - Botón «Descargar mi práctica en PDF»: arma un informe con todo y abre la ventana de impresión
-     del navegador (elegir «Guardar como PDF»).
+   - Botón "Descargar mi práctica en PDF": arma un informe con todo y abre la ventana de impresión
+     del navegador (elegir "Guardar como PDF").
    - Botón "Enviar a mi docente": manda datos, puntaje y respuestas a la planilla de la institución (Apps Script).
    Todo queda guardado en el navegador del estudiante (localStorage) y solo se envía cuando toca ese botón.
    Se activa en los sitios del CUP y de la Escuela 718 (por el logo) o si la página trae <html data-registro="1">. */

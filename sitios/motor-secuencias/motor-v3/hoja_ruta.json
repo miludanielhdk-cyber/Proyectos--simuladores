@@ -1,0 +1,386 @@
+{
+ "_nota": "Hoja de ruta v2 (31/10/2026): programas COMPLETOS desde el principio, para tener todo listo en febrero/marzo. Una secuencia está HECHA si en la carpeta de Drive del curso (carpeta_drive de cursos.json, «Programa completo · Secuencias interactivas») existe la subcarpeta que empieza con «NN – ». Reconstruida a partir de los programas, planificación y cuadernillos 2026: Hugo puede reordenar o corregir.",
+ "718-1": {
+  "fuente": "Planificación anual 2026 · Matemática · Escuela Provincial N.º 718 «Libertad» y Cuadernillo de Matemática 1.er año 718 · 2026.",
+  "secuencias": [
+   {
+    "nn": "01",
+    "tema": "Sistema de numeración y operaciones con números naturales",
+    "contenidos": "Sistema de numeración decimal: valor posicional, descomposición, lectura y escritura de números grandes, orden y recta numérica. Multiplicación y sus propiedades. División: dividendo, divisor, cociente y resto. Problemas con las cuatro operaciones.",
+    "unidad_programa": "Números naturales · Sistema de numeración · Multiplicación y división"
+   },
+   {
+    "nn": "02",
+    "tema": "Potenciación, radicación y cálculos combinados",
+    "contenidos": "Potenciación: base, exponente, cuadrados y cubos, propiedades. Radicación: raíz cuadrada y cúbica exacta. Cálculos combinados con las seis operaciones: separación en términos y jerarquía de operaciones. Problemas.",
+    "unidad_programa": "Números naturales · Potenciación y radicación · Cálculos combinados"
+   },
+   {
+    "nn": "03",
+    "tema": "Divisibilidad: múltiplos, divisores, primos y factorización",
+    "contenidos": "Múltiplos y divisores. Criterios de divisibilidad (2, 3, 4, 5, 6, 9, 10). Números primos y compuestos. Criba de Eratóstenes. Factorización en primos (descomposición).",
+    "unidad_programa": "Números naturales · Divisibilidad · Primos y compuestos"
+   },
+   {
+    "nn": "04",
+    "tema": "MCM y DCM: problemas de encuentros y repartos",
+    "contenidos": "Múltiplo común menor y divisor común mayor: cálculo por listas y por factorización. Problemas de encuentros (MCM) y de repartos o embaldosados (DCM). Integración de naturales.",
+    "unidad_programa": "Números naturales · MCM y DCM"
+   },
+   {
+    "nn": "05",
+    "tema": "Del lenguaje coloquial al simbólico: ecuaciones con naturales",
+    "contenidos": "Lenguaje coloquial y simbólico. Ecuaciones de primer grado con números naturales: pasaje de términos, propiedad distributiva, incógnita en ambos miembros. Verificación. Ecuaciones en perímetros de figuras. Situaciones problemáticas.",
+    "unidad_programa": "Ecuaciones · Lenguaje coloquial y simbólico · Ecuaciones con naturales"
+   },
+   {
+    "nn": "06",
+    "tema": "Ecuaciones con potencias y raíces",
+    "contenidos": "Ecuaciones con potencia y raíz: x² = 49, √x = 6, x³ + 5 = 32, 2·x² = 50, (x − 3)² = 16, √(x + 1) = 5. Verificaciones. Problemas que se modelizan con ecuaciones. Integración de ecuaciones.",
+    "unidad_programa": "Ecuaciones · Ecuaciones con potencias y raíces"
+   },
+   {
+    "nn": "07",
+    "tema": "Geometría básica: punto, recta, plano y sistema sexagesimal",
+    "contenidos": "Punto, recta y plano (planos con letras griegas, rectas con MAYÚSCULAS, puntos con minúsculas). Posiciones de rectas: secantes, perpendiculares, oblicuas, paralelas, alabeadas. Segmento y semirrecta. Sistema sexagesimal: grados, minutos y segundos; suma, resta, multiplicación y división de ángulos.",
+    "unidad_programa": "Figuras geométricas · Geometría básica · Sistema sexagesimal"
+   },
+   {
+    "nn": "08",
+    "tema": "Ángulos: clasificación, relaciones y ecuaciones",
+    "contenidos": "Ángulos: clasificación por amplitud (nulo, agudo, recto, obtuso, llano, cóncavo). Consecutivos, opuestos por el vértice, complementarios, suplementarios y adyacentes. Uso del transportador. Ecuaciones con ángulos (â = 3x + 10°, β̂ = 2x + 20°).",
+    "unidad_programa": "Figuras geométricas · Ángulos · Ecuaciones con ángulos"
+   },
+   {
+    "nn": "09",
+    "tema": "Triángulos: propiedades y construcciones",
+    "contenidos": "Triángulos: clasificación según lados y ángulos; propiedad triangular; suma de ángulos interiores (180°); ángulo exterior. Altura, mediatriz y ortocentro. Construcción con regla, compás y transportador (tres lados; dos lados y el ángulo comprendido; un lado y dos ángulos). Ecuaciones en triángulos.",
+    "unidad_programa": "Figuras geométricas · Triángulos"
+   },
+   {
+    "nn": "10",
+    "tema": "Cuadriláteros y perímetros",
+    "contenidos": "Cuadriláteros: clasificación, lados, diagonales y ángulos (suma 360°). Construcción de paralelogramos y rombos. Aplicaciones de ecuaciones en perímetros y en ángulos de figuras. Integración de geometría.",
+    "unidad_programa": "Figuras geométricas · Cuadriláteros · Aplicaciones de ecuaciones en perímetros"
+   },
+   {
+    "nn": "11",
+    "tema": "Estadística: del dato al gráfico",
+    "contenidos": "Variables, población y muestra (cualitativas, cuantitativas discretas y continuas). Encuestas y tablas. Frecuencia absoluta, relativa y porcentaje. Gráficos de barras, circulares y pictogramas. Promedio, mediana y moda.",
+    "unidad_programa": "Probabilidad y Estadística · Estadística"
+   },
+   {
+    "nn": "12",
+    "tema": "Probabilidad: el azar en juego",
+    "contenidos": "Experimentos aleatorios y deterministas. Espacio muestral. Diagrama de árbol. Probabilidad simple (casos favorables / casos posibles) como fracción, decimal y porcentaje. Sucesos seguros, posibles e imposibles. Problemas de aplicación y juegos.",
+    "unidad_programa": "Probabilidad y Estadística · Probabilidad"
+   }
+  ]
+ },
+ "718-3": {
+  "fuente": "Planificación anual 2026 · Matemática · Escuela Provincial N.º 718 «Libertad» (3.er año) y Cuadernillo de Matemática 3.er año · 2026 · Unidades 1 y 2.",
+  "secuencias": [
+   {
+    "nn": "01",
+    "tema": "Números racionales: expresiones, recta y aproximación",
+    "contenidos": "Expresión decimal y fraccionaria. Decimales finitos y periódicos puros y mixtos; pasaje a fracción. Representación en la recta numérica. Densidad. Orden. Aproximación: truncamiento y redondeo. Error.",
+    "unidad_programa": "Unidad 1 · Números racionales"
+   },
+   {
+    "nn": "02",
+    "tema": "Operaciones en ℚ, notación científica y porcentaje",
+    "contenidos": "Operaciones combinadas con racionales. Potenciación y radicación en ℚ (exponente negativo). Notación científica. Números irracionales. Porcentaje.",
+    "unidad_programa": "Unidad 1 · Números racionales · Operaciones · Notación científica"
+   },
+   {
+    "nn": "03",
+    "tema": "Expresiones algebraicas y polinomios",
+    "contenidos": "Expresiones algebraicas: términos semejantes, valor numérico. Polinomios: grado, orden, completar. Suma, resta y multiplicación de polinomios. Cuadrado y cubo de un binomio. Diferencia de cuadrados. Aplicaciones a perímetros y áreas.",
+    "unidad_programa": "Unidad 2 · Expresiones algebraicas"
+   },
+   {
+    "nn": "04",
+    "tema": "Ecuaciones e inecuaciones en ℚ",
+    "contenidos": "Ecuaciones en ℚ: con paréntesis, con fracciones, con módulo y con proporciones. Inecuaciones: resolución, conjunto solución e intervalos en la recta. Problemas que se modelizan con ecuaciones e inecuaciones.",
+    "unidad_programa": "Unidad 2 · Ecuaciones e inecuaciones"
+   },
+   {
+    "nn": "05",
+    "tema": "Proporcionalidad directa",
+    "contenidos": "Magnitudes y razón. Proporciones: propiedad fundamental. Proporcionalidad directa: tablas, constante, gráfico en ejes cartesianos (semirrecta por el origen), regla de tres simple directa. Escalas y reparto proporcional. Situaciones problemáticas con racionales.",
+    "unidad_programa": "Proporcionalidad · Proporcionalidad directa"
+   },
+   {
+    "nn": "06",
+    "tema": "Porcentaje y proporcionalidad inversa",
+    "contenidos": "Porcentaje como proporcionalidad directa: aumentos, descuentos, porcentaje que representa una cantidad. Proporcionalidad inversa: tablas, constante (producto), gráfico (hipérbola en el primer cuadrante), regla de tres simple inversa. Distinguir directa, inversa y ninguna.",
+    "unidad_programa": "Proporcionalidad · Porcentaje · Proporcionalidad inversa"
+   },
+   {
+    "nn": "07",
+    "tema": "Teorema de Thales",
+    "contenidos": "Segmentos proporcionales. Teorema de Thales: enunciado y cálculo de segmentos. Triángulos en posición de Thales. División de un segmento en partes iguales. Cálculo de alturas por sombras. Situaciones problemáticas.",
+    "unidad_programa": "Proporcionalidad · Teorema de Thales"
+   },
+   {
+    "nn": "08",
+    "tema": "Pitágoras y trigonometría en el triángulo rectángulo",
+    "contenidos": "Triángulo rectángulo: catetos e hipotenusa. Teorema de Pitágoras. Razones trigonométricas seno, coseno y tangente. Uso de la calculadora (modo grados). Resolución de triángulos rectángulos. Ángulos de elevación y depresión: alturas y distancias.",
+    "unidad_programa": "Trigonometría"
+   },
+   {
+    "nn": "09",
+    "tema": "Sistema de ejes cartesianos e interpretación de gráficos",
+    "contenidos": "Sistema de ejes cartesianos. Par ordenado, abscisa y ordenada. Cuadrantes. Interpretación de gráficos de situaciones reales: variables, dominio e imagen, crecimiento y decrecimiento, máximos y mínimos, ceros.",
+    "unidad_programa": "Sistema de ejes cartesianos"
+   },
+   {
+    "nn": "10",
+    "tema": "Función lineal",
+    "contenidos": "Función lineal y = m·x + b: pendiente y ordenada al origen. Tabla, fórmula y gráfico. Crecimiento y decrecimiento. Recta que pasa por dos puntos. Rectas paralelas y perpendiculares. Problemas de modelización (tarifas, consumo, distancia-tiempo).",
+    "unidad_programa": "Funciones · Función lineal"
+   }
+  ]
+ },
+ "CUP-1": {
+  "fuente": "Programa tentativo 2026 · Matemática · 1.º A, B y C · CUP (Colinamun, Abregú, Karlau y Pérez) y Cuadernillo 1.º · 2026.",
+  "secuencias": [
+   {
+    "nn": "01",
+    "tema": "Números naturales: sistema de numeración y operaciones",
+    "contenidos": "Sistema de numeración decimal: valor posicional, descomposición, orden y recta numérica. Las cuatro operaciones y sus propiedades. Potenciación y radicación. Cálculos combinados: separación en términos. Problemas.",
+    "unidad_programa": "Números naturales"
+   },
+   {
+    "nn": "02",
+    "tema": "Divisibilidad: múltiplos, divisores, MCM y DCM",
+    "contenidos": "Múltiplos y divisores. Criterios de divisibilidad. Números primos y compuestos. Factorización. MCM y DCM: cálculo y problemas de encuentros y repartos.",
+    "unidad_programa": "Números naturales · Divisibilidad"
+   },
+   {
+    "nn": "03",
+    "tema": "Fracciones: significado, equivalencia y orden",
+    "contenidos": "Fracción como parte de un todo, como cociente y como razón. Fracciones equivalentes, simplificación y amplificación. Fracción irreducible. Comparación y orden. Representación en la recta numérica. Número mixto. Expresión decimal.",
+    "unidad_programa": "Números racionales positivos · Fracciones"
+   },
+   {
+    "nn": "04",
+    "tema": "Operaciones con fracciones y decimales",
+    "contenidos": "Suma y resta de fracciones (con distinto denominador). Multiplicación y división. Fracción de una cantidad. Potencias y raíces de fracciones. Expresiones decimales: operaciones. Cálculos combinados. Problemas.",
+    "unidad_programa": "Números racionales positivos · Operaciones"
+   },
+   {
+    "nn": "05",
+    "tema": "Geometría I: elementos fundamentales y ángulos",
+    "contenidos": "Punto, recta, plano (rectas con mayúsculas, puntos con minúsculas, planos con letras griegas). Construcciones básicas de segmentos, semirrectas, paralelas, perpendiculares y ángulos. Sistema sexagesimal y operaciones. Ángulos: clasificación, consecutivos, opuestos por el vértice, complementarios, suplementarios, adyacentes. Mediatriz y bisectriz con regla y compás. Actividades lúdicas.",
+    "unidad_programa": "Geometría · Construcciones básicas de rectas y ángulos"
+   },
+   {
+    "nn": "06",
+    "tema": "Geometría II: triángulos y cuadriláteros",
+    "contenidos": "Triángulos: elementos y propiedades, propiedad triangular, suma de ángulos interiores y exteriores, clasificación, alturas; construcción con regla, compás y transportador. Cuadriláteros: elementos, propiedades y clasificación (trapecios, romboide, paralelogramos); suma de ángulos interiores 360°; construcción. Situaciones problemáticas y actividades lúdicas.",
+    "unidad_programa": "Geometría · Figuras planas · Triángulos y cuadriláteros"
+   },
+   {
+    "nn": "07",
+    "tema": "Circunferencia, perímetro y área de figuras planas",
+    "contenidos": "Círculo y circunferencia: elementos, posiciones relativas, construcción por tres puntos. Polígonos regulares e irregulares con regla y compás. SIMELA de longitud y de superficie. Perímetro y área de triángulos, cuadriláteros, polígonos regulares, círculo y figuras compuestas; áreas sombreadas. Problemas.",
+    "unidad_programa": "Geometría · Polígonos · Área y perímetro de figuras planas"
+   },
+   {
+    "nn": "08",
+    "tema": "Probabilidad y Estadística",
+    "contenidos": "Población, muestra y variables. Encuestas. Tablas y modos de organizar la información. Frecuencia absoluta, relativa y porcentual. Gráficos de barras y circulares (ángulo central = fr · 360°). Suceso aleatorio, espacio muestral, probabilidad simple (fracción, decimal y %). Problemas de aplicación.",
+    "unidad_programa": "Probabilidad y Estadística"
+   },
+   {
+    "nn": "09",
+    "tema": "Álgebra: lenguaje algebraico y ecuaciones",
+    "contenidos": "Lenguaje coloquial y simbólico. Ecuaciones con números naturales. Ecuaciones con potencias y raíces. Aplicaciones a problemas geométricos y reales.",
+    "unidad_programa": "Álgebra"
+   }
+  ]
+ },
+ "CUP-2": {
+  "fuente": "Programa tentativo 2026 · Matemática · 2.º A, B y C · CUP (Abregú, Karlau y Segura) y Cuadernillo 2.º · 2026 (primera y segunda parte).",
+  "secuencias": [
+   {
+    "nn": "01",
+    "tema": "Números enteros: orden, recta, adición y sustracción",
+    "contenidos": "Números enteros: orden y recta numérica, módulo, opuestos, consecutivos. Adición y sustracción. Sumas algebraicas. Supresión de paréntesis. Situaciones problemáticas (temperaturas, altitudes, saldos).",
+    "unidad_programa": "Unidad 1 · Números enteros"
+   },
+   {
+    "nn": "02",
+    "tema": "Números enteros: multiplicación, división y cálculos combinados",
+    "contenidos": "Multiplicación y división de enteros: regla de los signos. Potenciación y radicación en ℤ. Propiedades. Cálculos combinados. Problemas.",
+    "unidad_programa": "Unidad 1 · Números enteros"
+   },
+   {
+    "nn": "03",
+    "tema": "Álgebra: lenguaje simbólico y expresiones algebraicas",
+    "contenidos": "Lenguaje coloquial y simbólico. Expresiones algebraicas: términos semejantes, reducción, valor numérico. Propiedad distributiva y factor común. Aplicaciones a perímetros y áreas.",
+    "unidad_programa": "Unidad 2 · Álgebra"
+   },
+   {
+    "nn": "04",
+    "tema": "Ecuaciones en ℤ y análisis del conjunto solución",
+    "contenidos": "Ecuaciones lineales en ℤ. Ecuaciones con potencias y raíces. Análisis del conjunto solución: única, vacía o infinitas soluciones. Planteo y resolución de problemas.",
+    "unidad_programa": "Unidad 2 · Álgebra · Ecuaciones"
+   },
+   {
+    "nn": "05",
+    "tema": "Teorema de Pitágoras",
+    "contenidos": "Triángulo rectángulo: catetos e hipotenusa. Teorema de Pitágoras y su recíproco. Ternas pitagóricas. Cálculo de lados, diagonales y distancias. Aplicaciones en situaciones reales.",
+    "unidad_programa": "Unidad 3 · Geometría y medida · Pitágoras"
+   },
+   {
+    "nn": "06",
+    "tema": "Triángulos: rectas notables, congruencia y ángulos entre paralelas",
+    "contenidos": "Puntos y rectas notables del triángulo (alturas, medianas, mediatrices, bisectrices). Criterios de congruencia. Ángulos determinados por dos rectas y una transversal: alternos, correspondientes, conjugados. Ecuaciones con ángulos. Construcciones con GeoGebra.",
+    "unidad_programa": "Unidad 3 · Geometría y medida"
+   },
+   {
+    "nn": "07",
+    "tema": "Polígonos, circunferencia y círculo: perímetros y áreas",
+    "contenidos": "Polígonos: suma de ángulos interiores, polígonos regulares, diagonales. Circunferencia y círculo: elementos, longitud y área. Perímetros y áreas de figuras compuestas y sombreadas.",
+    "unidad_programa": "Unidad 3 · Geometría y medida"
+   },
+   {
+    "nn": "08",
+    "tema": "Cuerpos geométricos: desarrollo plano, área y volumen",
+    "contenidos": "Cuerpos: poliedros y redondos, elementos, relación de Euler. Desarrollo plano. Área lateral y total. Volumen de prismas, cilindros, pirámides y conos. Unidades de capacidad y volumen. Problemas.",
+    "unidad_programa": "Unidad 3 · Geometría y medida · Cuerpos"
+   },
+   {
+    "nn": "09",
+    "tema": "Números racionales",
+    "contenidos": "Fracciones equivalentes. Orden y representación en la recta. Las cuatro operaciones con signos. Potencias y raíces en ℚ. Expresiones decimales. Cálculos combinados y problemas.",
+    "unidad_programa": "Unidad 4 · Números racionales"
+   },
+   {
+    "nn": "10",
+    "tema": "Estadística: del dato al gráfico",
+    "contenidos": "Método estadístico. Población y muestra. Variables cualitativas y cuantitativas (discretas y continuas). Recolección, organización y tablas. Frecuencia absoluta, relativa y porcentual. Gráficos de barras y circulares (ángulo central). Lectura crítica de gráficos de los medios.",
+    "unidad_programa": "Unidad 5 · Probabilidad y Estadística"
+   },
+   {
+    "nn": "11",
+    "tema": "Medidas de tendencia central y probabilidad",
+    "contenidos": "Media, mediana, moda y rango: utilidad e interpretación (datos sueltos y tablas). Experimentos aleatorios, espacio muestral, regla de Laplace; probabilidad como fracción, decimal y porcentaje. Probabilidad experimental y teórica (simulaciones).",
+    "unidad_programa": "Unidad 5 · Probabilidad y Estadística"
+   }
+  ]
+ },
+ "CUP-6": {
+  "fuente": "Programa tentativo 2026 · Matemática · 6° A, B y C · CUP (Departamento de Matemática) y Cuadernillo 6° · 2026.",
+  "materiales_drive": "Carpeta de Drive 1AZ2vspaekVTbbLmuTJ8YOwOf92NJ2U1D: Carena (Manual de Matemática Preuniversitaria, UNL), Stewart (Precálculo, extracto), PPT de logaritmos y de potenciación y radicación; carpeta 6° AÑO. Leé SOLO la sección que indica 'material' de cada secuencia y solo si la necesitás: la síntesis ya está en referencias.md (sección CUP-6).",
+  "secuencias": [
+   {
+    "nn": "01",
+    "tema": "Repaso: potenciación y radicación en los números reales",
+    "contenidos": "Propiedades de la potenciación (exponente cero, negativo, producto y cociente de igual base, potencia de potencia, distributiva) y de la radicación (raíz de raíz, distributiva, simplificación de índices, extracción de factores). Potencias de exponente fraccionario. Racionalización de denominadores. Cálculos combinados.",
+    "unidad_programa": "Diagnóstico · Números reales",
+    "material": "Cuadernillo 6° pp. 2-4 (Saberes dinámicos, tablas de propiedades, V o F, unir con flechas); Diagnóstico 6° año; PPT Propiedades de la potenciación y la radicación; Carena 2.3.1."
+   },
+   {
+    "nn": "02",
+    "tema": "Polinomios: elementos y operaciones",
+    "contenidos": "Polinomio: grado, coeficiente principal, término independiente, polinomio completo y ordenado, valor numérico. Suma, resta y multiplicación de polinomios. Cuadrado y cubo de un binomio. Producto de binomios conjugados.",
+    "unidad_programa": "Diagnóstico · Polinomios",
+    "material": "Carena 3.1 y 3.2.1-3.2.2; Stewart 1.3 (expresiones algebraicas)."
+   },
+   {
+    "nn": "03",
+    "tema": "Factorización I: factor común y factor común por grupos",
+    "contenidos": "Factorización de polinomios: factor común, factor común por grupos. Raíces de un polinomio y su relación con la factorización. Ecuaciones resueltas por factorización (producto igual a cero).",
+    "unidad_programa": "Factorización de polinomios",
+    "material": "Carena 3.3; Stewart 1.3 (factorización)."
+   },
+   {
+    "nn": "04",
+    "tema": "Factorización II: trinomio cuadrado perfecto, cuatrinomio cubo perfecto y diferencia de cuadrados",
+    "contenidos": "Trinomio cuadrado perfecto, cuatrinomio cubo perfecto, diferencia de cuadrados. Combinación de casos. Uso de la factorización para resolver ecuaciones y simplificar expresiones racionales.",
+    "unidad_programa": "Factorización de polinomios",
+    "material": "Carena 3.3 y 3.4; Stewart 1.3 y 1.4."
+   },
+   {
+    "nn": "05",
+    "tema": "Sistemas de ecuaciones mixtos",
+    "contenidos": "Sistemas de una ecuación lineal y una cuadrática: resolución analítica (sustitución) e interpretación gráfica con GeoGebra (recta y parábola: dos, una o ninguna intersección).",
+    "unidad_programa": "Diagnóstico · Sistemas de ecuaciones mixtos",
+    "material": "Carena 4.3, 4.4 y 5.5."
+   },
+   {
+    "nn": "06",
+    "tema": "Función racional y función homográfica",
+    "contenidos": "Función racional: dominio, raíces, ordenada al origen, asíntota vertical y horizontal. Función homográfica f(x) = {(ax + b)/(cx + d)}. Desplazamientos de f(x) = {1/x}. Representación gráfica con GeoGebra.",
+    "unidad_programa": "Funciones racionales, exponenciales y logarítmicas",
+    "material": "Activados 6, Funciones: 5 Función racional (p. 23) y 6 Función homográfica (p. 25) (PDF del libro: sumar 2 al número de página); Carena 5.8."
+   },
+   {
+    "nn": "07",
+    "tema": "Logaritmos: definición y propiedades",
+    "contenidos": "Definición de logaritmo: log_a b = c ⇔ a^c = b (a > 0, a ≠ 1, b > 0). Logaritmo decimal y natural (ln, número e). Propiedades: logaritmo de 1, de la base, de un producto, de un cociente, de una potencia. Cambio de base. Cálculo sin calculadora y con calculadora científica.",
+    "unidad_programa": "Funciones racionales, exponenciales y logarítmicas",
+    "material": "Cuadernillo 6° pp. 4-7 (tabla de propiedades, actividades 1 a 7); PPT Logaritmos: definición y propiedades; Carena 2.3.1 (logaritmo)."
+   },
+   {
+    "nn": "08",
+    "tema": "Función exponencial",
+    "contenidos": "Función exponencial f(x) = k · a^x + c (a > 0, a ≠ 1). Dominio, imagen, ordenada al origen, raíz, asíntota horizontal, crecimiento y decrecimiento. Corrimientos según la fórmula. Modelos: interés compuesto, crecimiento de poblaciones, decaimiento radiactivo.",
+    "unidad_programa": "Funciones racionales, exponenciales y logarítmicas",
+    "material": "Cuadernillo 6° pp. 10-12 (Saberes dinámicos, tabla de corrimientos, interés compuesto); Carena 5.6."
+   },
+   {
+    "nn": "09",
+    "tema": "Función logarítmica, inversa de la exponencial",
+    "contenidos": "Función logarítmica f(x) = log_b x como inversa de la exponencial. Dominio, imagen, raíz, asíntota vertical, conjuntos de positividad y negatividad. Corrimientos f(x) = log_b(x − a) + c. Aplicaciones: escala de Richter, pH, decibeles.",
+    "unidad_programa": "Funciones racionales, exponenciales y logarítmicas",
+    "material": "Cuadernillo 6° pp. 7-8 (tabla de corrimientos, Áreas dinámicas: escala de Richter); Carena 5.7."
+   },
+   {
+    "nn": "10",
+    "tema": "Ecuaciones exponenciales y logarítmicas",
+    "contenidos": "Ecuaciones logarítmicas: aplicación de la definición y de las propiedades, verificación de soluciones (argumentos positivos). Ecuaciones exponenciales: igualación de bases, factor común, uso de logaritmos en ambos miembros.",
+    "unidad_programa": "Funciones racionales, exponenciales y logarítmicas",
+    "material": "Cuadernillo 6° pp. 9 y 13 (ejemplos resueltos, V o F, rodear la opción correcta); Stewart 4.5."
+   },
+   {
+    "nn": "11",
+    "tema": "Inecuaciones lineales y cuadráticas",
+    "contenidos": "Inecuaciones lineales: propiedades y resolución. Inecuaciones cuadráticas: análisis del signo a partir de las raíces. Solución como intervalo, unión e intersección de intervalos; representación en la recta numérica e interpretación gráfica.",
+    "unidad_programa": "Inecuaciones",
+    "material": "Carena 2.3.3 (orden e intervalos) y 4.5 (inecuaciones)."
+   },
+   {
+    "nn": "12",
+    "tema": "Inecuaciones racionales",
+    "contenidos": "Inecuaciones racionales: restricciones del dominio, tabla de signos, solución como unión de intervalos. Interpretación gráfica con GeoGebra.",
+    "unidad_programa": "Inecuaciones",
+    "material": "Carena 4.5; Stewart 1.4 (expresiones racionales)."
+   },
+   {
+    "nn": "13",
+    "tema": "Límites: concepto intuitivo e interpretación gráfica",
+    "contenidos": "Límite de una función en un punto: enfoque intuitivo con tablas y gráficos. Límites laterales. Límites finitos e infinitos, límites en el infinito. Propiedades de los límites.",
+    "unidad_programa": "Límites",
+    "material": "Activados 6, Límites: 23 Concepto intuitivo de límite (p. 81), 24 Límite de una función (p. 83), 25 Propiedades (p. 85), 26 Límites infinitos (p. 87)."
+   },
+   {
+    "nn": "14",
+    "tema": "Cálculo de límites e indeterminaciones",
+    "contenidos": "Cálculo analítico de límites. Indeterminaciones del tipo {0/0} (factorización y simplificación, racionalización) y del tipo {∞/∞} (división por la mayor potencia).",
+    "unidad_programa": "Límites",
+    "material": "Activados 6, Límites: 27 Indeterminaciones del tipo 0/0 (p. 91) y 28 del tipo ∞/∞ (p. 93)."
+   },
+   {
+    "nn": "15",
+    "tema": "Continuidad, discontinuidades y asíntotas",
+    "contenidos": "Continuidad de una función en un punto (tres condiciones). Discontinuidades evitables y no evitables (de salto, esenciales). Asíntotas verticales, horizontales y oblicuas a partir de límites. Análisis completo de funciones racionales.",
+    "unidad_programa": "Límites",
+    "material": "Activados 6, Límites: 29 Continuidad (p. 95), 30 Discontinuidades. Asíntotas (p. 97) e Integración (p. 99)."
+   }
+  ]
+ }
+}

@@ -153,5 +153,5 @@ La carpeta raíz conserva el proyecto previo «MathMaster AI» sin cambios.
 
 | Sitio | Carpeta en el repo | Estado |
 |---|---|---|
-| banco-matematica-cup | sitios/banco-matematica-cup | Portal creado; se suman las secuencias de 1°, 2° y 6° año a medida que se revisan. Falta crear el sitio en Netlify (importar desde GitHub). |
-| banco-matematica-718 | sitios/banco-matematica-718 | Portal creado; se suman las secuencias de 1° y 3° año a medida que se revisan. Falta crear el sitio en Netlify (importar desde GitHub). |
+| banco-matematica-cup | sitios/banco-matematica-cup | Publicado en https://banco-matematica-cup.netlify.app (conectado a GitHub, se actualiza solo). Se suman las secuencias de 1°, 2° y 6° año. |
+| banco-matematica-718 | sitios/banco-matematica-718 | Publicado en https://banco-matematica-718.netlify.app (conectado a GitHub, se actualiza solo). Se suman las secuencias de 1° y 3° año. |

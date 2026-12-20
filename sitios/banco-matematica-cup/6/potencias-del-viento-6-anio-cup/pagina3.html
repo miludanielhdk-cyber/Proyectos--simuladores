@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racionalización y detective de errores · Potencias del viento</title>
+<meta name="description" content="Secuencia de 6° año del CUP: potenciación y radicación en los números reales con datos de la energía eólica de Comodoro Rivadavia.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Potencias</a><a href="pagina2.html" class="">Raíces</a><a href="pagina3.html" class="activo">Racionalizar</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Potencias del viento</span><h1>Racionalización y detective de errores</h1><p class="bajada">Racionalizá paso a paso y convertite en detective de los errores más frecuentes.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="18" fill="#FFF4DC"/><circle cx="200" cy="130" r="88" fill="#fff" stroke="#F59E0B" stroke-width="6"/><text x="200" y="162" text-anchor="middle" font-size="84">🕵️</text><text x="200" y="262" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="30" font-weight="800" fill="#174A86">detective de errores</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: racionalizar</h2>
+  <p>Racionalizar es transformar una fracción con raíces en el denominador en otra equivalente cuyo denominador sea racional.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Denominador monomio</strong><br>Se multiplica por la raíz que "completa" el índice:<p class="resultado" style="margin:.4em 0"><span class="fr"><span>6</span><span><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>3</mtext></mrow></msqrt></math></span></span> = <span class="fr"><span>6 · <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>3</mtext></mrow></msqrt></math></span><span><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>3</mtext></mrow></msqrt></math> · <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>3</mtext></mrow></msqrt></math></span></span> = <span class="fr"><span>6<math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>3</mtext></mrow></msqrt></math></span><span>3</span></span> = 2<math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>3</mtext></mrow></msqrt></math></p></div>
+    <div class="clave teal"><strong>Denominador binomio</strong><br>Se multiplica por el <b>conjugado</b> y se usa (a + b) · (a − b) = a² − b²:<p class="resultado" style="margin:.4em 0"><span class="fr"><span>2</span><span><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>5</mtext></mrow></msqrt></math> − 1</span></span> = <span class="fr"><span>2(<math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>5</mtext></mrow></msqrt></math> + 1)</span><span>5 − 1</span></span> = <span class="fr"><span><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>5</mtext></mrow></msqrt></math> + 1</span><span>2</span></span></p></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🛠️ Racionalizador paso a paso</h2>
+  <p>Elegí el tipo de denominador y escribí números naturales. El racionalizador muestra cada paso y simplifica.</p>
+  <div class="control"><label for="ra-tipo">Tipo:</label><select id="ra-tipo"><option value="m">a dividido por la raíz de b (monomio)</option><option value="s">a dividido por (raíz de b + c)</option><option value="r">a dividido por (raíz de b − c)</option></select></div>
+  <div class="control"><label for="ra-a">a =</label><input type="number" id="ra-a" value="6" min="1" max="999"><label for="ra-b">b =</label><input type="number" id="ra-b" value="3" min="2" max="999"><span id="ra-wc"><label for="ra-c">c =</label><input type="number" id="ra-c" value="1" min="1" max="99"></span><button class="btn" id="ra-calc">Racionalizar</button></div>
+  <p class="resultado">Expresión: <span id="ra-vista"></span></p>
+  <div id="ra-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Cada resolución tiene <b>un</b> paso equivocado. Tocá el paso que tiene el error. Después leé la explicación y pasá al caso siguiente.</p>
+  <p><b id="de-num"></b> · <span id="de-pts" aria-live="polite">Aciertos: 0</span></p>
+  <div id="de-caso" class="clave" style="font-size:1.15rem"></div>
+  <div id="de-fb" aria-live="polite"></div>
+  <div class="control"><button class="btn navy" id="de-sig">Siguiente caso ➜</button><button class="btn sec" id="de-rein">Empezar de nuevo</button></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

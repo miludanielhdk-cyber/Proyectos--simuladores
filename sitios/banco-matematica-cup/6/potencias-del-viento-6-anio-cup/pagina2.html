@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raíces y exponentes fraccionarios · Potencias del viento</title>
+<meta name="description" content="Secuencia de 6° año del CUP: potenciación y radicación en los números reales con datos de la energía eólica de Comodoro Rivadavia.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Potencias</a><a href="pagina2.html" class="activo">Raíces</a><a href="pagina3.html" class="">Racionalizar</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Potencias del viento</span><h1>Raíces y exponentes fraccionarios</h1><p class="bajada">Cuándo existe una raíz en ℝ, sus propiedades, exponentes fraccionarios y extracción de factores.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="18" fill="#FFF4DC"/><circle cx="200" cy="130" r="88" fill="#fff" stroke="#F59E0B" stroke-width="6"/><text x="200" y="162" text-anchor="middle" font-size="84">🌀</text><text x="200" y="262" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="30" font-weight="800" fill="#174A86">raíces y exponentes</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: la radicación en ℝ</h2>
+  <p><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>a</mtext></mrow><mn>n</mn></mroot></math> = b significa que bⁿ = a. En ℝ:</p>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Índice</th><th>Radicando positivo</th><th>Radicando negativo</th></tr></thead>
+    <tbody>
+      <tr><td>Par</td><td>Existe: <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>16</mtext></mrow><mn>4</mn></mroot></math> = 2</td><td><b>No existe en ℝ</b>: <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>−25</mtext></mrow></msqrt></math></td></tr>
+      <tr><td>Impar</td><td>Existe: <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>64</mtext></mrow><mn>3</mn></mroot></math> = 4</td><td>Existe y es negativa: <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>−64</mtext></mrow><mn>3</mn></mroot></math> = −4</td></tr>
+    </tbody></table></div>
+</section>
+<section class="bloque">
+  <h2>📋 Propiedades de la radicación</h2>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Propiedad</th><th>Simbolización</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Distributiva respecto del producto</td><td><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>a · b</mtext></mrow><mn>n</mn></mroot></math> = <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>a</mtext></mrow><mn>n</mn></mroot></math> · <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>b</mtext></mrow><mn>n</mn></mroot></math></td><td><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>16 · 25</mtext></mrow></msqrt></math> = 4 · 5 = 20</td></tr>
+      <tr><td>Distributiva respecto del cociente</td><td><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>a : b</mtext></mrow><mn>n</mn></mroot></math> = <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>a</mtext></mrow><mn>n</mn></mroot></math> : <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>b</mtext></mrow><mn>n</mn></mroot></math></td><td><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mfrac><mrow><mtext>49</mtext></mrow><mrow><mtext>100</mtext></mrow></mfrac></mrow></msqrt></math> = <span class="fr"><span>7</span><span>10</span></span></td></tr>
+      <tr><td>Raíz de raíz</td><td><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mroot><mrow><mtext>a</mtext></mrow><mn>n</mn></mroot></mrow><mn>m</mn></mroot></math> = <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>a</mtext></mrow><mn>m · n</mn></mroot></math></td><td><math class="mat" display="inline" displaystyle="true"><mroot><mrow><msqrt><mrow><mtext>64</mtext></mrow></msqrt></mrow><mn>3</mn></mroot></math> = <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>64</mtext></mrow><mn>6</mn></mroot></math> = 2</td></tr>
+      <tr><td>Simplificación de índices</td><td><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>aᵐ ᵏ</mtext></mrow><mn>n · k</mn></mroot></math> = <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>aᵐ</mtext></mrow><mn>n</mn></mroot></math> (a ≥ 0)</td><td><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>2³</mtext></mrow><mn>6</mn></mroot></math> = <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>2</mtext></mrow></msqrt></math></td></tr>
+    </tbody></table></div>
+  <div class="clave coral" style="margin-top:12px"><strong>TIP</strong> · <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>x²</mtext></mrow></msqrt></math> = |x|, no x: <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>(−5)²</mtext></mrow></msqrt></math> = 5. Y la radicación no es distributiva respecto de la suma: <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>9 + 16</mtext></mrow></msqrt></math> = 5, pero <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>9</mtext></mrow></msqrt></math> + <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>16</mtext></mrow></msqrt></math> = 7.</div>
+</section>
+<section class="bloque">
+  <h2>🔁 Exponentes fraccionarios</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Definición (a &gt; 0)</strong><p class="resultado" style="font-size:1.4rem;margin:.4em 0"><span class="potfr">a<sup><span class="fr"><span>m</span><span>n</span></span></sup></span> = <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>aᵐ</mtext></mrow><mn>n</mn></mroot></math></p>El denominador del exponente es el índice de la raíz y el numerador, el exponente del radicando.</div>
+    <div class="clave teal"><strong>Ejemplos</strong><br><span class="potfr">8<sup><span class="fr"><span>2</span><span>3</span></span></sup></span> = (<math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>8</mtext></mrow><mn>3</mn></mroot></math>)² = 4 · <span class="potfr">25<sup><span class="fr"><span>1</span><span>2</span></span></sup></span> = 5 · <span class="potfr">27<sup><span class="fr"><span>−2</span><span>3</span></span></sup></span> = <span class="fr"><span>1</span><span>9</span></span><br>Con exponentes fraccionarios valen todas las propiedades: <span class="potfr">a<sup><span class="fr"><span>1</span><span>2</span></span></sup></span> · <span class="potfr">a<sup><span class="fr"><span>1</span><span>3</span></span></sup></span> = <span class="potfr">a<sup><span class="fr"><span>5</span><span>6</span></span></sup></span>.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔄 Conversor: potencia ↔ raíz</h2>
+  <p>Escribí una base positiva y un exponente fraccionario. El conversor lo escribe como raíz y lo calcula.</p>
+  <div class="control"><label for="cv-a">Base a:</label><input type="number" id="cv-a" value="8" min="1" max="100000"><label for="cv-m">Numerador m:</label><input type="number" id="cv-m" value="2" min="-9" max="9"><label for="cv-n">Denominador n:</label><input type="number" id="cv-n" value="3" min="1" max="9"><button class="btn" id="cv-calc">Convertir</button></div>
+  <div id="cv-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🧮 Extractor de factores</h2>
+  <p>Escribí un número natural y elegí el índice. El extractor factoriza el radicando y saca todos los factores posibles.</p>
+  <div class="control"><label for="ex-n">Radicando:</label><input type="number" id="ex-n" value="72" min="1" max="1000000"><label for="ex-i">Índice:</label><select id="ex-i"><option value="2">2 (raíz cuadrada)</option><option value="3">3 (raíz cúbica)</option><option value="4">4</option></select><button class="btn" id="ex-calc">Extraer</button></div>
+  <div id="ex-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

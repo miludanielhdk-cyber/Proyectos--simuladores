@@ -1,1 +1,17 @@
-{"inst": "CUP", "secuencias": []}
+{
+ "inst": "CUP",
+ "secuencias": [
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "01",
+   "titulo": "Potencias del viento",
+   "tema": "Repaso: potenciación y radicación en los números reales",
+   "unidad": "Diagnóstico · Números reales",
+   "descripcion": "Propiedades de potencias y raíces, exponentes fraccionarios, radicales y racionalización con datos de la energía eólica de Comodoro. Simuladores, detective de errores y lista de cotejo.",
+   "carpeta": "potencias-del-viento-6-anio-cup",
+   "emoji": "🌬️",
+   "revisada": "20/12/2026"
+  }
+ ]
+}

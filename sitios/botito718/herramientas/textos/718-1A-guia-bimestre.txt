@@ -1,0 +1,21 @@
+GUÍA DEL CUADERNILLO DE MATEMÁTICA DE 1° AÑO 2026 (1ra parte y 1er bimestre). Capítulo 01: Números naturales.
+Esta es una guía del cuadernillo: dice qué hay en cada página, sin copiar las consignas. Si el estudiante nombra una actividad, se le pide que copie la consigna o mande una foto.
+[Página 4] Situación inicial de aprendizaje: reconstruir una suma con cifras del 1 al 9 sin repetir, a partir de pistas. Se trabaja la idea de problemas con varias soluciones o con ninguna.
+[Página 5] Tema A, Sistema de numeración decimal: valor absoluto y valor posicional de una cifra, lectura y escritura de números grandes (mil, millón, mil millones, billón), cifras significativas, descomposición aditiva, multiplicativa y con potencias de 10.
+[Página 6] Actividades A1 a A5: lectura y escritura de números, composición y descomposición con potencias de 10, números que cumplen condiciones sobre sus cifras, cuadrado mágico.
+[Página 7] Tema B, La multiplicación y sus propiedades: factores y producto; propiedades distributiva (respecto de la suma y la resta), conmutativa y asociativa.
+[Página 8] Actividades B1 a B6: cálculo mental con ceros, completar factores, usar la distributiva, un problema con superficies, multiplicar por números cercanos a la centena.
+[Página 9] Tema C, La división y sus propiedades: dividendo, divisor, cociente y resto; control de la división (dividendo = cociente por divisor más resto, con resto menor que el divisor); la distributiva vale solo si el divisor está a la derecha; descomponer el divisor en factores o el dividendo en sumandos.
+[Página 10] Actividades C1 a C6: divisiones mentales, uso de un cálculo conocido para obtener otros, cociente y resto con calculadora, completar casilleros, dividir aplicando propiedades.
+[Página 11] Tema D, La potenciación, la radicación y sus propiedades: base, exponente y potencia; todo número natural distinto de cero elevado a la cero es 1; producto y cociente de potencias de igual base, potencia de otra potencia, distributiva respecto de la multiplicación y la división; índice, radicando y raíz; producto y cociente de raíces de igual índice.
+[Página 12] Actividades D1 a D5: calcular potencias y raíces, verdadero o falso con propiedades, resolver de la manera más conveniente, ubicar raíces entre dos naturales consecutivos, reconocer raíces exactas.
+[Página 13] Tema E, Cálculos combinados: orden de las seis operaciones (primero potencias y raíces, después multiplicaciones y divisiones, al final sumas y restas) y cómo los paréntesis cambian ese orden.
+[Página 14] Actividades E1 y E2: completar casilleros en cálculos con potencias y raíces, y resolver cálculos combinados.
+[Página 15] Tema F, Múltiplos y divisores. Divisibilidad: relación entre múltiplo y divisor; criterios de divisibilidad por 2, 3, 4, 5, 6, 8, 9, 10, 11, 12 y 15.
+[Página 16] Actividades F1 a F6: decidir si afirmaciones sobre múltiplos y divisores son verdaderas, años bisiestos, aplicar criterios, buscar números que cumplan condiciones, números perfectos.
+[Página 17] Tema G, Números primos y compuestos. Factorización: primos, compuestos y coprimos; factorizar con diagrama de árbol y con divisiones sucesivas.
+[Página 18] Actividades G1 a G5: expresar números como producto, reconocer coprimos, unir números con su factorización, factorizar con los dos métodos.
+[Página 19] Tema H, Múltiplo común menor (MCM) y divisor común mayor (DCM). El MCM es el producto de los factores comunes y no comunes con su mayor exponente; el DCM, el producto de los factores comunes con su menor exponente.
+[Página 20] Actividades H1 a H5: MCM y DCM mentales y con factorización, problemas de postes en un predio y de paradas de micros, hallar pares de números a partir de su MCM y su DCM.
+[Página 21] Repasar lo aprendido, ejercicios 1 a 8: numeración, descomposición, problemas, división, cálculos relacionados y casilleros.
+[Página 22] Repasar lo aprendido, ejercicios 9 a 18: propiedades, cálculos combinados, divisibilidad, primos, MCM y DCM, y problemas de reparto y de medidas.

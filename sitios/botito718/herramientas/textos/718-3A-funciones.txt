@@ -1,0 +1,524 @@
+[Página 2]
+CUADERNILLO DE MATEMÁTICA 3.er año – 2026
+Contenidos
+CAPÍTULO 03: Funciones. Ejes cartesianos: ubicación de puntos en el plano. Interpretación de gráficos:
+intervalos de crecimiento, decrecimiento y constancia. Concepto de función: dominio e imagen. Función lineal:
+fórmula, tabla y gráfico. Pendiente y ordenada al origen. Función de proporcionalidad directa. Fórmula de la recta
+que pasa por dos puntos. Situaciones problemáticas.
+¿Qué vamos a aprender?
+Al finalizar este cuadernillo, vas a poder:
+Índice
+› ubicar e identificar puntos en el plano cartesiano;
+Situación inicial de aprendizaje  4
+› leer e interpretar gráficos de situaciones reales, reconociendo
+cuándo crecen, decrecen o se mantienen constantes;
+A  Ejes cartesianos. Gráficos  5
+› decidir si una relación es o no una función y justificarlo;
+› representar una función lineal con una fórmula, una tabla y un  Concepto de función. Función
+B  9
+gráfico, y pasar de una representación a otra;  lineal
+› interpretar la pendiente y la ordenada al origen en el gráfico y  Pendiente y ordenada al
+en el contexto de un problema;  C  14
+origen
+› plantear y resolver situaciones problemáticas con funciones
+lineales.  Repasar lo aprendido · Trabajo
+19
+práctico
+¿Qué aprendí? Síntesis y
+21
+autoevaluación
+Glosario  22
+Anexo: ejes para graficar  23
+¿Cómo está organizado este cuadernillo?
+Lo que necesitamos conocer  Actividades
+Explicaciones, definiciones y ejemplos resueltos  Ejercicios numerados (A1, B2, C3…) para resolver
+de cada tema.  en el cuadernillo.
+Para seguir avanzando
+Una vuelta más
+Preguntas para pensar y conversar antes de las
+Desafíos para profundizar lo aprendido.
+actividades.
+Conexión con…
+Prueben su ingenio
+La Matemática en otras áreas y en la vida
+Problemas breves para razonar y argumentar.
+cotidiana.
+Repasar lo aprendido  ¿Qué aprendí?
+🧭
+Trabajo práctico integrador del capítulo.  Síntesis del capítulo y autoevaluación.
+Antes de empezar: traé siempre lápiz, goma, regla y lápices de colores. En los gráficos, cada cuadradito
+vale 1 unidad, salvo que el eje indique otra escala. Resolvé en los espacios cuadriculados y, si necesitás
+más lugar, continuá en tu carpeta.
+[Página 4]
+SITUACIÓN INICIAL DE APRENDIZAJE
+En la costanera de Rada Tilly, un comercio alquila bicicletas. El cartel muestra cómo cobra: $ 2.000 por cada
+hora de uso y, además, $ 1.000 por el casco, que se paga una sola vez.
+Lean la situación y resuelvan en parejas.
+a. ¿Cuánto paga Sofía si alquila una bicicleta con casco durante 3 horas?
+b. Completen la tabla.
+Horas de uso  1  2  3  4  5  6
+Precio total ($)
+c. ¿Qué cálculo hacen siempre para obtener el precio? Escriban una fórmula que permita calcular el precio y a
+partir de la cantidad de horas x.
+d. Tomás pagó $ 13.000. ¿Cuántas horas usó la bicicleta?
+e. Si ubicaran en un gráfico los pares de valores de la tabla, ¿qué forma creen que tendría? Anoten su
+anticipación y, al terminar el cuadernillo, vuelvan a revisarla.
+[Página 5]
+Capítulo
+03 Funciones
+A  Ejes cartesianos. Gráficos
+Lo que necesitamos CONOCER
+Ejes cartesianos
+Los ejes cartesianos son dos rectas numéricas perpendiculares y graduadas que permiten ubicar puntos
+en un plano. Se cortan en el punto (0 ; 0), llamado origen de coordenadas.
+› El eje horizontal se denomina eje x o eje de las abscisas.
+› El eje vertical se denomina eje y o eje de las ordenadas.
+› Cada punto se representa mediante un par ordenado (x ; y):
+primero se escribe la abscisa y luego, la ordenada.
+x  y  Punto
+Los puntos  3  2  a = (3 ; 2)
+también pueden  12  8  b = (12 ; 8)
+organizarse en  7  0  c = (7 ; 0)
+una tabla:  9  7  d = (9 ; 7)
+0  10  e = (0 ; 10)
+¡Atención! El orden importa: (3 ; 2) y (2 ; 3) son puntos distintos.
+Interpretación de gráficos
+Una gráfica es:
+› creciente, cuando al aumentar los valores de x,
+aumentan los valores de y;
+› decreciente, cuando al aumentar los valores de x,
+disminuyen los valores de y;
+› constante, cuando al aumentar los valores de x, los
+valores de y no varían.
+En el gráfico de la derecha:
+Creciente: 0 < x < 3 y 9 < x < 11
+Constante: 5 < x < 9 y 11 < x < 12
+Decreciente: 3 < x < 5 y 12 < x < 15
+Los gráficos se leen de izquierda a derecha, en el sentido en que
+aumentan los valores de x.
+Para seguir avanzando
+1. ¿Qué referencia utiliza el GPS de un celular para  3. ¿Cómo sería un gráfico que represente la
+ubicar un lugar? ¿Se parece a los ejes  variación de la cantidad de habitantes de una
+cartesianos?  ciudad a lo largo del tiempo?
+2. ¿Qué punto representa el origen de coordenadas?  4. Si se traza una recta entre los puntos (0 ; 5) y (5 ;
+0), ¿cómo es su gráfica: creciente, decreciente o
+constante?
+[Página 6]
+ACTIVIDADES
+A1
+Escriban las coordenadas de los puntos rojos.
+a=(  ;  )  d=(  ;  )
+b=(  ;  )  e=(  ;  )
+c=(  ;  )  f=(  ;  )
+A2  Ubiquen los siguientes puntos con color verde en el plano de la actividad anterior.
+g = (2 ; 7)  h = (0 ; 4)  i = (5 ; 6)  j = (9 ; 0)  k = (6 ; 9)
+A3  Observen los puntos verdes y respondan.
+a. ¿Cuál es la abscisa de a?
+b. ¿Y cuál, la ordenada de b?
+c. ¿Qué punto/s tiene/n abscisa 9?
+d. ¿Y cuál/es tiene/n ordenada 9?
+e. ¿Qué punto/s tiene/n abscisa 0?
+f. ¿Cuál/es tiene/n ordenada 0?
+g. ¿Cuál/es tiene/n las dos coordenadas iguales?
+h. ¿Dónde se ubican todos los puntos que tienen abscisa 0? ¿Y
+los que tienen ordenada 0?
+Una vuelta más
+A4  a. Marquen en el plano los puntos a = (3 ; 0) y b = (7 ;
+4).
+b. ¿Pueden marcar un punto c que esté a la misma
+distancia de a y de b?
+c. ¿Es el único punto?
+d. ¿Cómo pueden obtener todos los puntos que cumplen
+esa condición?
+[Página 7]
+ACTIVIDADES
+A5  a. Pinten la gráfica siguiendo las
+consignas:
+› de azul, la parte creciente;
+› de verde, la parte constante;
+› de rojo, la parte decreciente.
+Completen los puntos del gráfico.
+b. (2 ;  )  e. (15 ;  )
+c. (17 ;  )  f. (0 ;  )
+d. (11 ;  )  g. (13 ;  )
+Coloquen CR (creciente), DE (decreciente) o CO (constante) según corresponda.
+h. 3 < x < 4  j. 1 < x < 2  l. 6 < x < 7
+i. 8 < x < 9  k. 17 < x < 18  m. 14 < x < 15
+Escriban los intervalos de x en los que la gráfica es:
+n. creciente.  o. decreciente.  p. constante.
+Conexión con Ciencias Naturales
+A6  Un litro de agua a temperatura ambiente (20 °C), puesto a fuego alto en una pava, tarda
+aproximadamente 5 minutos en hervir. El agua hierve a 100 °C y, mientras hierve, su temperatura
+se mantiene constante.
+a. Tracen en los ejes el gráfico
+aproximado de la temperatura del
+agua durante los primeros 7 minutos.
+b. ¿En qué intervalo de tiempo el gráfico
+es creciente? ¿Y constante?
+c. ¿Por qué el gráfico no puede llegar a
+130 °C, aunque el eje lo permita?
+Pista: marquen primero los puntos
+(0 ; 20) y (5 ; 100).
+[Página 8]
+ACTIVIDADES
+A7  El gráfico muestra la distancia recorrida por un automóvil en 6
+horas. Observen el gráfico y respondan.
+a. ¿Cuántos km recorrió en 2 h?
+b. ¿Cuánto tardó en recorrer 150 km?
+c. ¿Cuántos km recorrió en total?
+d. ¿Qué ocurrió entre la 4.ª y la 5.ª hora? ¿Cómo se ve en el
+gráfico?
+Calculen cuántos km recorrió en cada hora del trayecto (su
+velocidad en km/h).
+e. 1.ª h →  km/h f. 2.ª h →  km/h  g. 3.ª h →  km/h
+h. 4.ª h →  km/h i. 5.ª h →  km/h  j. 6.ª h →  km/h
+k. ¿En qué hora fue más rápido? ¿Cómo se reconoce en el
+gráfico?
+A8  Inventen y escriban una situación que podría ser representada por cada gráfico. Indiquen qué
+representa cada eje.
+a.  b.
+Comparen las situaciones que planteó cada uno y decidan si se corresponden con el gráfico.
+Una vuelta más
+A9  Un tanque lleno de agua se vacía con una canilla que arroja siempre la misma cantidad de agua
+por hora.
+a. Marquen con una ✓ el gráfico que representa esa situación. (Eje x: horas desde que se abre la
+canilla; eje y: agua que queda en el tanque).
+I  II  III
+b. ¿Pueden describir una situación que represente cada uno de los gráficos que no marcaron?
+[Página 9]
+B  Concepto de función. Función lineal
+Lo que necesitamos CONOCER
+Noción de función
+Una gráfica representa una relación (R) entre los valores de x y los valores
+de y. Para que una relación sea una función (F), todos los valores de x de un
+intervalo x1 ≤ x ≤ x2 deben estar relacionados con un único valor de y.
+La gráfica roja es una función: F: x1 ≤ x ≤ x2 → y1 ≤ y ≤ y2
+Al intervalo de los valores de x se lo llama dominio, y al de los valores de y,
+imagen.
+R: x1 ≤ x ≤ x2 → y1 ≤ y ≤ y2  R: x1 ≤ x ≤ x2 → y1 ≤ y ≤ y2
+La gráfica azul no es función:  La gráfica verde no es
+hay valores de x que no están  función: hay valores de x
+relacionados con ningún valor  relacionados con más de un
+de y.  valor de y.
+Prueba de la recta vertical: si alguna recta vertical (paralela al eje y) corta a la gráfica en más de un punto, la
+gráfica no es función.
+Función lineal
+Las funciones definidas mediante una fórmula matemática permiten
+calcular los valores de y a partir de los valores de x. Por ejemplo: y = f(x)
+= 2x + 3
+x  f(x)  y = f(x) = 2x + 3
+0  f(0)  2·0+3=3
+Las funciones cuya gráfica es una recta se
+1  f(1)  2·1+3=5  denominan funciones lineales. Su
+2  f(2)  2·2+3=7  fórmula es:
+3  f(3)  2·3+3=9  y = f(x) = ax + b
+4  f(4)  2 · 4 + 3 = 11
+a y b son números.
+5  f(5)  2 · 5 + 3 = 13
+6  f(6)  2 · 6 + 3 = 15
+Una misma función lineal puede representarse de tres maneras: con una fórmula, con una tabla de valores y
+con un gráfico. Para graficarla, alcanza con ubicar dos puntos y trazar la recta que pasa por ellos.
+Para seguir avanzando
+1. La relación entre cada persona y el número de su DNI, ¿es una función? ¿Por qué?
+2. ¿Y la relación entre cada persona y su número de celular? Tengan en cuenta que hay personas con más
+de un celular y otras que no tienen.
+3. Una recta paralela al eje x, ¿es la gráfica de una función lineal? ¿Y una recta paralela al eje y?
+4. Propongan un ejemplo de la vida cotidiana de una relación que no sea función y expliquen por qué.
+[Página 10]
+ACTIVIDADES
+B1  Observen las gráficas, decidan cuáles son funciones y cuáles no, y expliquen por qué.
+a. R: 2 ≤ x ≤ 8 → 1 ≤ y ≤ 4  b. R: 0 ≤ x ≤ 9 → 0 ≤ y ≤ 5
+c. R: 0 ≤ x ≤ 7 → 0 ≤ y ≤ 4  d. R: 3 ≤ x ≤ 7 → 1 ≤ y ≤ 5
+Prueben su ingenio
+x  y
+Decidan si la relación es función y expliquen por qué.
+0  4
+R: {0 ; 1 ; 2 ; 3} → {4 ; 5 ; 6}
+1  4
+2  5
+3  5
+B2  Observen la función f. Coloquen V (verdadero) o F (falso) según
+corresponda.
+a. f(2) = 3  d. f(7) = f(8)
+b. f(0) > f(1)  e. 7 < f(5) < 8
+c. f(5) > f(6)  f. f(0) = f(4)
+Completen el dominio y la imagen de la función.
+g. Dominio:  ≤x≤
+h. Imagen:  ≤y≤
+i. ¿En qué intervalos f es creciente?
+[Página 11]
+Una vuelta más
+B3  La gráfica azul no es una función. Elijan una parte de ella que sí lo sea y escriban el mayor
+intervalo de x y el de y correspondientes. ¿Hay una sola respuesta posible?
+≤x≤
+≤y≤
+ACTIVIDADES
+B4  Marquen con una ✓ los puntos que pertenecen a cada recta.
+a. y = x + 5 →  (0 ; 5)  (5 ; 5)  (2 ; 7)  (1 ; 6)  (3 ; 7)
+b. y = x − 3 →  (5 ; 2)  (3 ; 0)  (8 ; 2)  (9 ; 5)  (7 ; 4)
+c. y = 3x →  (1 ; 1)  (0 ; 3)  (3 ; 6)  (4 ; 12)  (0 ; 0)
+d. y = x : 4 →  (4 ; 0)  (0 ; 0)  (8 ; 2)  (6 ; 1)  (12 ; 4)
+e. y = 2x − 1 →  (2 ; 3)  (1 ; 1)  (0 ; 0)  (3 ; 5)  (4 ; 5)
+B5  Completen las coordenadas de los puntos de cada recta.
+a. y + x = 13 →  (7 ;  )  (  ; −2)  (−7 ;  )  (  ; 13)  (5 ;  )
+b. y − x = 5 →  (2 ;  )  (  ; 3)  (5 ;  )  (  ; 8)  (6 ;  )
+c. y : x = 3 →  (1 ;  )  (  ; 6)  (4 ;  )  (  ; 15)  (3 ;  )
+Ayuda: conviene despejar y. Por ejemplo, y + x = 13 es lo mismo que y = −x + 13.
+x  y = 3x − 2  x  y=x:4+1
+a  3  g  1
+b  13  h  8
+c  7  i  4
+d  1  j  20
+e  9  k  9
+f  16  l  52
+[Página 12]
+Prueben su ingenio
+Hallen la fórmula de cada función lineal despejando y.
+a. y − 2x = 1 → y =  b. y : x = 7 → y =  c. 3x − y = 5 → y =
+Una vuelta más
+B7  Hallen y escriban la fórmula de la función lineal
+representada en el gráfico.
+Observen dónde corta la recta al eje y, y cuánto
+aumenta y cada vez que x aumenta 2 unidades.
+Fórmula: y =
+ACTIVIDADES
+B8  Una máquina envasa 40 bolsas de arroz por minuto.
+a. Escriban la función lineal que permite calcular cuántas bolsas y envasa en x minutos.
+b. ¿Cuántas bolsas envasa en un cuarto de hora?  c. ¿Cuánto tarda en envasar 1.000 bolsas?
+B9  Una pileta tiene 400 litros de agua y se la sigue llenando con una bomba que arroja 600 litros por hora.
+a. Escriban la función lineal que permite calcular los litros y que hay en la pileta después de x horas.
+b. ¿Cuántos litros tiene la pileta después de 7  c. ¿Cuánto tarda en llenarse si su capacidad es
+horas?  de 7.600 litros?
+[Página 13]
+ACTIVIDADES
+B10  En un depósito hay 152 cajas que se tienen que cargar en un camión con un montacargas que
+transporta 8 cajas por viaje.
+a. Escriban la función lineal que permite calcular la cantidad y de cajas que falta cargar en el camión
+después de x viajes.
+b. ¿Cuántas cajas falta cargar después de 9  c. ¿Cuántos viajes son necesarios para cargar
+viajes?  todas las cajas?
+d. Comparen las funciones de B8, B9 y B10. ¿Cuáles son crecientes y cuál es decreciente? ¿Qué tienen
+en común sus fórmulas?
+B11  Completen las tablas y grafiquen cada función con distintos colores en los mismos ejes cartesianos.
+y = 3x − 3  y=x:2+3
+x  y  x  y
+a  1  f  0
+b  2  g  4
+c  3  h  8
+d  4  i  12
+e  6  j  16
+k. ¿Cuál de las dos rectas crece más rápido?
+¿Cómo se ve en la fórmula y en el gráfico?
+l. Para x = 2, ¿cuál de las dos funciones da
+un valor mayor? ¿Y para x = 4? ¿Qué
+ocurre entonces con las rectas entre esos
+valores de x?
+[Página 14]
+C  Pendiente y ordenada al origen
+Lo que necesitamos CONOCER
+Los números a y b de la fórmula
+En la fórmula de una función lineal y = ax + b, cada número tiene un nombre y un significado:
+b es la ordenada al origen. Es el valor de y cuando x = 0. Indica el
+punto donde la recta corta al eje y: (0 ; b).
+a es la pendiente. Indica cuánto aumenta o disminuye y cada vez
+que x aumenta 1.
+En y = 2x + 1: la recta corta al eje y en (0 ; 1) y, cada vez que avanzamos
+1 hacia la derecha, subimos 2.
+Para calcular la pendiente a partir de dos puntos (x1 ; y1) y (x2 ; y2) de la
+recta:
+a = (y2 − y1) : (x2 − x1)
+¿Crece, decrece o es constante?
+Si…  la función es…  Ejemplo
+a>0  creciente  y = 2x + 1
+a<0  decreciente  y = −x + 6
+a=0  constante (paralela al eje x)  y=3
+Cuando b = 0, la fórmula es y = ax y la recta pasa por el origen (0 ; 0). Es
+una función de proporcionalidad directa: por ejemplo, y = 40x en la
+actividad B8.
+Cómo graficar con la pendiente y la ordenada al origen
+Ejemplo: y = x : 2 + 1 (también se escribe y = ½ x + 1). La
+pendiente es ½: por cada 2 que avanza x, y sube 1.
+1  Marcamos la ordenada al origen: (0 ; 1).
+2 Desde ese punto avanzamos 2 hacia la derecha y
+subimos 1: (2 ; 2).
+3  Repetimos: (4 ; 3), (6 ; 4)…
+4  Trazamos la recta que pasa por esos puntos.
+[Página 15]
+Lo que necesitamos CONOCER
+Cómo hallar la fórmula conociendo dos puntos
+Ejemplo: la recta pasa por (2 ; 5) y (4 ; 9).
+1  Pendiente: a = (9 − 5) : (4 − 2) = 4 : 2 = 2
+2  Ordenada al origen: reemplazamos un punto en y = 2x + b
+5=2·2+b → 5=4+b → b=1
+3  Fórmula:  y = 2x + 1
+4  Verificamos con el otro punto (4 ; 9): 2 · 4 + 1 = 9 ✓
+Error frecuente: restar las coordenadas en distinto orden. Si arriba hacemos y2 − y1, abajo tiene que ser x2 −
+x1.
+Para seguir avanzando
+1. En la situación inicial, el precio era y = 2.000x + 1.000. ¿Qué número es la pendiente? ¿Y la ordenada al
+origen? ¿Qué significa cada uno en el alquiler de bicicletas?
+2. ¿Cómo se dan cuenta, sin graficar, de que la función y = −3x + 4 es decreciente?
+3. ¿Qué tienen en común las rectas y = 2x + 1, y = 2x − 3 e y = 2x? ¿Cómo son sus gráficas?
+ACTIVIDADES
+C1  Completen la tabla.
+Función  Pendiente (a)  Ordenada al origen (b)  ¿Creciente, decreciente o constante?
+a. y = 3x + 2
+b. y = −2x + 5
+c. y = x − 4
+d. y = 6
+e. y = −x
+f. y = x : 2 + 1
+Prueben su ingenio
+¿Existe una recta de pendiente 2 que pase por los puntos (1 ; 5) y (3 ; 8)? Justifiquen su respuesta.
+[Página 16]
+ACTIVIDADES
+C2  Observen el gráfico y escriban la fórmula de cada recta.
+Para cada una, indiquen primero la ordenada al origen y
+la pendiente.
+r: b =  a=  y=
+s: b =  a=  y=
+t: b =  a=  y=
+d. ¿En qué punto se corta r con t? ¿Y s con t?
+e. Escriban la fórmula de una recta paralela a r que pase
+por el origen.
+C3  Grafiquen en los mismos ejes, usando la ordenada
+al origen y la pendiente. Usen un color distinto
+para cada recta.
+a. y = 2x − 1
+b. y = −3x + 9
+c. y = x : 3 + 2
+d. ¿Cuál de las tres rectas es decreciente? ¿Cómo
+lo anticiparon antes de graficar?
+e. ¿En qué punto se cortan las rectas de a y de b?
+Verifiquen reemplazando en las dos fórmulas.
+[Página 17]
+ACTIVIDADES
+C4  Hallen la fórmula de la función lineal que pasa por cada par de puntos. Verifiquen con el otro punto.
+a. (1 ; 5) y (3 ; 11)  b. (0 ; 8) y (4 ; 0)
+c. (2 ; 4) y (6 ; 6)  d. (−1 ; −4) y (2 ; 5)
+Conexión con la vida cotidiana
+C5  En una ciudad, un remís cobra $ 1.500 la bajada de bandera (al subir) y $ 800 por cada kilómetro
+recorrido.
+a. Escriban la función que permite calcular el precio y de un viaje de x kilómetros.
+b. ¿Cuánto se paga por un viaje de 6 km?  c. Si un pasajero pagó $ 9.500, ¿cuántos
+kilómetros recorrió?
+d. ¿Qué representan la pendiente y la ordenada al origen en esta situación?
+[Página 18]
+Una vuelta más
+C6  Para alquilar una bicicleta durante un día de vacaciones hay dos opciones:
+Plan A: $ 3.000 fijos, más $ 1.000 por hora.  Plan B: $ 1.500 por hora, sin costo fijo.
+a. Escriban la fórmula de cada plan (x: horas; y: precio en $).
+Plan A: y =  Plan B: y =
+b. Completen la tabla.
+Horas  1  2  4  6  8
+Plan A ($)
+Plan B ($)
+c. Grafiquen los dos planes en
+los mismos ejes, con distinto
+color.
+d. ¿Para cuántas horas los dos
+planes cuestan lo mismo?
+¿Cuánto se paga en ese caso?
+e. ¿Qué plan conviene si se
+alquila la bicicleta durante 3
+horas? ¿Y durante 8 horas?
+Expliquen cómo se ve en el
+gráfico.
+f. ¿Qué número es la ordenada
+al origen en cada plan? ¿Qué
+significa en el problema?
+[Página 19]
+Repasar lo aprendido
+Nombre y apellido:  Curso:  Fecha:
+1  Marcá los puntos (2 ; 3) y (12 ; 8) y trazá la recta que los
+une. Escribí la coordenada que falta en estos puntos de
+esa recta.
+a. (  ; 5)  b. (0 ;  )
+c. (  ; 7)  d. (8 ;  )
+e. (  ; 4)
+f. ¿Cuál es la fórmula de esa recta?
+2  Observá el gráfico y escribí los intervalos de x
+en los que la función es:
+a. creciente.
+b. decreciente.
+c. constante.
+En el eje x, cada cuadradito equivale a 1 unidad.
+3  Decidí cuáles de las siguientes gráficas son funciones y explicá por qué.
+a.  b.  c.
+[Página 20]
+4  En un barril hay 40 litros de agua, y se abre una canilla que le agrega 30 litros de agua por minuto.
+a. ¿Cuál es la función que permite calcular la cantidad y de litros de agua que hay en el barril después
+de x minutos de abierta la canilla?
+b. ¿Cuántos litros hay después  c. ¿Después de cuánto tiempo  d. Si caben 460 litros, ¿cuándo
+de 6 minutos?  hay 310 litros?  se llena?
+e. ¿Cuál es la pendiente y cuál es la ordenada al origen? ¿Qué significan en este problema?
+5  Completá los puntos que pertenecen a cada función.
+a. y = 3x − 5 →  (2 ;  )  (  ; 7)  (6 ;  )  (  ; 19)  (9 ;  )
+b. y = x : 2 + 3 →  (0 ;  )  (  ; 5)  (8 ;  )  (  ; 9)  (20 ;  )
+6  Hallá la fórmula de la función lineal que pasa por (0 ; 4) y (2 ;
+10). ¿Es creciente o decreciente? ¿Por qué?
+Podés graficarla para comprobar.
+7  Uní con flechas cada fórmula con la descripción que le corresponde.
+a. y = −2x + 6 ●  ● 1. Pasa por el origen y es creciente.
+b. y = 4 ●  ● 2. Corta al eje y en 6 y es decreciente.
+c. y = 5x ●  ● 3. Es constante.
+d. y = x − 2 ●  ● 4. Corta al eje y en −2 y es creciente.
+8  Un celular tiene la batería al 100 % y, mientras se usa un juego, se descarga un 8 % cada hora.
+a. Escribí la función que indica el porcentaje y de  d. ¿La función es creciente o decreciente? ¿Qué
+batería después de x horas.  dato del problema lo indica?
+b. ¿Cuánta batería queda después de 5 horas de
+juego?  e. ¿Cuántas horas tarda en descargarse por
+completo? ¿Da un número entero?
+[Página 21]
+¿Qué aprendí? Síntesis del capítulo
+Una función lineal, tres representaciones: y = 2x + 1
+Fórmula  Tabla
+x  0  1  2  3
+y = 2x + 1
+y  1  3  5  7  Gráfico
+a = 2: pendiente → y sube 2
+Cada vez que x aumenta 1, y  Es una recta.
+cuando x aumenta 1.
+aumenta 2: siempre el mismo  Como a > 0,
+b = 1: ordenada al origen → corta
+salto.  es creciente.
+al eje y en (0 ; 1).
+Función: a cada valor de x le corresponde un único  Dominio e imagen: intervalos de los valores de x y
+valor de y.  de y.
+Pendiente con dos puntos: a = (y2 − y1) : (x2 − x1)  Proporcionalidad directa: y = ax, la recta pasa por
+(0 ; 0).
+Autoevaluación
+Pintá el círculo que mejor indica cómo te sentís con cada aprendizaje. Si marcaste «Todavía no» o «Necesito ayuda», volvé a las
+actividades del tema y consultá a tu profesor.
+Todavía  Necesito
+Puedo…  Sí
+no  ayuda
+Ubico puntos en el plano y leo sus coordenadas.  ○  ○  ○
+Reconozco en un gráfico dónde crece, decrece o es constante.  ○  ○  ○
+Decido si una gráfica es función y lo justifico.  ○  ○  ○
+Calculo valores de una función a partir de su fórmula.  ○  ○  ○
+Paso de la fórmula a la tabla y al gráfico de una función lineal.  ○  ○  ○
+Reconozco la pendiente y la ordenada al origen y sé qué significan.  ○  ○  ○
+Hallo la fórmula de una recta a partir de dos puntos o de su gráfico.  ○  ○  ○
+Resuelvo problemas planteando una función lineal.  ○  ○  ○
+Lo que más me costó fue…  ¿Cumplí la meta que me propuse al empezar?
+[Página 22]
+Glosario
+Palabras clave del capítulo. Podés agregar otras que te resulten importantes al final de la lista.
+Abscisa  Primera coordenada de un punto (x). Indica su ubicación respecto del eje horizontal.
+Ordenada  Segunda coordenada de un punto (y). Indica su ubicación respecto del eje vertical.
+Origen de coordenadas  Punto (0 ; 0), donde se cortan los ejes cartesianos.
+Par ordenado  Pareja de números (x ; y) que identifica un punto del plano. El orden importa.
+Relación  Correspondencia entre los valores de x y los valores de y.
+Función  Relación en la que a cada valor de x del dominio le corresponde un único valor de y.
+Dominio  Conjunto o intervalo de los valores de x de una función.
+Imagen  Conjunto o intervalo de los valores de y que toma una función.
+Creciente  Cuando al aumentar x, también aumenta y.
+Decreciente  Cuando al aumentar x, disminuye y.
+Constante  Cuando al aumentar x, el valor de y no cambia.
+Función lineal  Función cuya fórmula es y = ax + b y cuya gráfica es una recta.
+Pendiente (a)  Lo que aumenta o disminuye y cuando x aumenta 1. Indica la inclinación de la recta.
+Ordenada al origen (b)  Valor de y cuando x = 0. Es el punto donde la recta corta al eje y.
+Proporcionalidad directa  Función lineal de la forma y = ax (b = 0). Su gráfica pasa por el origen.
+Intervalo  Conjunto de números comprendidos entre dos valores, por ejemplo 2 ≤ x ≤ 8.
+Mis palabras nuevas

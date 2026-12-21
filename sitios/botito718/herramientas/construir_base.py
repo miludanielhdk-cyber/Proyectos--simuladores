@@ -47,17 +47,17 @@ def fragmentar(texto, tam=1600, solape=150):
 
     def cerrar():
         if actual.strip():
-            pre = f"[{clase_inicio}]\n" if clase_inicio and not actual.startswith(clase_inicio) else ""
+            pre = f"[{clase_inicio.strip('[]')}]\n" if clase_inicio and not actual.startswith(clase_inicio) else ""
             partes.append(pre + actual)
 
     for par in texto.split("\n"):
         par = par.strip()
         if not par:
             continue
-        nueva = re.match(r"Clase \d+\s*[:·]", par)
+        nueva = re.match(r"Clase \d+\s*[:·]|\[Página \d+\]$", par)
         if (nueva and len(actual) > tam // 2) or (len(actual) + len(par) + 1 > tam and actual):
             cerrar()
-            actual = "" if nueva else actual[-solape:]
+            actual = "" if nueva or not solape else actual[-solape:]
             clase_inicio = "" if nueva else clase
         if nueva:
             clase = par
@@ -75,7 +75,8 @@ for linea in (TEXTOS / "indice.tsv").read_text(encoding="utf-8").splitlines():
     if anio not in ("1", "3") or materia not in ("matematica", "ingles"):
         raise SystemExit(f"Revisá el año o la materia de {archivo} en indice.tsv")
     texto = limpiar((TEXTOS / archivo).read_text(encoding="utf-8", errors="ignore"))
-    for p in fragmentar(texto):
+    # Las guías van sin solape, para que cada tema conserve su número de página
+    for p in fragmentar(texto, solape=0) if "guia" in archivo else fragmentar(texto):
         fragmentos.append({"anio": anio, "materia": materia, "fuente": f"Cuadernillo {titulo}", "texto": p})
 
 AVISO = "// Archivo generado por herramientas/construir_base.py: no editar a mano.\n"

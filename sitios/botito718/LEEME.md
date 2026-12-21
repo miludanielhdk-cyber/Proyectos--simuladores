@@ -15,6 +15,8 @@ Sitio: https://botito718.netlify.app
 
 - Matemática 1° año: 12 cuadernillos del estudiante (718-1A-01 a 12, versión revisada cuando existe) y 3 de las secuencias de octubre.
 - Matemática 3° año: 10 cuadernillos (718-3A-01 a 10) y 4 de las secuencias de octubre.
+- Guía por temas y páginas (sin copiar consignas, porque reproducen manuales editoriales) del cuadernillo 2026 de 1° (1er bimestre) y de 3° (Unidades 1 y 2). Completo: cuadernillo 2026 de 3° "Funciones y función lineal".
+- Pendiente: "Cuadernillo de Matemática - 1er Año 718 - 2026.pdf" (89 MB, no se pudo bajar).
 - Inglés: **todavía sin cuadernillos**; Botito ayuda de forma general y lo aclara.
 - No se cargan secuencias docentes ni evaluaciones.
 

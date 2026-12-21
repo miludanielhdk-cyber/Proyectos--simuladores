@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumar, restar y multiplicar · Polinomios en obra</title>
+<meta name="description" content="Secuencia de 6° año del CUP: polinomios, valor numérico, operaciones y productos especiales con problemas de diseño, economía y energía.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Polinomios</a><a href="pagina2.html" class="activo">Operaciones</a><a href="pagina3.html" class="">Productos especiales</a><a href="pagina4.html" class="">Taller</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Polinomios en obra</span><h1>Sumar, restar y multiplicar</h1><p class="bajada">El cuadro de doble entrada y una calculadora que explica cada paso.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="18" fill="#FFF4DC"/><circle cx="200" cy="130" r="88" fill="#fff" stroke="#F59E0B" stroke-width="6"/><text x="200" y="162" text-anchor="middle" font-size="84">✖️</text><text x="200" y="262" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="26" font-weight="800" fill="#174A86">(x + 8) · (x + 5)</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: operar con polinomios</h2>
+  <div class="grid3">
+    <div class="clave"><strong>Suma</strong><br>Se suman los coeficientes de los términos semejantes (los que tienen el mismo exponente).<p style="margin:.5em 0 0">(2x² + 3x) + (x² − 5x) = <b>3x² − 2x</b></p></div>
+    <div class="clave coral"><strong>Resta</strong><br>Se suma el opuesto: cambian <b>todos</b> los signos del segundo polinomio.<p style="margin:.5em 0 0">(2x² + 3x) − (x² − 5x) = 2x² + 3x − x² + 5x = <b>x² + 8x</b></p></div>
+    <div class="clave teal"><strong>Multiplicación</strong><br>Cada término multiplica a todos los del otro: coeficientes por coeficientes, y los exponentes se suman.<p style="margin:.5em 0 0">2x · (x² − 5x) = <b>2x³ − 10x²</b></p></div>
+  </div>
+  <div class="clave coral"><strong>TIP</strong> · 3x² + 2x² = 5x² (el exponente no cambia), pero 3x² · 2x² = 6x⁴ (los exponentes se suman).</div>
+  <h3>El cuadro de doble entrada</h3>
+  <p>Para calcular (x + 8) · (x + 5), el plano de la terraza ya tiene la respuesta: cuatro partes, cuatro productos.</p>
+  <div style="overflow-x:auto"><table class="tabla-act"><thead><tr><th>·</th><th>x</th><th>8</th></tr></thead><tbody><tr><td><b>x</b></td><td>x²</td><td>8x</td></tr><tr><td><b>5</b></td><td>5x</td><td>40</td></tr></tbody></table></div>
+  <p>Se suman los términos semejantes: x² + 8x + 5x + 40 = <b>x² + 13x + 40</b>.</p>
+</section>
+<section class="bloque">
+  <h2>🧮 Calculadora que explica</h2>
+  <p>Escribí los coeficientes enteros (entre −20 y 20) de dos polinomios de grado 3 o menor. Dejá 0 en los términos que falten.</p>
+  <div class="control" id="op-p"></div>
+  <div class="control" id="op-q"></div>
+  <div class="control"><label for="op-t">Operación:</label><select id="op-t"><option value="s">P(x) + Q(x)</option><option value="r">P(x) − Q(x)</option><option value="m" selected>P(x) · Q(x)</option></select><button class="btn" id="op-ver">Resolver</button></div>
+  <div id="op-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🎯 Desafío: completá el producto</h2>
+  <p>Escribí los tres coeficientes del resultado, con su signo.</p>
+  <p class="resultado" id="pr-en" style="font-size:1.4rem"></p>
+  <div class="control"><input type="number" id="pr-a" aria-label="Coeficiente de x al cuadrado"> <b>x² +</b> <input type="number" id="pr-b" aria-label="Coeficiente de x"> <b>x +</b> <input type="number" id="pr-c" aria-label="Término independiente"></div>
+  <div class="control"><button class="btn navy" id="pr-ver">Verificar</button><button class="btn sec" id="pr-otro">Otro producto</button></div>
+  <p id="pr-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller de diseño · Polinomios en obra</title>
+<meta name="description" content="Secuencia de 6° año del CUP: polinomios, valor numérico, operaciones y productos especiales con problemas de diseño, economía y energía.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Polinomios</a><a href="pagina2.html" class="">Operaciones</a><a href="pagina3.html" class="">Productos especiales</a><a href="pagina4.html" class="activo">Taller</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Polinomios en obra</span><h1>Taller de diseño</h1><p class="bajada">Buscá la mejor caja y dibujá curvas como las de las letras digitales.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="18" fill="#FFF4DC"/><circle cx="200" cy="130" r="88" fill="#fff" stroke="#F59E0B" stroke-width="6"/><text x="200" y="162" text-anchor="middle" font-size="84">📦</text><text x="200" y="262" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="26" font-weight="800" fill="#174A86">V(x) = 4x³ − 100x² + 600x</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>📦 Taller de la caja</h2>
+  <p>De una cartulina de 30 cm por 20 cm se recorta un cuadrado de lado x en cada esquina y se arma una caja sin tapa. Su volumen es <b>V(x) = x · (30 − 2x) · (20 − 2x) = 4x³ − 100x² + 600x</b>, con 0 &lt; x &lt; 10.</p>
+  <div class="control"><label for="ca-x">Corte: x = <b id="ca-xt">2</b> cm</label><input type="range" id="ca-x" min="0.1" max="9.9" step="0.1" value="2" style="flex:1;min-width:180px"></div>
+  <div class="grid2"><div id="ca-plano"></div><div id="ca-graf"></div></div>
+  <div id="ca-res" aria-live="polite"></div>
+  <div class="clave"><strong>Para investigar</strong><br>1. ¿Con qué corte se obtiene el mayor volumen? Buscalo con una cifra decimal.<br>2. ¿Hay dos cortes distintos que den casi el mismo volumen? ¿Cuál caja elegirías para vender alfajores?<br>3. ¿Por qué el gráfico toca el eje en x = 0 y en x = 10?</div>
+  <details class="resp"><summary>✅ Ver respuestas</summary><div class="resp-cuerpo"><ol><li>Con x = 3,9 cm el volumen es 1056,276 cm³, el mayor entre los cortes con una cifra decimal.</li><li>Sí. Por ejemplo, x = 3 da 1008 cm³ y x = 5 da 1000 cm³. La primera es más baja y ancha; la elección depende del producto.</li><li>Porque V(0) = 0 (no hay altura) y V(10) = 0 (no queda ancho). Son raíces del polinomio.</li></ol></div></details>
+</section>
+<section class="bloque">
+  <h2>✒️ Dibujá con polinomios: curvas de Bézier</h2>
+  <p>Las letras digitales y los logos se dibujan con curvas definidas por <b>polinomios</b>. Arrastrá los puntos A, B, C y D (o elegí uno con la tecla Tab y movelo con las flechas) y mirá cómo cambian los coeficientes.</p>
+  <div class="grid2">
+    <div><div id="be-svg" style="touch-action:none"></div>
+      <div class="control"><label for="be-t">Recorrer: t = <b id="be-tt">0,5</b></label><input type="range" id="be-t" min="0" max="1" step="0.05" value="0.5" style="flex:1;min-width:140px"></div>
+      <div class="control"><button class="btn sec" data-be="s">Forma de S</button><button class="btn sec" data-be="u">Forma de U</button><button class="btn sec" data-be="o">Ola</button></div></div>
+    <div><div id="be-res" aria-live="off"></div>
+      <div class="clave teal"><strong>¿Dónde está el cubo del binomio?</strong><br>Cada punto se mezcla con un "peso" que depende de t:<br>(1 − t)³ para A, 3t(1 − t)² para B, 3t²(1 − t) para C y t³ para D.<br>Son los cuatro términos de [(1 − t) + t]³. Como (1 − t) + t = 1, los pesos siempre suman 1.</div></div>
+  </div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

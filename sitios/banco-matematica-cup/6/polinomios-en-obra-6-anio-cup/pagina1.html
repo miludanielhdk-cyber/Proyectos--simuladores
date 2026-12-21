@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polinomios y valor numérico · Polinomios en obra</title>
+<meta name="description" content="Secuencia de 6° año del CUP: polinomios, valor numérico, operaciones y productos especiales con problemas de diseño, economía y energía.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">Polinomios</a><a href="pagina2.html" class="">Operaciones</a><a href="pagina3.html" class="">Productos especiales</a><a href="pagina4.html" class="">Taller</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Polinomios en obra</span><h1>Polinomios y valor numérico</h1><p class="bajada">Las partes de un polinomio y un laboratorio que lo analiza paso a paso.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="18" fill="#FFF4DC"/><circle cx="200" cy="130" r="88" fill="#fff" stroke="#F59E0B" stroke-width="6"/><text x="200" y="162" text-anchor="middle" font-size="84">🔬</text><text x="200" y="262" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="26" font-weight="800" fill="#174A86">P(x) = ax² + bx + c</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.tabla-act td,.tabla-act th{hyphens:none}@media(max-width:480px){.tabla-act td,.tabla-act th{padding:7px 8px}}</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: las partes de un polinomio</h2>
+  <p>Un <b>polinomio</b> en x es una suma de términos de la forma a · xⁿ, donde a es un número real y n es 0 o un número natural.</p>
+  <p class="resultado" style="font-size:1.4rem">P(x) = −3x⁴ + 2x² + x − 6</p>
+  <div style="overflow-x:auto"><table class="tabla-act"><thead><tr><th>Elemento</th><th>¿Qué es?</th><th>En P(x)</th></tr></thead><tbody>
+    <tr><td>Grado</td><td>El mayor exponente de la variable</td><td>4</td></tr>
+    <tr><td>Coeficiente principal</td><td>El número que multiplica a la mayor potencia</td><td>−3</td></tr>
+    <tr><td>Término independiente</td><td>El término sin variable</td><td>−6</td></tr>
+    <tr><td>Ordenado</td><td>Los exponentes van de mayor a menor (o al revés)</td><td>Sí</td></tr>
+    <tr><td>Completo</td><td>Aparecen todas las potencias, desde el grado hasta 0</td><td>No: falta x³</td></tr></tbody></table></div>
+  <div class="grid2" style="margin-top:12px">
+    <div class="clave"><strong>Valor numérico</strong><br>Es el resultado de reemplazar x por un número. Si P(x) = x² − 3x + 1, entonces P(−2) = (−2)² − 3 · (−2) + 1 = 4 + 6 + 1 = 11.</div>
+    <div class="clave teal"><strong>Raíz</strong><br>Si P(a) = 0, decimos que a es una raíz de P(x). Por ejemplo, 2 es raíz de x² − 4, porque 2² − 4 = 0.</div>
+  </div>
+  <div class="clave coral"><strong>TIP</strong> · No son polinomios en x las expresiones con x en un denominador, dentro de una raíz o en el exponente: <span class="fr"><span>1</span><span>x</span></span>, <math class="mat" displaystyle="true"><msqrt><mi>x</mi></msqrt></math>, 2ˣ.</div>
+</section>
+<section class="bloque">
+  <h2>🔬 Laboratorio de polinomios</h2>
+  <p>Elegí los coeficientes (enteros entre −20 y 20) y el valor de x. El laboratorio identifica los elementos y calcula el valor numérico.</p>
+  <div class="control" id="lb-coefs"></div>
+  <div class="control"><label for="lb-x">Valor de x:</label><input type="number" id="lb-x" value="2" min="-10" max="10"><button class="btn" id="lb-ver">Analizar</button><button class="btn sec" id="lb-azar">Uno al azar</button></div>
+  <div id="lb-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🎯 Desafío: ¿cuánto vale?</h2>
+  <p>Calculá el valor numérico en tu carpeta y escribilo. ¡Cuidado con los signos!</p>
+  <p class="resultado" id="vn-en" style="font-size:1.4rem"></p>
+  <div class="control"><label for="vn-r">Resultado:</label><input type="number" id="vn-r" style="width:100px"><button class="btn navy" id="vn-ver">Verificar</button><button class="btn sec" id="vn-otro">Otro</button></div>
+  <p id="vn-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

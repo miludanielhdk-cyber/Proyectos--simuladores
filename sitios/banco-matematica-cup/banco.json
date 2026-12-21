@@ -12,6 +12,18 @@
    "carpeta": "potencias-del-viento-6-anio-cup",
    "emoji": "🌬️",
    "revisada": "20/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "02",
+   "titulo": "Polinomios en obra",
+   "tema": "Polinomios: elementos y operaciones",
+   "unidad": "Diagnóstico · Polinomios",
+   "descripcion": "Áreas, cajas, ganancias y curvas digitales para trabajar valor numérico, operaciones, cuadrado y cubo de un binomio y conjugados. Mosaico algebraico, cubo desarmable y lista de cotejo.",
+   "carpeta": "polinomios-en-obra-6-anio-cup",
+   "emoji": "🏗️",
+   "revisada": "21/12/2026"
   }
  ]
 }

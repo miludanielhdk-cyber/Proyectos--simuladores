@@ -19,6 +19,7 @@
 
 import INSTRUCCIONES from "./instrucciones.mjs";
 import { buscar } from "./buscador.mjs";
+import { INDICE } from "./base_conocimiento.mjs";
 
 const MAX_MENSAJES = 20;          // historial máximo que se envía
 const MAX_CARACTERES = 3000;      // largo máximo de cada mensaje
@@ -144,7 +145,8 @@ export default async (req) => {
 
   const base = (variable("ANTHROPIC_BASE_URL") || "https://api.anthropic.com").replace(/\/+$/, "");
   const sesion = `\nDATO DE LA SESIÓN: el/la estudiante cursa ${curso} (${anio}° año) y está trabajando ${MATERIAS[materia]}. ` +
-    `Usá SOLO material de ${anio}° año.\n`;
+    `Usá SOLO material de ${anio}° año.\n` +
+    `ÍNDICE DE CUADERNILLOS CARGADOS PARA ESTE AÑO Y MATERIA:\n${(INDICE[anio + materia] || ["(todavía no hay)"]).map((t) => "- " + t).join("\n")}\n`;
 
   let r;
   try {

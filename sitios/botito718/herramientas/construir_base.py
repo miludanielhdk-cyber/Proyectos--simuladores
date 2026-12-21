@@ -66,7 +66,7 @@ def fragmentar(texto, tam=1600, solape=150):
     return partes
 
 
-fragmentos = []
+fragmentos, indice = [], {}
 for linea in (TEXTOS / "indice.tsv").read_text(encoding="utf-8").splitlines():
     if not linea.strip():
         continue
@@ -75,13 +75,18 @@ for linea in (TEXTOS / "indice.tsv").read_text(encoding="utf-8").splitlines():
     if anio not in ("1", "3") or materia not in ("matematica", "ingles"):
         raise SystemExit(f"Revisá el año o la materia de {archivo} en indice.tsv")
     texto = limpiar((TEXTOS / archivo).read_text(encoding="utf-8", errors="ignore"))
+    # Índice por año y materia: título y tema de cada material (Botito lo recibe siempre)
+    tema = re.search(r"Secuencia didáctica: ([^\n]+)|CAPÍTULO \d+: ([^\n]+)|^Unidad 1: ([^\n]+)|(Números naturales)\.$", texto, re.M)
+    tema = next((g for g in tema.groups() if g), "") if tema else ""
+    indice.setdefault(anio + materia, []).append(f"{titulo}" + (f": {tema}" if tema else ""))
     # Las guías van sin solape, para que cada tema conserve su número de página
     for p in fragmentar(texto, solape=0) if "guia" in archivo else fragmentar(texto):
         fragmentos.append({"anio": anio, "materia": materia, "fuente": f"Cuadernillo {titulo}", "texto": p})
 
 AVISO = "// Archivo generado por herramientas/construir_base.py: no editar a mano.\n"
 (FUNC / "base_conocimiento.mjs").write_text(
-    AVISO + "export default " + json.dumps(fragmentos, ensure_ascii=False) + ";\n", encoding="utf-8")
+    AVISO + "export default " + json.dumps(fragmentos, ensure_ascii=False) +
+    ";\nexport const INDICE = " + json.dumps(indice, ensure_ascii=False) + ";\n", encoding="utf-8")
 instrucciones = (FUNC / "instrucciones" / "botito.md").read_text(encoding="utf-8").strip()
 (FUNC / "instrucciones.mjs").write_text(
     AVISO + "export default " + json.dumps(instrucciones, ensure_ascii=False) + ";\n", encoding="utf-8")

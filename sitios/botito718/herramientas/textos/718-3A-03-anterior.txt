@@ -1,0 +1,286 @@
+CUADERNILLO DE ACTIVIDADES
+Thales en la costanera
+Secuencia didáctica: segmentos proporcionales y teorema de Thales
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Proporcionalidad · Teorema de Thales
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ____ Fecha: ____ 
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Antes de calcular, marcá en la figura cuáles son los segmentos correspondientes.
+* Escribí siempre la proporción que usás y aplicá la propiedad fundamental.
+* Revisá si el resultado es razonable: un segmento más largo en una transversal corresponde a uno más largo en la otra.
+* Para las construcciones, traé regla, escuadra y compás.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: Razón entre segmentos
+Recuperar la noción de razón y proporción y aplicarla a segmentos, a partir de la situación inicial de las sombras en la costanera.
+Actividad 1. Calculá la razón entre los segmentos ab y cd. Expresala como fracción irreducible o como número entero.
+a) ab = 6 cm; cd = 8 cm
+____ 
+____ 
+b) ab = 4,5 cm; cd = 1,5 cm
+____ 
+____ 
+c) ab = 2,4 m; cd = 36 dm
+____ 
+____ 
+d) ab = 0,8 cm; cd = 2 cm
+____ 
+____ 
+Actividad 2. ¿Los segmentos de cada par son proporcionales? Justificá con la propiedad fundamental de las proporciones.
+a) 3 cm y 4,5 cm con 6 cm y 9 cm
+____ 
+____ 
+b) 2,5 cm y 4 cm con 5 cm y 7 cm
+____ 
+____ 
+c) 1,2 m y 1,8 m con 4 m y 6 m
+____ 
+____ 
+Actividad 3. Calculá el
+valor de x en cada proporción.
+a) x/6 = 5/4
+____ 
+____ 
+b) 4/x = 10/7
+____ 
+____ 
+c) 3,6/2,4 = x/5
+____ 
+____ 
+Actividad 4. Una vuelta más. Resolvé.
+Un punto m divide al segmento ab de 35 cm de modo que am/mb = 3/4. ¿Cuánto mide cada parte?
+____ 
+____ 
+____ 
+____ 
+Clase 2: El teorema de Thales
+Descubrir y enunciar el teorema de Thales a partir de mediciones en figuras con rectas paralelas cortadas por dos transversales.
+Actividad 1. Las rectas R, S y T son paralelas. Completá la tabla con las medidas y las razones. ¿Qué observás?
+🖼️ Rectas paralelas R, S y T cortadas por las transversales M y N; en M ab = 2 cm y bc = 3 cm; en N a'b' = 2,4 cm y b'c' = 3,6 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+Segmentos
+	En M
+	En N
+	Razón M : N
+	ab y a'b'
+	2 cm
+	2,4 cm
+
+bc y b'c'
+	3 cm
+	3,6 cm
+
+ac y a'c'
+¿Qué observás en las razones?
+____ 
+____ 
+Actividad 2. Mirá la figura y escribí tres proporciones que se cumplen según el teorema de Thales.
+🖼️ Rectas paralelas R, S y T cortadas por las transversales M (puntos a, b, c) y N (puntos a', b', c') (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Actividad 3. ¿Verdadero o falso? Justificá cada respuesta.
+a) El teorema de Thales se cumple aunque las rectas R, S y T no sean paralelas.
+____ 
+____ 
+b) Los segmentos que se forman en M son iguales a los que se forman en N.
+____ 
+____ 
+c) Si ab/bc = a'b'/b'c', entonces las rectas que unen a con a', b con b' y c con c' son paralelas.
+____ 
+____ 
+Clase 3: Calculamos segmentos
+Aplicar el teorema de Thales para calcular segmentos desconocidos, con racionales y con expresiones algebraicas.
+Actividad 1. Las rectas R, S y T son paralelas. Calculá x en cada figura (medidas en cm).
+🖼️ A: En M: 4 y 6; en N: 5 y x (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: En M: 3 y x; en N: 4,5 y 7,5 (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: En M: x y 2,5; en N: 6 y 5 (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Actividad 2. R ∥ S ∥ T. Planteá la proporción, resolvé la ecuación y verificá.
+a) En M: ab = x + 1 y bc = 6. En N: a'b' = 4 y b'c' = 8.
+____ 
+____ 
+____ 
+____ 
+b) En M: ab = 2x y bc = 9. En N: a'b' = 4 y b'c' = 6.
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Conexión con la Geografía. Resolvé.
+Tres calles paralelas de un barrio cortan a dos avenidas. Sobre la primera avenida,
+los frentes de dos terrenos vecinos miden 20 m y 30 m. Sobre la segunda avenida, el frente del primer terreno mide 24 m. ¿Cuánto mide el frente del segundo terreno sobre esa avenida?
+____ 
+____ 
+____ 
+____ 
+Clase 4: Triángulos en posición de Thales
+Reconocer triángulos en posición de Thales y calcular lados y perímetros proporcionales.
+Actividad 1. En el triángulo abc, de ∥ bc. Las medidas están en cm.
+🖼️ Triángulo abc con de paralelo a bc; ad = 3, db = 2, ae = 4,5, ec = x, bc = 6 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá ec.
+____ 
+____ 
+____ 
+b) Calculá de.
+____ 
+____ 
+____ 
+c) Calculá los perímetros de ade y de abc. ¿Qué relación hay entre ellos?
+____ 
+____ 
+____ 
+Actividad 2. En un triángulo abc, de ∥ bc (d en ab y e en ac). Completá la tabla (medidas en cm).
+ad
+	ab
+	ae
+	ac
+	2
+	8
+	3
+
+10
+	4
+	5
+	1,5
+	6
+
+9,2
+	4
+6
+	7,5
+	____ 
+____ 
+____ 
+Actividad 3. Una vuelta más. En un triángulo abc, d está en ab y e en ac. ¿Es de paralelo a bc? Justificá.
+a) ad = 2 cm; db = 3 cm; ae = 2,4 cm; ec = 3,6 cm
+____ 
+____ 
+____ 
+b) ad = 2 cm; db = 3 cm; ae = 2,4 cm; ec = 3,8 cm
+____ 
+____ 
+____ 
+Clase 5: Dividir un segmento en partes iguales
+Construir la división de un segmento en partes iguales y proporcionales y justificarla con el teorema de Thales.
+Actividad 1. Trazá un segmento ab de 10 cm y dividilo en 3 partes iguales con la construcción. Después respondé.
+a) ¿Cuánto mide cada parte?
+____ 
+____ 
+____ 
+b) ¿Por qué la construcción es mejor que medir con la regla?
+____ 
+____ 
+____ 
+Actividad 2. Trazá un segmento de 7 cm y dividilo en 5 partes iguales. Comprobá con la regla cuánto mide cada parte.
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Trazá un segmento de 12 cm y dividilo en tres partes proporcionales a 1, 2 y 3. ¿Cuánto mide cada parte?
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Observá la construcción de la figura (ab dividido en 5 partes) y explicá por qué las partes de ab son iguales.
+🖼️ Segmento ab con una semirrecta auxiliar desde a, cinco marcas iguales y paralelas que dividen a ab en cinco partes (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Clase 6: Alturas con sombras (mini investigación)
+Calcular alturas inaccesibles mediante sombras y realizar una mini investigación con mediciones del propio curso.
+Actividad 1. Situación inicial. Una varilla de 1,2 m da una sombra de 1,5 m. Al mismo tiempo, la sombra del farol mide 7,5 m. ¿Cuánto mide el
+farol?
+🖼️ Varilla de 1,2 m con sombra de 1,5 m y poste de altura h con sombra de 7,5 m; los rayos del sol son paralelos (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Actividad 2. A las 15 h, una varilla de 1 m da una sombra de 0,8 m. Completá la tabla con los datos de otros objetos medidos a la misma hora.
+Objeto
+	Sombra (m)
+	Altura (m)
+	Farol de la costanera
+	6,4
+
+Compañera de 3.er año
+	1,28
+
+Árbol del patio
+
+5
+	Mástil de la escuela
+	7,2
+
+____ 
+____ 
+Actividad 3. Mini investigación. Registrá las mediciones de tu grupo y calculá las alturas.
+Objeto
+	Sombra del objeto (m)
+	Altura calculada (m)
+	Varilla de ____ m (sombra: ____ m)
+¿Qué objeto resultó más alto? ¿Coincide con lo que estimaban antes de medir?
+____ 
+____ 
+____ 
+Actividad 4. Respondé.
+a) ¿Por qué hay que medir las dos sombras a la misma hora?
+____ 
+____ 
+____ 
+b) ¿Sirve el método si el objeto está en una loma y la varilla en terreno plano? ¿Por qué?
+____ 
+____ 
+____ 
+Clase 7: Problemas con Thales
+Integrar lo trabajado en la resolución de situaciones problemáticas contextualizadas.
+Actividad 1. Una rampa de acceso a la playa se apoya en soportes verticales (paralelos entre sí). Un soporte de 0,9 m está a 3 m del inicio de la rampa. ¿Qué altura tiene el soporte que está a 8 m del inicio?
+🖼️ Rampa con un soporte vertical de 0,9 m a 3 m del inicio y otro soporte de altura h a 8 m del inicio (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Actividad 2. En el triángulo abc, de ∥ bc, con d en ab y e en ac. Se sabe que ad = 6 cm, ab = 15 cm y bc = 20 cm.
+a) Calculá de.
+____ 
+____ 
+____ 
+b) Si el perímetro de abc es 50 cm, ¿cuál es el perímetro de ade?
+____ 
+____ 
+____ 
+Actividad 3. Problema de ingenio. En Comodoro Rivadavia, una persona de 1,5 m proyecta una sombra de 2 m. A la misma hora, la sombra de un edificio mide 32 m.
+a) ¿Cuál es la altura del edificio?
+____ 
+____ 
+____ 
+b) Si cada piso mide 3 m de alto, ¿cuántos pisos tiene?
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. R ∥ S ∥ T. En M: ab = 2x y bc = 6. En N: a'b' = x + 3 y b'c' = 9. Calculá x y las medidas de ab y a'b'.
+____ 
+____ 
+____ 
+____ 
+____ 
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada
+Tilly · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026

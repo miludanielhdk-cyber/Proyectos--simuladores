@@ -1,0 +1,329 @@
+CUADERNILLO DE ACTIVIDADES
+Encuesta en la costanera
+Secuencia didáctica: variables, frecuencias, gráficos y medidas de tendencia central
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Probabilidad y Estadística · Estadística
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna. Los gráficos, hacelos en tu carpeta o en hoja cuadriculada.
+* Escribí los cálculos, no solo el resultado: así podemos ver cómo pensaste.
+* Para la mediana, ¡primero ordená los datos!
+* Antes de creerle a un gráfico, mirá dónde empieza el eje vertical.
+* En el sitio del curso tenés simuladores y el laboratorio de datos para corroborar tus tablas y gráficos.
+Clase 1: Población, muestra y variables
+Reconocer población, muestra y variables en estudios estadísticos sencillos, y clasificar las variables.
+Actividad 1. En cada estudio, indicá cuál es la población y cuál es la muestra.
+a) Para saber cuántas horas duermen los estudiantes de la Escuela 718, se les preguntó a 60 estudiantes elegidos al azar.
+______________________________________________________________________
+______________________________________________________________________
+b) Una veterinaria de Rada Tilly quiere conocer el peso de los perros del barrio y pesa a 25 perros que llegan a la consulta.
+______________________________________________________________________
+______________________________________________________________________
+c) Para conocer el deporte preferido de los chicos de 1.º año de Comodoro Rivadavia, se encuestó a 120 estudiantes de cuatro escuelas.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Clasificá cada variable: cualitativa (CL), cuantitativa discreta (CD) o cuantitativa continua (CC).
+a) Color de ojos
+______________________________________________________________________
+b) Cantidad de hermanos
+______________________________________________________________________
+c) Estatura
+______________________________________________________________________
+d) Deporte preferido
+______________________________________________________________________
+e) Cantidad de mascotas
+______________________________________________________________________
+f) Tiempo de viaje a la escuela
+______________________________________________________________________
+g) Velocidad del viento
+______________________________________________________________________
+h) Goles en un partido
+______________________________________________________________________
+Actividad 3. Escribí una pregunta de encuesta para tus compañeros que dé como resultado cada tipo de variable.
+a) Variable cualitativa:
+______________________________________________________________________
+______________________________________________________________________
+b) Variable cuantitativa discreta:
+______________________________________________________________________
+______________________________________________________________________
+c) Variable cuantitativa continua:
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Contar y ordenar: tablas de frecuencias
+Organizar datos en tablas de frecuencia absoluta, relativa y porcentual.
+Actividad 1. Estas son las respuestas de 25 estudiantes a «¿Cómo venís a la escuela?» (A = auto, P = a pie, C = colectivo, B = bicicleta). Contá con palotes y completá la tabla. Respuestas: A · P · C · A · P · A · B · P · C · A · P · A · P · C · A · B · P · A · C · P · A · A · C · P · A.
+Transporte
+	Conteo
+	Frecuencia absoluta
+	Auto
+	 
+	 
+	A pie
+	 
+	 
+	Colectivo
+	 
+	 
+	Bicicleta
+	 
+	 
+	Total
+	 
+	 
+	______________________________________________________________________
+Actividad 2. Se preguntó a 30 estudiantes «¿Cuál es tu lugar preferido de Rada Tilly?». Completá la tabla.
+Lugar
+	Frecuencia absoluta
+	Frecuencia relativa (fracción)
+	Frecuencia relativa (decimal)
+	Porcentaje
+	Playa
+	12
+	 
+	 
+	 
+	Punta del Marqués
+	9
+	 
+	 
+	 
+	Costanera
+	6
+	 
+	 
+	 
+	Plaza
+	3
+	 
+	 
+	 
+	Total
+	30
+	 
+	 
+	 
+	Actividad 3. Una vuelta más. Resolvé.
+a) En una encuesta a 40 personas, la frecuencia relativa de «básquet» es 0,25. ¿Cuántas personas eligieron básquet?
+______________________________________________________________________
+______________________________________________________________________
+b) De 40 personas, 12 eligieron fútbol. ¿Qué porcentaje del total eligió fútbol?
+______________________________________________________________________
+______________________________________________________________________
+c) En otra encuesta, el 15 % de 60 estudiantes dijo que no tiene mascota. ¿Cuántos estudiantes son?
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Gráficos de barras y gráficos tramposos
+Leer, construir y analizar críticamente gráficos de barras.
+Actividad 1. Observá el gráfico de barras de las mascotas de los estudiantes de un curso y respondé.
+🖼️ Gráfico de barras: perro 14, gato 9, pez 3, ninguna 6 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuál es la mascota más elegida? ¿Cuántos la eligieron?
+______________________________________________________________________
+b) ¿Cuántos estudiantes respondieron la encuesta?
+______________________________________________________________________
+c) ¿Cuántos estudiantes más eligieron perro que gato?
+______________________________________________________________________
+d) ¿Qué tipo de variable se estudió?
+______________________________________________________________________
+Actividad 2. En tu carpeta (o en hoja cuadriculada), construí un gráfico de barras con los datos de la tabla del transporte de la clase 2. Poné título, nombres de los ejes y escala.
+______________________________________________________________________
+Actividad 3. Detective de gráficos. Una heladería de la costanera publicó este gráfico para mostrar que vende «muchísimo más» que la competencia.
+🖼️ Gráfico de barras con el eje vertical que empieza en 46: heladería A 48, heladería B 52 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuántos helados vendió cada heladería?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántas veces más alta parece la barra de B que la de A?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es la diferencia real de ventas?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Qué cambiarías para que el gráfico no engañe?
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Gráficos circulares y pictogramas
+Construir gráficos circulares calculando el ángulo central, e interpretar pictogramas.
+Actividad 1. Completá la tabla con el ángulo central de cada sector (lugar preferido de 30 estudiantes). Después, construí el gráfico circular con compás y transportador.
+Lugar
+	Frecuencia absoluta
+	Frecuencia relativa
+	Ángulo central
+	Playa
+	12
+	12/30
+	 
+	Punta del Marqués
+	9
+	9/30
+	 
+	Costanera
+	6
+	6/30
+	 
+	Plaza
+	3
+	3/30
+	 
+	Total
+	30
+	1
+	 
+	______________________________________________________________________
+Actividad 2. El gráfico muestra el deporte preferido de 40 estudiantes. Respondé.
+🖼️ Gráfico circular: fútbol 50 %, vóley 25 %, básquet 15 %, handball 10 % (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Qué deporte eligió la mitad de los estudiantes?
+______________________________________________________________________
+b) ¿Cuántos estudiantes eligieron vóley?
+______________________________________________________________________
+c) ¿Cuántos estudiantes eligieron handball?
+______________________________________________________________________
+d) ¿Cuánto mide el ángulo central del sector de básquet?
+______________________________________________________________________
+Actividad 3. El pictograma muestra los libros prestados por la biblioteca de la escuela en tres meses. Cada libro dibujado representa 10 libros.
+🖼️ Pictograma: marzo 3 libros y medio, abril 5 libros, mayo 2 libros; cada dibujo vale 10 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuántos libros se prestaron en abril? ¿Y en marzo?
+______________________________________________________________________
+b) ¿Cuántos libros se prestaron en total en los tres meses?
+______________________________________________________________________
+c) En junio se prestaron 45 libros. ¿Cuántos dibujos hay que poner?
+______________________________________________________________________
+Clase 5: El promedio: repartir en partes iguales
+Calcular el promedio de un conjunto de datos e interpretarlo como reparto equitativo.
+Actividad 1. Calculá el promedio de cada conjunto de datos.
+a) 6, 8, 7, 9, 5
+______________________________________________________________________
+______________________________________________________________________
+b) 12, 15, 10, 13
+______________________________________________________________________
+______________________________________________________________________
+c) Temperaturas máximas de una semana (en °C): 18, 21, 17, 22, 19, 20, 16
+______________________________________________________________________
+______________________________________________________________________
+d) Goles por partido de un equipo: 0, 3, 1, 2, 4, 2
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Resolvé.
+a) Lucas tiene tres notas: 6, 8 y 5. ¿Qué nota necesita en la cuarta evaluación para que su promedio sea 7?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un ciclista recorrió la costanera 5 días. El promedio fue de 8 km por día. ¿Cuántos kilómetros recorrió en total?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Una vuelta más.
+El promedio de edad de 4 amigos es 13 años. Se suma al grupo un hermano mayor de 18 años. ¿Cuál es el nuevo promedio de edad?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Mediana y moda: el centro y lo que más se repite
+Calcular la mediana y la moda, y decidir qué medida representa mejor a un conjunto de datos.
+Actividad 1. Ordená los datos y encontrá la mediana y la moda.
+a) 3, 7, 5, 7, 2
+______________________________________________________________________
+______________________________________________________________________
+b) 10, 4, 8, 6, 4, 12
+______________________________________________________________________
+______________________________________________________________________
+c) 15, 18, 15, 20, 18, 16, 15
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. La tabla muestra la cantidad de hermanos de 20 estudiantes. Calculá el promedio, la mediana y la moda.
+Cantidad de hermanos
+	0
+	1
+	2
+	3
+	4
+	Cantidad de estudiantes
+	3
+	8
+	5
+	3
+	1
+	a) Promedio
+______________________________________________________________________
+______________________________________________________________________
+b) Mediana
+______________________________________________________________________
+______________________________________________________________________
+c) Moda
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En un partido de básquet, los 5 jugadores titulares de un equipo anotaron 2, 3, 4, 3 y 28 puntos.
+a) Calculá el promedio de puntos.
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá la mediana.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué medida representa mejor lo que anotó la mayoría? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Proyecto: nuestra propia encuesta
+Integrar lo aprendido diseñando, realizando y comunicando una encuesta del curso.
+Actividad 1. Planificá la encuesta de tu grupo.
+a) Pregunta que vamos a hacer:
+______________________________________________________________________
+______________________________________________________________________
+b) Población y muestra:
+______________________________________________________________________
+______________________________________________________________________
+c) Variable y tipo de variable:
+______________________________________________________________________
+______________________________________________________________________
+d) Gráfico que vamos a usar y por qué:
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Modelo de análisis. Se preguntó a 20 estudiantes cuántas horas por día usan el celular. Las respuestas fueron: 2, 3, 1, 4, 3, 2, 3, 5, 2, 3, 4, 3, 1, 2, 3, 6, 3, 2, 4, 4. Completá la tabla y respondé.
+Horas por día
+	Frecuencia absoluta
+	Porcentaje
+	1
+	 
+	 
+	2
+	 
+	 
+	3
+	 
+	 
+	4
+	 
+	 
+	5
+	 
+	 
+	6
+	 
+	 
+	Total
+	 
+	 
+	a) Calculá el promedio, la mediana y la moda. ¿Qué observás?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué porcentaje de los estudiantes usa el celular más de 3 horas por día?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Escribí el informe de tu grupo (5 a 8 renglones): qué preguntaron, a quiénes, qué gráfico eligieron, qué muestran el promedio, la mediana y la moda, y una conclusión.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

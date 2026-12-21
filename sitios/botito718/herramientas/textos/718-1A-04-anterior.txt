@@ -1,0 +1,348 @@
+CUADERNILLO DE ACTIVIDADES
+Ángulos al viento
+Secuencia didáctica: punto, recta, plano, sistema sexagesimal y ángulos
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	1.º cuatrimestre · Figuras geométricas · Geometría básica
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ____ Fecha: ____ 
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Tené a mano el transportador, la regla y lápiz negro.
+* En el sistema sexagesimal, cada vez que llegues a 60 segundos o 60 minutos, canjeá por una unidad mayor.
+* Escribí los cálculos, no solo el resultado, y verificá cuando resuelvas una ecuación.
+* Si te trabás, usá el transportador virtual y la calculadora sexagesimal del sitio del curso.
+Clase 1: Punto, recta y plano
+Reconocer los entes geométricos fundamentales, nombrarlos con la notación del cuadernillo y distinguir las posiciones relativas de dos rectas.
+Actividad 1. Observá la figura y respondé.
+🖼️ Plano α con la recta A, que pasa por los puntos a y b, la recta B, que pasa por b y c, y un punto d fuera de las dos rectas (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Qué puntos pertenecen a la recta A?
+____ 
+b) ¿El punto c pertenece a la recta A? Escribilo con símbolos.
+____ 
+c) ¿En qué punto se cortan las rectas A y B?
+____ 
+d) Escribí con símbolos la relación del punto d con las rectas A y B.
+____ 
+Actividad 2. ¿Cómo son las rectas R y S en cada caso? Escribí paralelas,
+perpendiculares u oblicuas.
+🖼️ A: Dos rectas R y S que no se cortan (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Dos rectas R y S que se cortan formando un ángulo recto (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Dos rectas R y S que se cortan sin formar ángulo recto (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+Actividad 3. Dibujá en tu carpeta tres puntos alineados p, m y n, en ese orden. Después respondé.
+a) ¿Cuántos segmentos quedan determinados con extremos en esos puntos? Nombralos.
+____ 
+____ 
+b) Las semirrectas mp y mn, ¿tienen el mismo origen? ¿Son opuestas?
+____ 
+____ 
+c) En el aula, buscá dos aristas que no se corten y que no sean paralelas. ¿Cómo se llaman esas rectas?
+____ 
+____ 
+Actividad 4. Problema de ingenio. Dibujá los puntos de modo que nunca haya tres alineados.
+a) ¿Cuántas rectas distintas quedan determinadas por 4 puntos?
+____ 
+____ 
+____ 
+b) ¿Y por 5 puntos?
+____ 
+____ 
+____ 
+Clase 2: Ángulos: medir y clasificar
+Identificar los elementos de un ángulo, medirlo con transportador y clasificarlo según su amplitud.
+Actividad 1. Medí cada ángulo con el transportador y clasificalo según su amplitud.
+🖼️ A: Ángulo agudo para medir (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Ángulo recto para medir (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Ángulo obtuso para medir (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+Actividad 2. Clasificá cada ángulo según su amplitud.
+a) 25°
+____ 
+b) 90°
+____ 
+c)
+180°
+____ 
+d) 112°
+____ 
+e) 0°
+____ 
+f) 250°
+____ 
+g) 89°
+____ 
+Actividad 3. Conexión con las Ciencias Naturales. Las aspas de un aerogenerador están separadas por ángulos iguales.
+🖼️ Aerogenerador de tres aspas con el ángulo entre dos aspas consecutivas marcado con un signo de pregunta (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Si el rotor tiene 3 aspas, ¿cuánto mide el ángulo entre dos aspas consecutivas? ¿Cómo se clasifica?
+____ 
+____ 
+____ 
+b) Si tuviera 4 aspas, ¿cuánto mediría? ¿Cómo se clasifica?
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más: ¿qué ángulo (el menor) forman las agujas de un reloj en cada horario? Clasificalo.
+a) A las 3 en punto
+____ 
+____ 
+b) A las 6 en punto
+____ 
+____ 
+c) A la 1 en punto
+____ 
+____ 
+d) A las 4 en punto
+____ 
+____ 
+Clase 3: El sistema sexagesimal: sumar y restar
+Comprender las equivalencias del sistema sexagesimal y resolver sumas y restas de ángulos en grados, minutos y segundos.
+Actividad 1. Completá las equivalencias.
+a) 3° = … ′
+____ 
+b) 2′ = … ″
+____ 
+c) 1° = … ″
+____ 
+d) 150′ = … ° … ′
+____ 
+e) 200″ = … ′ … ″
+____ 
+f) 5 400″ = … ° … ′
+____ 
+Actividad 2. Resolvé las sumas. Si hace falta, hacé los canjes.
+a) 25° 15′ 20″ + 32° 30′ 25″
+____ 
+____ 
+____ 
+b) 40° 45′ + 18° 25′
+____ 
+____ 
+____ 
+c) 63° 38′ 50″ + 26° 21′ 10″
+____ 
+____ 
+____ 
+d) 105° 50′ 45″ + 74° 9′ 15″
+____ 
+____ 
+____ 
+Actividad 3. Resolvé las restas.
+a) 85° 40′ 50″ − 32° 15′ 30″
+____ 
+____ 
+____ 
+b) 90° − 35° 20′
+____ 
+____ 
+____ 
+c) 180° − 72° 35′ 40″
+____ 
+____ 
+____ 
+d) 60° 10′ 5″ − 25° 30′ 40″
+____ 
+____ 
+____ 
+Actividad 4. Planteá y
+resolvé.
+Un velero sale del puerto de Comodoro Rivadavia y cambia su rumbo dos veces, en el mismo sentido: primero gira 37° 45′ y después 48° 30′. ¿Cuánto giró en total? ¿Cuánto le falta para completar un giro de 90°?
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 4: Multiplicar y dividir ángulos
+Multiplicar y dividir ángulos por un número natural en el sistema sexagesimal.
+Actividad 1. Resolvé las multiplicaciones.
+a) 12° 15′ · 3
+____ 
+____ 
+____ 
+b) 25° 20′ 30″ · 2
+____ 
+____ 
+____ 
+c) 18° 40′ 25″ · 4
+____ 
+____ 
+____ 
+d) 22° 30′ · 8
+____ 
+____ 
+____ 
+Actividad 2. Resolvé las divisiones.
+a) 84° 36′ : 2
+____ 
+____ 
+____ 
+b) 90° : 4
+____ 
+____ 
+____ 
+c) 100° 20′ : 5
+____ 
+____ 
+____ 
+d) 75° 10′ 30″ : 3
+____ 
+____ 
+____ 
+Actividad 3. Conexión con la Geografía. La rosa de los vientos de la figura tiene 16 rumbos separados por ángulos iguales.
+🖼️ Rosa de los vientos con 16 rumbos y el ángulo entre el Norte y el rumbo siguiente marcado con un signo de pregunta (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuánto mide el ángulo entre dos rumbos consecutivos?
+____ 
+____ 
+____ 
+b) Si se dibujara una rosa de 32 rumbos, ¿cuánto mediría ese ángulo?
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más.
+a) Alrededor de una fuente circular de la costanera se colocan 5 canteros iguales que ocupan todo el círculo. ¿Qué ángulo central le corresponde a cada uno?
+____ 
+____ 
+____ 
+b) El triple de 23° 45′, ¿es mayor o menor que un ángulo recto?
+____ 
+____ 
+____ 
+Clase 5: Consecutivos, adyacentes y opuestos por el vértice
+Reconocer ángulos consecutivos, adyacentes y opuestos por el
+vértice, y usar sus propiedades para calcular amplitudes.
+Actividad 1. Las rectas se cortan en un punto. Sin usar el transportador, calculá la amplitud de β, γ y δ, y explicá qué propiedad usaste.
+🖼️ Dos rectas que se cortan; uno de los cuatro ángulos, α, mide 52°; los otros se llaman β, γ y δ (la figura está en el cuadernillo Word y en el sitio del curso)
+a) β
+____ 
+____ 
+b) γ
+____ 
+____ 
+c) δ
+____ 
+____ 
+Actividad 2. Test de comprensión. ¿Verdadero o falso? Justificá.
+a) Dos ángulos adyacentes siempre suman 180°.
+____ 
+____ 
+b) Dos ángulos opuestos por el vértice pueden medir 40° y 50°.
+____ 
+____ 
+c) Dos ángulos consecutivos siempre son adyacentes.
+____ 
+____ 
+d) Si un ángulo mide 90°, su adyacente también mide 90°.
+____ 
+____ 
+Actividad 3. Un ángulo mide 63° 25′. Calculá:
+a) la amplitud de su adyacente;
+____ 
+____ 
+____ 
+b) la amplitud de su opuesto por el vértice.
+____ 
+____ 
+____ 
+Actividad 4. Problema de ingenio. Tres rectas se cortan en un mismo punto y forman seis ángulos. Dos de ellos, consecutivos, miden 50° y 70°. Dibujá la situación y calculá cuánto miden los otros cuatro.
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 6: Complementarios y suplementarios
+Calcular el complemento y el suplemento de un ángulo, también en el sistema sexagesimal, y resolver problemas.
+Actividad 1. Completá la tabla.
+Ángulo
+	Complemento
+	Suplemento
+	30°
+
+45°
+
+72°
+
+58° 20′
+
+89° 59′
+
+15° 30′ 45″
+Actividad 2. Respondé y explicá.
+a) ¿Un ángulo obtuso puede tener complemento?
+____ 
+____ 
+b) ¿Qué ángulo es igual a su complemento?
+____ 
+____ 
+c) ¿Qué ángulo es igual a su suplemento?
+____ 
+____ 
+Actividad 3. Resolvé.
+a) Una rampa forma con el piso un ángulo de 12° 40′. ¿Qué ángulo forma con la pared vertical?
+____ 
+____ 
+____ 
+b) Una sombrilla clavada en la arena forma con el suelo un ángulo de 68° 15′ de un lado. ¿Qué ángulo forma con el suelo del otro lado?
+____ 
+____ 
+____ 
+Actividad 4. Desafío. El suplemento de un ángulo es el triple de su complemento. ¿Cuánto mide el ángulo? Probá con distintos valores.
+____ 
+____ 
+____ 
+____ 
+Clase 7: Ecuaciones con ángulos
+Plantear y resolver ecuaciones a partir de relaciones entre ángulos, y verificar las soluciones.
+Actividad 1. Planteá la ecuación, hallá x y calculá la amplitud de cada ángulo.
+🖼️ A · Opuestos por el vértice: Dos rectas que se cortan; dos ángulos opuestos por el vértice miden 3x + 10° y 2x + 25° (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · Adyacentes: Dos ángulos adyacentes que miden 2x + 20° y 4x + 40° (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 2. Planteá la ecuación y resolvé.
+a) Dos ángulos complementarios miden x + 15° y 2x.
+____ 
+____ 
+____ 
+____ 
+b) Dos ángulos suplementarios miden 3x y x + 40°.
+____ 
+____ 
+____ 
+____ 
+c) Dos ángulos opuestos por el vértice miden 5x − 20° y 3x + 30°.
+____ 
+____ 
+____ 
+____ 
+d) Tres ángulos consecutivos que forman un ángulo llano miden x, 2x y 3x.
+____ 
+____ 
+____ 
+____ 
+Actividad 3.
+Conexión con la Geografía. En la rosa de los vientos, el rumbo de un velero forma con el Norte un ángulo de 2x + 14° y con el Este, un ángulo de x + 10° (entre el Norte y el Este hay 90°). ¿Cuánto mide cada ángulo?
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. Un ángulo y su adyacente se diferencian en 40°. ¿Cuánto mide cada uno?
+____ 
+____ 
+____ 
+____ 
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026

@@ -1,12 +1,15 @@
 # Botito718 - configuración de Netlify
 [build]
+  # Solo se publica si cambió algo dentro de la carpeta de este sitio
+  # (cada publicación en producción consume créditos de Netlify).
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
   publish = "."
   functions = "netlify/functions"
 
 [functions]
   node_bundler = "esbuild"
 
-# Las herramientas y los PDF de origen no se publican como archivos del sitio
+# Las herramientas y el código de la función no se publican como archivos del sitio
 [[redirects]]
   from = "/herramientas/*"
   to = "/404"

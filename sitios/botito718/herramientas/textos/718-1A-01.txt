@@ -1,0 +1,539 @@
+CUADERNILLO DE ACTIVIDADES
+
+Los números de mi Patagonia
+
+Secuencia didáctica: sistema de numeración decimal y operaciones con números naturales
+
+  ---------------------------------------------------------------------------------------------
+  Escuela               Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+  --------------------- -----------------------------------------------------------------------
+  Espacio curricular    Matemática
+
+  Curso                 1.º año (1.º 1.ª)
+
+  Docente               Prof. y Mg. Hugo D. Karlau
+
+  Unidad del programa   Números naturales · Sistema de numeración · Multiplicación y división
+
+  Duración              8 clases (módulos de 80 minutos)
+  ---------------------------------------------------------------------------------------------
+
+Nombre y apellido: ______________________________ Fecha: ____________
+
+-   Resolvé cada actividad en el espacio que sigue a la consigna.
+
+-   Escribí los cálculos, no solo el resultado: así podemos ver cómo pensaste.
+
+-   Para leer números grandes, separá de a tres cifras desde la derecha.
+
+-   En las divisiones, comprobá siempre: divisor · cociente + resto = dividendo.
+
+-   Si te trabás, usá los simuladores del sitio del curso.
+
+Clase 1: El valor de cada cifra
+
+Reconocer el valor posicional de las cifras y descomponer números en forma aditiva y multiplicativa.
+
+Actividad 1. ¿Cuánto vale la cifra 7 en cada número? Escribí su valor posicional.
+
+a) 3.712
+
+______________________________________________________________________
+
+b) 47.105
+
+______________________________________________________________________
+
+c) 170.004
+
+______________________________________________________________________
+
+d) 7.250.000
+
+______________________________________________________________________
+
+e) 52.907
+
+______________________________________________________________________
+
+Actividad 2. Descomponé cada número de dos maneras: con sumas (aditiva) y con multiplicaciones por 1, 10, 100, 1.000… (multiplicativa).
+
+a) 4.506
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) 30.208
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+c) 615.040
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 3. ¿Qué número es? Escribilo con cifras.
+
+  []
+
+a) El número del tablero (cada ficha vale 1 en su columna).
+
+______________________________________________________________________
+
+b) 7 · 10.000 + 3 · 100 + 9 · 1
+
+______________________________________________________________________
+
+c) 2 · 1.000.000 + 5 · 1.000 + 6 · 10
+
+______________________________________________________________________
+
+d) 8 unidades de mil, 4 decenas y 2 unidades
+
+______________________________________________________________________
+
+e) 15 centenas
+
+______________________________________________________________________
+
+Actividad 4. Una vuelta más. El cuentakilómetros del micro que va de Rada Tilly a Comodoro marca 89.997 km. ¿Qué número marcará después de recorrer 5 km más? ¿Cuántas cifras cambiaron?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Clase 2: Números grandes de verdad
+
+Leer y escribir números grandes a partir de datos reales del Censo 2022.
+
+Actividad 1. Completá la tabla con los datos del Censo 2022 (INDEC).
+
+  -----------------------------------------------------------------------------------------
+  Lugar                    Población (con cifras)   Se lee…
+  ------------------------ ------------------------ ---------------------------------------
+  Argentina                46.044.703                
+
+  Chubut                                            seiscientos tres mil ciento veinte
+
+  Departamento Escalante   219.235                   
+
+  Departamento Rawson                               ciento cuarenta y ocho mil diecinueve
+
+  Departamento Mártires    757                       
+  -----------------------------------------------------------------------------------------
+
+Actividad 2. Escribí con cifras.
+
+a) tres millones quinientos mil
+
+______________________________________________________________________
+
+b) doce millones cuarenta mil ocho
+
+______________________________________________________________________
+
+c) novecientos mil noventa
+
+______________________________________________________________________
+
+d) un millón mil uno
+
+______________________________________________________________________
+
+Actividad 3. Respondé usando los datos de la tabla.
+
+a) ¿Cuántos habitantes más tiene el departamento Escalante que el departamento Rawson?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) ¿Cuántos habitantes de Chubut no viven en el departamento Escalante?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+c) ¿Cuántas cifras tiene la población de Argentina? ¿Qué cifra ocupa el lugar de las unidades de millón?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 4. Problema de ingenio. Con las tarjetas 0, 1, 3, 5, 8 y 9 (sin repetir ninguna) armá el mayor número posible y el menor número de seis cifras posible.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Clase 3: Ordenar y ubicar en la recta
+
+Comparar y ordenar números naturales, ubicarlos en la recta numérica e identificar anterior y siguiente.
+
+Actividad 1. Escribí <, > o =.
+
+a) 45.900 … 45.090
+
+______________________________________________________________________
+
+b) 1.000.000 … 999.999
+
+______________________________________________________________________
+
+c) 308.512 … 380.215
+
+______________________________________________________________________
+
+d) 6 · 10.000 + 4 … 60.004
+
+______________________________________________________________________
+
+Actividad 2. Ordená de menor a mayor: 57.302; 57.032; 75.230; 7.532; 57.320
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 3. En esta recta numérica, cada marca avanza de 100.000 en 100.000.
+
+  []
+
+a) ¿Qué números corresponden a los puntos a, b y c?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) ¿Dónde ubicarías el 650.000? Explicá.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 4. Escribí el anterior y el siguiente de cada número.
+
+  -----------------------------------------------------------------------
+  Anterior                Número                  Siguiente
+  ----------------------- ----------------------- -----------------------
+                          10.000                   
+
+                          299.999                  
+
+                          1.000.000                
+
+                          40.100                   
+  -----------------------------------------------------------------------
+
+Clase 4: La multiplicación y sus propiedades
+
+Usar las propiedades de la multiplicación como herramientas de cálculo mental y justificación.
+
+Actividad 1. Calculá mentalmente.
+
+a) 37 · 10
+
+______________________________________________________________________
+
+b) 52 · 100
+
+______________________________________________________________________
+
+c) 140 · 1.000
+
+______________________________________________________________________
+
+d) 25 · 4 · 7
+
+______________________________________________________________________
+
+e) 5 · 18 · 2
+
+______________________________________________________________________
+
+f) 0 · 3.457
+
+______________________________________________________________________
+
+Actividad 2. ¿Qué propiedad se usó en cada caso?
+
+a) 8 · 15 = 15 · 8
+
+______________________________________________________________________
+
+b) (6 · 5) · 4 = 6 · (5 · 4)
+
+______________________________________________________________________
+
+c) 7 · (10 + 3) = 7 · 10 + 7 · 3
+
+______________________________________________________________________
+
+d) 1 · 893 = 893
+
+______________________________________________________________________
+
+e) 9 · 0 = 0
+
+______________________________________________________________________
+
+Actividad 3. Usá la propiedad distributiva para calcular mentalmente. Escribí el paso intermedio.
+
+a) 6 · 102
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) 9 · 49
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+c) 12 · 25
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+d) 15 · 98
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 4. Resolvé los problemas.
+
+a) Un almacén de Rada Tilly recibe 24 cajas con 36 alfajores cada una. ¿Cuántos alfajores recibe?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) Una bicisenda de la costanera tiene 8 tramos de 125 m. ¿Cuántos metros mide en total?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Clase 5: La división y sus partes
+
+Identificar dividendo, divisor, cociente y resto, y comprobar divisiones con D = d · c + r.
+
+Actividad 1. Hacé cada división y completá la tabla. Comprobá que dividendo = divisor · cociente + resto.
+
+  []
+
+  --------------------------------------------------------------------------
+  Dividendo      Divisor        Cociente       Resto          Comprobación
+  -------------- -------------- -------------- -------------- --------------
+  157            6                                             
+
+  1.000          7                                             
+
+  2.345          15                                            
+
+  4.800          24                                            
+  --------------------------------------------------------------------------
+
+Actividad 2. Completá lo que falta.
+
+a) En una división, el divisor es 8, el cociente es 12 y el resto es 5. ¿Cuál es el dividendo?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) En una división, el dividendo es 250, el cociente es 31 y el resto es 2. ¿Cuál es el divisor?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+c) Si el divisor es 9, ¿qué restos son posibles?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 3. Resolvé y pensá qué significa el resto en cada problema.
+
+a) Viajan 138 estudiantes a Punta del Marqués en combis de 15 asientos. ¿Cuántas combis necesitan?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) Se reparten 500 figuritas entre 12 chicos, en partes iguales y lo máximo posible. ¿Cuántas recibe cada uno y cuántas sobran?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+c) Un rollo de 350 cm de cinta se corta en moños de 30 cm. ¿Cuántos moños completos salen?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 4. Problema de ingenio. ¿Cuál es el menor número natural que dividido por 5 da resto 3 y dividido por 4 da resto 1?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Clase 6: Problemas con las cuatro operaciones
+
+Resolver problemas de varios pasos con las cuatro operaciones e interpretar los resultados.
+
+Actividad 1. Leé, planteá los cálculos y respondé.
+
+a) Para la jornada en la playa de Rada Tilly, un curso compra 6 paquetes de pan de $2.350 cada uno y 4 botellas de jugo de $1.800. Pagan con $25.000. ¿Cuánto vuelto reciben?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) Una familia ahorra $45.000 por mes durante un año para comprar una bicicleta de $480.000. ¿Le alcanza? ¿Cuánto le falta o le sobra?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+c) Un micro hace 8 viajes por día entre Rada Tilly y Comodoro y lleva como máximo 42 pasajeros por viaje. ¿Cuántos pasajeros puede llevar como máximo de lunes a viernes?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 2. Inventá un problema que se resuelva con el cálculo 1.200 : 8 + 50. Después resolvelo.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 3. Se juntaron 2.400 tapitas para una campaña solidaria y se guardan en bolsas de 60. Las bolsas se reparten en partes iguales entre 5 cursos. ¿Cuántas bolsas recibe cada curso?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 4. Completá el ticket del almacén.
+
+  -------------------------------------------------------------------------
+  Producto          Precio por unidad   Cantidad          Total
+  ----------------- ------------------- ----------------- -----------------
+  Yerba (1 kg)      $4.200              3                  
+
+  Leche (1 l)       $1.350                                $8.100
+
+  Galletitas                            5                 $6.000
+
+  Total a pagar                                            
+  -------------------------------------------------------------------------
+
+Clase 7: Detectives y escape room
+
+Integrar los contenidos de la secuencia mediante el análisis de errores y la resolución de desafíos.
+
+Actividad 1. Detective de errores. Cada resolución tiene un error. Encontralo, explicá qué pasó y corregilo.
+
+a) Martina escribió «trescientos cinco mil veinte» como 305.200.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) Tomás resolvió 1.000 : 8 y obtuvo cociente 125 y resto 5.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+c) Juli calculó 9 · 48 = 9 · 40 + 8 = 368.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+d) Lucas dijo: «9.999 > 10.001 porque tiene más nueves».
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 2. Una bolsa de 1.000 caramelos se reparte en partes iguales entre los 28 estudiantes del curso, lo máximo posible.
+
+a) ¿Cuántos caramelos recibe cada uno? ¿Cuántos sobran?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+b) ¿Cuántos caramelos más habría que comprar, como mínimo, para que no sobre ninguno y todos reciban lo mismo?
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Actividad 3. Problema de ingenio. ¿Qué número soy? «Tengo 6 cifras. Mi cifra de las centenas de mil es el triple de 3. Tengo 0 decenas de mil. Mis unidades de mil son el resultado de 56 : 8. Mis centenas, decenas y unidades son 4, 5 y 0, en ese orden.» Escribime con cifras y con palabras.
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+______________________________________________________________________
+
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.

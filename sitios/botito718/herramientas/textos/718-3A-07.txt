@@ -1,0 +1,306 @@
+CUADERNILLO DE ACTIVIDADES
+Sombras en la costanera
+Secuencia didáctica: segmentos proporcionales y teorema de Thales
+Escuela
+	Escuela Provincial N.º 718 «Libertad» · Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Proporcionalidad · Teorema de Thales
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Antes de calcular, marcá con colores los segmentos correspondientes en la figura.
+* Escribí siempre la proporción que usás y después resolvela con la propiedad fundamental.
+* Revisá que las medidas estén en la misma unidad.
+* Controlá si el resultado es razonable: un segmento más largo en una transversal tiene que corresponderse con uno más largo en la otra.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: Razones entre segmentos
+Recuperar la razón y la proporción para aplicarlas a medidas de segmentos.
+Actividad 1. Calculá la razón entre los segmentos y expresala como fracción irreducible.
+a) AB = 6 cm y CD = 9 cm
+______________________________________________________________________
+______________________________________________________________________
+b) EF = 15 cm y GH = 10 cm
+______________________________________________________________________
+______________________________________________________________________
+c) MN = 2,4 cm y PQ = 3,6 cm
+______________________________________________________________________
+______________________________________________________________________
+d) RS = 50 cm y TU = 2 m
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Decidí si los segmentos a, b, c y d son proporcionales, es decir, si a/b = c/d. Usá la propiedad fundamental.
+a
+	b
+	c
+	d
+	¿Son proporcionales?
+	3 cm
+	4 cm
+	6 cm
+	8 cm
+	 
+	2 cm
+	5 cm
+	4 cm
+	9 cm
+	 
+	1,5 cm
+	2 cm
+	4,5 cm
+	6 cm
+	 
+	10 cm
+	4 cm
+	25 cm
+	10 cm
+	 
+	Actividad 3. Calculá la medida que falta para que se cumpla la proporción AB/CD = EF/GH.
+a) AB = 4 cm, CD = 10 cm, EF = 6 cm, GH = ?
+______________________________________________________________________
+______________________________________________________________________
+b) AB = 7 cm, CD = ?, EF = 21 cm, GH = 12 cm
+______________________________________________________________________
+______________________________________________________________________
+c) AB = 2,5 cm, CD = 5 cm, EF = ?, GH = 8 cm
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. El punto P está sobre el segmento AB, que mide 20 cm, de modo que AP/PB = 2/3. ¿Cuánto miden AP y PB?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: El teorema de Thales
+Explorar y enunciar el teorema de Thales con rectas paralelas cortadas por dos transversales.
+Actividad 1. En la figura, a ∥ b ∥ c. Con las medidas indicadas, calculá cada razón y escribila como fracción irreducible. ¿Qué observás?
+🖼️ Paralelas a, b y c cortadas por T y T′ con AB = 3 cm, BC = 6 cm, A′B′ = 4 cm y B′C′ = 8 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+a) AB/BC y A′B′/B′C′
+______________________________________________________________________
+______________________________________________________________________
+b) AB/A′B′ y BC/B′C′
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Mirá la figura (a ∥ b ∥ c) y escribí V (verdadero) o F (falso). Corregí las falsas.
+🖼️ Tres rectas paralelas a, b y c cortadas por las transversales T y T′ en los puntos A, B, C y A′, B′, C′ (la figura está en el cuadernillo Word y en el sitio del curso)
+a) AB/BC = A′B′/B′C′
+______________________________________________________________________
+b) AB/A′B′ = BC/B′C′
+______________________________________________________________________
+c) AB/BC = B′C′/A′B′
+______________________________________________________________________
+d) AC/AB = A′C′/A′B′
+______________________________________________________________________
+Actividad 3. Tres calles paralelas bajan hacia la playa y cortan a una avenida y a la costanera. Sobre la avenida, entre la primera y la segunda calle hay 120 m, y entre la segunda y la tercera, 180 m. Sobre la costanera, entre la primera y la segunda calle hay 100 m. ¿Cuántos metros hay entre la segunda y la tercera calle sobre la costanera?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más (el recíproco). Si los segmentos que determinan las rectas a, b y c sobre T y T′ son proporcionales, a, b y c son paralelas. Decidí si son paralelas.
+a) AB = 5 cm, BC = 7,5 cm, A′B′ = 4 cm, B′C′ = 6 cm
+______________________________________________________________________
+______________________________________________________________________
+b) AB = 6 cm, BC = 9 cm, A′B′ = 5 cm, B′C′ = 8 cm
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Calculamos segmentos con Thales
+Calcular segmentos desconocidos planteando proporciones, también con expresiones algebraicas.
+Actividad 1. En la figura, a ∥ b ∥ c. Calculá el segmento que falta en cada caso.
+🖼️ Rectas paralelas a, b y c cortadas por dos transversales; segmentos AB, BC, A′B′ y B′C′ señalados (la figura está en el cuadernillo Word y en el sitio del curso)
+a) AB = 6 cm, BC = 9 cm, A′B′ = 4 cm, B′C′ = x
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) AB = x, BC = 10 cm, A′B′ = 6 cm, B′C′ = 8 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) AB = 2,4 cm, BC = x, A′B′ = 3 cm, B′C′ = 5 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) AB = 15 cm, BC = 12 cm, A′B′ = x, B′C′ = 8 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Con a ∥ b ∥ c (misma figura), planteá la ecuación, hallá x y calculá los segmentos.
+a) AB = x, BC = x + 2, A′B′ = 6 cm, B′C′ = 9 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) AB = x + 1, BC = 8 cm, A′B′ = 3 cm, B′C′ = 4 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) AB = 2x, BC = 10 cm, A′B′ = x + 3, B′C′ = 6 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En un barrio nuevo de Rada Tilly, tres lotes tienen sus límites laterales paralelos. Los frentes sobre la calle 1 miden 12 m, 15 m y 18 m. Sobre la calle 2, los tres frentes juntos miden 60 m. ¿Cuánto mide el frente de cada lote sobre la calle 2?
+🖼️ Tres lotes con límites paralelos entre la calle 1 y la calle 2; frentes de 12 m, 15 m y 18 m sobre la calle 1 y 60 m en total sobre la calle 2 (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio. Con a ∥ b ∥ c se sabe que AC = 20 cm, A′B′ = 6 cm y B′C′ = 10 cm. ¿Cuánto miden AB y BC?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Triángulos en posición de Thales
+Reconocer triángulos en posición de Thales y calcular sus lados.
+Actividad 1. En el triángulo ABC, DE ∥ BC. Calculá lo que se pide.
+🖼️ Triángulo ABC con el segmento DE paralelo a BC; D sobre AB y E sobre AC (la figura está en el cuadernillo Word y en el sitio del curso)
+a) AD = 4 cm, DB = 6 cm, AE = 5 cm. Calculá EC.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) AD = 3 cm, AB = 9 cm, DE = 4 cm. Calculá BC.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) AE = 6 cm, AC = 10 cm, BC = 15 cm. Calculá DE.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) AD = x, DB = 4 cm, AE = 9 cm, EC = 6 cm. Calculá x.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. ¿DE es paralelo a BC? Justificá comparando las razones AD/AB y AE/AC.
+a) AD = 3 cm, AB = 7,5 cm, AE = 4 cm, AC = 10 cm
+______________________________________________________________________
+______________________________________________________________________
+b) AD = 4 cm, AB = 10 cm, AE = 5 cm, AC = 11 cm
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. La rampa de bajada a la playa mide 12 m de largo y sube 1,5 m. A 4 m del comienzo de la rampa (medidos sobre ella) se coloca un poste vertical hasta el suelo. ¿Qué altura tiene la rampa en ese punto?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. El triángulo ABC tiene AB = 6 cm, AC = 8 cm y BC = 10 cm. Se trazan segmentos DE ∥ BC en distintas posiciones. Completá la tabla.
+Triángulo
+	AD
+	AE
+	DE
+	ABC (grande)
+	6 cm
+	8 cm
+	10 cm
+	ADE (1)
+	3 cm
+	 
+	 
+	ADE (2)
+	4,5 cm
+	 
+	 
+	ADE (3)
+	 
+	2 cm
+	 
+	Clase 5: Dividir un segmento en partes iguales
+Dividir un segmento en partes iguales y en partes proporcionales con regla y compás, justificando con Thales.
+Actividad 1. Observá la construcción. ¿En cuántas partes se dividió AB? Si AB = 7 cm, ¿cuánto mide cada parte? ¿Por qué las partes son iguales?
+🖼️ Segmento AB dividido en 5 partes iguales con una semirrecta auxiliar y rectas paralelas (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Con regla y compás, dividí cada segmento en las partes indicadas. Después medí y anotá cuánto mide cada parte.
+a) Un segmento de 10 cm en 3 partes iguales.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un segmento de 9 cm en 4 partes iguales.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Un segmento de 8 cm en 6 partes iguales.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Dividí un segmento AB de 12 cm en tres partes proporcionales a 1, 2 y 3. Explicá cómo marcás la semirrecta auxiliar y calculá cada parte.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Una baranda de 15 m de la costanera se quiere pintar en tres tramos proporcionales a 2, 3 y 5. ¿Cuánto mide cada tramo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Alturas por sombras
+Calcular alturas inaccesibles a partir de sombras, reconociendo triángulos en posición de Thales.
+Actividad 1. A la misma hora, los rayos del sol son paralelos. Calculá la altura x del mástil de la figura.
+🖼️ Una persona de 1,6 m con sombra de 2 m y un mástil de altura x con sombra de 15 m (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Resolvé cada problema (todas las sombras se miden a la misma hora).
+a) Un poste de 3 m proyecta una sombra de 4 m y un árbol, una sombra de 10 m. ¿Cuánto mide el árbol?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Una varilla de 1 m proyecta una sombra de 0,8 m y un edificio, una sombra de 20 m. ¿Qué altura tiene el edificio?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En un mismo momento de la tarde, en la costanera, se registraron estas medidas. Completá la tabla.
+Objeto
+	Altura
+	Sombra
+	Varilla
+	1,5 m
+	2 m
+	Estudiante
+	1,8 m
+	 
+	Poste de luz
+	 
+	8 m
+	Árbol
+	9 m
+	 
+	Actividad 4. Conexión con la Historia. Tales esperó el momento del día en que su sombra midiera lo mismo que su altura. En ese momento, la sombra de la pirámide de Keops, medida desde el borde de la base, era de unos 31 m, y la mitad del lado de la base mide 115 m. ¿Qué altura calculó? ¿Por qué hay que sumar la mitad de la base?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Problemas con Thales
+Integrar lo aprendido en situaciones problemáticas y en el escape room del sitio.
+Actividad 1. Una escalera de 5 m está apoyada contra una pared y llega a 4 m de altura. Un peldaño está a 2 m del pie de la escalera (medidos sobre ella). ¿A qué altura del piso está ese peldaño?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Tres calles paralelas cortan a dos avenidas. Sobre la avenida 1 los tramos miden 80 m y 120 m. Sobre la avenida 2, la distancia total entre la primera y la tercera calle es 250 m. ¿Cuánto mide cada tramo sobre la avenida 2?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un poste de x m proyecta una sombra de (x + 2) m. En el mismo momento, una varilla de 1,5 m proyecta una sombra de 2 m. Planteá la ecuación y hallá la altura del poste y su sombra.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Detective de errores. Con a ∥ b ∥ c, AB = 4 cm, BC = 6 cm, A′B′ = x y B′C′ = 9 cm. Lu escribió 4/x = 9/6 y obtuvo x = 8/3 cm. ¿Cuál fue el error? Resolvé correctamente.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

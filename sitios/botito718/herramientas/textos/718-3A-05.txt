@@ -1,0 +1,306 @@
+CUADERNILLO DE ACTIVIDADES
+Rada Tilly a escala
+Secuencia didáctica: razones, proporciones, proporcionalidad directa, escalas y reparto proporcional
+Escuela
+	Escuela Provincial N.º 718 «Libertad» · Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Proporcionalidad · Proporcionalidad directa
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Antes de usar la regla de tres, preguntate: ¿las magnitudes son directamente proporcionales?
+* Escribí siempre las unidades (kg, km, cm, $) y controlá si el resultado es razonable.
+* En las escalas, pasá las dos medidas a la misma unidad antes de comparar.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: Razones: comparar con un cociente
+Comprender la razón como cociente entre dos cantidades y usarla para comparar.
+Actividad 1. Escribí cada razón como fracción irreducible y explicá qué significa.
+a) En un curso hay 12 chicas y 18 varones. Razón entre chicas y varones.
+______________________________________________________________________
+______________________________________________________________________
+b) Una receta lleva 450 g de harina y 250 g de azúcar. Razón entre harina y azúcar.
+______________________________________________________________________
+______________________________________________________________________
+c) De 60 estudiantes encuestados, 45 van caminando a la escuela. Razón entre los que van caminando y el total.
+______________________________________________________________________
+______________________________________________________________________
+d) Un ciclista recorre 36 km en 2 horas por la ruta 3. Razón entre la distancia y el tiempo.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Usá razones para comparar y respondé.
+a) Jarra A: 2 vasos de concentrado y 5 de agua. Jarra B: 3 vasos de concentrado y 8 de agua. ¿Cuál tiene el gusto más fuerte?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) El auto de Lucía recorre 150 km con 12 L de nafta y el de Martín, 210 km con 16 L. ¿Cuál rinde más?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Una vuelta más. En una plaza de Rada Tilly hay 24 árboles entre pinos y tamariscos, y la razón entre pinos y tamariscos es 5/3. ¿Cuántos árboles hay de cada especie?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Proporciones y su propiedad fundamental
+Reconocer proporciones, aplicar la propiedad fundamental y calcular un término desconocido.
+Actividad 1. ¿Forman proporción? Justificá con la propiedad fundamental.
+a) 4/6 y 10/15
+______________________________________________________________________
+______________________________________________________________________
+b) 3/8 y 9/20
+______________________________________________________________________
+______________________________________________________________________
+c) 1,5/2 y 6/8
+______________________________________________________________________
+______________________________________________________________________
+d) 7/5 y 21/16
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá el valor de x en cada proporción y verificá.
+a) x/12 = 5/4
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 7/x = 21/9
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 2,4/3 = x/5
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) (x + 2)/6 = 5/3
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+e) x/(x + 4) = 3/5
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Planteá una proporción y resolvé.
+Con 500 g de harina salen 20 tortas fritas. ¿Cuánta harina se necesita para 32 tortas fritas?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio. Escribí cuatro proporciones distintas usando una vez cada uno de los números 2, 3, 8 y 12.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Magnitudes directamente proporcionales
+Reconocer magnitudes directamente proporcionales en tablas y enunciados, y calcular e interpretar la constante.
+Actividad 1. El kilo de tomates cuesta $2 400. Completá la tabla y respondé.
+Tomates (kg)
+	Precio ($)
+	1/2
+	 
+	1
+	2 400
+	1,5
+	 
+	2
+	 
+	 
+	6 000
+	4
+	 
+	¿Cuál es la constante de proporcionalidad? ¿Qué significa en esta situación?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. ¿Son magnitudes directamente proporcionales? Respondé sí o no y justificá.
+a) La cantidad de litros de nafta que se cargan y el precio que se paga.
+______________________________________________________________________
+______________________________________________________________________
+b) La edad de una persona y su altura.
+______________________________________________________________________
+______________________________________________________________________
+c) El lado de un cuadrado y su perímetro.
+______________________________________________________________________
+______________________________________________________________________
+d) El lado de un cuadrado y su área.
+______________________________________________________________________
+______________________________________________________________________
+e) Las horas de alquiler de una bicicleta que cuesta $1 500 fijos más $700 por hora, y el precio total.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Decidí si cada tabla es de proporcionalidad directa. Si lo es, escribí la constante y la fórmula y = k · x.
+a) x: 2; 5; 8 → y: 3; 7,5; 12
+______________________________________________________________________
+______________________________________________________________________
+b) x: 3; 6; 9 → y: 5; 10; 16
+______________________________________________________________________
+______________________________________________________________________
+c) x: 4; 10; 14 → y: 1; 2,5; 3,5
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: El gráfico: una semirrecta por el origen
+Representar e interpretar gráficos de proporcionalidad directa.
+Actividad 1. El gráfico muestra la distancia que recorre Juli en bici por la costanera, a velocidad constante. Observalo y respondé.
+🖼️ Gráfico de distancia (km) en función del tiempo (min): puntos (4; 1), (8; 2), (12; 3) y (20; 5) sobre una semirrecta que parte del origen (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Qué distancia recorre en 12 minutos?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto tarda en recorrer 5 km?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es la constante de proporcionalidad? ¿Qué significa?
+______________________________________________________________________
+______________________________________________________________________
+d) Escribí la fórmula que relaciona la distancia y con el tiempo x.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Representá en un sistema de ejes cartesianos la tabla de los tomates de la clase 3. ¿Qué forma tiene el gráfico? ¿Pasa por el origen? ¿Tiene sentido unir los puntos?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿Cuál de estos gráficos representa una proporcionalidad directa? Justificá en cada caso.
+🖼️ Gráfico A: Semirrecta que parte del origen (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico B: Recta que corta al eje y en 2, no pasa por el origen (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico C: Curva que pasa por el origen (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. El punto (5; 8) pertenece al gráfico de una proporcionalidad directa. Calculá la constante, escribí la fórmula y encontrá otros dos puntos del gráfico.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Regla de tres simple directa
+Resolver problemas de proporcionalidad directa con regla de tres simple y con la constante, usando números racionales.
+Actividad 1. Resolvé con regla de tres simple directa o con la constante.
+a) Con 8 L de nafta un auto recorre 100 km. ¿Cuántos kilómetros recorre con 26 L?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Una impresora imprime 45 páginas en 3 minutos. ¿Cuánto tarda en imprimir 120 páginas?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Si 2,5 kg de yerba cuestan $18 500, ¿cuánto cuestan 4 kg?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Si 3/4 kg de queso cuestan $9 000, ¿cuánto cuesta 1 1/2 kg?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Conexión con la Geografía. En el mar se usa la milla náutica: 1 milla náutica = 1,852 km.
+a) Un barco pesquero sale del puerto de Comodoro Rivadavia y navega 25 millas náuticas. ¿Cuántos kilómetros recorre?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿A cuántas millas náuticas equivalen 74,08 km?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Supongamos que un aerogenerador produce 2 400 kWh de energía en 3 horas con viento constante.
+a) ¿Cuánta energía produce en 7,5 horas con el mismo viento?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y en un día completo (24 horas)?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Con 3 latas de pintura se pintan 45 m² de pared. ¿Alcanzan 5 latas para pintar las dos caras de una pared de 8 m de largo y 2,5 m de alto? ¿Cuántas latas hacen falta?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Escalas: planos, mapas y maquetas
+Interpretar y calcular escalas numéricas de reducción y de ampliación.
+Actividad 1. La escala del plano del paseo costero es 1 : 5 000. Completá la tabla.
+En el plano (cm)
+	En la realidad (m)
+	1
+	 
+	4
+	 
+	 
+	350
+	12,5
+	 
+	 
+	1 000
+	______________________________________________________________________
+Actividad 2. En un mapa de escala 1 : 200 000, la distancia en línea recta entre Rada Tilly y el centro de Comodoro Rivadavia mide 6 cm.
+a) ¿Cuál es la distancia real en kilómetros?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) En ese mismo mapa, ¿cuántos centímetros ocupa un tramo real de 30 km?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Calculá la escala en cada caso.
+a) Una maqueta del faro mide 15 cm y el faro real mide 30 m.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un camino de 2 km aparece en un plano con 8 cm.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Un insecto de 4 mm aparece en una foto ampliada con 6 cm.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. El plano de una plaza está dibujado en escala 1 : 500 y tiene las medidas que se indican.
+🖼️ Rectángulo que representa una plaza en el plano: 8 cm de largo y 5 cm de ancho, escala 1 : 500 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuáles son las medidas reales de la plaza?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es el área real de la plaza?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿El área real es 500 veces el área del plano? Justificá.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Reparto proporcional e integración
+Repartir cantidades en partes directamente proporcionales e integrar lo trabajado en la secuencia.
+Actividad 1. Repartí en partes directamente proporcionales y verificá que la suma dé el total.
+a) $36 000 en partes proporcionales a 2 y 7.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 180 en partes proporcionales a 3, 4 y 5.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) $52 500 en partes proporcionales a 1,5; 2 y 3,5.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Para el puesto de la feria, tres compañeros aportaron $12 000, $18 000 y $30 000 para los materiales. La ganancia fue de $150 000. ¿Cuánto le corresponde a cada uno si la reparten en forma proporcional a lo que aportó?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. La escuela recibe 280 libros para repartir entre tres cursos de 32, 28 y 20 estudiantes, en forma proporcional a la cantidad de estudiantes. ¿Cuántos libros recibe cada curso?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio. Una cantidad se repartió en partes proporcionales a 2, 3 y un número desconocido. Las partes fueron 40, 60 y 100. ¿Cuál es el número desconocido? ¿Qué cantidad se repartió?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

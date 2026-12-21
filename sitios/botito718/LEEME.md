@@ -1,49 +1,37 @@
-# Botito718
+# Botito718 · Asistente de Matemática e Inglés de la Escuela N° 718
 
-Tu asistente para aprender Matemática e Inglés paso a paso. Asistente educativo para estudiantes de 1.º y 3.º año de la Escuela Provincial N.º 718 "Libertad" de Rada Tilly.
-
-Proyecto: Prof. y Mg. Hugo D. Karlau y Mg. Lorena R. D'Andrea.
+Asistente con IA para 1ro 1ra, 3ro 1ra y 3ro 2da de la Escuela Provincial N° 718 "Libertad" de Rada Tilly.
+Proyecto: Prof. y Mg. Hugo D. Karlau y Mg. Lorena R. D'Andrea. Reemplaza al GPT de ChatGPT.
 Sitio: https://botito718.netlify.app
 
-Reemplaza al GPT personalizado de ChatGPT (los GPT se retiran). Funciona con la API de Claude (Anthropic), que permite productos educativos para menores con resguardos. La API de Gemini no se usa porque sus condiciones prohíben sitios dirigidos a menores de 18 años.
+## Qué hace (misma lógica que Albus Bot)
 
-## Qué tiene
+- El estudiante marca el aviso de uso, elige su curso y la materia, y trabaja con botones: EXPLICAME, DAME UNA PISTA, PASO A PASO, PRACTIQUEMOS, CORREGÍ MI ACTIVIDAD, PREPARAME PARA LA EVALUACIÓN, DESAFÍO, DESAFÍO BILINGÜE, ¿EN QUÉ MATERIAL ESTÁ? y NO ENTENDÍ.
+- **Hablar con Botito:** modo voz con Botito animado, ecualizador y selectores de velocidad y de voz. En Inglés se puede hablar en español o en inglés, y las palabras en inglés se leen con voz inglesa.
+- **Material por año y materia:** cada estudiante recibe solo fragmentos de su año y de la materia elegida.
+- Foto del ejercicio, respuestas en tiempo real, fórmulas como en los libros, botón "Reportar esta respuesta" (Netlify > Forms > reporte), página de uso responsable. No se guardan conversaciones.
 
-- Chat con las instrucciones originales de Botito718 y las 10 frases de inicio.
-- Respuestas en tiempo real, con fórmulas como en los libros (fracciones apiladas, raíces con barra completa).
-- Foto del ejercicio desde el celular (se achica antes de enviarse).
-- Base de conocimiento: los 16 cuadernillos de Matemática de 1.º y 3.º año de la 718 (y los PDF que se agreguen). En cada consulta se envían solo los fragmentos relacionados.
-- Resguardos para menores: aviso permanente de que es una IA, ingreso con confirmación de edad (13 años o más) y autorización adulta, código del curso, reglas de cuidado, botón "Reportar" en cada respuesta, página de uso responsable y privacidad, límite de 20 consultas por minuto por dispositivo. No se guardan conversaciones.
+## Fuentes cargadas (21/12/2026)
 
-## Archivos
+- Matemática 1° año: 12 cuadernillos del estudiante (718-1A-01 a 12, versión revisada cuando existe) y 3 de las secuencias de octubre.
+- Matemática 3° año: 10 cuadernillos (718-3A-01 a 10) y 4 de las secuencias de octubre.
+- Inglés: **todavía sin cuadernillos**; Botito ayuda de forma general y lo aclara.
+- No se cargan secuencias docentes ni evaluaciones.
 
-```
-index.html                               página del asistente
-img/escudo718.png                        escudo de la escuela
-vendor/katex/                            fórmulas matemáticas
-netlify/functions/chat/chat.mjs          función segura que consulta a Claude
-netlify/functions/chat/buscador.mjs      elige los fragmentos relevantes
-netlify/functions/chat/base.mjs          base de conocimiento (generada)
-netlify/functions/chat/instrucciones.mjs instrucciones (generadas)
-herramientas/instrucciones_botito718.md  instrucciones de Botito718 (editables)
-herramientas/cuadernillos_718.json       fragmentos de los cuadernillos
-herramientas/pdfs/                       carpeta para PDF nuevos
-herramientas/construir_base.py           regenera instrucciones y base
-netlify.toml                             configuración de Netlify
-```
+## Inteligencia artificial
 
-## Configuración en Netlify (una sola vez)
+Usa Claude (Anthropic) a través de AI Gateway de Netlify: no hace falta clave propia, descuenta créditos del plan. Variables opcionales:
 
-En **Project configuration > Environment variables**:
+- `ANTHROPIC_API_KEY`: clave propia de Anthropic (reemplaza a la de Netlify).
+- `ANTHROPIC_MODEL`: por defecto `claude-haiku-5-5`.
+- `CODIGO_CURSO`: si se carga, la página pide ese código para entrar.
 
-- `ANTHROPIC_API_KEY`: clave creada en https://console.anthropic.com (obligatoria). Conviene fijar un tope de gasto mensual en la consola.
-- `CODIGO_CURSO`: código que se comparte con los cursos, por ejemplo `libertad718` (recomendado; sin código, entra cualquiera con el enlace). No distingue mayúsculas.
-- `ANTHROPIC_MODEL`: opcional, por defecto `claude-haiku-5-5`.
-
-Después de cargar o cambiar una variable hay que volver a publicar (**Deploys > Trigger deploy**).
+No usa Gemini porque sus condiciones no permiten sitios dirigidos a menores de 18 años. Límite: 20 consultas por minuto por conexión (varios equipos en la misma red de la escuela pueden compartir ese límite).
 
 ## Actualizar
 
-- **Instrucciones:** editar `herramientas/instrucciones_botito718.md` y correr `python3 herramientas/construir_base.py`.
-- **PDF nuevos:** copiarlos en `herramientas/pdfs/`, correr `pip install pypdf` y `python3 herramientas/construir_base.py`. Los PDF escaneados (sin texto) se omiten.
-- **Reportes de estudiantes:** Netlify > proyecto botito718 > **Forms > reporte**.
+- **Instrucciones:** editar `netlify/functions/chat/instrucciones/botito.md` y correr `python3 herramientas/construir_base.py`.
+- **Cuadernillo nuevo:** guardar el texto en `herramientas/textos/`, sumar una línea en `indice.tsv` (`archivo<TAB>título<TAB>1 o 3<TAB>matematica o ingles`) y correr el script. Al cargar los de Inglés, sacar de `botito.md` la frase "Todavía no hay cuadernillos de Inglés cargados".
+- **Cursos:** la lista está en `index.html` (botones `data-curso`) y en `chat.mjs` (`CURSOS`).
+
+La dirección del sitio no cambia, así que los QR y enlaces siguen funcionando.

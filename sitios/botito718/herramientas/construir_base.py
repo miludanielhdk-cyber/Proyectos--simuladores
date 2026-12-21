@@ -1,124 +1,91 @@
 #!/usr/bin/env python3
 # ============================================================
-#  Botito718 - Generador de la base de conocimiento
-#  Prof. y Mg. Hugo D. Karlau
+#  Botito718 - Arma la base de conocimiento y las instrucciones
 #
-#  Qué hace:
-#   1. Lee las instrucciones (instrucciones_botito718.md).
-#   2. Lee los fragmentos de los cuadernillos ya cargados
-#      (cuadernillos_718.json).
-#   3. Extrae el texto de todos los PDF que estén en la carpeta
-#      herramientas/pdfs/ y los divide en fragmentos.
-#   4. Escribe dos módulos que usa la función de Netlify:
-#        netlify/functions/chat/instrucciones.mjs
-#        netlify/functions/chat/base.mjs
+#  Uso (desde la carpeta del sitio):
+#      python3 herramientas/construir_base.py
 #
-#  Uso (desde la carpeta botito718):
-#     pip install pypdf
-#     python3 herramientas/construir_base.py
-#
-#  Después: guardar los cambios en GitHub (o volver a publicar).
+#  Lee:
+#    herramientas/textos/indice.tsv   archivo <TAB> título <TAB> año (1 o 3) <TAB> materia (matematica o ingles)
+#    herramientas/textos/*.txt        texto de cada cuadernillo
+#    netlify/functions/chat/instrucciones/botito.md
+#  Genera:
+#    netlify/functions/chat/base_conocimiento.mjs
+#    netlify/functions/chat/instrucciones.mjs
 # ============================================================
-
 import json
 import re
-import sys
 from pathlib import Path
 
-AQUI = Path(__file__).resolve().parent             # carpeta herramientas/
-RAIZ = AQUI.parent                                  # carpeta botito718/
-SALIDA = RAIZ / "netlify" / "functions" / "chat"
-
-TAM_FRAGMENTO = 1800      # caracteres aproximados por fragmento
-MAX_PAGINAS = 600         # tope de páginas por PDF (los libros muy largos se recortan)
+RAIZ = Path(__file__).resolve().parent.parent
+TEXTOS = RAIZ / "herramientas" / "textos"
+FUNC = RAIZ / "netlify" / "functions" / "chat"
 
 
-def limpiar(texto: str) -> str:
-    """Quita espacios repetidos y líneas vacías de más."""
-    texto = texto.replace("\x00", " ")
-    texto = re.sub(r"[ \t]+", " ", texto)
-    texto = re.sub(r"\n{3,}", "\n\n", texto)
-    return texto.strip()
+def limpiar(t):
+    """Quita marcas que no aportan al contenido y normaliza la escritura."""
+    t = t.replace("\ufeff", "").replace("\f", "\n")
+    t = re.sub(r"📄 Para imprimir, usá el Word[^\n]*", "", t)       # aviso técnico del Google Doc
+    t = re.sub(r"\(la figura está en el cuadernillo[^)]*\)", "(ver la figura en el cuadernillo)", t)
+    t = re.sub(r"(?m)^[^\n]*Material diseñado con inteligencia artificial[^\n]*$", "", t)
+    t = re.sub(r"(?m)^Nombre y apellido:[^\n]*$", "", t)
+    t = re.sub(r"(?m)^[\s\-+=|]*-{4,}[\s\-+=|]*$", "", t)           # bordes de tablas
+    t = re.sub(r"_{4,}[_ \t]*", "____ ", t)                          # renglones para completar
+    t = re.sub(r"(?:____ \s*){2,}", "____ \n", t)                    # varios renglones seguidos
+    t = t.replace("«", '"').replace("»", '"').replace(" — ", " - ")
+    t = re.sub(r"N\.º", "N°", t)
+    t = re.sub(r"(\d)\.º", r"\1°", t)
+    t = re.sub(r"(\d)\.ª", r"\1ª", t)
+    t = re.sub(r"[ \t\xa0]{2,}", "  ", t)
+    return re.sub(r"\n\s*\n+", "\n", t).strip()
 
 
-def fragmentar(texto: str, tam: int = TAM_FRAGMENTO):
-    """Divide un texto largo en fragmentos, cortando en párrafos."""
-    parrafos = [p.strip() for p in texto.split("\n\n") if p.strip()]
-    actual, lista = "", []
-    for p in parrafos:
-        if len(actual) + len(p) + 2 > tam and actual:
-            lista.append(actual)
-            actual = ""
-        # un párrafo enorme se corta en pedazos
-        while len(p) > tam:
-            lista.append(p[:tam])
-            p = p[tam:]
-        actual = (actual + "\n\n" + p) if actual else p
-    if actual:
-        lista.append(actual)
-    return lista
+def fragmentar(texto, tam=1600, solape=150):
+    """Corta en fragmentos de unos 1600 caracteres, respetando párrafos.
+    Cada fragmento recuerda la clase a la que pertenece, para poder citarla."""
+    partes, actual, clase, clase_inicio = [], "", "", ""
 
+    def cerrar():
+        if actual.strip():
+            pre = f"[{clase_inicio}]\n" if clase_inicio and not actual.startswith(clase_inicio) else ""
+            partes.append(pre + actual)
 
-def leer_pdf(ruta: Path):
-    """Devuelve el texto de un PDF, con la marca de página."""
-    try:
-        from pypdf import PdfReader
-    except ImportError:
-        sys.exit("Falta instalar pypdf: pip install pypdf")
-    lector = PdfReader(str(ruta))
-    partes = []
-    for n, pagina in enumerate(lector.pages[:MAX_PAGINAS], start=1):
-        try:
-            t = pagina.extract_text() or ""
-        except Exception:
-            t = ""
-        t = limpiar(t)
-        if len(t) > 40:                        # se saltean páginas casi vacías
-            partes.append(f"[pág. {n}]\n{t}")
-    return "\n\n".join(partes)
-
-
-def materia_de(nombre: str) -> str:
-    """Etiqueta simple para el buscador según el nombre del archivo."""
-    n = nombre.lower()
-    if any(p in n for p in ("ingl", "english", "booklet", "teens")):
-        return "ingles english"
-    return "matematica"
-
-
-def main():
-    # 1) Instrucciones
-    instrucciones = (AQUI / "instrucciones_botito718.md").read_text(encoding="utf-8")
-
-    # 2) Cuadernillos ya cargados
-    base = json.loads((AQUI / "cuadernillos_718.json").read_text(encoding="utf-8"))
-    print(f"Cuadernillos ya cargados: {len(base)} fragmentos")
-
-    # 3) PDFs nuevos
-    pdfs = sorted((AQUI / "pdfs").glob("*.pdf"))
-    for pdf in pdfs:
-        texto = leer_pdf(pdf)
-        if not texto:
-            print(f"  ATENCIÓN: {pdf.name} no tiene texto extraíble (¿es un escaneo?). Se omite.")
+    for par in texto.split("\n"):
+        par = par.strip()
+        if not par:
             continue
-        frs = fragmentar(texto)
-        for f in frs:
-            base.append({"fuente": pdf.stem, "texto": f, "etiquetas": materia_de(pdf.name)})
-        print(f"  {pdf.name}: {len(frs)} fragmentos")
-
-    # 4) Módulos para la función
-    SALIDA.mkdir(parents=True, exist_ok=True)
-    (SALIDA / "instrucciones.mjs").write_text(
-        "// Generado por herramientas/construir_base.py - no editar a mano.\n"
-        "export default " + json.dumps(instrucciones, ensure_ascii=False) + ";\n",
-        encoding="utf-8")
-    (SALIDA / "base.mjs").write_text(
-        "// Generado por herramientas/construir_base.py - no editar a mano.\n"
-        "export default " + json.dumps(base, ensure_ascii=False) + ";\n",
-        encoding="utf-8")
-    total = sum(len(f["texto"]) for f in base)
-    print(f"Listo: {len(base)} fragmentos ({total // 1000} mil caracteres).")
+        nueva = re.match(r"Clase \d+\s*[:·]", par)
+        if (nueva and len(actual) > tam // 2) or (len(actual) + len(par) + 1 > tam and actual):
+            cerrar()
+            actual = "" if nueva else actual[-solape:]
+            clase_inicio = "" if nueva else clase
+        if nueva:
+            clase = par
+        actual = (actual + "\n" + par) if actual else par
+    cerrar()
+    return partes
 
 
-if __name__ == "__main__":
-    main()
+fragmentos = []
+for linea in (TEXTOS / "indice.tsv").read_text(encoding="utf-8").splitlines():
+    if not linea.strip():
+        continue
+    archivo, titulo, anio, materia = [c.strip() for c in linea.split("\t")]
+    # Control: cada material tiene que tener su año y su materia (el buscador filtra por ambos)
+    if anio not in ("1", "3") or materia not in ("matematica", "ingles"):
+        raise SystemExit(f"Revisá el año o la materia de {archivo} en indice.tsv")
+    texto = limpiar((TEXTOS / archivo).read_text(encoding="utf-8", errors="ignore"))
+    for p in fragmentar(texto):
+        fragmentos.append({"anio": anio, "materia": materia, "fuente": f"Cuadernillo {titulo}", "texto": p})
+
+AVISO = "// Archivo generado por herramientas/construir_base.py: no editar a mano.\n"
+(FUNC / "base_conocimiento.mjs").write_text(
+    AVISO + "export default " + json.dumps(fragmentos, ensure_ascii=False) + ";\n", encoding="utf-8")
+instrucciones = (FUNC / "instrucciones" / "botito.md").read_text(encoding="utf-8").strip()
+(FUNC / "instrucciones.mjs").write_text(
+    AVISO + "export default " + json.dumps(instrucciones, ensure_ascii=False) + ";\n", encoding="utf-8")
+
+for a in ("1", "3"):
+    for m in ("matematica", "ingles"):
+        s = [f for f in fragmentos if f["anio"] == a and f["materia"] == m]
+        print(f"{a}° año, {m}: {len(s)} fragmentos de {len(set(f['fuente'] for f in s))} materiales")

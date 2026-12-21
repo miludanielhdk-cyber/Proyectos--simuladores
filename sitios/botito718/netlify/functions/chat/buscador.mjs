@@ -3,7 +3,7 @@
 //  Elige los fragmentos de la base de conocimiento más parecidos a la
 //  consulta, para enviar al modelo solo lo necesario.
 // ============================================================
-import BASE from "./base.mjs";
+import BASE from "./base_conocimiento.mjs";
 
 // Palabras muy comunes que no ayudan a buscar
 const VACIAS = new Set(("que como para por con una uno unos unas los las del al de la el en y o u a se su sus es son " +
@@ -55,14 +55,17 @@ const PROM = DOCS.reduce((s, d) => s + d.largo, 0) / N;
 /**
  * Devuelve los fragmentos más relevantes para la consulta.
  * @param {string} consulta
- * @param {{k?: number, maxCaracteres?: number, minimo?: number}} op
+ * @param {{k?: number, maxCaracteres?: number, minimo?: number, anio: string, materia: string}} op
+ *   Solo se buscan fragmentos del año y de la materia elegidos: un estudiante
+ *   de 1° nunca recibe material de 3°, y viceversa.
  */
-export function buscar(consulta, { k = 4, maxCaracteres = 6000, minimo = 2.5 } = {}) {
+export function buscar(consulta, { k = 4, maxCaracteres = 6000, minimo = 2.5, anio, materia } = {}) {
   const q = tokens(expandir(consulta));
   if (!q.length) return [];
   const k1 = 1.4, b = 0.75;
   const puntajes = [];
   for (const d of DOCS) {
+    if (d.f.anio !== anio || d.f.materia !== materia) continue;
     let s = 0;
     for (const t of q) {
       const n = d.tf.get(t);

@@ -1,0 +1,410 @@
+CUADERNILLO DE ACTIVIDADES
+Mensajes en clave
+Del lenguaje coloquial al simbólico: ecuaciones con propiedad distributiva, potencias y raíces
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	1.º cuatrimestre · Ecuaciones · Lenguaje coloquial y simbólico
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ____ Fecha: ____ 
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Leé despacio: una coma o la palabra «suma» pueden cambiar dónde va el paréntesis.
+* Escribí todos los pasos, no solo el resultado.
+* Verificá siempre la solución reemplazando x en la ecuación original.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: Un diccionario de dos lenguajes
+Traducir entre el lenguaje coloquial y el simbólico, y reconocer el papel de los paréntesis, las potencias y las raíces.
+Actividad 1. Escribí en lenguaje simbólico. Llamá x al número.
+a) El doble de un número, aumentado en 5
+____ 
+b) El doble de la suma entre un número y 5
+____ 
+c) El cuadrado de un número
+____ 
+d) El cubo de un número, disminuido en 4
+____ 
+e) La raíz cuadrada de un número
+____ 
+f) El triple del anterior de un número
+____ 
+g) La mitad de un número, aumentada en 8
+____ 
+Actividad 2. Escribí en lenguaje coloquial.
+a) 3x − 7
+____ 
+____ 
+b) 4 · (x + 2)
+____ 
+____ 
+c) x² + 10
+____ 
+____ 
+d) (x + 1)²
+____ 
+____ 
+e) √x − 3
+____ 
+____ 
+Actividad 3. ¿Es lo mismo? Calculá el valor de cada expresión para x = 4 y completá la
+tabla.
+Expresión A
+	Valor de A
+	Expresión B
+	Valor de B
+	¿Dan lo mismo?
+	2x + 3
+
+2 · (x + 3)
+
+x² + 1
+
+(x + 1)²
+
+3 · (x + 2)
+
+3x + 6
+
+2 · x²
+
+(2x)²
+¿En qué fila dieron lo mismo? ¿Por qué creés que pasa?
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. Lucía dice que «el cuadrado de la suma entre 3 y 5» es lo mismo que «la suma de los cuadrados de 3 y 5». ¿Tiene razón? Calculá las dos expresiones.
+____ 
+____ 
+____ 
+____ 
+Clase 2: Pasaje de términos con sentido
+Resolver ecuaciones de varios pasos agrupando términos semejantes y justificando el pasaje de términos con la propiedad uniforme.
+Actividad 1. Resolvé y verificá.
+a) 3x + 2x = 45
+____ 
+____ 
+____ 
+____ 
+b) 4x + 3x − 8 = 41
+____ 
+____ 
+____ 
+____ 
+c) x : 2 + 7 = 15
+____ 
+____ 
+____ 
+____ 
+d) 6x − 2x + 5 = 37
+____ 
+____ 
+____ 
+____ 
+e) 5x + 12 = 2x + 39
+____ 
+____ 
+____ 
+____ 
+f) 30 − x = 18
+____ 
+____ 
+____ 
+____ 
+Actividad 2. Encontrá el error. Tomi resolvió así: 4x + 6 = 30 → 4x = 30 + 6 → 4x = 36 → x = 9. ¿Dónde se equivocó? Resolvé bien la ecuación y verificá.
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Planteá la ecuación, resolvé y respondé con una oración.
+Para la búsqueda del tesoro, el grupo de Joaco juntó caracoles en la playa. El sábado juntó el triple que el viernes y el domingo, 12 más que el viernes. En total juntó 72 caracoles. ¿Cuántos juntó cada día?
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 3: La propiedad distributiva al rescate
+Dar sentido a la propiedad distributiva con el área de rectángulos y aplicarla para resolver ecuaciones con paréntesis.
+Actividad 1. Aplicá la propiedad distributiva (no hace falta resolver).
+a) 5 · (x + 3)
+____ 
+b) 4 · (x − 2)
+____ 
+c) 2 · (3x + 1)
+____ 
+d) 6 · (2x − 5)
+____ 
+Actividad 2. El rectángulo tiene 3 cm de alto y x + 4
+cm de largo. Su área es de 36 cm².
+🖼️ Rectángulo de 3 cm de alto dividido en dos partes: una de x cm de largo (área 3 · x) y otra de 4 cm de largo (área 3 · 4) (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Escribí el área del rectángulo de dos formas distintas.
+____ 
+____ 
+____ 
+b) Planteá la ecuación y calculá x. ¿Cuánto mide el largo del rectángulo?
+____ 
+____ 
+____ 
+Actividad 3. Resolvé aplicando la propiedad distributiva y verificá.
+a) 3 · (x + 4) + 2x = 37
+____ 
+____ 
+____ 
+____ 
+____ 
+b) 2 · (x + 5) = x + 16
+____ 
+____ 
+____ 
+____ 
+____ 
+c) 4 · (x − 2) = 2 · (x + 3)
+____ 
+____ 
+____ 
+____ 
+____ 
+d) 5 · (2x − 3) = 3x + 20
+____ 
+____ 
+____ 
+____ 
+____ 
+e) 3 · (x + 2) + 2 · (x − 1) = 34
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. Pensé un número, le sumé 6 y multipliqué el resultado por 4. Obtuve lo mismo que si al número lo hubiera multiplicado por 6 y le hubiera sumado 10. ¿Qué número pensé?
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 4: Ecuaciones en perímetros y problemas
+Plantear y resolver ecuaciones con propiedad distributiva a partir de perímetros de figuras y de problemas con números consecutivos.
+Actividad 1. El perímetro del rectángulo es de 48 cm.
+🖼️ Rectángulo con un lado de 2x + 3 y otro de x; perímetro 48 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+Planteá la ecuación (usá la propiedad distributiva) y calculá cuánto mide cada lado.
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 2. El triángulo es isósceles: sus dos lados iguales miden x + 4 cm cada uno y la base mide x cm. El perímetro es de 35 cm.
+🖼️ Triángulo
+isósceles con lados iguales de x + 4 y base x; perímetro 35 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+Planteá la ecuación y calculá cuánto mide cada lado.
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Planteá la ecuación, resolvé y respondé con una oración.
+a) La suma de tres números consecutivos es 66. ¿Cuáles son esos números?
+____ 
+____ 
+____ 
+____ 
+____ 
+b) En la costanera se plantaron 4 hileras iguales de árboles: en cada hilera hay algunos tamariscos y 6 álamos. Además, en la entrada hay 10 árboles. En total son 70 árboles. ¿Cuántos tamariscos hay en cada hilera? ¿Cuántos árboles tiene cada hilera?
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Problema de ingenio. El doble del siguiente de un número es igual al número aumentado en 15. ¿Cuál es el número?
+____ 
+____ 
+____ 
+____ 
+Clase 5: Ecuaciones con potencias
+Resolver ecuaciones con potencias usando la radicación como operación inversa, en el conjunto de los números naturales.
+Actividad 1. Planteá la ecuación y resolvé.
+🖼️ Un cuadrado de lado x y área 49 m², y un cubo de arista x y volumen 64 cm³ (la figura está en el cuadernillo Word y en el sitio del curso)
+a) El cuadrado tiene un área de 49 m². ¿Cuánto mide su lado?
+____ 
+____ 
+____ 
+b) El cubo tiene un volumen de 64 cm³. ¿Cuánto mide su arista?
+____ 
+____ 
+____ 
+Actividad 2. Resolvé y verificá.
+a) x² = 81
+____ 
+____ 
+____ 
+____ 
+b) x³ = 125
+____ 
+____ 
+____ 
+____ 
+c) x² + 15 = 51
+____ 
+____ 
+____ 
+____ 
+d) x³ + 5 = 32
+____ 
+____ 
+____ 
+____ 
+e) 2 · x² = 50
+____ 
+____ 
+____ 
+____ 
+f) 3 · x² − 12 = 180
+____ 
+____ 
+____ 
+____ 
+Actividad 3.
+Resolvé y verificá. Pista: primero averiguá cuánto vale lo que está entre paréntesis.
+a) (x − 3)² = 16
+____ 
+____ 
+____ 
+____ 
+b) (x + 2)² = 100
+____ 
+____ 
+____ 
+____ 
+c) (x + 1)³ = 27
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Test de comprensión. Juli dice: «Si x² = 49, entonces x = 49 : 2». ¿Tiene razón? Respondé y explicá.
+____ 
+____ 
+____ 
+Clase 6: Ecuaciones con raíces
+Resolver ecuaciones con raíces cuadradas y cúbicas usando la potenciación como operación inversa.
+Actividad 1. Resolvé y verificá.
+a) √x = 6
+____ 
+____ 
+____ 
+____ 
+b) √x + 3 = 10
+____ 
+____ 
+____ 
+____ 
+c) 2 · √x = 18
+____ 
+____ 
+____ 
+____ 
+d) √x − 4 = 1
+____ 
+____ 
+____ 
+____ 
+e) ∛x = 3
+____ 
+____ 
+____ 
+____ 
+f) ∛x + 2 = 6
+____ 
+____ 
+____ 
+____ 
+Actividad 2. Resolvé y verificá. La raíz abarca toda la expresión que está entre paréntesis.
+a) √(x + 1) = 5
+____ 
+____ 
+____ 
+____ 
+b) √(x − 7) = 3
+____ 
+____ 
+____ 
+____ 
+c) √(2x) = 8
+____ 
+____ 
+____ 
+____ 
+d) √(3x + 1) = 7
+____ 
+____ 
+____ 
+____ 
+Actividad 3. La máquina de deshacer. Completá los pasos de cada ecuación hasta llegar a la solución.
+Ecuación
+	Primer paso
+	Segundo paso
+	Solución
+	x² + 7 = 32
+
+√x − 2 = 8
+
+4 · x³ = 108
+
+√(x + 5) = 6
+Actividad 4. Problema de ingenio. Pensé un número, le saqué la raíz cuadrada, al resultado lo multipliqué por 5 y le resté 4. Obtuve 26. ¿Qué número pensé?
+____ 
+____ 
+____ 
+____ 
+Clase 7: Misión en la costanera
+Integrar la traducción al lenguaje simbólico con la resolución de ecuaciones con distributiva, potencias y raíces en problemas.
+Actividad 1. Descifrá las pistas del cofre: escribí cada una en lenguaje simbólico y resolvé. Las cuatro soluciones, en orden, forman la clave del candado.
+a) Pista 1: el cuadrado de un número, aumentado en 19, es 100.
+____ 
+____ 
+b) Pista 2: el triple de la suma entre un número y 4 es 27.
+____ 
+____ 
+c) Pista 3: la raíz cuadrada del doble de un número es 4.
+____ 
+____ 
+d) Pista 4: el cubo de un número, disminuido en 2, es 6.
+____ 
+____ 
+e) ¿Cuál es la clave del candado?
+____ 
+____ 
+Actividad 2. Planteá la ecuación, resolvé y respondé con una oración.
+a) En la plaza se quiere armar un cantero cuadrado con 144 baldosas cuadradas de 1 m de lado. ¿Cuántas baldosas van en cada lado? ¿Cuál es el perímetro del cantero?
+____ 
+____ 
+____ 
+____ 
+____ 
+b) Para la feria de ciencias se arma un cubo con 216 cubitos iguales. ¿Cuántos cubitos hay en cada arista?
+____ 
+____ 
+____ 
+____ 
+____ 
+c) Si a la edad de Mateo la elevamos al cuadrado y le restamos 44, obtenemos 125. ¿Cuántos años tiene Mateo?
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Dinámicamente. Inventá una pista para el cofre: un enunciado en lenguaje coloquial cuya ecuación tenga una potencia o una raíz y una solución natural. Escribí la ecuación y resolvela. Después, pasásela a un compañero
+para que la resuelva y la verifique.
+____ 
+____ 
+____ 
+____ 
+____ 
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026

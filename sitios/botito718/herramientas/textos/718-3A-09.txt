@@ -1,0 +1,313 @@
+CUADERNILLO DE ACTIVIDADES
+Coordenadas en la costa
+Secuencia didáctica: sistema de ejes cartesianos e interpretación de gráficos de situaciones reales
+Escuela
+	Escuela Provincial N.º 718 «Libertad» · Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Sistema de ejes cartesianos
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* En un par ordenado (x; y) primero va la abscisa y después la ordenada: el orden importa.
+* Los intervalos de dominio, ceros, crecimiento y decrecimiento se leen sobre el eje x; la imagen, sobre el eje y.
+* Si te trabás, mirá los simuladores del sitio del curso.
+* Escribí los cálculos, no solo el resultado: así podemos ver cómo pensaste.
+Clase 1: Dos números para ubicarse
+Construir el sistema de ejes cartesianos y el concepto de par ordenado a partir de un mapa del barrio.
+Actividad 1. Observá el mapa simplificado del barrio (la plaza P está en el origen). Escribí las coordenadas de cada lugar.
+🖼️ Mapa simplificado del barrio en un sistema de ejes cartesianos, con la plaza en el origen y puntos E, M, K, C, B, L y H. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) E (Escuela)
+______________________________________________________________________
+b) M (Mirador)
+______________________________________________________________________
+c) K (Kiosco)
+______________________________________________________________________
+d) C (Club)
+______________________________________________________________________
+e) B (Parada de colectivo)
+______________________________________________________________________
+f) L (Biblioteca)
+______________________________________________________________________
+g) H (Heladería)
+______________________________________________________________________
+Actividad 2. En cada cuadradito del mapa hay 100 m. Respondé.
+a) ¿Cuántos metros hay que caminar desde la plaza hasta la escuela, yendo por las calles (primero en dirección del eje x y después del eje y)?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y desde el kiosco K hasta el club C, también por las calles?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Desde el mirador M, Juli camina 6 cuadras en el sentido positivo del eje x y 5 cuadras en el sentido negativo del eje y. ¿A qué punto llega? ¿Qué lugar es?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Dibujá en tu carpeta un sistema de ejes cartesianos (de −6 a 6 en cada eje) y ubicá los puntos.
+a) A (2; 5)
+______________________________________________________________________
+b) D (5; 2)
+______________________________________________________________________
+c) F (−3; 0)
+______________________________________________________________________
+d) G (0; −4)
+______________________________________________________________________
+Clase 2: Cuadrantes, signos y simetrías
+Relacionar el signo de las coordenadas con el cuadrante, ubicar puntos con coordenadas racionales y hallar simétricos.
+Actividad 1. Completá el cuadro de signos de las coordenadas.
+Cuadrante
+	Signo de x
+	Signo de y
+	Un ejemplo
+	I
+	 
+	 
+	 
+	II
+	 
+	 
+	 
+	III
+	 
+	 
+	 
+	IV
+	 
+	 
+	 
+	Actividad 2. Sin dibujar, indicá en qué cuadrante o sobre qué eje está cada punto.
+a) (−7; 2)
+______________________________________________________________________
+b) (3; −8)
+______________________________________________________________________
+c) (0; 5)
+______________________________________________________________________
+d) (−1; −1)
+______________________________________________________________________
+e) (3/2; −4)
+______________________________________________________________________
+f) (−1/2; −5/4)
+______________________________________________________________________
+g) (−6; 0)
+______________________________________________________________________
+h) (2,5; 0,75)
+______________________________________________________________________
+Actividad 3. Escribí las coordenadas de los simétricos del punto R (4; −3).
+a) Respecto del eje x
+______________________________________________________________________
+b) Respecto del eje y
+______________________________________________________________________
+c) Respecto del origen
+______________________________________________________________________
+Actividad 4. Una vuelta más: ubicá en un mismo sistema de ejes los puntos S (1/2; 1), T (−3/2; 2) y U (2 1/2; −1/2). Tomá como unidad 2 cuadraditos. ¿Por qué conviene esa unidad?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Medir en el plano
+Calcular distancias, perímetros y áreas de figuras a partir de las coordenadas de sus vértices, retomando el teorema de Pitágoras.
+Actividad 1. Calculá la distancia entre los puntos (en unidades).
+a) A (−3; 2) y B (5; 2)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) C (1; −4) y D (1; 6)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) P (0; 0) y E (3; 4)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) F (−2; −1) y G (4; 7)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Los vértices de un rectángulo son A (−3; −2), B (5; −2), C (5; 4) y D (−3; 4).
+a) ¿Cuánto miden la base y la altura?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el perímetro y el área.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Calculá la longitud de la diagonal AC.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. El triángulo PQR tiene vértices P (1; 1), Q (7; 1) y R (1; 9).
+a) ¿Qué tipo de triángulo es según sus ángulos? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá su área.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Calculá su perímetro.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Conexión con la Geografía: en el mapa del barrio (1 cuadradito = 100 m), ¿cuál es la distancia en línea recta entre la plaza P (0; 0) y la heladería H (4; −5)? Redondeá a los metros.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Los gráficos cuentan historias
+Identificar variables independiente y dependiente en gráficos de situaciones reales y obtener información de ellos.
+Actividad 1. Observá el gráfico de la temperatura media mensual de Comodoro Rivadavia (datos del Servicio Meteorológico Nacional) y respondé.
+🖼️ Gráfico de la temperatura media mensual de Comodoro Rivadavia, de enero a diciembre. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuál es la variable independiente? ¿Y la dependiente?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es el mes más cálido y cuál el más frío? ¿Con qué temperaturas?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuántos grados de diferencia hay entre ambos?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿En cuántos meses la temperatura media supera los 15 °C? ¿Cuáles son?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Tomi sale en bici de su casa en Rada Tilly hasta Punta del Marqués y vuelve. Observá el gráfico y completá la tabla.
+🖼️ Gráfico de la distancia de Tomi a su casa según el tiempo, de 0 a 90 minutos. (la figura está en el cuadernillo Word y en el sitio del curso)
+Tiempo (min)
+	0
+	10
+	25
+	50
+	75
+	90
+	Distancia a la casa (km)
+	0
+	 
+	 
+	 
+	 
+	 
+	Actividad 3. Seguimos con el paseo de Tomi. Respondé mirando el gráfico.
+a) ¿Cuál es la variable independiente? ¿Y la dependiente?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto tiempo estuvo detenido en total? ¿En qué momentos?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿A qué distancia de la casa está Punta del Marqués?
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Dominio, imagen y ceros
+Determinar dominio, imagen, ceros e intervalos de positividad y negatividad, e interpretarlos en el contexto.
+Actividad 1. Observá el gráfico de la temperatura de un día de julio en Rada Tilly y respondé.
+🖼️ Gráfico de la temperatura de un día de julio en Rada Tilly, de la hora 0 a la hora 24. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuál es el dominio? ¿Y la imagen?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuáles son los ceros? ¿Qué significan?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿En qué intervalo la temperatura fue positiva?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿En qué intervalos fue negativa? ¿Cuántas horas heló ese día?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Observá el gráfico del agua en el tanque de la escuela durante un día de clases (datos supuestos).
+🖼️ Gráfico de los litros de agua del tanque de la escuela según el tiempo, de 0 a 12 horas. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuál es el dominio? ¿Y la imagen?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Tiene ceros? ¿Qué significaría que tuviera uno?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuántos litros había al comienzo y cuántos a las 6 horas?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Inventá un gráfico de temperatura de un día de invierno con dominio [0; 24], imagen [−3; 6] y ceros en x = 9 y x = 19. Dibujalo en tu carpeta.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Sube, baja y se queda
+Determinar intervalos de crecimiento, decrecimiento y constancia, máximos y mínimos, e interpretarlos en el contexto.
+Actividad 1. Volvé al gráfico de la temperatura del día de julio y respondé.
+a) ¿En qué intervalo crece la temperatura?
+______________________________________________________________________
+b) ¿En qué intervalos decrece?
+______________________________________________________________________
+c) ¿Cuál fue la temperatura máxima y a qué hora?
+______________________________________________________________________
+d) ¿Cuál fue la mínima y a qué hora?
+______________________________________________________________________
+Actividad 2. Volvé al gráfico del paseo de Tomi y respondé.
+a) ¿En qué intervalos crece la distancia? ¿Y en cuáles es constante?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿En qué intervalo decrece? ¿Qué está haciendo Tomi?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es el máximo? ¿Cuándo se alcanza?
+______________________________________________________________________
+______________________________________________________________________
+d) La vuelta la hizo sin parar. ¿A qué velocidad, en km/h?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Volvé al gráfico del tanque de agua de la escuela y completá el cuadro.
+Intervalo (horas)
+	(0; 2)
+	(2; 4)
+	(4; 6)
+	(6; 8)
+	(8; 10)
+	(10; 12)
+	Crece, decrece o constante
+	 
+	 
+	 
+	 
+	 
+	 
+	Actividad 4. Una vuelta más: en el tanque, ¿a cuántos litros por hora se llena entre las 8 y las 10? ¿Y a cuántos litros por hora se vacía entre las 0 y las 2?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Del relato al gráfico
+Construir gráficos a partir de relatos, relacionar gráficos con historias y analizar críticamente gráficos de los medios.
+Actividad 1. Cada gráfico muestra la distancia a casa según el tiempo. Uní cada historia con su gráfico.
+🖼️ Gráfico A: Gráfico que sube y luego queda horizontal. (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico B: Gráfico que sube y luego baja hasta cero. (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico C: Gráfico que empieza alto, se mantiene y luego baja hasta cero. (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+Actividad 2. Luli sale de su casa y camina durante 15 minutos hasta la panadería, que está a 1 km. Se queda 10 minutos haciendo fila y vuelve a su casa por el mismo camino en 15 minutos. Completá la tabla y hacé el gráfico en tu carpeta.
+Tiempo (min)
+	0
+	15
+	25
+	40
+	Distancia a la casa (km)
+	0
+	 
+	 
+	 
+	Actividad 3. Lectura crítica: los dos gráficos muestran la misma cantidad de visitantes por día en la costanera durante cuatro veranos (datos supuestos).
+🖼️ Dos gráficos con los mismos datos de visitantes: el A con eje y de 960 a 1 040 y el B con eje y de 0 a 1 200. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuántos visitantes por día hubo en 2023 y en 2026? ¿Cuánto aumentó?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué porcentaje de aumento representa respecto de 2023? Redondeá al décimo.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál de los dos gráficos da la impresión de un gran aumento? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

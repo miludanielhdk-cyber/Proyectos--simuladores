@@ -1,0 +1,334 @@
+CUADERNILLO DE ACTIVIDADES
+Midiendo lo inalcanzable
+Secuencia didáctica: trigonometría en el triángulo rectángulo
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Trigonometría
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ____ Fecha: ____ 
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Hacé siempre un dibujo: marcá el ángulo, el lado que conocés y el que buscás.
+* Revisá que la calculadora esté en modo DEG. Redondeá los lados a los centésimos y los ángulos al grado.
+* Controlá tus resultados: un cateto nunca puede ser más largo que la hipotenusa.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: El triángulo rectángulo y Pitágoras
+Reconocer los elementos del triángulo rectángulo y repasar el teorema de Pitágoras.
+Actividad 1. Observá el triángulo rectángulo abc (el ángulo recto está en c) y respondé.
+🖼️ Triángulo rectángulo abc con ángulo recto en c, ángulo α en el vértice a y ángulo β en el vértice b (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Qué lado es la hipotenusa?
+____ 
+____ 
+b) ¿Cuál es el cateto opuesto a α? ¿Y el adyacente a α?
+____ 
+____ 
+c) ¿Cuál es el cateto opuesto a β?
+____ 
+____ 
+d) Si α = 35°, ¿cuánto mide β? ¿Por qué?
+____ 
+____ 
+Actividad 2. Completá la tabla usando el teorema de Pitágoras. Si el resultado no es exacto, redondeá a los centésimos.
+Cateto 1
+	Cateto 2
+	Hipotenusa
+	6 cm
+	8 cm
+
+5 cm
+
+13 cm
+
+15 cm
+	17 cm
+	9 cm
+	12 cm
+1 cm
+	1 cm
+
+Actividad 3. Hacé un dibujo de cada situación, planteá Pitágoras y resolvé.
+a) Una escalera de 5 m está apoyada en una pared y su pie está a 1,4 m de la pared. ¿A qué altura de la pared llega?
+____ 
+____ 
+____ 
+____ 
+b) En la playa de Rada Tilly, la cometa de un kitesurfista está sujeta con líneas de 25 m. Si la cometa está a 20 m de distancia horizontal de las manos del kitesurfista, ¿a qué altura sobre sus manos vuela?
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. Sin dibujar, decidí si cada triángulo es rectángulo. Justificá con el recíproco de Pitágoras.
+a) Lados de 7 cm, 24 cm y 25 cm.
+____ 
+____ 
+b) Lados de 6 cm, 9 cm y 11 cm.
+____ 
+____ 
+Clase 2: Triángulos semejantes, cocientes iguales
+Descubrir que, en triángulos rectángulos semejantes, los cocientes entre lados son constantes y dependen solo del ángulo.
+Actividad 1. Los triángulos T1, T2 y T3 comparten el ángulo α. Agregamos un T4 más grande. Completá la tabla con los cocientes (expresión decimal).
+🖼️ Tres triángulos rectángulos semejantes, T1, T2 y T3, superpuestos con el ángulo α en común en el vértice a (la figura está en el cuadernillo Word y en el sitio del curso)
+Triángulo
+	Cat. opuesto a α
+	Cat. adyacente a α
+	Hipotenusa
+	opuesto : adyacente
+	opuesto : hipotenusa
+	adyacente : hipotenusa
+	T1
+	1,5
+	2
+	2,5
+
+T2
+	3
+	4
+	5
+
+T3
+	6
+	8
+	10
+
+T4
+	9
+	12
+	15
+Actividad 2. Respondé a partir de la tabla anterior.
+a) ¿Qué observás en cada columna de cocientes? ¿Por qué pasa eso?
+____ 
+____ 
+____ 
+b) Otro triángulo con el mismo ángulo α tiene un cateto adyacente a α de 20 cm. ¿Cuánto miden el cateto opuesto y la hipotenusa?
+____ 
+____ 
+____ 
+Actividad 3. Conexión con la vida cotidiana. Resolvé.
+La rampa A sube 0,5 m en 6 m horizontales y la rampa B sube 0,8 m en 12 m horizontales. Calculá el cociente altura : distancia horizontal de cada una. ¿Cuál es más empinada?
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Problema de ingenio. Un cartel vial dice «pendiente 10 %»: el camino sube 10 m por cada 100 m horizontales.
+a) ¿Cuánto sube en 350 m horizontales?
+____ 
+____ 
+b) ¿Cuántos metros horizontales hacen falta para subir 24 m?
+____ 
+____ 
+Clase 3: Seno, coseno y tangente
+Definir el seno, el coseno y la tangente de un ángulo agudo y calcularlos a partir de los lados.
+Actividad 1. En el triángulo de la figura, escribí cada razón como fracción.
+🖼️ Triángulo rectángulo abc con catetos de 5 cm (bc, opuesto a α) y 12 cm (ac), e hipotenusa de 13 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+a) sen α =
+____ 
+b) cos α =
+____ 
+c) tg α =
+____ 
+d) sen β =
+____ 
+e) cos β =
+____ 
+f) tg β =
+____ 
+Actividad 2. Completá la tabla. Los lados están en centímetros; redondeá a los centésimos.
+Cat. opuesto a α
+	Cat. adyacente a α
+	Hipotenusa
+	sen α
+	cos α
+	tg α
+	8
+	15
+	17
+
+20
+	21
+	29
+
+7
+	24
+	25
+Actividad 3. Test de comprensión. Respondé y explicá.
+a) ¿Puede el seno de un ángulo agudo ser mayor que 1?
+____ 
+____ 
+b) ¿Puede la tangente de un ángulo agudo ser mayor que 1?
+____ 
+____ 
+c) En un triángulo rectángulo isósceles, ¿cuánto vale tg 45°?
+____ 
+____ 
+Actividad 4. Una vuelta más. Sabemos que sen α = 3/5. Dibujá un triángulo rectángulo que cumpla esa condición y calculá:
+a) cos α
+____ 
+____ 
+b) tg α
+____ 
+____ 
+Clase 4: La calculadora científica
+Usar la calculadora en modo DEG para obtener razones trigonométricas y hallar ángulos con las funciones inversas.
+Actividad 1. Calculá con la calculadora en modo DEG. Redondeá a los centésimos.
+a) sen 30°
+____ 
+b) cos 60°
+____ 
+c) tg 45°
+____ 
+d) sen 52°
+____ 
+e) cos 25°
+____ 
+f) tg 70°
+____ 
+Actividad 2. Hallá el ángulo agudo α con la función inversa. Redondeá al grado.
+a) sen α = 0,5
+____ 
+b) cos α = 0,8
+____ 
+c) tg α = 1,5
+____ 
+d) tg α = 0,25
+____ 
+e) sen α = 0,9
+____ 
+Actividad 3. Completá la tabla (redondeá a los centésimos) y respondé.
+α
+	sen α
+	cos α
+	15°
+
+30°
+
+45°
+
+60°
+
+75°
+¿Qué relación encontrás entre sen 15° y cos 75°? ¿Y entre sen 30° y cos 60°? ¿Por qué ocurre?
+____ 
+____ 
+____ 
+Actividad 4. Problema de ingenio. Lucas calculó sen 30° y la calculadora le mostró −0,99. ¿Qué pasó? ¿Cómo lo arregla?
+____ 
+____ 
+____ 
+Clase 5: Calcular lados
+Calcular un lado desconocido de un triángulo rectángulo a partir de otro lado y un ángulo agudo.
+Actividad 1. Calculá x en cada triángulo rectángulo. Redondeá a los centésimos.
+🖼️ A: Triángulo con hipotenusa de 10 cm, ángulo de 30° y cateto opuesto x (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Triángulo con cateto adyacente de 8 cm, ángulo de 40° y cateto opuesto x (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Triángulo con hipotenusa de 15 cm, ángulo de 55° y cateto adyacente x (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ D: Triángulo con cateto opuesto de 6 cm, ángulo de 35° e hipotenusa x (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Actividad 2. Hacé un dibujo, elegí la razón y resolvé.
+La escalera de un camión de bomberos mide 12 m y forma un ángulo de 65° con el suelo. ¿A qué altura (medida desde la base de la escalera) llega su extremo?
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Conexión con la vida cotidiana. Una rampa de acceso forma un ángulo de 4° con la horizontal y debe salvar un desnivel de 0,6 m.
+a) ¿Qué distancia horizontal ocupa la rampa?
+____ 
+____ 
+____ 
+b) ¿Cuánto mide la rampa (su largo inclinado)?
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. Las líneas de la cometa de un
+kitesurfista miden 24 m y forman un ángulo de 50° con la horizontal. ¿A qué altura sobre las manos del kitesurfista vuela la cometa?
+____ 
+____ 
+____ 
+____ 
+Clase 6: Calcular ángulos y resolver triángulos
+Calcular ángulos con las funciones inversas y resolver triángulos rectángulos completos.
+Actividad 1. Calculá el ángulo α. Redondeá al grado.
+a) Cateto opuesto a α: 7 cm; cateto adyacente a α: 10 cm.
+____ 
+____ 
+b) Cateto opuesto a α: 9 cm; hipotenusa: 15 cm.
+____ 
+____ 
+c) Cateto adyacente a α: 12 cm; hipotenusa: 20 cm.
+____ 
+____ 
+Actividad 2. Resolvé cada triángulo rectángulo (calculá los lados y los ángulos agudos que faltan). Redondeá los lados a los centésimos y los ángulos al grado.
+a) Los catetos miden 6 cm y 8 cm. Llamá α al ángulo opuesto al cateto de 6 cm.
+____ 
+____ 
+____ 
+____ 
+____ 
+b) La hipotenusa mide 20 cm y α = 40°.
+____ 
+____ 
+____ 
+____ 
+____ 
+c) El cateto adyacente a α mide 9 cm y α = 28°.
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Conexión con las Ciencias Naturales. Un poste de 6 m proyecta una sombra de 4,5 m. ¿Qué ángulo forman los rayos del sol con el suelo?
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. Una calle que sube hacia un barrio tiene una pendiente del 12 % (sube 12 m cada 100 m horizontales). ¿Qué ángulo forma con la horizontal?
+____ 
+____ 
+____ 
+Clase 7: Alturas y distancias: el clinómetro
+Resolver problemas con ángulos de elevación y de depresión, y medir alturas reales con un clinómetro casero.
+Actividad 1. Supongamos que, parada a 30 m de la base de un aerogenerador, Martina ve el centro del rotor con un ángulo de elevación de
+70°. Sus ojos están a 1,5 m del suelo. ¿A qué altura está el centro del rotor?
+🖼️ Observadora a 30 m de un aerogenerador; desde sus ojos, a 1,5 m del suelo, mira el centro del rotor con un ángulo de elevación de 70° (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Actividad 2. Supongamos que, desde lo alto de un acantilado de 40 m de altura en Punta del Marqués, se observa un lobo marino en la playa con un ángulo de depresión de 25°. ¿A qué distancia horizontal de la base del acantilado está el lobo marino?
+🖼️ Acantilado de 40 m; desde su borde se ve un lobo marino en la playa con un ángulo de depresión de 25° (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Mini investigación: el clinómetro casero. Armen el clinómetro, midan dos objetos altos de la escuela y completen la tabla. La primera fila es un ejemplo: calculen la altura que falta.
+🖼️ Clinómetro casero: transportador con un sorbete en el borde recto y un hilo con una arandela colgando desde el centro (la figura está en el cuadernillo Word y en el sitio del curso)
+Objeto
+	Distancia a la base (m)
+	Ángulo de elevación
+	Altura de los ojos (m)
+	Altura calculada (m)
+	Ejemplo: mástil
+	10
+	35°
+	1,5
+¿Qué cuidados hay que tener para que la medición sea confiable? Nombren al menos dos.
+____ 
+____ 
+____ 
+Actividad 4. Problema de ingenio. Desde un punto se ve la cima de un cerro con un ángulo de elevación de 30°. Después de caminar 100 m en línea recta hacia el cerro, la cima se ve con un ángulo de 45°. ¿Qué altura tiene el cerro respecto de los ojos del observador?
+____ 
+____ 
+____ 
+____ 
+____ 
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026

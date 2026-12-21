@@ -1,0 +1,295 @@
+CUADERNILLO DE ACTIVIDADES
+Velas y barriletes
+Secuencia didáctica: triángulos y cuadriláteros
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	1.º cuatrimestre · Aplicaciones de ecuaciones en perímetros · Triángulos · Figuras geométricas
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ____ Fecha: ____ 
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Tené a mano regla, compás, escuadra, transportador y lápiz negro bien afilado.
+* En los triángulos, recordá: los ángulos interiores suman 180°; en los cuadriláteros, 360°.
+* Escribí los cálculos, no solo el resultado, y verificá las ecuaciones reemplazando x.
+* Si te trabás, usá el laboratorio de triángulos y los simuladores del sitio del curso.
+Clase 1: Triángulos en la costanera
+Reconocer los elementos de un triángulo y clasificarlo según sus lados y según sus ángulos.
+Actividad 1. Observá el triángulo y respondé.
+🖼️ Triángulo de vértices a, b y c con sus tres ángulos interiores marcados (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Nombrá los tres vértices.
+____ 
+b) Nombrá los tres lados.
+____ 
+c) Nombrá los tres ángulos interiores.
+____ 
+d) ¿Qué lado está enfrentado al ángulo â?
+____ 
+Actividad 2. Clasificá cada triángulo según sus lados y según sus ángulos. Las marcas naranjas indican lados iguales.
+🖼️ Seis triángulos A a F con sus ángulos: A 60°, 60° y 60°; B 90°, 45° y 45°; C 35°, 25° y 120°; D 90°, 60° y 30°; E
+35°, 35° y 110°; F 70°, 50° y 60° (la figura está en el cuadernillo Word y en el sitio del curso)
+Triángulo
+	Según sus lados
+	Según sus ángulos
+	A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+Actividad 3. Test de comprensión. Respondé y explicá.
+a) ¿Puede un triángulo equilátero ser rectángulo?
+____ 
+____ 
+____ 
+b) ¿Puede un triángulo isósceles ser obtusángulo? Dibujá un ejemplo.
+____ 
+____ 
+____ 
+c) Dibujá a mano alzada un triángulo isósceles rectángulo y marcá sus lados iguales.
+____ 
+____ 
+____ 
+Clase 2: ¿Se puede armar? La propiedad triangular
+Descubrir y aplicar la propiedad triangular para decidir si tres medidas forman un triángulo.
+Actividad 1. Decidí si con las tres varillas se puede armar un triángulo. Justificá con un cálculo.
+Varillas (cm)
+	¿Se puede?
+	Justificación
+	3, 4 y 5
+
+2, 3 y 7
+
+5, 5 y 10
+
+6, 8 y 12
+
+4, 9 y 4
+
+7, 7 y 7
+Actividad 2. Dos lados de un triángulo miden 6 cm y 9 cm.
+a) ¿El tercer lado puede medir 2 cm? ¿Por qué?
+____ 
+____ 
+b) ¿El tercer lado puede medir 15 cm? ¿Por qué?
+____ 
+____ 
+c) Escribí todas las medidas posibles del tercer lado, en centímetros enteros.
+____ 
+____ 
+Actividad 3. Problema de ingenio. Hay cuatro varillas de 2 cm, 3 cm, 4 cm y 5 cm. ¿Cuántos triángulos distintos se pueden armar usando tres de ellas? Anotá todos los tríos posibles.
+____ 
+____ 
+____ 
+____ 
+Clase 3: Las puntas suman 180°
+Descubrir que los ángulos interiores de un triángulo suman 180° y usar la propiedad del ángulo exterior.
+Actividad 1. Calculá el ángulo que falta en cada triángulo.
+a) â = 50° y b̂ = 70°
+____ 
+____ 
+b) â = 90° y b̂ = 35°
+____ 
+____ 
+c) â = 112° y b̂ = 41°
+____ 
+____ 
+d) â = 48° 30′ y b̂ = 72° 15′
+____ 
+____ 
+e) Isósceles: el ángulo desigual mide 40°. ¿Cuánto mide cada uno de los otros dos?
+____ 
+____ 
+Actividad 2. El ángulo exterior es igual a la suma de los dos ángulos interiores no adyacentes. Observá la figura y resolvé.
+🖼️ Triángulo abc con el lado ab prolongado más allá de b, formando el ángulo exterior en b (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Si â = 45° y ĉ = 65°, ¿cuánto mide el ángulo exterior en b? ¿Y b̂?
+____ 
+____ 
+____ 
+b) Si el ángulo exterior en b mide 130° y â = 70°, ¿cuánto miden ĉ y b̂?
+____ 
+____ 
+____ 
+Actividad 3. Ecuaciones con ángulos. Planteá la ecuación, resolvé y calculá cada ángulo.
+🖼️ Triángulo abc con ángulos 2x en a, 3x en b y 4x en c (la figura está en el cuadernillo Word y en el sitio del curso)
+a) En el triángulo de
+la figura, â = 2x, b̂ = 3x y ĉ = 4x.
+____ 
+____ 
+____ 
+____ 
+b) En otro triángulo, â = x + 15°, b̂ = 2x y ĉ = x + 25°.
+____ 
+____ 
+____ 
+____ 
+c) Una vuelta más. En un triángulo isósceles, los dos ángulos iguales miden x + 20° cada uno y el ángulo desigual mide 2x.
+____ 
+____ 
+____ 
+____ 
+Clase 4: Alturas, mediatriz y ortocentro
+Trazar alturas y mediatrices de un triángulo y ubicar el ortocentro.
+Actividad 1. Con la escuadra, trazá las tres alturas de cada triángulo (prolongá los lados si hace falta) y marcá el ortocentro. ¿Dónde queda en cada caso?
+🖼️ A · acutángulo: Triángulo acutángulo abc (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · rectángulo: Triángulo rectángulo abc con el ángulo recto en a (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C · obtusángulo: Triángulo obtusángulo abc con el ángulo obtuso en a (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+Actividad 2. Con regla y compás, trazá la mediatriz de un segmento pm de 6 cm.
+a) Marcá un punto r cualquiera sobre la mediatriz y medí rp y rm. ¿Qué observás?
+____ 
+____ 
+____ 
+b) Conexión con la Geografía. En la costanera hay dos bajadas a la playa, p y m. Se quiere ubicar el puesto de guardavidas a la misma distancia de las dos. ¿Dónde se puede ubicar?
+____ 
+____ 
+____ 
+Actividad 3. Test de comprensión. Respondé y explicá.
+a) ¿Por qué en un triángulo rectángulo el ortocentro coincide con el vértice del ángulo recto?
+____ 
+____ 
+____ 
+b) ¿Cuántas alturas tiene un triángulo?
+____ 
+____ 
+____ 
+Clase 5: Construimos triángulos
+Construir triángulos
+con regla, compás y transportador a partir de distintos datos y analizar cuándo queda determinado.
+Actividad 1. Construí con regla y compás el triángulo abc con ab = 6 cm, bc = 5 cm y ca = 4 cm.
+a) Medí con el transportador el ángulo mayor. ¿Frente a qué lado está?
+____ 
+____ 
+b) Clasificá el triángulo según sus lados y según sus ángulos.
+____ 
+____ 
+Actividad 2. Construí el triángulo pqr con pq = 5 cm, pr = 5 cm y el ángulo comprendido p̂ = 40°.
+a) Medí q̂ y r̂. ¿Cuánto miden? Comprobalo con un cálculo.
+____ 
+____ 
+b) Clasificá el triángulo.
+____ 
+____ 
+Actividad 3. Construí el triángulo abc con ab = 7 cm, â = 30° y b̂ = 60°.
+¿Cuánto mide ĉ? ¿Qué tipo de triángulo es según sus ángulos?
+____ 
+____ 
+Actividad 4. Una vuelta más. Respondé y explicá.
+a) Intentá construir un triángulo con un lado de 6 cm y ángulos adyacentes de 100° y 90°. ¿Qué pasa?
+____ 
+____ 
+____ 
+b) Ana y Leo construyeron, cada uno, un triángulo con lados de 6 cm, 5 cm y 4 cm. ¿Les salieron iguales? ¿Por qué?
+____ 
+____ 
+____ 
+Clase 6: El mundo de los cuadriláteros
+Clasificar cuadriláteros según sus lados, ángulos y diagonales, y usar que sus ángulos interiores suman 360°.
+Actividad 1. Escribí el nombre de cada cuadrilátero. Las marcas naranjas indican lados iguales; las flechas, lados paralelos.
+🖼️ Seis cuadriláteros A a F con marcas de lados iguales, de lados paralelos y de ángulos rectos (la figura está en el cuadernillo Word y en el sitio del curso)
+Figura
+	Nombre
+	A
+
+B
+
+C
+
+D
+
+E
+
+F
+Actividad 2. Completá la tabla con «Sí» o «No». Podés dibujar cada figura y medir sus diagonales.
+Cuadrilátero
+	Dos pares de lados paralelos
+	Diagonales iguales
+	Diagonales perpendiculares
+	Cuadrado
+
+Rectángulo
+
+Rombo
+
+Paralelogramo
+
+Romboide
+Actividad 3. Los ángulos interiores de un cuadrilátero suman 360°. Calculá el ángulo que falta.
+a) 90°, 90° y 120°
+____ 
+____ 
+b) Paralelogramo: 75°, 105° y 75°
+____ 
+____ 
+c) Romboide: 110°, 110° y 80°
+____ 
+____ 
+Actividad 4. Ecuaciones con ángulos. Planteá la ecuación y calculá los ángulos.
+🖼️ Trapecio rectángulo abcd con ángulos rectos en a y b, ĉ = 2x y d̂ = x (la figura está en el cuadernillo Word y en el sitio del curso)
+a) En el trapecio rectángulo de la figura, â = b̂ = 90°, ĉ = 2x y d̂ = x.
+____ 
+____ 
+____ 
+____ 
+b) En un paralelogramo, dos ángulos consecutivos miden 3x + 10° y x + 30° (los ángulos consecutivos de un paralelogramo suman 180°).
+____ 
+____ 
+____ 
+____ 
+Clase 7: El barrilete del festival
+Construir paralelogramos y rombos y resolver problemas de perímetros con ecuaciones.
+Actividad 1. Construí un paralelogramo abcd con ab = 6 cm, ad = 4 cm y â = 60°.
+a) ¿Cuánto miden b̂, ĉ y d̂? Explicá cómo lo sabés.
+____ 
+____ 
+b) ¿Cuál es su perímetro?
+____ 
+____ 
+Actividad 2. Trazá dos segmentos perpendiculares de 8 cm y de 6 cm que se corten en su punto medio. Uní sus extremos.
+a) ¿Qué cuadrilátero se formó? Medí sus lados.
+____ 
+____ 
+b) ¿Cuál es su perímetro?
+____ 
+____ 
+Actividad 3. Perímetros con ecuaciones. Planteá la ecuación, resolvé y respondé.
+🖼️ Barrilete con forma de romboide: dos lados de x + 10 y dos lados de 3x (la figura está en el cuadernillo Word y en el sitio del curso)
+a) El barrilete de la figura tiene forma de romboide y su contorno mide 180 cm. ¿Cuánto mide cada lado?
+____ 
+____ 
+____ 
+____ 
+b) Un triángulo isósceles tiene la base de x cm
+y los lados iguales de 2x + 3 cm. Su perímetro es 46 cm. ¿Cuánto mide cada lado?
+____ 
+____ 
+____ 
+____ 
+c) El largo de un rectángulo es el triple del ancho y su perímetro es 64 cm. ¿Cuánto miden el largo y el ancho?
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más. Un cuadrado y un triángulo equilátero tienen el mismo perímetro. El lado del triángulo mide 3 cm más que el lado del cuadrado. ¿Cuánto mide el lado de cada figura?
+____ 
+____ 
+____ 
+____ 
+____ 
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026

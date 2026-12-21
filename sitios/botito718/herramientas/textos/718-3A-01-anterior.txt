@@ -1,0 +1,312 @@
+CUADERNILLO DE ACTIVIDADES
+A escala patagónica
+Secuencia didáctica: razones, proporciones y proporcionalidad directa
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Proporcionalidad · Propiedad fundamental de las proporciones · Proporcionalidad directa
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ____ Fecha: ____ 
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos, no solo el resultado: así podemos ver cómo pensaste.
+* Antes de usar la regla de tres, preguntate: ¿es realmente una proporcionalidad directa?
+* Cuidá las unidades: en las escalas, pasá todo a la misma unidad.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: Magnitudes y razones
+Reconocer magnitudes y usar la razón para comparar cantidades.
+Actividad 1. ¿Cuáles de estas son magnitudes? Escribí «sí» o «no» y, si es magnitud, una unidad con la que se mide.
+a) La longitud de la costanera.
+____ 
+b) La belleza de un atardecer en la playa.
+____ 
+c) El tiempo que tarda el colectivo hasta Comodoro.
+____ 
+d) La velocidad del viento.
+____ 
+e) El color favorito de cada estudiante.
+____ 
+Actividad 2. Escribí cada razón como fracción irreducible y como número decimal. Explicá qué significa.
+a) En un curso hay 12 varones y 18 mujeres. Razón entre varones y mujeres.
+____ 
+____ 
+b) Un aerogenerador da 36 vueltas en 2 minutos. Razón entre vueltas y minutos.
+____ 
+____ 
+c) Un auto recorre 150 km con 10 litros de
+nafta. Razón entre kilómetros y litros.
+____ 
+____ 
+d) En una mezcla hay 4 litros de pintura azul y 6 de blanca. Razón entre azul y blanca.
+____ 
+____ 
+Actividad 3. Desafío. La mezcla A tiene 2 latas de azul y 3 de blanco; la mezcla B, 3 latas de azul y 5 de blanco. ¿Cuál queda más azul? Justificá usando razones.
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 2: Proporciones y su propiedad fundamental
+Reconocer proporciones y aplicar la propiedad fundamental para hallar términos desconocidos.
+Actividad 1. ¿Forman proporción? Verificalo con la propiedad fundamental.
+a) 2/3 y 8/12
+____ 
+____ 
+b) 5/4 y 15/12
+____ 
+____ 
+c) 3/7 y 9/20
+____ 
+____ 
+d) 4/10 y 6/15
+____ 
+____ 
+Actividad 2. Hallá el valor de x en cada proporción y verificá.
+a) x/6 = 10/15
+____ 
+____ 
+____ 
+b) 5/8 = x/24
+____ 
+____ 
+____ 
+c) x/4 = 4,5/6
+____ 
+____ 
+____ 
+d) 7/x = 21/9
+____ 
+____ 
+____ 
+e) 12/9 = 16/x
+____ 
+____ 
+____ 
+f) 2,5/x = 10/6
+____ 
+____ 
+____ 
+Actividad 3. Planteá una proporción y resolvé.
+Para preparar tortas fritas se usan 3 tazas de harina cada 2 tazas de agua tibia. ¿Cuántas tazas de agua se necesitan para 7,5 tazas de harina?
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Desafío. Escribí cuatro proporciones distintas usando solo los números 2, 3, 6 y 9.
+____ 
+____ 
+____ 
+____ 
+Clase 3: Tablas y constante de proporcionalidad
+Reconocer la proporcionalidad directa en tablas y calcular e interpretar la constante.
+Actividad 1. Completá la tabla de los alfajores. ¿Cuál es la constante de proporcionalidad? ¿Qué significa?
+Cantidad de alfajores
+	Precio ($)
+	1
+	1 200
+	2
+
+5
+
+9 600
+	12
+Constante de proporcionalidad y su significado:
+____ 
+____ 
+Actividad 2. ¿Son relaciones de proporcionalidad directa? Calculá los cocientes y justificá.
+a) Nafta: 10 L cuestan $15 000; 20 L, $30 000; 35 L, $52 500.
+____ 
+____ 
+b) Edad y altura de una persona: a los 10 años mide 1,40 m; a los 15 años, 1,70 m.
+____ 
+____ 
+c) Estacionamiento: 1 hora cuesta $2 000; 2 horas, $3 500; 3 horas, $5 000.
+____ 
+____ 
+d) Un aerogenerador que gira siempre igual produce 1,5 MWh en 1 hora, 3 MWh en 2 horas y 7,5 MWh en 5 horas.
+____ 
+____ 
+Actividad 3. En la pescadería, el kilo de merluza cuesta $8 000. Completá la tabla.
+Merluza (kg)
+	Precio ($)
+	1/2
+
+1
+	8 000
+	1,5
+
+20 000
+	3/4
+Actividad 4. Desafío. Inventá una situación de proporcionalidad directa que pueda pasar en Rada Tilly. Armá su tabla con 4 valores e indicá la constante.
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 4: El gráfico de la proporcionalidad directa
+Representar la proporcionalidad directa en ejes cartesianos y reconocer su gráfico.
+Actividad 1. Representá en ejes cartesianos la tabla de los alfajores de la clase 3 (cantidad en el eje horizontal y precio en el eje vertical). ¿Cómo quedan los puntos? ¿Conviene unirlos? ¿Por qué?
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 2. El gráfico muestra el precio de la nafta según los litros cargados. Respondé.
+🖼️ Gráfico cartesiano: litros de nafta en el eje horizontal (0 a 40) y precio en pesos en el eje vertical (0 a 60 000); semirrecta desde el origen que pasa por (10; 15 000), (20; 30 000), (30; 45 000) y (40; 60 000). (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuánto cuestan 20 litros?
+____ 
+b) ¿Cuántos litros se cargan con $45 000?
+____ 
+c) ¿Cuál es la constante de proporcionalidad? ¿Qué significa?
+____ 
+d) ¿Cuánto costarían 25 litros?
+____ 
+Actividad 3. ¿Cuál de los gráficos representa una proporcionalidad directa? Explicá por qué los otros no.
+🖼️ Gráfico A: Semirrecta creciente que parte del origen. (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico B: Recta creciente que corta al eje vertical en 2, no pasa por el origen. (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico C: Curva decreciente. (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____
+____ 
+Actividad 4. Desafío. El punto (4; 10) pertenece al gráfico de una proporcionalidad directa. ¿Cuál es la constante? ¿Pertenecen al gráfico los puntos (6; 15) y (10; 24)?
+____ 
+____ 
+____ 
+____ 
+Clase 5: Regla de tres simple directa
+Resolver problemas de proporcionalidad directa con regla de tres simple, incluidos números racionales.
+Actividad 1. Resolvé con regla de tres simple directa.
+a) El colectivo recorre 12 km en 18 minutos. A la misma velocidad, ¿cuánto tarda en recorrer 20 km?
+____ 
+____ 
+____ 
+b) Con 4 kg de harina salen 60 tortas fritas. ¿Cuántas salen con 1,2 kg?
+____ 
+____ 
+____ 
+c) Si 3/4 kg de queso cuestan $9 000, ¿cuánto cuestan 2 kg?
+____ 
+____ 
+____ 
+d) Una canilla llena 15 litros en 1/2 minuto. ¿Cuántos litros llena en 4 minutos?
+____ 
+____ 
+____ 
+Actividad 2. La impresora de la escuela imprime 45 hojas en 3 minutos.
+a) ¿Cuántas hojas imprime en 10 minutos?
+____ 
+____ 
+____ 
+b) ¿Cuánto tarda en imprimir 180 hojas?
+____ 
+____ 
+____ 
+Actividad 3. Juli dice: «Si 3 personas pintan el mural en 6 días, 6 personas lo pintan en 12 días». ¿Tiene razón? ¿Por qué no se puede usar la regla de tres directa?
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Desafío. En el supermercado, el paquete de yerba de 500 g cuesta $2 800 y el de 1 kg, $5 400. ¿Cuál conviene? Justificá con proporcionalidad.
+____ 
+____ 
+____ 
+____ 
+Clase 6: Escalas: planos y mapas
+Interpretar escalas numéricas y calcular medidas reales y de dibujo en planos y mapas.
+Actividad 1. El plano de una plaza de Rada Tilly está dibujado a escala 1 : 500. Usá las medidas indicadas en el plano y calculá las
+medidas reales.
+🖼️ Plano rectangular de una plaza de 6 cm por 4 cm con una cancha de 2 cm por 1,5 cm; escala 1 : 500. (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Largo real de la plaza.
+____ 
+____ 
+b) Ancho real de la plaza.
+____ 
+____ 
+c) Medidas reales de la cancha.
+____ 
+____ 
+d) Perímetro real de la plaza.
+____ 
+____ 
+Actividad 2. Un mapa de la provincia tiene escala 1 : 200 000. Completá la tabla.
+Distancia en el mapa (cm)
+	Distancia real (km)
+	1
+
+3
+
+10
+	7,5
+
+Actividad 3. Resolvé.
+En un mapa a escala 1 : 250 000, la distancia en línea recta entre Rada Tilly y el centro de Comodoro Rivadavia mide 4 cm. ¿Cuál es la distancia real, aproximadamente?
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Desafío. Queremos dibujar el aula, que mide 8 m por 6 m, en una hoja A4 (29,7 cm por 21 cm). ¿Sirve la escala 1 : 20? ¿Y la escala 1 : 50? Calculá las medidas del dibujo en cada caso.
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 7: Reparto proporcional y mini investigación
+Resolver problemas de reparto proporcional y aplicar la proporcionalidad a datos reales del curso.
+Actividad 1. Repartí el premio de $50 000 en forma proporcional a lo que aportó cada uno.
+Persona
+	Aporte ($)
+	Le corresponde ($)
+	Ana
+	3 000
+
+Bruno
+	5 000
+
+Caro
+	2 000
+Total
+	10 000
+	50 000
+	¿Cuál es la constante del reparto? ¿Qué significa?
+____ 
+____ 
+Actividad 2. Planteá y resolvé.
+a) La biblioteca tiene 120 libros para repartir entre tres divisiones en forma proporcional a la cantidad de estudiantes: la división A tiene 25, la B tiene 20 y la C tiene 15. ¿Cuántos libros recibe cada una?
+____ 
+____ 
+____ 
+____ 
+b) Dos equipos reparten un premio de $90 000 en forma proporcional a los goles que hicieron en el torneo: 4 y 5. ¿Cuánto recibe cada equipo?
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Mini investigación: ¿cuánto mide tu paso? Medí con cinta métrica la distancia que recorrés en 10 pasos normales y completá la tabla.
+Cantidad de pasos
+	Distancia (m)
+	10
+
+20
+
+50
+
+1 000
+	a) ¿Cuánto mide tu paso (constante de proporcionalidad)?
+____ 
+____ 
+____ 
+b) ¿Cuántos pasos necesitás para recorrer 1 km de la costanera? ¿Por qué tu respuesta puede ser distinta a la de un compañero?
+____ 
+____ 
+____ 
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026

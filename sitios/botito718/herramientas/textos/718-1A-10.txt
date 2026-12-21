@@ -1,0 +1,286 @@
+CUADERNILLO DE ACTIVIDADES
+Cuadriláteros en la costanera
+Secuencia didáctica: elementos, clasificación, propiedades, construcción y perímetros de cuadriláteros
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Figuras geométricas · Cuadriláteros · Aplicaciones de ecuaciones en perímetros
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos, no solo el resultado: así podemos ver cómo pensaste.
+* Tené a mano regla, escuadra, compás y transportador.
+* Recordá: los ángulos interiores de cualquier cuadrilátero suman 360°.
+* Si te trabás, usá el transformador y los simuladores del sitio del curso.
+Clase 1: Los cuadriláteros y sus elementos
+Reconocer cuadriláteros y nombrar sus elementos con la notación del cuadernillo.
+Actividad 1. Observá el cuadrilátero abcd y respondé.
+🖼️ Cuadrilátero abcd con sus ángulos α, β, γ, δ y sus dos diagonales punteadas (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuáles son sus vértices?
+______________________________________________________________________
+b) Nombrá sus cuatro lados.
+______________________________________________________________________
+c) Nombrá los dos pares de lados opuestos.
+______________________________________________________________________
+d) Nombrá un par de lados consecutivos.
+______________________________________________________________________
+e) ¿Cuáles son sus diagonales?
+______________________________________________________________________
+Actividad 2. ¿Verdadero o falso? Justificá tu respuesta.
+a) Todo cuadrilátero tiene dos diagonales.
+______________________________________________________________________
+______________________________________________________________________
+b) Los lados opuestos tienen un vértice en común.
+______________________________________________________________________
+______________________________________________________________________
+c) Un cuadrilátero puede tener un ángulo interior mayor que 180°.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un cantero de la costanera tiene forma de cuadrilátero. Sus lados miden 3 m, 5 m, 4 m y 6 m.
+a) ¿Cuántos metros de borde tiene el cantero?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Para bordearlo se usan listones de 2 m. ¿Cuántos listones hacen falta?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Los ángulos interiores suman 360°
+Justificar que los ángulos interiores de un cuadrilátero suman 360° y usarlo para calcular ángulos desconocidos.
+Actividad 1. Calculá el ángulo marcado con «?» en cada cuadrilátero. Escribí el cálculo.
+🖼️ A: Cuadrilátero con ángulos de 80°, 95° y 110° y un ángulo desconocido (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Cuadrilátero con dos ángulos rectos, un ángulo de 125° y un ángulo desconocido (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Cuadrilátero con ángulos de 60°, 130° y 70° y un ángulo desconocido (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Respondé y explicá usando la suma de los ángulos interiores.
+a) ¿Puede un cuadrilátero tener cuatro ángulos agudos?
+______________________________________________________________________
+______________________________________________________________________
+b) Si un cuadrilátero tiene tres ángulos rectos, ¿cuánto mide el cuarto?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Puede un cuadrilátero tener cuatro ángulos obtusos?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Planteá una ecuación, resolvé y calculá cuánto mide cada ángulo del cuadrilátero.
+a) Los ángulos miden x, 2x, 3x y 4x.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Los ángulos miden x + 20°, x + 40°, x + 60° y x + 80°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Tres ángulos miden x cada uno y el cuarto mide 2x + 10°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Trapezoides, trapecios y paralelogramos
+Clasificar cuadriláteros según el paralelismo de sus lados y reconocer las propiedades de los paralelogramos.
+Actividad 1. Contá los pares de lados paralelos de cada figura y clasificala. En la figura 2, los lados consecutivos de arriba son iguales, y también los de abajo.
+🖼️ Seis cuadriláteros numerados del 1 al 6 (la figura está en el cuadernillo Word y en el sitio del curso)
+Figura
+	Pares de lados paralelos
+	Clasificación
+	1
+	 
+	 
+	2
+	 
+	 
+	3
+	 
+	 
+	4
+	 
+	 
+	5
+	 
+	 
+	6
+	 
+	 
+	Actividad 2. En el paralelogramo abcd, ab = 7 cm, bc = 4 cm y α = 65°. Calculá sin medir.
+a) La medida de cd y de da.
+______________________________________________________________________
+______________________________________________________________________
+b) Los ángulos β, γ y δ.
+______________________________________________________________________
+______________________________________________________________________
+c) El perímetro del paralelogramo.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Calculá los ángulos que faltan.
+a) Un trapecio isósceles tiene un ángulo de 70° en la base mayor.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un trapecio rectángulo tiene un ángulo de 125°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Rectángulo, rombo y cuadrado
+Reconocer los paralelogramos especiales a partir de sus lados, ángulos y diagonales.
+Actividad 1. Completá la tabla con «Sí» o «No».
+Propiedad
+	Paralelogramo
+	Rectángulo
+	Rombo
+	Cuadrado
+	Lados opuestos iguales
+	 
+	 
+	 
+	 
+	Cuatro lados iguales
+	 
+	 
+	 
+	 
+	Cuatro ángulos rectos
+	 
+	 
+	 
+	 
+	Diagonales iguales
+	 
+	 
+	 
+	 
+	Diagonales perpendiculares
+	 
+	 
+	 
+	 
+	Diagonales que se cortan en su punto medio
+	 
+	 
+	 
+	 
+	Actividad 2. ¿Verdadero o falso? Justificá con la tabla.
+a) Todo cuadrado es un rombo.
+______________________________________________________________________
+______________________________________________________________________
+b) Todo rombo es un cuadrado.
+______________________________________________________________________
+______________________________________________________________________
+c) Todo rectángulo es un paralelogramo.
+______________________________________________________________________
+______________________________________________________________________
+d) Las diagonales de cualquier rectángulo son perpendiculares.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿Quién soy? Escribí el nombre más preciso.
+a) Tengo cuatro lados iguales, pero mis ángulos no son rectos.
+______________________________________________________________________
+b) Mis diagonales son iguales y se cortan en su punto medio, pero no son perpendiculares.
+______________________________________________________________________
+c) Tengo un solo par de lados paralelos y los otros dos lados son iguales.
+______________________________________________________________________
+d) Tengo dos pares de lados consecutivos iguales y ningún par de lados paralelos.
+______________________________________________________________________
+Clase 5: Construimos paralelogramos y rombos
+Construir paralelogramos y rombos con regla, compás y transportador, usando sus propiedades.
+Actividad 1. Construí en tu carpeta un paralelogramo abcd con ab = 6 cm, ad = 4 cm y α = 60°.
+a) Medí los otros tres ángulos. ¿Cuánto deberían medir?
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el perímetro.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Construí un rombo de 5 cm de lado con un ángulo de 70°.
+a) ¿Cuánto miden los otros tres ángulos?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es su perímetro?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Construí un rombo cuyas diagonales midan 8 cm y 6 cm. Ayuda: trazá dos segmentos perpendiculares que se corten en su punto medio.
+a) Medí el lado del rombo.
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá el perímetro con esa medida.
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Perímetros y ecuaciones
+Calcular perímetros de cuadriláteros y plantear ecuaciones para hallar medidas desconocidas.
+Actividad 1. Calculá el perímetro de cada cantero.
+a) Rectángulo de 12 m por 7 m.
+______________________________________________________________________
+b) Cuadrado de 9 m de lado.
+______________________________________________________________________
+c) Rombo de 15 m de lado.
+______________________________________________________________________
+d) Paralelogramo de lados 8 m y 5 m.
+______________________________________________________________________
+e) Trapecio isósceles de bases 10 m y 6 m, y lados iguales de 5 m.
+______________________________________________________________________
+Actividad 2. Problemas «al revés»: conocemos el perímetro.
+a) Un cuadrado tiene 64 cm de perímetro. ¿Cuánto mide su lado?
+______________________________________________________________________
+______________________________________________________________________
+b) Un rectángulo tiene 50 m de perímetro y su largo mide 15 m. ¿Cuánto mide el ancho?
+______________________________________________________________________
+______________________________________________________________________
+c) Un rombo tiene 52 cm de perímetro. ¿Cuánto mide su lado?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Las medidas están en centímetros. Planteá la ecuación, hallá x y calculá cada lado.
+🖼️ A · Rectángulo · perímetro 42 cm: Rectángulo de lados 2x y x + 3 (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · Rombo · perímetro 52 cm: Rombo de lado 3x − 2 (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C · Trapecio isósceles · perímetro 47 cm: Trapecio isósceles de bases 2x y x + 10, y lados iguales x + 1 (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más: un cantero rectangular tiene el largo igual al doble del ancho. Para darle una vuelta con alambre se usaron 54 m.
+¿Cuánto miden el largo y el ancho? Si el metro de alambre cuesta $800, ¿cuánto se gastó?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Ecuaciones con ángulos e integración
+Plantear ecuaciones a partir de las propiedades de los ángulos de los cuadriláteros e integrar lo aprendido sobre triángulos y cuadriláteros.
+Actividad 1. Planteá la ecuación, hallá x y calculá los ángulos marcados.
+🖼️ A · Paralelogramo: Paralelogramo con ángulos consecutivos 2x + 10° y 3x + 20° (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · Paralelogramo: Paralelogramo con ángulos opuestos 4x − 30° y 2x + 50° (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C · Trapecio rectángulo: Trapecio rectángulo con ángulos no rectos x + 15° y 3x + 5° (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Los ángulos de un cuadrilátero miden 2x, x + 30°, 3x − 10° y 100°. Hallá x y cada ángulo.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En el rombo abcd, α = 40°. La diagonal ac lo divide en dos triángulos isósceles iguales y corta por la mitad a los ángulos α y γ.
+a) ¿Cuánto miden β, γ y δ?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto miden los ángulos del triángulo abc?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio: una vereda tiene 2 filas de 3 baldosas cuadradas iguales. ¿Cuántos rectángulos (incluidos los cuadrados) se pueden ver, formados por una o más baldosas?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

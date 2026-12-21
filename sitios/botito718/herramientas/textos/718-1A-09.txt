@@ -1,0 +1,310 @@
+CUADERNILLO DE ACTIVIDADES
+Triángulos que sostienen la costa
+Secuencia didáctica: clasificación, propiedad triangular, ángulos interiores y exteriores, alturas, mediatriz y construcción de triángulos
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Figuras geométricas · Triángulos
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Tené a mano regla, escuadra, compás, transportador y lápiz bien afilado.
+* Nombrá los vértices con minúsculas (a, b, c) y los ángulos con letras griegas (α, β, γ).
+* Cuando calcules ángulos, verificá que los tres interiores sumen 180°.
+* Antes de construir, revisá con la propiedad triangular que el triángulo «cierre».
+Clase 1: ¿Por qué tantos triángulos?
+Reconocer los elementos de un triángulo y clasificarlo según sus lados y sus ángulos.
+Actividad 1. Observá el triángulo abc y completá.
+🖼️ Triángulo con vértices a, b y c y ángulos interiores α, β y γ (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuáles son sus vértices?
+______________________________________________________________________
+b) ¿Cuáles son sus lados?
+______________________________________________________________________
+c) ¿En qué vértice está el ángulo β?
+______________________________________________________________________
+d) ¿Qué lado está enfrente del vértice a?
+______________________________________________________________________
+Actividad 2. Clasificá cada triángulo según sus lados. Las medidas están en centímetros.
+🖼️ A: Triángulo de lados 4 cm, 4 cm y 4 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Triángulo de lados 5 cm, 5 cm y 3 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Triángulo de lados 6 cm, 5 cm y 4 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Clasificá cada triángulo según sus ángulos.
+🖼️ A: Triángulo con ángulos de 60°, 70° y 50° (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Triángulo con ángulos de 90°, 35° y 55° (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Triángulo con ángulos de 40°, 30° y 110° (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. ¿Es posible dibujar un triángulo así? Respondé «sí» o «no» y, si es posible, hacé un dibujo a mano alzada.
+a) Rectángulo e isósceles
+______________________________________________________________________
+______________________________________________________________________
+b) Obtusángulo e isósceles
+______________________________________________________________________
+______________________________________________________________________
+c) Equilátero y rectángulo
+______________________________________________________________________
+______________________________________________________________________
+d) Con dos ángulos rectos
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: ¿Se puede armar? La propiedad triangular
+Descubrir y usar la propiedad triangular para decidir si tres medidas forman un triángulo.
+Actividad 1. ¿Se puede construir un triángulo con estos lados? Justificá con la propiedad triangular.
+a) 5 cm, 7 cm y 10 cm
+______________________________________________________________________
+b) 3 cm, 4 cm y 9 cm
+______________________________________________________________________
+c) 6 cm, 6 cm y 12 cm
+______________________________________________________________________
+d) 8 cm, 5 cm y 4 cm
+______________________________________________________________________
+e) 10 cm, 10 cm y 1 cm
+______________________________________________________________________
+Actividad 2. Dos lados de un triángulo miden lo que indica la tabla. Completá entre qué valores puede estar la medida del tercer lado.
+Lado 1
+	Lado 2
+	El tercero es mayor que…
+	y menor que…
+	4 cm
+	9 cm
+	 
+	 
+	7 cm
+	7 cm
+	 
+	 
+	10 cm
+	6 cm
+	 
+	 
+	______________________________________________________________________
+Actividad 3. Leé el problema y respondé.
+a) Lucas arma un barrilete triangular para la playa con dos varillas de 30 cm y 45 cm. ¿Qué medidas enteras puede tener la tercera varilla?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Si quiere que el barrilete sea isósceles, ¿cuánto puede medir la tercera varilla?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio. Hay varillas de 2, 3, 4, 5 y 6 cm (una de cada una). ¿Cuántos triángulos distintos se pueden armar usando tres de ellas? Escribí todos.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Tres ángulos que forman un llano
+Descubrir y justificar que los ángulos interiores de un triángulo suman 180° y usarlo para calcular ángulos.
+Actividad 1. Calculá el ángulo γ del triángulo abc.
+a) α = 50° y β = 70°
+______________________________________________________________________
+______________________________________________________________________
+b) α = 90° y β = 35°
+______________________________________________________________________
+______________________________________________________________________
+c) α = 110° y β = 28°
+______________________________________________________________________
+______________________________________________________________________
+d) α = 45° y β = 45°
+______________________________________________________________________
+______________________________________________________________________
+e) α = 62° 30′ y β = 48° 15′
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá el valor de x en cada triángulo.
+🖼️ A: Triángulo con ángulos de 75°, 40° y x (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B: Triángulo rectángulo con ángulos de 90°, 28° y x (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C: Triángulo isósceles con un ángulo de 40° y dos ángulos iguales x (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Respondé y explicá.
+a) ¿Cuánto mide cada ángulo de un triángulo equilátero?
+______________________________________________________________________
+______________________________________________________________________
+b) En un triángulo rectángulo, ¿cuánto suman los dos ángulos agudos?
+______________________________________________________________________
+______________________________________________________________________
+c) En un triángulo isósceles, los dos ángulos iguales miden 35° cada uno. ¿Cuánto mide el tercero?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Puede un triángulo tener dos ángulos obtusos?
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: El ángulo exterior
+Reconocer el ángulo exterior y usar sus dos propiedades para calcular ángulos.
+Actividad 1. En el triángulo abc se prolongó el lado ac y se formó el ángulo exterior δ.
+🖼️ Triángulo abc con α = 50°, β = 65° y el ángulo exterior δ en el vértice c (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Calculá γ.
+______________________________________________________________________
+______________________________________________________________________
+b) Calculá δ usando γ.
+______________________________________________________________________
+______________________________________________________________________
+c) Calculá α + β. ¿Qué observás?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Completá la tabla. δ es el ángulo exterior en el vértice c.
+α
+	β
+	γ
+	δ
+	40°
+	60°
+	 
+	 
+	70°
+	 
+	55°
+	 
+	 
+	45°
+	90°
+	 
+	35°
+	 
+	 
+	110°
+	Actividad 3. Resolvé.
+a) El ángulo exterior en c mide 130° y α = 70°. ¿Cuánto mide β?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) En un triángulo isósceles, el ángulo exterior en el vértice del ángulo distinto mide 100°. ¿Cuánto mide cada uno de los ángulos iguales?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Un triángulo tiene ángulos de 50°, 60° y 70°. Calculá su ángulo exterior en cada vértice y sumalos. ¿Pasará lo mismo con cualquier triángulo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Alturas, ortocentro y mediatriz
+Trazar alturas con escuadra, ubicar el ortocentro y construir la mediatriz de un segmento con compás.
+Actividad 1. Calcá o copiá cada triángulo en tu carpeta. Trazá sus tres alturas con la escuadra y marcá el ortocentro h. ¿Dónde quedó en cada caso?
+🖼️ A · acutángulo: Triángulo acutángulo abc (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ B · rectángulo: Triángulo rectángulo abc con el ángulo recto en a (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ C · obtusángulo: Triángulo obtusángulo abc (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Dibujá un segmento pq de 6 cm y construí su mediatriz con compás.
+a) ¿A qué distancia de p corta la mediatriz al segmento?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Marcá un punto r cualquiera de la mediatriz y medí rp y rq. ¿Qué observás?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Leé el problema y respondé.
+En la costanera de Rada Tilly hay dos canillas de agua, p y q. El municipio quiere poner un bebedero para perros sobre la bicisenda, a la misma distancia de las dos canillas. Explicá cómo encontrarías el lugar con regla y compás.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. ¿Verdadero o falso? Explicá.
+a) Las tres alturas siempre quedan dentro del triángulo.
+______________________________________________________________________
+______________________________________________________________________
+b) En un triángulo rectángulo, los dos lados del ángulo recto son también alturas.
+______________________________________________________________________
+______________________________________________________________________
+c) La mediatriz de un segmento es perpendicular a él y pasa por su punto medio.
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Manos a la obra: construir triángulos
+Construir triángulos con regla, compás y transportador a partir de distintos datos.
+Actividad 1. Construí en tu carpeta, con regla y compás, el triángulo abc con ab = 6 cm, bc = 5 cm y ca = 4 cm. Después medí sus ángulos con el transportador y clasificalo.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Construí en tu carpeta el triángulo abc con ab = 5 cm, ac = 4 cm y α = 60°. Medí el lado bc.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Construí en tu carpeta el triángulo abc con bc = 7 cm, β = 40° y γ = 60°. ¿Cuánto mide α? Calculalo sin medir y después comprobalo con el transportador.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Test de comprensión. Respondé y explicá.
+a) Tomás y Ana construyeron un triángulo con lados de 7 cm, 5 cm y 6 cm cada uno. ¿Les salieron triángulos iguales?
+______________________________________________________________________
+______________________________________________________________________
+b) Si solo se dan los tres ángulos (50°, 60° y 70°), ¿todos construyen el mismo triángulo?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Se puede construir un triángulo con lados de 3 cm, 4 cm y 8 cm?
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Ecuaciones en triángulos y detective de errores
+Plantear y resolver ecuaciones a partir de ángulos y perímetros de triángulos, y analizar resoluciones con errores.
+Actividad 1. Planteá la ecuación, resolvé y calculá cada ángulo.
+🖼️ Triángulo con ángulos 2x, 3x y 4x (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Ángulos 2x, 3x y 4x (figura).
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) α = x + 10°, β = 2x y γ = 3x − 10°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Triángulo isósceles: los ángulos iguales miden 3x cada uno y el distinto, x + 5°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Triángulo rectángulo: los ángulos agudos miden 2x + 10° y 3x.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. El ángulo exterior en c mide 5x y los interiores no adyacentes miden 2x + 10° y x + 20°. Calculá x y el ángulo exterior.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Planteá la ecuación y calculá los lados.
+🖼️ Triángulo isósceles con lados x + 3, x + 3 y base x (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Un triángulo equilátero tiene 42 cm de perímetro.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) El triángulo isósceles de la figura tiene 30 cm de perímetro.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Un triángulo escaleno tiene lados x, 2x y x + 6 (en cm) y 34 cm de perímetro.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Detective de errores. Cada resolución tiene un error: encontralo, explicalo y corregilo.
+a) «α = 2x, β = x y γ = 90°. Entonces 2x + x = 180°, x = 60°.»
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) «Un isósceles tiene 40 cm de perímetro y los lados iguales miden 13 cm. La base mide 40 + 26 = 66 cm.»
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) «Con lados de 4 cm, 5 cm y 10 cm se puede armar un triángulo porque 4 + 5 + 10 = 19.»
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

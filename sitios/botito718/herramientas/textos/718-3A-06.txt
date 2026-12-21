@@ -1,0 +1,381 @@
+CUADERNILLO DE ACTIVIDADES
+Rumbo a Madryn
+Secuencia didáctica: porcentaje, aumentos y descuentos, y proporcionalidad inversa
+Escuela
+	Escuela Provincial N.º 718 «Libertad» · Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Proporcionalidad · Porcentaje · Proporcionalidad inversa
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna. Escribí los cálculos, no solo el resultado.
+* Antes de usar regla de tres, preguntate: ¿es directa, inversa o ninguna?
+* En los aumentos y descuentos, buscá el multiplicador: te ahorra pasos.
+* Si te trabás, usá los simuladores del sitio del curso y después corroborá con «Ver respuestas».
+Clase 1: El porcentaje: una proporcionalidad directa
+Reconocer el porcentaje como proporcionalidad directa y calcular el porcentaje de una cantidad.
+Actividad 1. Calculá mentalmente o con un cálculo corto.
+a) 50 % de 2 400
+______________________________________________________________________
+b) 25 % de 3 600
+______________________________________________________________________
+c) 10 % de 8 500
+______________________________________________________________________
+d) 75 % de 1 200
+______________________________________________________________________
+e) 20 % de 45 000
+______________________________________________________________________
+f) 5 % de 18 000
+______________________________________________________________________
+Actividad 2. En el curso hay 32 estudiantes. Completá la tabla con la cantidad de estudiantes que representa cada porcentaje.
+Porcentaje
+	25 %
+	50 %
+	75 %
+	12,5 %
+	100 %
+	Estudiantes
+	 
+	16
+	 
+	 
+	32
+	¿Por qué es una tabla de proporcionalidad directa? ¿Cuál es la constante?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Escribí cada porcentaje como fracción irreducible y como número decimal.
+a) 40 %
+______________________________________________________________________
+______________________________________________________________________
+b) 15 %
+______________________________________________________________________
+______________________________________________________________________
+c) 125 %
+______________________________________________________________________
+______________________________________________________________________
+d) 8 %
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Resolvé la situación inicial.
+El pasaje cuesta $60 000 por estudiante y la seña es del 35 %. ¿Cuánto se paga de seña? ¿Cuánto falta pagar?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Aumentos y descuentos
+Calcular aumentos y descuentos con un multiplicador, incluso cuando son sucesivos.
+Actividad 1. Completá la tabla con el multiplicador que corresponde a cada variación.
+Variación
+	Aumento del 20 %
+	Aumento del 8 %
+	Descuento del 15 %
+	Descuento del 30 %
+	Aumento del 100 %
+	Multiplicador
+	1,2
+	 
+	 
+	 
+	 
+	______________________________________________________________________
+Actividad 2. Calculá el precio final usando el multiplicador.
+a) Campera de $80 000 con 25 % de descuento.
+______________________________________________________________________
+______________________________________________________________________
+b) Mochila de $45 000 con un aumento del 12 %.
+______________________________________________________________________
+______________________________________________________________________
+c) Linterna de $12 500 con 8 % de descuento.
+______________________________________________________________________
+______________________________________________________________________
+d) Pasaje de $60 000 con un aumento del 15 %.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En una tienda del puerto, un buzo de $50 000 tiene 20 % de descuento y, pagando en efectivo, otro 10 % sobre el precio ya rebajado.
+a) ¿Cuánto se paga en efectivo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Es lo mismo que un descuento del 30 %? ¿Cuál es el descuento total?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más.
+Un precio aumentó el 50 % y después bajó el 50 %. ¿Volvió al precio original? Probá con $10 000 y explicá con multiplicadores.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: ¿Qué porcentaje es? ¿Cuánto era antes?
+Calcular qué porcentaje representa una parte, el porcentaje de variación y el valor original antes de un aumento o descuento.
+Actividad 1. ¿Qué porcentaje representa…?
+a) 18 de 72
+______________________________________________________________________
+______________________________________________________________________
+b) 9 de 60
+______________________________________________________________________
+______________________________________________________________________
+c) 45 de 36
+______________________________________________________________________
+______________________________________________________________________
+d) 7 de 35
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Encuesta de 3.er año: «¿Qué excursión preferís en Madryn?» (40 estudiantes). Completá la tabla.
+Excursión
+	Estudiantes
+	Porcentaje
+	Avistaje de ballenas
+	18
+	 
+	Pingüinos en Punta Tombo
+	12
+	 
+	Snorkel con lobos marinos
+	6
+	 
+	Ecocentro
+	4
+	 
+	Total
+	40
+	 
+	______________________________________________________________________
+Actividad 3. Calculá el valor original. Podés plantear una ecuación.
+a) Pagué $42 000 por unas zapatillas con 30 % de descuento. ¿Cuál era el precio original?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Después de un aumento del 25 %, el alojamiento cuesta $50 000 por noche. ¿Cuánto costaba antes?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Calculá el porcentaje de variación.
+a) La entrada a un área protegida pasó de $16 000 a $20 000. ¿Qué porcentaje aumentó?
+______________________________________________________________________
+______________________________________________________________________
+b) Un combo bajó de $12 000 a $9 600. ¿Qué porcentaje de descuento tiene?
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Proporcionalidad inversa: tablas y constante
+Reconocer magnitudes inversamente proporcionales, completar tablas y hallar la constante.
+Actividad 1. El micro cuesta $1 800 000 en total. Completá la tabla de la cuota por estudiante.
+Estudiantes que viajan
+	20
+	30
+	36
+	40
+	45
+	50
+	Cuota por estudiante ($)
+	90 000
+	 
+	50 000
+	 
+	 
+	 
+	¿Qué pasa con la cuota si viajan el doble de estudiantes? ¿Cuánto da el producto estudiantes · cuota?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. La distancia de la ruta hasta Madryn es de unos 450 km. Completá la tabla del tiempo de viaje según la velocidad media.
+Velocidad (km/h)
+	50
+	60
+	75
+	90
+	100
+	Tiempo (h)
+	9
+	 
+	6
+	 
+	 
+	¿Cuál es la constante? ¿Qué representa?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿Directa, inversa o ninguna? Decidí y justificá.
+a) Cantidad de canillas iguales abiertas y tiempo para llenar un tanque.
+______________________________________________________________________
+______________________________________________________________________
+b) Cantidad de entradas iguales y precio total.
+______________________________________________________________________
+______________________________________________________________________
+c) Base y altura de rectángulos de 24 m² de área.
+______________________________________________________________________
+______________________________________________________________________
+d) Edad y altura de una persona.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio: ¿esta tabla es de proporcionalidad inversa? Justificá.
+x
+	2
+	3
+	4
+	6
+	y
+	30
+	20
+	15
+	12
+	______________________________________________________________________
+______________________________________________________________________
+Clase 5: El gráfico de la inversa: la hipérbola
+Representar y leer gráficos de proporcionalidad inversa y escribir su fórmula y = k/x.
+Actividad 1. Rectángulos de 36 cm² de área. Completá la tabla, representá los puntos en los ejes y unilos con una curva suave (no con segmentos).
+🖼️ Ejes cartesianos con cuadrícula de 0 a 36 en ambos ejes para representar los puntos (la figura está en el cuadernillo Word y en el sitio del curso)
+Base (cm)
+	1
+	2
+	3
+	4
+	6
+	9
+	12
+	18
+	36
+	Altura (cm)
+	36
+	 
+	 
+	9
+	 
+	 
+	 
+	 
+	 
+	¿Por qué el gráfico no corta ninguno de los dos ejes?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Observá el gráfico de proporcionalidad inversa y respondé.
+🖼️ Gráfico de una rama de hipérbola que pasa por los puntos (2; 12), (4; 6), (6; 4) y (8; 3) (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuál es la constante de proporcionalidad inversa?
+______________________________________________________________________
+b) ¿Qué valor de y corresponde a x = 3?
+______________________________________________________________________
+c) ¿Para qué valor de x se obtiene y = 2?
+______________________________________________________________________
+d) Escribí la fórmula.
+______________________________________________________________________
+Actividad 3. Usá la fórmula y = 60/x.
+a) Calculá y para x = 5.
+______________________________________________________________________
+b) Calculá y para x = 0,5.
+______________________________________________________________________
+c) Calculá y para x = 3/2.
+______________________________________________________________________
+d) ¿Para qué x se obtiene y = 4?
+______________________________________________________________________
+Actividad 4. Cada gráfico corresponde a una situación. Indicá si es de proporcionalidad directa, inversa o ninguna, y explicá cómo te diste cuenta.
+🖼️ Gráfico A: Semirrecta que pasa por el origen (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico B: Rama de hipérbola que no toca los ejes (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico C: Semirrecta creciente que corta el eje y en un valor distinto de cero (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Regla de tres simple inversa
+Resolver problemas de proporcionalidad inversa con la constante y con la regla de tres simple inversa.
+Actividad 1. Resolvé con la constante o con regla de tres simple inversa.
+a) 6 canillas iguales llenan la pileta del club en 8 h. ¿Cuánto tardan 4 canillas?
+______________________________________________________________________
+______________________________________________________________________
+b) 4 pintores pintan el SUM de la escuela en 9 días. ¿Cuánto tardan 6 pintores?
+______________________________________________________________________
+______________________________________________________________________
+c) Un tanque se llena con 15 bidones de 8 L. ¿Cuántos bidones de 12 L hacen falta?
+______________________________________________________________________
+______________________________________________________________________
+d) Las provisiones alcanzan 12 días para 30 personas. ¿Cuántos días alcanzan para 40 personas?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. El viaje a Madryn (450 km, dato aproximado).
+a) A 90 km/h el micro tarda 5 h. ¿A qué velocidad media tendría que ir para tardar 4,5 h?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto tarda a 75 km/h?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Con fracciones.
+a) 3 estudiantes ordenan el depósito en 2/3 de hora. ¿Cuánto tardan 4 estudiantes?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Con una jarra se llenan 24 vasos de 1/4 L. ¿Cuántos vasos de 1/3 L se llenan con la misma jarra?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más: 5 compañeros arman los kits de la rifa en 6 horas.
+a) ¿Cuántos compañeros hacen falta para terminar en 2 horas?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y para terminar en 4 horas? Interpretá el resultado.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: ¿Directa, inversa o ninguna? Detective de errores
+Distinguir proporcionalidad directa, inversa y ninguna, y analizar críticamente resoluciones con errores.
+Actividad 1. Calculá cocientes y productos y decidí si cada tabla es de proporcionalidad directa, inversa o ninguna. Si es proporcional, escribí la constante.
+a) Tabla A: x = 2, 4, 5 · y = 7; 14; 17,5
+______________________________________________________________________
+______________________________________________________________________
+b) Tabla B: x = 2, 4, 5 · y = 10; 5; 4
+______________________________________________________________________
+______________________________________________________________________
+c) Tabla C: x = 1, 2, 3 · y = 5; 7; 9
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Detective de errores: cada resolución tiene un error. Encontralo, explicalo y resolvé correctamente.
+a) «Un precio de $40 000 con 15 % de descuento: 40 000 − 15 = $39 985.»
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) «Si 4 obreros tardan 6 días, 8 obreros tardan 12 días.»
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) «Un aumento del 10 % y luego otro del 10 % equivalen a un aumento del 20 %.»
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) «18 es el 30 % de 54, porque 54 · 0,3 = 18.»
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Problema integrador: el presupuesto del viaje. El micro cuesta $1 800 000 en total y se reparte entre los que viajan. El alojamiento cuesta $40 000 por noche por estudiante (2 noches) y el hotel hace un descuento grupal del 10 %. Viajan 36 estudiantes.
+a) ¿Cuánto paga cada estudiante de micro?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto paga cada estudiante de alojamiento?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es el costo total por estudiante?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Si se suman 4 estudiantes más, ¿cuánto pasa a costar el micro por estudiante? ¿En qué porcentaje baja esa cuota?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Para seguir avanzando: inventá una situación de proporcionalidad inversa en Rada Tilly o Comodoro. Armá su tabla con 4 pares de valores y escribí la constante.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

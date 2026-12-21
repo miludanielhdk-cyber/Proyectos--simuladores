@@ -1,0 +1,349 @@
+CUADERNILLO DE ACTIVIDADES
+Divisores bajo llave
+Secuencia didáctica: múltiplos, divisores, criterios de divisibilidad, números primos y factorización
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Números naturales · Divisibilidad · Primos y compuestos
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo. En este Google Doc se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos o la justificación, no solo el resultado.
+* Para buscar divisores, buscalos de a pares: así no se te escapa ninguno.
+* Usá los criterios de divisibilidad antes de hacer la división: te ahorran tiempo.
+* En el sitio del curso podés comprobar tus respuestas con los simuladores.
+Clase 1: Múltiplos: de a saltos
+Reconocer los múltiplos de un número como los resultados de multiplicarlo por 0, 1, 2, 3…, y relacionarlos con saltos regulares en la recta numérica.
+Actividad 1. Escribí los seis primeros múltiplos de cada número (empezá por el 0).
+a) Múltiplos de 4
+______________________________________________________________________
+b) Múltiplos de 7
+______________________________________________________________________
+c) Múltiplos de 9
+______________________________________________________________________
+d) Múltiplos de 12
+______________________________________________________________________
+Actividad 2. Completá la tabla con «Sí» o «No».
+Número
+	¿Es múltiplo de 3?
+	¿Es múltiplo de 5?
+	¿Es múltiplo de 6?
+	30
+	 
+	 
+	 
+	42
+	 
+	 
+	 
+	25
+	 
+	 
+	 
+	48
+	 
+	 
+	 
+	35
+	 
+	 
+	 
+	Actividad 3. En el kiosco de la costanera los alfajores vienen en cajas de 6. Respondé y explicá cómo lo pensaste.
+a) ¿Se pueden comprar exactamente 54 alfajores sin abrir ninguna caja?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Se pueden comprar exactamente 75 alfajores sin abrir ninguna caja?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Un choique salta de 3 en 3 y un guanaco de 4 en 4; los dos parten del 0.
+🖼️ Recta numérica del 0 al 30 con saltos de 3 en 3 arriba y de 4 en 4 abajo (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿En qué números mayores que 0 y menores que 30 caen los dos animales?
+______________________________________________________________________
+b) ¿Qué tienen de especial esos números?
+______________________________________________________________________
+Clase 2: Divisores: armar equipos
+Encontrar todos los divisores de un número buscándolos de a pares y relacionar las expresiones «es múltiplo de» y «es divisor de».
+Actividad 1. Con 12 baldosas cuadradas se pueden armar estos tres rectángulos.
+🖼️ Tres rectángulos de 12 baldosas: 1 por 12, 2 por 6 y 3 por 4 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Escribí cada rectángulo como una multiplicación.
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí todos los divisores de 12.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Escribí todos los divisores de cada número. Ayuda: buscalos de a pares.
+a) Divisores de 18
+______________________________________________________________________
+b) Divisores de 20
+______________________________________________________________________
+c) Divisores de 36
+______________________________________________________________________
+d) Divisores de 13
+______________________________________________________________________
+e) Divisores de 30
+______________________________________________________________________
+Actividad 3. Completá con «es múltiplo de» o «es divisor de».
+a) 35 ………………… 7
+______________________________________________________________________
+b) 8 ………………… 48
+______________________________________________________________________
+c) 9 ………………… 54
+______________________________________________________________________
+d) 60 ………………… 15
+______________________________________________________________________
+Actividad 4. Para el torneo de vóley playa se anotaron 24 estudiantes. Quieren armar equipos con la misma cantidad de jugadores, de más de 1 y de menos de 24 integrantes, sin que sobre nadie.
+¿De cuántas maneras pueden hacerlo? Escribilas todas.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Criterios del 2, 4, 5 y 10
+Construir y aplicar los criterios de divisibilidad por 2, 4, 5 y 10 a partir del análisis de las últimas cifras.
+Actividad 1. Completá la tabla con «Sí» o «No», usando los criterios.
+Número
+	¿Divisible por 2?
+	¿Divisible por 4?
+	¿Divisible por 5?
+	¿Divisible por 10?
+	3 456
+	 
+	 
+	 
+	 
+	7 290
+	 
+	 
+	 
+	 
+	1 015
+	 
+	 
+	 
+	 
+	2 324
+	 
+	 
+	 
+	 
+	9 800
+	 
+	 
+	 
+	 
+	Actividad 2. Escribí todas las cifras que pueden ir en el casillero para que se cumpla lo pedido.
+a) 47□ es divisible por 5.
+______________________________________________________________________
+______________________________________________________________________
+b) 1 23□ es divisible por 2.
+______________________________________________________________________
+______________________________________________________________________
+c) 5 81□ es divisible por 4.
+______________________________________________________________________
+______________________________________________________________________
+d) 3 0□0 es divisible por 10.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En una panadería de Rada Tilly arman bolsitas de 4 facturas. Hoy hicieron 1 316 facturas.
+Sin hacer la división, ¿pueden embolsar todas las facturas en bolsitas de 4 sin que sobre ninguna? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. ¿Verdadero o falso? Justificá con un ejemplo o un contraejemplo.
+a) Todo número divisible por 10 es divisible por 2 y por 5.
+______________________________________________________________________
+b) Todo número par es divisible por 4.
+______________________________________________________________________
+c) Si un número termina en 5, es divisible por 5.
+______________________________________________________________________
+d) Si un número es divisible por 4, también es divisible por 2.
+______________________________________________________________________
+Clase 4: Criterios del 3, 9 y 6
+Construir y aplicar los criterios de divisibilidad por 3 y por 9 (suma de cifras) y por 6 (por 2 y por 3 a la vez).
+Actividad 1. Completá la tabla: sumá las cifras y respondé con «Sí» o «No».
+Número
+	Suma de cifras
+	¿Divisible por 3?
+	¿Divisible por 9?
+	¿Divisible por 6?
+	2 457
+	 
+	 
+	 
+	 
+	1 236
+	 
+	 
+	 
+	 
+	4 015
+	 
+	 
+	 
+	 
+	7 290
+	 
+	 
+	 
+	 
+	5 112
+	 
+	 
+	 
+	 
+	Actividad 2. Escribí todas las cifras que pueden ir en el casillero para que se cumpla lo pedido.
+a) 24□ es divisible por 3.
+______________________________________________________________________
+______________________________________________________________________
+b) □35 es divisible por 9.
+______________________________________________________________________
+______________________________________________________________________
+c) 72□ es divisible por 6.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Para la fiesta de fin de año en la costanera se compraron 1 878 globos.
+a) ¿Se pueden repartir en partes iguales entre 6 escuelas sin que sobre ninguno? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y entre 9 escuelas? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío. Respondé sin hacer divisiones.
+a) ¿Cuál es el menor número de tres cifras divisible por 9?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es el mayor número de tres cifras divisible por 9?
+______________________________________________________________________
+______________________________________________________________________
+c) Un número divisible por 3, ¿es siempre divisible por 9? Mostrá un ejemplo.
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Primos y compuestos: la criba
+Distinguir números primos y compuestos y aplicar la criba de Eratóstenes para encontrar los primos menores que 50.
+Actividad 1. Aplicá la criba de Eratóstenes: tachá el 1; marcá el 2 y tachá sus múltiplos; hacé lo mismo con el 3, el 5 y el 7. Después escribí todos los números primos menores que 50.
+🖼️ Tablero con los números del 1 al 50 en cinco filas de diez (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Clasificá cada número en primo o compuesto. Si es compuesto, escribilo como producto de dos números distintos de 1.
+a) 31
+______________________________________________________________________
+b) 51
+______________________________________________________________________
+c) 57
+______________________________________________________________________
+d) 61
+______________________________________________________________________
+e) 91
+______________________________________________________________________
+f) 2
+______________________________________________________________________
+Actividad 3. Test de comprensión. Respondé y explicá.
+a) ¿El 1 es un número primo?
+______________________________________________________________________
+b) ¿Por qué el 2 es el único número primo par?
+______________________________________________________________________
+c) ¿Cuántos divisores tiene un número primo?
+______________________________________________________________________
+Actividad 4. Problema de ingenio. Dos números primos son «gemelos» si se diferencian en 2, como el 11 y el 13.
+Escribí todos los pares de primos gemelos menores que 50.
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Factorización en primos
+Descomponer números en factores primos con el árbol de factores y con el método de la columna, y reconocer que la factorización es única.
+Actividad 1. Mirá el árbol de factores del 60 y factorizá con un árbol cada número. Escribí el resultado con potencias.
+🖼️ Árbol de factores del 60: 6 y 10, luego 2, 3, 2 y 5 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) 36
+______________________________________________________________________
+______________________________________________________________________
+b) 45
+______________________________________________________________________
+______________________________________________________________________
+c) 84
+______________________________________________________________________
+______________________________________________________________________
+d) 100
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Factorizá con el método de la columna (dividí siempre por el menor primo posible).
+a) 120
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) 126
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) 180
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) 210
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿Qué número es? Calculá.
+a) 2³ · 5
+______________________________________________________________________
+b) 2 · 3² · 5
+______________________________________________________________________
+c) 2² · 7²
+______________________________________________________________________
+d) 3 · 5 · 11
+______________________________________________________________________
+Actividad 4. Lucía factorizó el 72 empezando por 8 · 9 y Tomás empezó por 2 · 36.
+a) Hacé los dos árboles. ¿Llegan al mismo resultado?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué conclusión sacás?
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Escape room: divisores bajo llave
+Integrar los contenidos de la secuencia en un juego de resolución colaborativa (escape room) y en problemas de mayor exigencia.
+Actividad 1. Escape room «Divisores bajo llave». Resolvé cada candado y anotá los cálculos.
+a) Candado 1: el código es el menor número de tres cifras divisible por 2, por 3 y por 5 a la vez.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Candado 2: el código es la suma de todos los números primos que hay entre 30 y 50.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Candado 3: el código es la cantidad de divisores de 60.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Candado 4: el código es el número cuya factorización es 2² · 3 · 7².
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+e) Código final: sumá los cuatro códigos. ¿El resultado es un número primo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Una vuelta más. El número 2 310 es el producto de los cinco primeros números primos.
+a) Factorizalo y comprobalo.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Es divisible por 6, por 10 y por 15? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Inventá tu propio candado: escribí un acertijo cuyo código se obtenga usando divisibilidad y anotá aparte la solución.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

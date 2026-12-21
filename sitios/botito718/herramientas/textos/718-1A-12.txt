@@ -1,0 +1,344 @@
+CUADERNILLO DE ACTIVIDADES
+La feria del azar en la costanera
+Secuencia didáctica: probabilidad, experimentos aleatorios y juegos
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Probabilidad y Estadística · Probabilidad
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Antes de calcular una probabilidad, contá bien los casos posibles: hacé una lista, un árbol o una tabla.
+* Simplificá las fracciones cuando se pueda, como con cualquier fracción.
+* Recordá que una probabilidad siempre está entre 0 y 1 (entre 0 % y 100 %).
+* Usá el sitio del curso para experimentar con el laboratorio del azar y la carrera de caballos.
+Clase 1: ¿Azar o certeza?
+Distinguir experimentos aleatorios de deterministas y clasificar sucesos en seguros, posibles e imposibles.
+Actividad 1. Clasificá cada experimento en aleatorio o determinista.
+a) Tirar un dado y anotar el número que sale.
+______________________________________________________________________
+b) Soltar una pelota desde lo alto de la escalera y observar si cae al piso.
+______________________________________________________________________
+c) Sacar sin mirar una bolita de una bolsa con bolitas rojas y azules.
+______________________________________________________________________
+d) Calcular cuánto se paga por 3 helados de $1 500 cada uno.
+______________________________________________________________________
+e) Adivinar de qué color será el próximo auto que pase por la costanera.
+______________________________________________________________________
+f) Contar cuántos días tiene la semana que viene.
+______________________________________________________________________
+Actividad 2. En una bolsa hay 5 bolitas rojas y 3 azules. Se saca una sin mirar. Escribí si cada suceso es seguro, posible o imposible.
+a) Sacar una bolita roja.
+______________________________________________________________________
+b) Sacar una bolita verde.
+______________________________________________________________________
+c) Sacar una bolita roja o azul.
+______________________________________________________________________
+d) Sacar una bolita azul.
+______________________________________________________________________
+Actividad 3. Una vuelta más: inventá un experimento aleatorio para la feria. Escribí un suceso seguro, uno posible y uno imposible.
+Mi experimento y sus sucesos:
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Todos los resultados: el espacio muestral
+Escribir el espacio muestral de experimentos simples y describir sucesos como conjuntos de resultados.
+Actividad 1. Escribí el espacio muestral de cada experimento y contá cuántos resultados tiene.
+a) Tirar una moneda.
+______________________________________________________________________
+______________________________________________________________________
+b) Tirar un dado común.
+______________________________________________________________________
+______________________________________________________________________
+c) Girar la ruleta de la feria (sectores del 1 al 8).
+______________________________________________________________________
+______________________________________________________________________
+d) Elegir al azar un día de la semana para ir a la playa.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Se gira la ruleta de la feria. Escribí los resultados que forman cada suceso.
+🖼️ Ruleta con 8 sectores iguales numerados del 1 al 8 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Sale un número par.
+______________________________________________________________________
+b) Sale un número mayor que 5.
+______________________________________________________________________
+c) Sale un múltiplo de 3.
+______________________________________________________________________
+d) Sale un número primo.
+______________________________________________________________________
+e) Sale un número mayor que 8.
+______________________________________________________________________
+Actividad 3. Problema de ingenio: Tomás dice que al tirar dos monedas hay 3 resultados posibles: «dos caras», «dos cecas» o «una de cada». ¿Tiene razón? Explicá.
+Mi respuesta:
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Diagrama de árbol y tabla de doble entrada
+Construir diagramas de árbol y tablas de doble entrada para contar los resultados de experimentos compuestos.
+Actividad 1. Dibujá el diagrama de árbol de cada experimento y escribí todos los resultados.
+a) Tirar una moneda y después un dado.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Tirar tres monedas (C = cara, X = ceca).
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Observá el diagrama de árbol del combo de helado y respondé.
+🖼️ Diagrama de árbol: tres sabores de helado, cada uno con cono o vasito (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuántos combos distintos hay?
+______________________________________________________________________
+b) ¿En cuántos combos hay chocolate?
+______________________________________________________________________
+c) Si se agrega el sabor menta, ¿cuántos combos habrá?
+______________________________________________________________________
+Actividad 3. Completá la tabla con la suma de los puntos de dos dados y respondé.
++
+	1
+	2
+	3
+	4
+	5
+	6
+	1
+	 
+	 
+	 
+	 
+	 
+	 
+	2
+	 
+	 
+	 
+	 
+	 
+	 
+	3
+	 
+	 
+	 
+	 
+	 
+	 
+	4
+	 
+	 
+	 
+	 
+	 
+	 
+	5
+	 
+	 
+	 
+	 
+	 
+	 
+	6
+	 
+	 
+	 
+	 
+	 
+	 
+	a) ¿Cuántos resultados posibles hay en total?
+______________________________________________________________________
+b) ¿Qué suma aparece más veces? ¿Cuántas?
+______________________________________________________________________
+c) ¿Qué sumas aparecen una sola vez?
+______________________________________________________________________
+Clase 4: ¿Qué tan probable es? Probabilidad simple
+Calcular la probabilidad de un suceso como cociente entre casos favorables y casos posibles en experimentos con resultados igualmente probables.
+Actividad 1. Se tira un dado común. Calculá la probabilidad de cada suceso como fracción y simplificá cuando se pueda.
+a) Sale 5.
+______________________________________________________________________
+b) Sale un número par.
+______________________________________________________________________
+c) Sale un número mayor que 4.
+______________________________________________________________________
+d) Sale un número menor que 7.
+______________________________________________________________________
+e) Sale 0.
+______________________________________________________________________
+Actividad 2. En la bolsa de la feria hay 4 bolitas rojas, 3 azules, 2 verdes y 1 amarilla. Se saca una sin mirar. Calculá cada probabilidad.
+🖼️ Bolsa con 4 bolitas rojas, 3 azules, 2 verdes y 1 amarilla (la figura está en el cuadernillo Word y en el sitio del curso)
+a) P(roja)
+______________________________________________________________________
+b) P(azul)
+______________________________________________________________________
+c) P(verde)
+______________________________________________________________________
+d) P(no sea roja)
+______________________________________________________________________
+e) ¿Qué color es el más probable? ¿Y el menos probable?
+______________________________________________________________________
+Actividad 3. Problema de ingenio: se escribe cada letra de la palabra PATAGONIA en una tarjeta y se saca una tarjeta al azar.
+a) ¿Cuántos casos posibles hay?
+______________________________________________________________________
+b) P(sale A)
+______________________________________________________________________
+c) P(sale una vocal)
+______________________________________________________________________
+d) P(sale una consonante)
+______________________________________________________________________
+e) P(sale Z)
+______________________________________________________________________
+Clase 5: Fracción, decimal y porcentaje
+Expresar probabilidades como fracción, decimal y porcentaje, y ubicarlas en la escala de 0 a 1.
+Actividad 1. Completá la tabla con las tres formas de escribir cada probabilidad.
+Fracción
+	Decimal
+	Porcentaje
+	1/2
+	 
+	 
+	1/4
+	 
+	 
+	 
+	0,75
+	 
+	 
+	 
+	20 %
+	3/10
+	 
+	 
+	 
+	 
+	100 %
+	Actividad 2. Una ruleta tiene 20 sectores iguales: 10 azules, 5 naranjas, 4 verdes y 1 dorado. Escribí la probabilidad de cada color como fracción, decimal y porcentaje.
+a) Azul
+______________________________________________________________________
+b) Naranja
+______________________________________________________________________
+c) Verde
+______________________________________________________________________
+d) Dorado
+______________________________________________________________________
+e) ¿Cuánto suman los cuatro porcentajes? ¿Por qué?
+______________________________________________________________________
+Actividad 3. Usá la escala de probabilidad para responder.
+🖼️ Escala de probabilidad de 0 (imposible) a 1 (seguro) (la figura está en el cuadernillo Word y en el sitio del curso)
+a) El pronóstico anuncia 80 % de probabilidad de viento fuerte en Rada Tilly. Escribí esa probabilidad como decimal y como fracción simplificada.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) El pronóstico anuncia 10 % de probabilidad de lluvia. ¿Es seguro que no llueva? Explicá.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Puede una probabilidad valer 1,5 o 120 %? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: La carrera de caballos
+Comparar la probabilidad calculada con los resultados obtenidos al repetir un experimento muchas veces, usando la frecuencia relativa.
+Actividad 1. Usá la tabla de sumas de la clase 3 y completá. Escribí la probabilidad sin simplificar, para poder comparar.
+Caballo (suma)
+	Casos favorables
+	Probabilidad
+	1
+	 
+	 
+	2
+	 
+	 
+	3
+	 
+	 
+	4
+	 
+	 
+	5
+	 
+	 
+	6
+	 
+	 
+	7
+	 
+	 
+	8
+	 
+	 
+	9
+	 
+	 
+	10
+	 
+	 
+	11
+	 
+	 
+	12
+	 
+	 
+	a) ¿Qué caballo tiene más chances de ganar? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Por qué el caballo 1 nunca avanza?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Tienen la misma probabilidad el caballo 2 y el 12?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Entre todos los grupos del curso tiraron los dos dados 200 veces. La suma 7 salió 34 veces.
+a) ¿Cuál fue la frecuencia relativa de la suma 7? Escribila como fracción simplificada, decimal y porcentaje.
+______________________________________________________________________
+______________________________________________________________________
+b) Según la teoría, P(7) = 1/6. Si se tiraran los dados 600 veces, ¿alrededor de cuántas veces esperarías que salga 7?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Por qué los resultados del curso no coinciden exactamente con la teoría?
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: ¿Es justo el juego?
+Usar la probabilidad para decidir si un juego es justo y resolver problemas de aplicación.
+Actividad 1. Decidí si cada juego es justo (los dos jugadores tienen la misma probabilidad de ganar). Justificá con probabilidades.
+a) Se tira un dado. Ana gana si sale par; Bruno, si sale impar.
+______________________________________________________________________
+______________________________________________________________________
+b) Se tira un dado. Ana gana si sale 1 o 2; Bruno, si sale 3, 4, 5 o 6.
+______________________________________________________________________
+______________________________________________________________________
+c) Se tiran dos monedas. Ana gana si salen iguales; Bruno, si salen distintas.
+______________________________________________________________________
+______________________________________________________________________
+d) Se tiran dos dados. Ana gana si la suma es 7; Bruno, si la suma es 2 o 12.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Cambiá las reglas del segundo juego (Ana gana con 1 o 2) para que sea justo.
+Nuevas reglas:
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. En una caja hay 20 caramelos: 8 de menta, algunos de frutilla y el resto de limón. La probabilidad de sacar uno de frutilla es 1/4.
+a) ¿Cuántos caramelos de frutilla hay?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos de limón hay?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es la probabilidad de sacar uno de limón? Escribila como fracción, decimal y porcentaje.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más: en una bolsa hay 3 bolitas rojas y 2 azules. ¿Cuántas bolitas azules hay que agregar para que la probabilidad de sacar una roja sea 1/4?
+Mi respuesta:
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

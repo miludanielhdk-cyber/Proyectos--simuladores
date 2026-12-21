@@ -1,0 +1,307 @@
+CUADERNILLO DE ACTIVIDADES
+Ángulos con viento a favor
+Secuencia didáctica: clasificación de ángulos, relaciones entre ángulos y ecuaciones con ángulos
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	1.º año (1.º 1.ª)
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Figuras geométricas · Ángulos · Ecuaciones con ángulos
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Tené siempre a mano regla y transportador.
+* Al medir: centro del transportador en el vértice y el 0° sobre un lado. Leé la escala que empieza en 0.
+* En las ecuaciones con ángulos, x no es la respuesta: reemplazá para calcular cada ángulo.
+* Verificá: los adyacentes suman 180°, los complementarios 90° y los opuestos por el vértice son iguales.
+Clase 1: ¿Qué es un ángulo?
+Construir el concepto de ángulo como giro y como región del plano, reconocer sus elementos y medirlo con el transportador.
+Actividad 1. Observá el ángulo de la figura y completá.
+🖼️ Ángulo con vértice o y lados que pasan por los puntos a y b (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuál es el vértice?
+______________________________________________________________________
+b) ¿Cuáles son los lados?
+______________________________________________________________________
+c) Escribí el nombre del ángulo de dos maneras.
+______________________________________________________________________
+Actividad 2. Medí cada ángulo con el transportador y escribí su amplitud.
+🖼️ Cuatro ángulos A, B, C y D para medir con el transportador (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Ángulo A
+______________________________________________________________________
+b) Ángulo B
+______________________________________________________________________
+c) Ángulo C
+______________________________________________________________________
+d) Ángulo D
+______________________________________________________________________
+Actividad 3. ¿Cuántos grados gira…?
+a) la aguja de los minutos en 15 minutos
+______________________________________________________________________
+b) la aguja de los minutos en media hora
+______________________________________________________________________
+c) la aguja de los minutos en 10 minutos
+______________________________________________________________________
+d) una pala de aerogenerador que da 3/4 de giro
+______________________________________________________________________
+e) la aguja de las horas en 1 hora
+______________________________________________________________________
+Clase 2: Clasificación de ángulos
+Clasificar ángulos según su amplitud y construirlos con el transportador.
+Actividad 1. Clasificá cada ángulo según su amplitud.
+Amplitud
+	Clasificación
+	35°
+	 
+	90°
+	 
+	145°
+	 
+	180°
+	 
+	0°
+	 
+	250°
+	 
+	89°
+	 
+	91°
+	 
+	Actividad 2. ¿Qué ángulo forman las agujas del reloj (el menor de los dos)? Escribí la amplitud y clasificalo.
+a) A las 3:00
+______________________________________________________________________
+b) A las 6:00
+______________________________________________________________________
+c) A las 2:00
+______________________________________________________________________
+d) A las 5:00
+______________________________________________________________________
+e) A las 4:00
+______________________________________________________________________
+Actividad 3. Dibujá con regla y transportador en tu carpeta.
+a) Un ángulo agudo de 50°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Un ángulo obtuso de 130°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Un ángulo cóncavo de 210°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más: ¿verdadero o falso? Justificá con un ejemplo.
+a) Un ángulo obtuso puede medir 90°.
+______________________________________________________________________
+______________________________________________________________________
+b) La suma de dos ángulos agudos siempre es un ángulo agudo.
+______________________________________________________________________
+______________________________________________________________________
+c) La mitad de un ángulo llano es un ángulo recto.
+______________________________________________________________________
+______________________________________________________________________
+d) Un ángulo cóncavo mide más que un llano.
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Consecutivos, adyacentes y opuestos por el vértice
+Identificar ángulos consecutivos, adyacentes y opuestos por el vértice y usar sus propiedades para calcular amplitudes.
+Actividad 1. Las rectas A y B se cortan. Sin usar el transportador, calculá la amplitud de β, γ y δ, y explicá qué propiedad usaste.
+🖼️ Rectas A y B que se cortan; uno de los ángulos, α, mide 65°; los otros se llaman β, γ y δ (la figura está en el cuadernillo Word y en el sitio del curso)
+a) β
+______________________________________________________________________
+b) γ
+______________________________________________________________________
+c) δ
+______________________________________________________________________
+Actividad 2. Calculá la amplitud del ángulo adyacente.
+a) 48°
+______________________________________________________________________
+b) 90°
+______________________________________________________________________
+c) 157°
+______________________________________________________________________
+d) 123° 30′
+______________________________________________________________________
+Actividad 3. Test de comprensión: respondé y explicá.
+a) ¿Pueden dos ángulos opuestos por el vértice ser uno agudo y el otro obtuso?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Dos ángulos consecutivos son siempre adyacentes?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio: dos rectas se cortan y uno de los ángulos mide el doble que su adyacente. ¿Cuánto mide cada uno de los cuatro ángulos?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Complementarios y suplementarios
+Calcular complementos y suplementos de ángulos, también en el sistema sexagesimal.
+Actividad 1. Completá la tabla. Si el ángulo no tiene complemento, escribí «no tiene».
+Ángulo
+	Complemento
+	Suplemento
+	30°
+	 
+	 
+	72°
+	 
+	 
+	45°
+	 
+	 
+	35° 20′
+	 
+	 
+	110°
+	 
+	 
+	Actividad 2. Calculá en el sistema sexagesimal. Escribí los canjes.
+a) El complemento de 48° 15′ 30″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) El suplemento de 112° 45′
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) El suplemento de 90° 0′ 1″
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé el problema de la barrera de la costanera (situación del inicio).
+a) ¿Cuántos grados le faltan para quedar vertical?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué ángulo forma con la parte de la calle que quedó del otro lado?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más.
+a) ¿Qué ángulo es igual a su complemento?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué ángulo es igual a su suplemento?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Qué ángulo tiene un suplemento que mide el triple que su complemento?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Ecuaciones con ángulos
+Plantear y resolver ecuaciones a partir de relaciones entre ángulos (adyacentes, opuestos por el vértice, complementarios y suplementarios).
+Actividad 1. Los ángulos α y β son adyacentes. Planteá la ecuación, hallá x y calculá cada ángulo.
+🖼️ Ángulos adyacentes: α = 3x + 10° y β = 2x + 20° (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Los ángulos marcados son opuestos por el vértice. Planteá la ecuación, hallá x y calculá los cuatro ángulos.
+🖼️ Rectas A y B que se cortan; dos ángulos opuestos por el vértice miden 3x + 10° y 2x + 25° (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Los ángulos α y β son complementarios. Planteá la ecuación, hallá x y calculá cada ángulo.
+🖼️ Ángulo recto dividido en α = 2x + 5° y β = x + 10° (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Dos ángulos suplementarios (no adyacentes) miden α = 4x − 10° y β = 2x + 10°. Hallá x y la amplitud de cada uno.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Llanos y giros completos
+Resolver ecuaciones con varios ángulos consecutivos sobre un llano o alrededor de un punto.
+Actividad 1. Los ángulos α, β y γ forman un ángulo llano. Hallá x y la amplitud de cada uno.
+🖼️ Ángulo llano dividido en α = x, β = 2x y γ = 3x (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Los cuatro ángulos dan una vuelta completa alrededor del punto. Hallá x y la amplitud de cada ángulo.
+🖼️ Cuatro ángulos alrededor de un punto: x + 30°, 2x, x + 50° y 2x + 40° (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé.
+a) ¿Qué ángulo forman dos palas vecinas de un aerogenerador de 3 palas separadas de manera pareja?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Y si un molino tuviera 18 aspas iguales y separadas de manera pareja?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más: las rectas A y B se cortan. Los ángulos marcados con expresiones son opuestos por el vértice. Hallá x y la amplitud de β.
+🖼️ Rectas que se cortan: ángulos opuestos 5x − 20° y 3x + 30°; β es adyacente (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Fotocaza de ángulos en Rada Tilly
+Integrar clasificación, relaciones y ecuaciones con ángulos en situaciones reales y en una mini investigación.
+Actividad 1. Fotocaza de ángulos: buscá 4 ángulos en tu casa o en el barrio, estimá su amplitud, medilos (sobre una foto impresa o un dibujo) y clasificalos.
+Objeto
+	Estimación
+	Medida
+	Clasificación
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	 
+	Actividad 2. En la rosa de los vientos, ¿qué ángulo (el menor) forman las direcciones…?
+a) N y E
+______________________________________________________________________
+b) N y S
+______________________________________________________________________
+c) N y NE
+______________________________________________________________________
+d) E y SO
+______________________________________________________________________
+Actividad 3. Planteá y resolvé.
+a) Una rampa de la costanera forma con el piso un ángulo de 8°. ¿Qué ángulo forma con una línea vertical?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Dos ángulos adyacentes se diferencian en 40°: uno mide 40° más que el otro. ¿Cuánto mide cada uno?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio: a las 3:30, ¿qué ángulo forman las agujas del reloj? Pista: a esa hora la aguja de las horas no está exactamente en el 3.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 1.º año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

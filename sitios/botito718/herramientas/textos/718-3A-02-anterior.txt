@@ -1,0 +1,357 @@
+CUADERNILLO DE ACTIVIDADES
+Al revés también es proporcional
+Secuencia didáctica: porcentaje y proporcionalidad inversa
+Escuela
+	Escuela Provincial N.º 718 «Libertad» — Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Proporcionalidad · Porcentaje · Proporcionalidad inversa
+	Duración
+	8 clases (módulos de 80 minutos)
+	Ciclo lectivo
+	2026
+	Nombre y apellido: ____ Fecha: ____ 
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Escribí los cálculos, no solo el resultado: así podemos ver cómo pensaste.
+* Antes de hacer cuentas, preguntate: ¿es directa, inversa o ninguna?
+* En la directa se mantiene el cociente; en la inversa, el producto.
+* Para aumentos y descuentos, buscá el factor: 1,2 para +20 %; 0,85 para −15 %.
+* Si te trabás, usá los simuladores del sitio del curso.
+Clase 1: El porcentaje es una proporcionalidad
+Reconocer el porcentaje como una proporcionalidad directa y vincularlo con fracciones y decimales.
+Actividad 1. Completá la tabla: cada porcentaje es una fracción con denominador 100. Simplificá la fracción y escribí el decimal.
+Porcentaje
+	Fracción irreducible
+	Decimal
+	50 %
+
+25 %
+
+75 %
+
+10 %
+
+20 %
+
+5 %
+
+Actividad 2. Calculá mentalmente y después verificá con la calculadora.
+a) 10 % de 4 500
+____ 
+b) 25 % de 8 000
+____ 
+c) 50 % de 3 700
+____ 
+d) 75 % de 1 200
+____ 
+e) 5 % de 6 000
+____ 
+f) 15 % de 2 400
+____ 
+Actividad 3. La heladería descuenta el 25 % del precio. Completá la tabla y respondé.
+Precio del pedido ($)
+	Descuento ($)
+	2 000
+
+4 000
+
+6 000
+
+10 000
+3 000
+	¿Es una proporcionalidad directa? ¿Cuál es la constante y qué relación tiene con el 25 %?
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más: el 1 % es una gran herramienta.
+Calculá el 1 % de 7 300 y usalo para obtener el 13 %, el 37 % y el 99 % de 7 300.
+____ 
+____ 
+____ 
+____ 
+Clase 2: Aumentos y descuentos
+Calcular aumentos y descuentos con un factor multiplicativo y analizar porcentajes sucesivos.
+Actividad 1. Calculá el precio final multiplicando por un solo factor.
+a) Una campera de $80 000 con 15 % de descuento.
+____ 
+____ 
+b) Un par de zapatillas de $120 000 con 30 % de descuento.
+____ 
+____ 
+c) Una tarifa de $2 500 que aumenta 12 %.
+____ 
+____ 
+d) Una mochila de $45 000 con 20 % de recargo por pagar en cuotas.
+____ 
+____ 
+Actividad 2. Completá la tabla de factores.
+Situación
+	Factor
+	Aumento del 10 %
+
+Aumento del 35 %
+
+Descuento del 25 %
+
+Descuento del 8 %
+
+1,5
+0,6
+	Actividad 3. Volver atrás: resolvé.
+En un supermercado de Rada Tilly pagaste $6 120 por un producto que tenía 15 % de descuento. ¿Cuál era el precio sin descuento?
+____ 
+____ 
+____ 
+____ 
+Actividad 4. Una vuelta más: descuentos sucesivos.
+Una tienda descuenta 20 % y, sobre ese precio, otro 10 %. ¿Es lo mismo que un descuento del 30 %? Probalo con un precio de $50 000.
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 3: ¿Qué porcentaje representa? Investigamos en el curso
+Calcular qué porcentaje representa una parte y el total conociendo una parte, a partir de una mini investigación con datos del curso.
+Actividad 1. ¿Qué porcentaje representa?
+a) 12 de 48
+____ 
+b) 18 de 60
+____ 
+c) 7 de 20
+____ 
+d) 27 de 30
+____ 
+e) 3 de 8
+____ 
+f) 45 de 36
+____ 
+Actividad 2. Mini investigación: un 3.er año de 25 estudiantes respondió «¿Cómo llegás a la escuela?». Completá la columna de porcentajes.
+Medio
+	Cantidad
+	Porcentaje
+	Caminando
+	10
+
+En auto
+	8
+
+En colectivo
+	5
+
+En bicicleta
+	2
+
+Total
+	25
+Ahora hagan la misma encuesta en su curso: armen la tabla con sus datos, calculen los porcentajes y comparen con el ejemplo. ¿En qué se parecen y en qué se diferencian?
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Conocemos la parte y el porcentaje: calculá el total.
+a) El 20 % de un número es 340. ¿Cuál es el número?
+____ 
+____ 
+____ 
+b) En un colectivo que va de Rada Tilly a Comodoro, 18 personas ocupan el 40 % de los asientos. ¿Cuántos asientos tiene?
+____ 
+____ 
+____ 
+c) Pagué una seña de $9 000, que es el 30 % del total. ¿Cuánto cuesta en total y cuánto falta pagar?
+____ 
+____ 
+____ 
+Clase 4: Proporcionalidad inversa: el producto se mantiene
+Reconocer magnitudes inversamente proporcionales e identificar la constante como el producto de los valores correspondientes.
+Actividad 1. El alquiler del quincho cuesta $60 000 y se divide en partes iguales. Completá la tabla y respondé.
+Personas
+	Pago por persona ($)
+	1
+	60 000
+	2
+
+3
+
+4
+
+6
+
+6 000
+	20
+a) Multiplicá cada par de valores. ¿Qué observás?
+____ 
+____ 
+b) Si va el doble de personas, ¿qué pasa con lo que paga cada una? ¿Y si va el triple?
+____ 
+____ 
+Actividad 2. ¿Son inversamente proporcionales? Calculá los productos x · y y justificá.
+a) x: 2, 4, 8 · y: 12, 6, 3
+____ 
+____ 
+b) x: 1, 2, 3 · y: 10, 8, 6
+____ 
+____ 
+c) x: 3, 5, 15 · y: 5, 3, 1
+____ 
+____ 
+d) x: 2, 4, 6 · y: 6, 12, 18
+____ 
+____ 
+Actividad 3. Un ciclista recorre siempre el mismo tramo de la costanera. La velocidad y el tiempo son inversamente proporcionales. Completá la tabla y escribí la constante.
+Velocidad (km/h)
+	Tiempo (min)
+	10
+	36
+	12
+
+15
+
+20
+40
+	¿Cuál es la constante?
+____ 
+____ 
+Clase 5: El gráfico de la proporcionalidad inversa
+Representar e interpretar el gráfico de una proporcionalidad inversa (rama de hipérbola) y compararlo con el de la directa.
+Actividad 1. Observá el gráfico del quincho (personas → pago por persona, en miles de pesos) y respondé.
+🖼️ Gráfico cartesiano de puntos: cantidad de personas y pago por persona en miles de pesos, con una curva que baja (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Por qué los puntos no están sobre una recta?
+____ 
+____ 
+b) ¿Tiene sentido x = 0? ¿El pago por persona puede llegar a 0?
+____ 
+____ 
+c) Según el gráfico, ¿cuánto paga cada una si van 5 personas? Comprobalo con un cálculo.
+____ 
+____ 
+Actividad 2. x e y son inversamente proporcionales con constante 12. Completá la tabla y graficá.
+x
+	1
+	2
+	3
+	4
+	6
+	12
+	y
+Ubicá los puntos en un sistema de ejes cartesianos y unilos con una curva suave.
+____ 
+____ 
+____ 
+____ 
+____ 
+Actividad 3. Directa o inversa: completá.
+a) En la proporcionalidad directa se mantiene ____ y el gráfico es ____ . En la inversa se mantiene ____ y el gráfico es ____ .
+____ 
+____ 
+b) Si x · y = 18, ¿cuánto vale y cuando x = 4,5?
+____ 
+____ 
+Actividad 4. Problema de ingenio: rectángulos de área 36 cm².
+Escribí cinco pares (base; altura) posibles. ¿La base y la altura son inversamente proporcionales? ¿Cuál es la constante?
+____ 
+____ 
+____ 
+____ 
+Clase 6: Regla de tres simple inversa
+Resolver problemas de proporcionalidad inversa con regla de tres simple inversa, justificando el procedimiento.
+Actividad 1. Planteá y resolvé. En todos los casos el ritmo de trabajo se mantiene.
+a) Con 4 pintores, pintar el salón de la escuela lleva 6 días. ¿Cuántos días tardan 3 pintores?
+____ 
+____ 
+____ 
+____ 
+b) Una canilla que vierte 12 litros por minuto llena un tanque en 25 minutos. ¿Cuánto tarda una que vierte 20 litros por minuto?
+____ 
+____ 
+____ 
+____ 
+c) Un micro escolar a 60 km/h tarda 30 minutos en llegar a una estancia. ¿Cuánto tardaría a 75 km/h?
+____ 
+____ 
+____ 
+____ 
+d) El dinero del viaje de estudios alcanza para 15 noches de alojamiento a $40 000 la noche. Si la noche cuesta $50 000, ¿para cuántas noches alcanza?
+____ 
+____ 
+____ 
+____ 
+Actividad 2. El centro de estudiantes prepara 240 alfajores para repartir en cajas con la misma cantidad. Completá la tabla.
+Alfajores por caja
+	Cantidad de cajas
+	6
+8
+
+12
+
+16
+	24
+¿Cuál es la constante y qué representa?
+____ 
+____ 
+Actividad 3. Una vuelta más.
+Con 5 máquinas, una obra en la Ruta 3 se termina en 12 días. Después de 4 días de trabajo se rompe una máquina. ¿Cuántos días más hacen falta para terminar la obra con las otras 4?
+____ 
+____ 
+____ 
+____ 
+____ 
+Clase 7: ¿Directa, inversa o ninguna?
+Distinguir relaciones de proporcionalidad directa, inversa y no proporcionales, y elegir el procedimiento adecuado.
+Actividad 1. Decidí si la relación es de proporcionalidad directa, inversa o ninguna. Justificá.
+a) Kilos de manzanas que compro y precio a pagar.
+____ 
+____ 
+b) Cantidad de personas que comparten una pizza de 12 porciones y porciones que recibe cada una.
+____ 
+____ 
+c) Edad de una persona y su altura.
+____ 
+____ 
+d) Velocidad de un auto y tiempo que tarda en recorrer 100 km.
+____ 
+____ 
+e) Cantidad de lados de un polígono regular de 6 cm de lado y su perímetro.
+____ 
+____ 
+f) Hora del día y temperatura en Rada Tilly.
+____ 
+____ 
+Actividad 2. ¿Qué tipo de relación representa cada gráfico? Justificá.
+🖼️ Gráfico A: Semirrecta que sale del origen (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico B: Curva que baja y se acerca a los ejes (la figura está en el cuadernillo Word y en el sitio del curso)
+🖼️ Gráfico C: Recta que sube y no pasa por el origen (la figura está en el cuadernillo Word y en el sitio del curso)
+____ 
+____ 
+____ 
+Actividad 3. Problemas mixtos: primero decidí el tipo de relación y después resolvé.
+a) Si 3 kg de merluza cuestan $27 000, ¿cuánto cuestan 5 kg?
+____ 
+____ 
+____ 
+b) Si 3 amigos tardan
+8 horas en limpiar un sector de la playa, ¿cuánto tardan 6 amigos al mismo ritmo?
+____ 
+____ 
+____ 
+c) Un celular con 40 % de batería dura 6 horas. Si el consumo es constante, ¿cuánto dura con el 100 %?
+____ 
+____ 
+____ 
+d) Un auto de alquiler cobra $20 000 fijos más $500 por kilómetro. ¿El costo es proporcional a los kilómetros? Calculá el costo para 10 km y para 20 km.
+____ 
+____ 
+____ 
+Actividad 4. Problema de ingenio.
+Si 3 gallinas ponen 3 huevos en 3 días, ¿cuántos huevos ponen 6 gallinas en 6 días?
+____ 
+____ 
+____ 
+____ 
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Ciclo lectivo 2026

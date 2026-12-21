@@ -1,0 +1,396 @@
+CUADERNILLO DE ACTIVIDADES
+Rectas en la costanera
+Secuencia didáctica: función lineal, pendiente, ordenada al origen, rectas paralelas y perpendiculares y modelización
+Escuela
+	Escuela Provincial N.º 718 «Libertad» · Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Funciones · Función lineal
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Leé cada consigna dos veces y subrayá los datos.
+* En y = m · x + b, m es la pendiente (cuánto cambia y por cada unidad de x) y b es la ordenada al origen (el corte con el eje y).
+* Para calcular la pendiente: diferencia de las y dividida por la diferencia de las x, siempre en el mismo orden.
+* Verificá cada recta reemplazando los puntos en la fórmula.
+* Paralelas: misma pendiente. Perpendiculares: el producto de las pendientes es −1.
+Clase 1: Del alquiler a la fórmula
+Reconocer la función lineal en una situación de tarifa con cargo fijo, construir la tabla y la fórmula y calcular valores.
+Actividad 1. «Bicis del Marqués» cobra $2.000 fijos más $1.500 por hora. Completá la tabla y respondé.
+Horas (x)
+	0
+	1
+	2
+	3
+	5
+	Costo en $ (y)
+	 
+	 
+	 
+	 
+	 
+	a) Escribí la fórmula que permite calcular el costo y para x horas.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuánto se paga por 4 horas y media?
+______________________________________________________________________
+______________________________________________________________________
+c) Sofía pagó $11.000. ¿Cuántas horas alquiló?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Indicá la pendiente m y la ordenada al origen b de cada función lineal. Si alguna no es lineal, explicá por qué.
+a) y = 3x − 5
+______________________________________________________________________
+b) y = −2/3x + 4
+______________________________________________________________________
+c) y = 7 − x
+______________________________________________________________________
+d) y = x² + 1
+______________________________________________________________________
+e) y = 6
+______________________________________________________________________
+Actividad 3. Dada la función f(x) = −2x + 5, calculá:
+a) f(0)
+______________________________________________________________________
+b) f(3)
+______________________________________________________________________
+c) f(−4)
+______________________________________________________________________
+d) f(1/2)
+______________________________________________________________________
+e) ¿Para qué valor de x se cumple f(x) = −7?
+______________________________________________________________________
+Actividad 4. Una vuelta más. El tanque de agua de una casa de Rada Tilly tiene 900 litros y, sin recargarse, se consumen 150 litros por día.
+a) Escribí la fórmula de los litros que quedan (y) según los días (x).
+______________________________________________________________________
+______________________________________________________________________
+b) ¿En cuántos días se vacía el tanque?
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: Del cuadro al gráfico
+Graficar funciones lineales a partir de una tabla, reconocer la ordenada al origen y el cero en el gráfico y decidir si un punto pertenece a una recta.
+Actividad 1. Completá la tabla de y = 2x − 1, graficá los puntos en tu carpeta y uní con una recta.
+x
+	−2
+	−1
+	0
+	1
+	2
+	3
+	y
+	 
+	 
+	 
+	 
+	 
+	 
+	a) ¿En qué punto corta la recta al eje y?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es el cero de la función?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Observá las rectas A, B y C del gráfico.
+🖼️ Ejes cartesianos con tres rectas: A decreciente que corta al eje y en 4, B creciente que corta al eje y en 2 y C creciente que corta al eje y en −1 (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Asociá cada recta con una de estas fórmulas: y = x + 2 ; y = 1/2x − 1 ; y = −2x + 4
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es el cero de cada función?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál de las tres funciones es decreciente? ¿Cómo se nota en la fórmula?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿El punto pertenece a la recta y = 3x − 2? Verificalo reemplazando.
+a) (2; 4)
+______________________________________________________________________
+b) (−1; −4)
+______________________________________________________________________
+c) (0; −2)
+______________________________________________________________________
+d) (1/3; −1)
+______________________________________________________________________
+Actividad 4. Hallá la ordenada al origen y el cero de cada función.
+a) y = 4x − 8
+______________________________________________________________________
+______________________________________________________________________
+b) y = −3x + 6
+______________________________________________________________________
+______________________________________________________________________
+c) y = 1/2x + 3
+______________________________________________________________________
+______________________________________________________________________
+d) y = −x − 5
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: La pendiente: cuánto sube por cada paso
+Calcular la pendiente como cociente de incrementos, relacionarla con el crecimiento y graficar rectas a partir de la pendiente y la ordenada al origen.
+Actividad 1. La tabla corresponde a una función lineal. Completala y respondé.
+x
+	0
+	2
+	4
+	6
+	10
+	y
+	3
+	4
+	 
+	 
+	 
+	a) ¿Cuánto aumenta y cuando x aumenta 1? Esa es la pendiente.
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí la fórmula de la función.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá la pendiente de la recta que pasa por cada par de puntos.
+a) (1; 2) y (3; 8)
+______________________________________________________________________
+______________________________________________________________________
+b) (−2; 5) y (2; −3)
+______________________________________________________________________
+______________________________________________________________________
+c) (0; 4) y (6; 4)
+______________________________________________________________________
+______________________________________________________________________
+d) (−3; −1) y (3; 3)
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. ¿La función es creciente, decreciente o constante? Justificá con la pendiente.
+a) y = −3/4x + 2
+______________________________________________________________________
+b) y = 5x − 1
+______________________________________________________________________
+c) y = −7
+______________________________________________________________________
+d) y = 0,2x
+______________________________________________________________________
+Actividad 4. Graficá en tu carpeta usando la pendiente y la ordenada al origen. Indicá qué segundo punto obtuviste.
+a) y = 2/3x − 1
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) y = −1/2x + 2
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 5. Una vuelta más. La calle que sube al mirador asciende 4 m por cada 50 m horizontales.
+a) ¿Cuál es su pendiente? Expresala como fracción irreducible y como porcentaje.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Es más o menos empinada que otra que sube 3 m cada 25 m?
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: La recta que pasa por dos puntos
+Hallar la ecuación de una recta a partir de dos de sus puntos o de su gráfico e interpretar los parámetros en problemas.
+Actividad 1. Hallá la ecuación de la recta que pasa por los puntos dados. Verificá con el segundo punto.
+a) (0; −3) y (2; 5)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) (1; 4) y (3; 10)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) (−2; 7) y (4; −2)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) (−3; 1) y (6; 4)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Observá las rectas R y S del gráfico.
+🖼️ Ejes cartesianos con la recta R que pasa por (0; 1) y (2; 4) y la recta S que pasa por (−2; 3) y (2; 1) (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Escribí la ecuación de la recta R.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí la ecuación de la recta S.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Calculá el punto donde se cortan, igualando las fórmulas.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un remís de Comodoro cobra según los kilómetros recorridos (datos supuestos): un viaje de 4 km cuesta $5.600 y uno de 10 km, $11.000. El precio es una función lineal de la distancia.
+a) Hallá la fórmula del precio y según los kilómetros x.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué significan la pendiente y la ordenada al origen en este problema?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuánto cuesta un viaje de 7 km?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Detective de errores. Lucas buscó la recta que pasa por (2; 5) y (6; 7) y escribió: m = 6 − 2/7 − 5 = 2, entonces y = 2x + 1. Encontrá el error y corregilo.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: Rectas paralelas y perpendiculares
+Reconocer rectas paralelas y perpendiculares a partir de sus pendientes y hallar la ecuación de una paralela o perpendicular que pase por un punto.
+Actividad 1. Clasificá cada par de rectas en paralelas, perpendiculares o ninguna de las dos. Justificá.
+a) y = 2x + 1 e y = 2x − 3
+______________________________________________________________________
+b) y = 3/4x e y = −4/3x + 2
+______________________________________________________________________
+c) y = −5x + 2 e y = 1/5x − 1
+______________________________________________________________________
+d) y = 3x − 1 e y = −3x + 1
+______________________________________________________________________
+e) y = 1/2x + 4 e y = 0,5x − 2
+______________________________________________________________________
+Actividad 2. Completá la tabla.
+Recta
+	Pendiente
+	Pendiente de una paralela
+	Pendiente de una perpendicular
+	y = 4x − 1
+	 
+	 
+	 
+	y = −2/5x + 3
+	 
+	 
+	 
+	y = −x + 6
+	 
+	 
+	 
+	y = 1/3x
+	 
+	 
+	 
+	Actividad 3. Hallá la ecuación de la recta pedida.
+a) Paralela a y = 3x − 2 que pasa por (1; 7).
+______________________________________________________________________
+______________________________________________________________________
+b) Perpendicular a y = 2x + 5 que pasa por (4; 1).
+______________________________________________________________________
+______________________________________________________________________
+c) Perpendicular a y = −3/2x + 1 que pasa por el origen.
+______________________________________________________________________
+______________________________________________________________________
+d) Paralela al eje x que pasa por (−2; 5).
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Conexión con la Geografía. En un plano en cuadrícula de un barrio (datos supuestos), una avenida pasa por los puntos (0; 2) y (4; 4). Una calle la cruza en forma perpendicular en el punto (2; 3).
+a) Escribí la ecuación de la avenida.
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí la ecuación de la calle perpendicular.
+______________________________________________________________________
+______________________________________________________________________
+c) ¿La esquina (3; 1) está sobre la calle perpendicular?
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Tarifas, consumos y viajes
+Modelizar situaciones de tarifas, consumo y distancia-tiempo con funciones lineales, interpretar los parámetros y el punto de intersección de dos rectas.
+Actividad 1. Plan Costa: $3.000 fijos más $2.000 por hora. Plan Marqués: $5.000 por hora. Completá la tabla y respondé.
+Horas
+	1
+	2
+	3
+	4
+	Plan Costa ($)
+	 
+	 
+	 
+	 
+	Plan Marqués ($)
+	 
+	 
+	 
+	 
+	a) Escribí la fórmula de cada plan.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Para cuántas horas los dos planes cuestan lo mismo? ¿Cuánto?
+______________________________________________________________________
+______________________________________________________________________
+c) Para más de 1 hora, ¿qué plan conviene? ¿Por qué?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Martina va en bici desde Rada Tilly hasta el centro de Comodoro. Supongamos que el recorrido mide 15 km y que pedalea a 12 km/h constantes.
+a) Escribí la fórmula de la distancia d que le falta recorrer según el tiempo t (en horas).
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos kilómetros le faltan a la media hora de salir?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuánto tarda en llegar? Expresalo en horas y minutos.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un auto sale con el tanque con 45 litros de nafta y gasta 1 litro cada 12 km.
+a) Escribí la fórmula de los litros y que quedan según los kilómetros recorridos x.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuántos litros quedan después de recorrer 240 km?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Alcanza para un viaje de 600 km sin cargar? Justificá.
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Conexión con las Ciencias Naturales. Para pasar de grados Celsius (C) a grados Fahrenheit (F) se usa la función lineal F = 1,8 · C + 32.
+a) Un día de verano en Rada Tilly hace 25 °C. ¿Cuántos °F son?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿A cuántos °F equivale 0 °C? ¿Qué parámetro de la función es?
+______________________________________________________________________
+______________________________________________________________________
+c) Un termómetro marca 50 °F. ¿Cuántos °C son?
+______________________________________________________________________
+______________________________________________________________________
+d) Desafío: ¿hay una temperatura que se exprese con el mismo número en las dos escalas?
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Integración: escape del faro
+Integrar los contenidos de la secuencia mediante un escape room, la justificación de afirmaciones y un problema con datos de una boleta.
+Actividad 1. Escape room «El faro de Punta del Marqués». Cada respuesta es una cifra del código del candado. Escribí el código de cuatro cifras.
+a) Primera cifra: la pendiente de la recta que pasa por (−1; 3) y (2; 12).
+______________________________________________________________________
+b) Segunda cifra: la ordenada al origen de la recta paralela a y = 2x que pasa por (3; 10).
+______________________________________________________________________
+c) Tercera cifra: el cero de y = 5x − 35.
+______________________________________________________________________
+d) Cuarta cifra: el valor de y para x = −2 en y = −1/2x + 8.
+______________________________________________________________________
+Actividad 2. ¿Verdadero o falso? Justificá cada respuesta.
+a) La recta y = −2x + 3 es creciente.
+______________________________________________________________________
+b) Las rectas y = 2/3x + 1 e y = −3/2x son perpendiculares.
+______________________________________________________________________
+c) La recta y = 4x pasa por el origen de coordenadas.
+______________________________________________________________________
+d) Si la pendiente es 0, la recta es vertical.
+______________________________________________________________________
+Actividad 3. En la boleta de luz de una familia (datos supuestos), con un consumo de 100 kWh se pagan $18.000 y con 250 kWh, $33.000. El importe es una función lineal del consumo.
+a) Hallá la fórmula del importe y según el consumo x.
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Qué representa la ordenada al origen?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuánto se paga por 180 kWh?
+______________________________________________________________________
+______________________________________________________________________
+d) Si la boleta fue de $40.000, ¿cuántos kWh se consumieron?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Problema de ingenio. Una recta pasa por (1; 5) y (4; 14). Sin dibujarla, ¿pasa por el punto (100; 302)? Explicá cómo lo sabés.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

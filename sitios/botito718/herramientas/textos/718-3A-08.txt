@@ -1,0 +1,373 @@
+CUADERNILLO DE ACTIVIDADES
+Medir sin trepar
+Secuencia didáctica: teorema de Pitágoras y razones trigonométricas en el triángulo rectángulo
+Escuela
+	Escuela Provincial N.º 718 «Libertad» · Rada Tilly, Chubut
+	Espacio curricular
+	Matemática
+	Curso
+	3.er año
+	Docente
+	Prof. y Mg. Hugo D. Karlau
+	Unidad del programa
+	Trigonometría
+	Duración
+	8 clases (módulos de 80 minutos)
+	📄 Para imprimir, usá el Word de esta secuencia: ahí las fracciones van con el numerador arriba y el denominador abajo y las raíces en formato de ecuación. En este Google Doc las fracciones se ven en línea (a/b).
+Nombre y apellido: ______________________________ Fecha: ____________
+* Resolvé cada actividad en el espacio que sigue a la consigna.
+* Hacé siempre un esquema del triángulo y marcá el ángulo recto, los datos y la incógnita.
+* Antes de calcular, preguntate: ¿qué tengo? ¿qué busco? ¿qué razón los vincula?
+* Usá la calculadora en modo grados (DEG) y redondeá solo al final.
+* Controlá: la hipotenusa siempre es el lado mayor; el seno y el coseno de un ángulo agudo son menores que 1.
+Clase 1: El triángulo rectángulo
+Reconocer catetos e hipotenusa y descubrir la relación entre las áreas de los cuadrados construidos sobre los lados.
+Actividad 1. En cada triángulo rectángulo, indicá cuál es la hipotenusa y cuáles son los catetos (nombralos con sus extremos, por ejemplo «ab»).
+🖼️ Tres triángulos rectángulos: A con vértices a, b y c, recto en c; B con vértices m, n y p, recto en m; C con vértices r, s y t, recto en t (la figura está en el cuadernillo Word y en el sitio del curso)
+a) Triángulo A
+______________________________________________________________________
+b) Triángulo B
+______________________________________________________________________
+c) Triángulo C
+______________________________________________________________________
+Actividad 2. Observá los cuadrados construidos sobre los lados de este triángulo rectángulo. Cada cuadradito tiene 1 cm de lado.
+🖼️ Triángulo rectángulo de catetos 3 cm y 4 cm e hipotenusa 5 cm, con un cuadrado cuadriculado sobre cada lado (la figura está en el cuadernillo Word y en el sitio del curso)
+a) ¿Cuál es el área del cuadrado construido sobre el cateto de 3 cm?
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Cuál es el área del cuadrado construido sobre el cateto de 4 cm?
+______________________________________________________________________
+______________________________________________________________________
+c) ¿Cuál es el área del cuadrado construido sobre la hipotenusa de 5 cm?
+______________________________________________________________________
+______________________________________________________________________
+d) ¿Qué relación encontrás entre las tres áreas?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Completá la tabla. En cada fila, a y b son los catetos y c es la hipotenusa de un triángulo rectángulo (medidas en cm).
+a
+	b
+	c
+	a²
+	b²
+	a² + b²
+	c²
+	6
+	8
+	10
+	 
+	 
+	 
+	 
+	5
+	12
+	13
+	 
+	 
+	 
+	 
+	8
+	15
+	17
+	 
+	 
+	 
+	 
+	¿Qué observás en las dos últimas columnas?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Sin dibujar, decidí si un triángulo con estos lados es rectángulo. Justificá con cálculos.
+a) 7 cm, 24 cm y 25 cm
+______________________________________________________________________
+______________________________________________________________________
+b) 6 cm, 7 cm y 9 cm
+______________________________________________________________________
+______________________________________________________________________
+c) 9 cm, 12 cm y 15 cm
+______________________________________________________________________
+______________________________________________________________________
+Clase 2: El teorema de Pitágoras: calcular la hipotenusa
+Enunciar el teorema de Pitágoras y usarlo para calcular la hipotenusa, con resultados exactos y aproximados.
+Actividad 1. Calculá la hipotenusa de cada triángulo rectángulo, conociendo sus catetos.
+a) Catetos de 9 cm y 12 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Catetos de 20 cm y 21 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Catetos de 12 m y 35 m
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Catetos de 1,5 m y 2 m
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Calculá la hipotenusa. Escribí el resultado exacto con raíz y, después, aproximalo al centésimo con la calculadora.
+a) Catetos de 1 cm y 1 cm
+______________________________________________________________________
+______________________________________________________________________
+b) Catetos de 2 cm y 3 cm
+______________________________________________________________________
+______________________________________________________________________
+c) Catetos de 4 cm y 5 cm
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé el problema. Hacé un esquema con los datos.
+En la playa de Rada Tilly, Juana remonta un barrilete. El barrilete está 18 m más arriba que su mano y, en línea horizontal, a 24 m de ella. Si el hilo está bien tenso, ¿cuánto hilo soltó?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Desafío. Resolvé y explicá tu razonamiento.
+a) La pantalla de un celular mide 12 cm de alto y 5 cm de ancho. ¿Cuánto mide su diagonal?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) El nuevo skatepark del barrio es un rectángulo de 40 m por 30 m. Un chico cruza en diagonal en lugar de ir por los bordes. ¿Cuántos metros se ahorra?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 3: Calcular un cateto y resolver problemas
+Despejar un cateto a partir del teorema de Pitágoras y resolver problemas, detectando errores frecuentes.
+Actividad 1. Calculá el cateto que falta en cada triángulo rectángulo.
+a) Hipotenusa de 13 cm y un cateto de 5 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Hipotenusa de 25 cm y un cateto de 7 cm
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Hipotenusa de 10 m y un cateto de 6 m
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Hipotenusa de 17 m y un cateto de 8 m
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Una escalera de 10 m está apoyada en una pared. El pie de la escalera está a 2,8 m de la pared. ¿A qué altura llega la escalera?
+🖼️ Escalera de 10 m apoyada en una pared vertical, con el pie a 2,8 m de la pared; la altura h es desconocida (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Detective de errores. Tomás tenía que calcular un cateto de un triángulo rectángulo cuya hipotenusa mide 15 cm y el otro cateto, 9 cm. Escribió: «x² = 15² + 9² = 225 + 81 = 306, entonces x ≈ 17,49 cm».
+a) ¿Cuál fue el error de Tomás? ¿Cómo podía darse cuenta de que el resultado no tenía sentido?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Resolvé correctamente.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Resolvé los problemas.
+a) La rampa de acceso a la playa mide 6,5 m de largo y sube 2,5 m. ¿Cuánto avanza en forma horizontal?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) La diagonal de un rectángulo mide 26 cm y uno de sus lados, 10 cm. Calculá el otro lado, el perímetro y el área.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 4: Seno, coseno y tangente
+Definir las razones trigonométricas de un ángulo agudo como cocientes entre lados y reconocer, por semejanza, que dependen solo del ángulo.
+Actividad 1. En el triángulo abc, rectángulo en c, calculá las razones trigonométricas del ángulo α. Escribilas como fracción irreducible y como número decimal.
+🖼️ Triángulo rectángulo abc, recto en c; el ángulo α está en a; cateto adyacente 8 cm, cateto opuesto 6 cm, hipotenusa 10 cm (la figura está en el cuadernillo Word y en el sitio del curso)
+a) sen α
+______________________________________________________________________
+b) cos α
+______________________________________________________________________
+c) tan α
+______________________________________________________________________
+Actividad 2. Los tres triángulos rectángulos de la tabla tienen el mismo ángulo α. Completá con las razones en forma decimal. ¿Qué observás?
+Cateto opuesto a α
+	Cateto adyacente a α
+	Hipotenusa
+	sen α
+	cos α
+	tan α
+	3
+	4
+	5
+	 
+	 
+	 
+	9
+	12
+	15
+	 
+	 
+	 
+	12
+	16
+	20
+	 
+	 
+	 
+	¿Qué observás?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un triángulo rectángulo tiene catetos de 5 cm y 12 cm, e hipotenusa de 13 cm. Llamamos β al ángulo opuesto al cateto de 5 cm y γ al otro ángulo agudo.
+a) Escribí sen β, cos β y tan β como fracciones.
+______________________________________________________________________
+______________________________________________________________________
+b) Escribí sen γ, cos γ y tan γ como fracciones.
+______________________________________________________________________
+______________________________________________________________________
+c) Compará sen β con cos γ. ¿Qué observás? ¿Por qué pasa?
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Test de comprensión. Respondé y explicá.
+a) ¿Puede el seno de un ángulo agudo valer 1,2?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿Puede la tangente de un ángulo agudo valer 1,2? ¿Cuándo pasa?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 5: La calculadora en modo grados: calcular lados
+Usar la calculadora científica para obtener razones trigonométricas y calcular lados desconocidos de un triángulo rectángulo.
+Actividad 1. Con la calculadora en modo grados, calculá y redondeá al diezmilésimo cuando haga falta.
+a) sen 30°
+______________________________________________________________________
+b) cos 60°
+______________________________________________________________________
+c) tan 45°
+______________________________________________________________________
+d) sen 50°
+______________________________________________________________________
+e) cos 25°
+______________________________________________________________________
+f) tan 70°
+______________________________________________________________________
+Actividad 2. Calculá el lado indicado en cada triángulo rectángulo. Redondeá al centésimo.
+a) Hipotenusa: 12 cm; ángulo α = 30°. Cateto opuesto a α.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Hipotenusa: 20 cm; ángulo α = 40°. Cateto adyacente a α.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+c) Cateto adyacente a α: 15 cm; α = 35°. Cateto opuesto a α.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+d) Cateto opuesto a α: 8 cm; α = 25°. Hipotenusa.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Un cable tensor de 25 m sujeta una antena del barrio y forma un ángulo de 60° con el suelo. Hacé un esquema y respondé (redondeá al centésimo).
+a) ¿A qué altura de la antena está atado el cable?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) ¿A qué distancia del pie de la antena está anclado en el suelo?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Una rampa forma un ángulo de 5° con el piso y tiene que subir 0,6 m hasta la puerta de entrada. ¿Cuánto mide la rampa? Redondeá al centésimo.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 6: Calcular ángulos y resolver triángulos
+Calcular ángulos agudos con las funciones inversas de la calculadora y resolver triángulos rectángulos completos.
+Actividad 1. Calculá el ángulo agudo α con la calculadora (sen⁻¹, cos⁻¹ o tan⁻¹). Redondeá al décimo de grado.
+a) sen α = 0,5
+______________________________________________________________________
+b) tan α = 1
+______________________________________________________________________
+c) cos α = 0,8
+______________________________________________________________________
+d) tan α = 2,5
+______________________________________________________________________
+Actividad 2. Calculá el ángulo α. Redondeá al décimo de grado.
+a) El cateto opuesto a α mide 7 cm y el adyacente, 24 cm.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) La hipotenusa mide 10 cm y el cateto opuesto a α, 6 cm.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Resolvé cada triángulo rectángulo (calculá los lados y ángulos que faltan). Redondeá los lados al centésimo y los ángulos al décimo de grado.
+a) Triángulo abc, rectángulo en c: hipotenusa ab = 15 cm y â = 40°.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+b) Triángulo mnp, rectángulo en m: catetos mn = 9 cm y mp = 12 cm.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Conexión con la Geografía. Una calle de Comodoro Rivadavia sube 12 m por cada 100 m que avanza en forma horizontal (datos supuestos). ¿Qué ángulo forma con la horizontal? Redondeá al décimo de grado.
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Clase 7: Ángulos de elevación y depresión: medir sin trepar
+Resolver problemas de alturas y distancias con ángulos de elevación y de depresión, y medir alturas reales con un clinómetro casero.
+Actividad 1. Una persona está a 30 m del pie del faro y ve la parte más alta con un ángulo de elevación de 40°. Sus ojos están a 1,5 m del suelo. ¿Cuánto mide el faro? Redondeá al centésimo.
+🖼️ Persona a 30 m del pie de un faro; la visual hacia la cima forma 40° con la horizontal; los ojos están a 1,5 m del suelo (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 2. Desde un mirador ubicado a 60 m sobre el nivel del mar, se ve un velero con un ángulo de depresión de 25°. ¿A qué distancia horizontal está el velero? Redondeá al centésimo.
+🖼️ Mirador a 60 m sobre el mar; la visual hacia un velero forma 25° por debajo de la horizontal; la distancia d es desconocida (la figura está en el cuadernillo Word y en el sitio del curso)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 3. Mini investigación con el clinómetro casero. Completá las dos primeras filas con los datos de otro curso y la tercera con tu propia medición. Altura = distancia · tan(ángulo) + altura de los ojos. Redondeá al centésimo.
+🖼️ Clinómetro casero: transportador con un sorbete en el borde recto y un hilo con una arandela que marca el ángulo (la figura está en el cuadernillo Word y en el sitio del curso)
+Objeto
+	Distancia (m)
+	Ángulo
+	Altura de los ojos (m)
+	Altura calculada (m)
+	Mástil de la bandera
+	12
+	38°
+	1,6
+	 
+	Pino del patio
+	8
+	50°
+	1,5
+	 
+	 
+	 
+	 
+	 
+	 
+	¿Por qué los resultados de distintos grupos que miden el mismo objeto pueden no coincidir exactamente?
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Actividad 4. Una vuelta más. Desde un punto del suelo, la punta de una antena se ve con un ángulo de elevación de 30°. Si nos acercamos 20 m, se ve con un ángulo de 45°. ¿Cuánto mide la antena? (Desde el suelo; usá tan 30° ≈ 0,5774 y redondeá al centésimo.)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+🤖 Material diseñado con inteligencia artificial y revisado por el docente.
+Prof. y Mg. Hugo D. Karlau · Matemática 3.er año · Escuela Provincial N.º 718 «Libertad» · Rada Tilly · Nivel secundario
+Material diseñado con inteligencia artificial y revisado por el docente.

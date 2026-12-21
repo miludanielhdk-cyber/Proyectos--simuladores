@@ -532,10 +532,14 @@ async function enviar(textoDictado){
     // La foto viaja solo con el último mensaje; las anteriores quedan marcadas
     const paraEnviar = estado.mensajes.map((m, i) => (i === estado.mensajes.length - 1 || !m.imagen) ? m
       : { rol: m.rol, texto: m.texto, imagen: { previa: true } });
-    const r = await fetch("/api/chat", {
-      method:"POST", headers:{ "Content-Type":"application/json" },
-      body: JSON.stringify({ curso:estado.curso, materia:estado.materia, codigo:estado.codigo, mensajes:paraEnviar })
-    });
+    const pedido = JSON.stringify({ curso:estado.curso, materia:estado.materia, codigo:estado.codigo, mensajes:paraEnviar });
+    let r;
+    for (let intento = 0; ; intento++){                  // ante una falla pasajera del servidor, reintenta solo
+      r = await fetch("/api/chat", { method:"POST", headers:{ "Content-Type":"application/json" }, body:pedido });
+      if (r.status < 500 || intento === 2 || sesion !== estado.sesion) break;
+      await new Promise(ok => setTimeout(ok, 1200 * (intento + 1)));
+    }
+    if (sesion !== estado.sesion) return null;
     if (!r.ok){
       const datos = await r.json().catch(() => ({}));
       throw Object.assign(new Error(datos.error || (r.status === 429 ? "Hay muchas consultas en este momento. Esperá un minuto y probá de nuevo." : "No se pudo obtener respuesta. Probá de nuevo.")), { status:r.status, propio:true });

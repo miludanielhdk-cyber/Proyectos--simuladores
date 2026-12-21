@@ -69,13 +69,37 @@ function convertir(m, conImagen) {
   return { role: rol, content: (texto || "(mensaje vacío)") + aviso };
 }
 
+// Lee una variable de entorno (las de la puerta de enlace de IA las pone Netlify)
+function variable(nombre) {
+  return Netlify.env.get(nombre) || process.env[nombre] || "";
+}
+
+// Busca fragmentos. Si el mensaje trae varias preguntas, busca cada una por separado
+// para que un tema no tape al otro.
+function buscarFragmentos(ultimo, anterior, filtro) {
+  const partes = ultimo.split(/[?\n]+|\.\s/).map((t) => t.trim()).filter((t) => t.length > 14).slice(0, 4);
+  const listas = [buscar(`${ultimo} ${ultimo} ${anterior}`, { k: 4, maxCaracteres: 6500, ...filtro })];
+  if (partes.length > 1) for (const t of partes) listas.unshift(buscar(t, { k: 2, maxCaracteres: 3500, ...filtro }));
+  const elegidos = new Set();
+  let total = 0;
+  for (const f of listas.flat()) {
+    if (elegidos.size >= 7 || elegidos.has(f) || total + f.texto.length > 10000) continue;
+    elegidos.add(f); total += f.texto.length;
+  }
+  return [...elegidos];
+}
+
 // ---------- Manejador principal ----------
 export default async (req) => {
   if (req.method !== "POST") return responderJSON(405, { error: "Método no permitido." });
 
-  const claveApi = Netlify.env.get("ANTHROPIC_API_KEY");
+  const claveApi = variable("ANTHROPIC_API_KEY");
   if (!claveApi) {
-    return responderJSON(500, { error: "Botito718 todavía no está configurado (falta activar la IA en Netlify)." });
+    // A veces una copia de la función arranca sin las credenciales de Netlify y queda así.
+    // Se cierra esa copia para que el próximo intento (la página reintenta sola) use una nueva.
+    console.error("Sin credenciales de IA en esta copia de la función: se reinicia.");
+    if (process.env.AWS_LAMBDA_FUNCTION_NAME) process.exit(1);
+    return responderJSON(503, { error: "Botito no pudo conectarse con la IA. Probá de nuevo en un minuto." });
   }
 
   let datos;
@@ -114,12 +138,11 @@ export default async (req) => {
   // Consulta para el buscador: último mensaje (con más peso) + el anterior del estudiante
   const delUsuario = recientes.filter((m) => m.rol !== "asistente").map((m) => String(m.texto || ""));
   const ultimo = delUsuario[delUsuario.length - 1] || "";
-  const consulta = `${ultimo} ${ultimo} ${delUsuario[delUsuario.length - 2] || ""}`;
-  const fragmentos = buscar(consulta, { k: 4, maxCaracteres: 6500, anio, materia });
+  const fragmentos = buscarFragmentos(ultimo, delUsuario[delUsuario.length - 2] || "", { anio, materia });
 
   const modelo = Netlify.env.get("ANTHROPIC_MODEL") || "claude-haiku-5-5";
 
-  const base = (Netlify.env.get("ANTHROPIC_BASE_URL") || "https://api.anthropic.com").replace(/\/+$/, "");
+  const base = (variable("ANTHROPIC_BASE_URL") || "https://api.anthropic.com").replace(/\/+$/, "");
   const sesion = `\nDATO DE LA SESIÓN: el/la estudiante cursa ${curso} (${anio}° año) y está trabajando ${MATERIAS[materia]}. ` +
     `Usá SOLO material de ${anio}° año.\n`;
 

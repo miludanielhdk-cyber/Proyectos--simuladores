@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape room: la sala de control · Fábrica de factores</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: factor común, factor común por grupos, raíces y ecuaciones por factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Factor común</a><a href="pagina2.html" class="">Por grupos</a><a href="pagina3.html" class="">Raíces y ecuaciones</a><a href="pagina4.html" class="activo">Escape room</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fábrica de factores</span><h1>Escape room: la sala de control</h1><p class="bajada">Cuatro candados, cuatro factorizaciones. ¿Podés abrir la sala de control del parque eólico?</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.candado{border:2px solid var(--borde);border-radius:16px;padding:14px 16px;margin:12px 0;background:#fff;transition:.3s}
+.candado h3{margin:0 0 6px}
+.candado.bloq{opacity:.45;filter:grayscale(1);pointer-events:none}
+.candado.abierto{border-color:var(--verde);background:#F0FDF4}
+.candado input{width:110px}
+.reloj{font-family:monospace;font-size:1.3rem;font-weight:800;background:var(--navy);color:#fff;border-radius:999px;padding:6px 14px;display:inline-block}
+</style>
+<section class="bloque">
+  <h2>🔐 La sala de control del parque eólico</h2>
+  <p>El sistema de la sala de control del parque eólico se bloqueó y solo se abre con cuatro códigos. Cada código sale de una factorización. Resolvé en tu carpeta, escribí el código y abrí el siguiente candado. ¡El reloj corre!</p>
+  <div class="control"><button class="btn" id="er-empezar">▶️ Empezar</button><span class="reloj" id="er-reloj" aria-live="off">00:00</span><button class="btn sec" id="er-reiniciar">🔄 Reiniciar</button></div>
+</section>
+<section class="bloque">
+  <div class="candado bloq" id="er-c1"><h3>🔒 Candado 1 · Factor común</h3>
+    <p>6x⁴ − 9x³ + 15x² = 3x² · (2x² − □x + □)</p><p>El código es el número de dos cifras que forman los dos casilleros, en orden.</p>
+    <div class="control"><label for="er-i1">Código:</label><input type="number" id="er-i1"><button class="btn navy" data-er="1">Probar</button><button class="btn sec" data-pista="1">Pista</button></div><p id="er-f1" aria-live="polite"></p></div>
+  <div class="candado bloq" id="er-c2"><h3>🔒 Candado 2 · Por grupos</h3>
+    <p>x³ − 7x² + 2x − 14 = (x − □) · (x² + □)</p><p>El código es el número de dos cifras que forman los dos casilleros, en orden.</p>
+    <div class="control"><label for="er-i2">Código:</label><input type="number" id="er-i2"><button class="btn navy" data-er="2">Probar</button><button class="btn sec" data-pista="2">Pista</button></div><p id="er-f2" aria-live="polite"></p></div>
+  <div class="candado bloq" id="er-c3"><h3>🔒 Candado 3 · Producto nulo</h3>
+    <p>El código es la suma de todas las soluciones reales de x³ + x² − 4x − 4 = 0.</p>
+    <div class="control"><label for="er-i3">Código:</label><input type="number" id="er-i3"><button class="btn navy" data-er="3">Probar</button><button class="btn sec" data-pista="3">Pista</button></div><p id="er-f3" aria-live="polite"></p></div>
+  <div class="candado bloq" id="er-c4"><h3>🔒 Candado 4 · El dron de inspección</h3>
+    <p>Un dron sube y baja frente a un aerogenerador. Su altura respecto de la plataforma de despegue es h(t) = 40t − 5t² (en metros, t en segundos). El código es el instante, en segundos, en que vuelve a la plataforma.</p>
+    <div class="control"><label for="er-i4">Código:</label><input type="number" id="er-i4"><button class="btn navy" data-er="4">Probar</button><button class="btn sec" data-pista="4">Pista</button></div><p id="er-f4" aria-live="polite"></p></div>
+  <div id="er-fin" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

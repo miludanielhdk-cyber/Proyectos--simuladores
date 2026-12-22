@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factor común · Fábrica de factores</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: factor común, factor común por grupos, raíces y ecuaciones por factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">Factor común</a><a href="pagina2.html" class="">Por grupos</a><a href="pagina3.html" class="">Raíces y ecuaciones</a><a href="pagina4.html" class="">Escape room</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fábrica de factores</span><h1>Factor común</h1><p class="bajada">Lo que se repite en todos los términos sale afuera del paréntesis.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.tit-tip{display:inline-block;background:#DC2626;color:#fff;border-radius:6px;padding:1px 8px;font-weight:800;margin-right:6px}
+.tip{border-left:6px solid #DC2626;background:#FEF2F2;border-radius:12px;padding:12px 14px;margin:12px 0}
+.coefs input{width:64px}
+.coefs label{font-weight:800}
+</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: el factor común</h2>
+  <p>El <b>factor común</b> de un polinomio es el producto del <b>mayor divisor común de los coeficientes</b> por la <b>menor potencia de x</b> que aparece en todos los términos. Se escribe afuera del paréntesis y adentro queda el resultado de dividir cada término por él.</p>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Caso</th><th>Simbolización</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Factor común</td><td>a · b + a · c = a · (b + c)</td><td>8x³ + 12x² = 4x² · (2x + 3)</td></tr>
+      <tr><td>Con signo negativo</td><td>−a · b + a · c = −a · (b − c)</td><td>−6x³ + 9x² = −3x² · (2x − 3)</td></tr>
+      <tr><td>Con fracciones</td><td>Se saca la fracción común</td><td><span class="fr"><span>1</span><span>2</span></span>x² + <span class="fr"><span>3</span><span>2</span></span>x = <span class="fr"><span>1</span><span>2</span></span>x · (x + 3)</td></tr>
+      <tr><td>Factor polinómico</td><td>A · P + B · P = P · (A + B)</td><td>3x · (x − 2) + 5 · (x − 2) = (x − 2) · (3x + 5)</td></tr>
+    </tbody></table></div>
+  <div class="tip"><span class="tit-tip">TIP</span>Cuando un término es igual al factor común, adentro del paréntesis queda <b>1</b>, no cero: 12x³ − 8x² + 4x = 4x · (3x² − 2x + 1).</div>
+</section>
+<section class="bloque">
+  <h2>⚙️ Máquina factorizadora paso a paso</h2>
+  <p>Escribí los coeficientes enteros de un polinomio de grado 5 como máximo (0 si falta el término). La máquina busca el mayor factor común, muestra cada división y verifica el resultado.</p>
+  <div class="control coefs">
+    <label for="mq-5">x⁵</label><input type="number" id="mq-5" value="0">
+    <label for="mq-4">x⁴</label><input type="number" id="mq-4" value="9">
+    <label for="mq-3">x³</label><input type="number" id="mq-3" value="0">
+    <label for="mq-2">x²</label><input type="number" id="mq-2" value="-6">
+    <label for="mq-1">x</label><input type="number" id="mq-1" value="3">
+    <label for="mq-0">término independiente</label><input type="number" id="mq-0" value="0">
+  </div>
+  <div class="control">
+    <label><input type="checkbox" id="mq-neg" checked> Sacar el signo negativo si el primer coeficiente es negativo</label>
+    <button class="btn" id="mq-ir">Factorizar</button><button class="btn sec" id="mq-azar">Polinomio al azar</button>
+  </div>
+  <p class="resultado" id="mq-pol"></p>
+  <ol class="pasos" id="mq-pasos" aria-live="polite"></ol>
+</section>
+<section class="bloque">
+  <h2>🧲 Factor común polinómico</h2>
+  <p>A veces lo que se repite no es un número ni una potencia de x, sino un <b>binomio</b>:</p>
+  <ol class="pasos">
+    <li>x² · (2x + 1) − 4 · (2x + 1): el binomio (2x + 1) está en los dos términos.</li>
+    <li>Lo sacamos afuera y adentro queda lo que lo multiplicaba: (2x + 1) · (x² − 4).</li>
+    <li>Verificación: (2x + 1) · x² − (2x + 1) · 4 = x² · (2x + 1) − 4 · (2x + 1). ✔</li>
+  </ol>
+  <div class="clave teal"><strong>Atención</strong><br>En 2x · (x + 3) − (x + 3), el segundo término es −1 · (x + 3). Por eso queda (x + 3) · (2x − 1).</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

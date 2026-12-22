@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábrica de factores · Fábrica de factores</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: factor común, factor común por grupos, raíces y ecuaciones por factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">Factor común</a><a href="pagina2.html" class="">Por grupos</a><a href="pagina3.html" class="">Raíces y ecuaciones</a><a href="pagina4.html" class="">Escape room</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fábrica de factores</span><h1>Fábrica de factores</h1><p class="bajada">Factorizar es escribir un polinomio como producto. Y un producto dice mucho: dónde se anula, cuánto mide un lado, cuándo cae un cohete.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Rectángulo dividido en dos áreas: 3x por 2x y 3x por 3'><rect x='40' y='60' width='200' height='150' rx='6' fill='#174A86' opacity='.88'/><rect x='240' y='60' width='110' height='150' rx='6' fill='#F59E0B'/><text x='140' y='145' text-anchor='middle' font-size='30' fill='#fff' font-weight='bold'>6x²</text><text x='295' y='145' text-anchor='middle' font-size='30' fill='#1E293B' font-weight='bold'>9x</text><text x='140' y='44' text-anchor='middle' font-size='24' fill='#0E7C7B' font-weight='bold'>2x</text><text x='295' y='44' text-anchor='middle' font-size='24' fill='#0E7C7B' font-weight='bold'>3</text><text x='22' y='142' text-anchor='middle' font-size='24' fill='#0E7C7B' font-weight='bold'>3x</text><text x='200' y='255' text-anchor='middle' font-size='24' fill='#174A86' font-weight='bold'>6x² + 9x = 3x · (2x + 3)</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.area-svg{width:100%;max-width:560px;height:auto;display:block;margin:8px auto}
+.tit-tip{display:inline-block;background:#DC2626;color:#fff;border-radius:6px;padding:1px 8px;font-weight:800;margin-right:6px}
+.tip{border-left:6px solid #DC2626;background:#FEF2F2;border-radius:12px;padding:12px 14px;margin:12px 0}
+</style>
+<section class="bloque">
+  <h2>🏭 La fábrica de factores</h2>
+  <p>El equipo de la Tecnicatura en Energías Renovables prepara su stand para la feria de ciencias. Tienen tres preguntas sobre la mesa y, aunque no lo parezca, las tres se responden con la misma herramienta: <b>factorizar</b>.</p>
+  <div class="grid3">
+    <div class="tarjeta"><div class="emoji">☀️</div><h3>El terreno solar</h3><p>Tiene área 6x² + 9x (m²) y un lado de 3x metros. ¿Cuánto mide el otro lado?</p></div>
+    <div class="tarjeta"><div class="emoji">📦</div><h3>Las cajas de la cooperativa</h3><p>Su volumen es x³ + 2x² (dm³). ¿Para qué medida el volumen es 9x + 18?</p></div>
+    <div class="tarjeta"><div class="emoji">🚀</div><h3>El cohete de agua</h3><p>Su altura es h(t) = 20t − 5t². ¿Cuándo vuelve al suelo?</p></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔁 ¿Qué es factorizar?</h2>
+  <p>En "Polinomios en obra" multiplicamos: 3x · (2x + 3) = 6x² + 9x. <b>Factorizar es hacer el camino inverso</b>: partir de la suma y escribirla como un producto.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Saberes dinámicos</strong><br>Factorizar un polinomio es escribirlo como producto de polinomios de menor grado (sus <b>factores</b>).<br><br>6x² + 9x &nbsp;→&nbsp; <b>3x · (2x + 3)</b><br><br>La clave es la propiedad distributiva leída de derecha a izquierda: a · b + a · c = a · (b + c).</div>
+    <div class="clave teal"><strong>¿Para qué sirve?</strong><br>Un producto muestra a simple vista cuándo vale cero, permite "despejar" un lado conociendo el área y simplifica expresiones. Es la puerta de entrada a las funciones racionales, los límites y el análisis de funciones.</div>
+  </div>
+  <div class="tip"><span class="tit-tip">TIP</span>Toda factorización se controla aplicando la distributiva: si al multiplicar no volvés al polinomio original, algo falló.</div>
+</section>
+<section class="bloque">
+  <h2>🟦 Modelo de áreas</h2>
+  <p>Pensá el polinomio como el área de un rectángulo. Elegí el factor común <b>m · x</b> (la altura) y el binomio <b>b · x + c</b> (la base): el rectángulo se divide en dos partes y su área total es el polinomio.</p>
+  <div class="control">
+    <label for="ar-m">m =</label><input type="number" id="ar-m" min="1" max="6" value="3" style="width:70px">
+    <label for="ar-b">b =</label><input type="number" id="ar-b" min="1" max="6" value="2" style="width:70px">
+    <label for="ar-c">c =</label><input type="number" id="ar-c" min="1" max="9" value="3" style="width:70px">
+    <button class="btn" id="ar-ver">Dibujar</button>
+  </div>
+  <div id="ar-dib" aria-hidden="true"></div>
+  <p class="resultado" id="ar-res" aria-live="polite"></p>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 Ahora al revés</h2>
+  <p>Te damos el área. Encontrá los lados con el <b>mayor</b> factor común: escribí m, b y c para que el área sea m x · (b x + c).</p>
+  <p class="resultado" id="ar2-enun"></p>
+  <div class="control">
+    <label for="ar2-m">m =</label><input type="number" id="ar2-m" style="width:70px">
+    <label for="ar2-b">b =</label><input type="number" id="ar2-b" style="width:70px">
+    <label for="ar2-c">c =</label><input type="number" id="ar2-c" style="width:70px">
+    <button class="btn navy" id="ar2-ver">Verificar</button><button class="btn sec" id="ar2-otro">Otra área</button>
+  </div>
+  <p id="ar2-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+SITIO "Fábrica de factores" · Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi"
+Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario
+
+PUBLICAR EN NETLIFY
+1. Descomprimí el ZIP: queda una carpeta.
+2. Sitio nuevo: entrá a https://app.netlify.com/drop y arrastrá la carpeta completa.
+   Sitio existente: entrá al sitio > 'Deploys' > arrastrá la carpeta al recuadro.
+3. Arrastrá siempre la CARPETA, no los archivos sueltos ni el ZIP.
+
+PÁGINAS
+- index.html · Fábrica de factores
+- pagina1.html · Factor común
+- pagina2.html · Factor común por grupos
+- pagina3.html · Raíces y producto igual a cero
+- pagina4.html · Escape room: la sala de control
+- cotejo.html · Lista de cotejo
+- actividades.html · Actividades para resolver
+- autoevaluacion.html · Autoevaluación
+- recursos.html · Recursos para seguir aprendiendo
+
+EDITAR
+- Colores: css/estilos.css (variables :root).
+- Autoevaluación: window.QUIZ dentro de autoevaluacion.html; la PRIMERA opción de cada pregunta es la correcta (el sitio las mezcla).

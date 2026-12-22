@@ -24,6 +24,18 @@
    "carpeta": "polinomios-en-obra-6-anio-cup",
    "emoji": "🏗️",
    "revisada": "21/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "03",
+   "titulo": "Fábrica de factores",
+   "tema": "Factorización I: factor común y factor común por grupos",
+   "unidad": "Factorización de polinomios",
+   "descripcion": "Factor común, factor común por grupos, raíces y ecuaciones por producto nulo. Máquina factorizadora, explorador de raíces, escape room y lista de cotejo.",
+   "carpeta": "fabrica-de-factores-6-anio-cup",
+   "emoji": "🏭",
+   "revisada": "22/12/2026"
   }
  ]
 }

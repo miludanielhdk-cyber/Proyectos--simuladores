@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raíces y producto igual a cero · Fábrica de factores</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: factor común, factor común por grupos, raíces y ecuaciones por factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Factor común</a><a href="pagina2.html" class="">Por grupos</a><a href="pagina3.html" class="activo">Raíces y ecuaciones</a><a href="pagina4.html" class="">Escape room</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fábrica de factores</span><h1>Raíces y producto igual a cero</h1><p class="bajada">Cada raíz esconde un factor (x − a). Y un producto vale cero si alguno de sus factores vale cero.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.tit-tip{display:inline-block;background:#DC2626;color:#fff;border-radius:6px;padding:1px 8px;font-weight:800;margin-right:6px}
+.tip{border-left:6px solid #DC2626;background:#FEF2F2;border-radius:12px;padding:12px 14px;margin:12px 0}
+canvas.graf{width:100%;max-width:620px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}
+.desl{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:560px}
+.desl output{font-weight:800;min-width:2.5em;text-align:right}
+</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: raíces y factores</h2>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Propiedad</th><th>Simbolización</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Raíz de un polinomio</td><td>a es raíz de P(x) si P(a) = 0</td><td>P(x) = x³ − 2x² − 5x + 6; P(1) = 0</td></tr>
+      <tr><td>Raíz y factor</td><td>Si P(a) = 0, entonces (x − a) es factor de P(x)</td><td>P(1) = 0, entonces (x − 1) es factor</td></tr>
+      <tr><td>Forma factorizada</td><td>P(x) = aₙ · (x − x₁) · (x − x₂) · …</td><td>x³ − 2x² − 5x + 6 = (x − 1) · (x + 2) · (x − 3)</td></tr>
+      <tr><td>Producto nulo</td><td>A · B = 0 ⇔ A = 0 o B = 0</td><td>x · (x − 7) = 0 ⇔ x = 0 o x = 7</td></tr>
+    </tbody></table></div>
+  <div class="tip"><span class="tit-tip">TIP</span>Nunca dividas por x para resolver x² = 7x: perdés la solución x = 0. Pasá todo a un miembro, sacá factor común y usá el producto nulo.</div>
+</section>
+<section class="bloque">
+  <h2>📈 Explorador de raíces</h2>
+  <p>Mové los deslizadores. El gráfico corta al eje x exactamente en las raíces, y cada raíz corresponde a un factor (x − a). Probá el factor x² + c: ¿aporta raíces?</p>
+  <div class="desl">
+    <label for="ex-a">Coeficiente principal a</label><input type="range" id="ex-a" min="-3" max="3" step="1" value="1"><output id="ex-a-v">1</output>
+    <label for="ex-r1">Raíz x₁</label><input type="range" id="ex-r1" min="-5" max="5" step="1" value="1"><output id="ex-r1-v">1</output>
+    <label for="ex-r2">Raíz x₂</label><input type="range" id="ex-r2" min="-5" max="5" step="1" value="-2"><output id="ex-r2-v">-2</output>
+    <label for="ex-t">Tercer factor</label>
+    <select id="ex-t"><option value="raiz">(x − x₃)</option><option value="cuad">(x² + c), sin raíces</option><option value="nada">ninguno (grado 2)</option></select><span></span>
+    <label for="ex-r3">x₃ o c</label><input type="range" id="ex-r3" min="-5" max="5" step="1" value="3"><output id="ex-r3-v">3</output>
+  </div>
+  <canvas class="graf" id="ex-cv" width="620" height="380" aria-label="Gráfico del polinomio con sus raíces marcadas"></canvas>
+  <div class="clave" aria-live="polite"><strong>Forma factorizada:</strong> <span id="ex-fact"></span><br><strong>Forma desarrollada:</strong> <span id="ex-des"></span><br><strong>Raíces reales (C⁰):</strong> <span id="ex-raices"></span></div>
+</section>
+<section class="bloque">
+  <h2>🚀 El cohete de agua</h2>
+  <p>La altura de un cohete lanzado desde el suelo con velocidad inicial v (m/s) es h(t) = v t − 5t². Elegí v, mirá la factorización y lanzalo.</p>
+  <div class="control"><label for="co-v">v =</label><select id="co-v"><option>10</option><option>15</option><option selected>20</option><option>25</option><option>30</option><option>40</option></select><button class="btn" id="co-ir">Lanzar 🚀</button></div>
+  <p class="resultado" id="co-fact" aria-live="polite"></p>
+  <canvas class="graf" id="co-cv" width="620" height="300" aria-label="Trayectoria del cohete"></canvas>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

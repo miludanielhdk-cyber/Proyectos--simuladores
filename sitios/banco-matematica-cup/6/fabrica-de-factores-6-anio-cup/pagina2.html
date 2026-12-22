@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factor común por grupos · Fábrica de factores</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: factor común, factor común por grupos, raíces y ecuaciones por factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Factor común</a><a href="pagina2.html" class="activo">Por grupos</a><a href="pagina3.html" class="">Raíces y ecuaciones</a><a href="pagina4.html" class="">Escape room</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fábrica de factores</span><h1>Factor común por grupos</h1><p class="bajada">Cuando no hay algo común a todos, armamos grupos y buscamos el binomio que se repite.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.gen input{width:60px}
+.det{border:2px dashed var(--borde);border-radius:14px;padding:12px 14px;margin:10px 0}
+.det .sol{display:none;margin-top:8px}
+.det.abierta .sol{display:block}
+</style>
+<section class="bloque">
+  <h2>🧩 Cuando no hay algo común a todos</h2>
+  <p>En x³ + 2x² + 3x + 6 ningún factor (salvo el 1) está en los cuatro términos. Pero si miramos <b>de a dos</b>, aparece un binomio que se repite:</p>
+  <ol class="pasos">
+    <li><b>Agrupar</b>: (x³ + 2x²) + (3x + 6)</li>
+    <li><b>Sacar factor común en cada grupo</b>: x² · (x + 2) + 3 · (x + 2)</li>
+    <li><b>Sacar el binomio común</b>: (x + 2) · (x² + 3)</li>
+    <li><b>Verificar</b>: (x + 2) · (x² + 3) = x³ + 3x + 2x² + 6 ✔</li>
+  </ol>
+  <div class="grid2">
+    <div class="clave"><strong>Con signos negativos</strong><br>x³ − 3x² − 2x + 6 = x² · (x − 3) <b>− 2</b> · (x − 3)<br>Al sacar −2 del segundo grupo, −2x + 6 se convierte en −2 · (x − 3). Así aparece el mismo binomio.<br>Resultado: (x − 3) · (x² − 2).</div>
+    <div class="clave teal"><strong>Regla de oro</strong><br>Primero, siempre, el factor común de todo el polinomio:<br>2x³ − 6x² + 4x − 12 = 2 · (x³ − 3x² + 2x − 6) = 2 · (x − 3) · (x² + 2).</div>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>🎲 Generador de desafíos</h2>
+  <p>Factorizá el polinomio por grupos y completá los casilleros. Si te trabás, mirá los pasos.</p>
+  <p class="resultado" id="gr-enun"></p>
+  <div class="control gen" style="font-size:1.15rem;font-weight:800">
+    (<input type="number" id="gr-p" aria-label="Coeficiente de x del primer factor">x +
+    <input type="number" id="gr-q" aria-label="Término independiente del primer factor">) · (<input type="number" id="gr-r" aria-label="Coeficiente de x al cuadrado del segundo factor">x² +
+    <input type="number" id="gr-s" aria-label="Término independiente del segundo factor">)
+  </div>
+  <p style="color:var(--gris);font-size:.92rem;margin-top:0">Si un término es negativo, escribí el número con signo menos: x − 3 se completa como 1 y −3.</p>
+  <div class="control"><button class="btn navy" id="gr-ver">Verificar</button><button class="btn sec" id="gr-pasos-b">Ver los pasos</button><button class="btn sec" id="gr-otro">Otro polinomio</button></div>
+  <p id="gr-fb" aria-live="polite"></p>
+  <ol class="pasos" id="gr-pasos"></ol>
+</section>
+<section class="bloque">
+  <h2>🔎 Detective de errores</h2>
+  <p>Cada resolución tiene un error. Pensalo antes de tocar "Ver el error".</p>
+  <div class="det"><p><b>Caso 1.</b> 12x³ − 8x² + 4x = 4x · (3x² − 2x)</p><button class="btn sec" data-det>Ver el error</button><div class="sol clave teal">Falta el 1: 4x : 4x = 1. Correcta: 4x · (3x² − 2x + 1).</div></div>
+  <div class="det"><p><b>Caso 2.</b> x³ − 2x² − x + 2 = x² · (x − 2) − 1 · (x + 2)</p><button class="btn sec" data-det>Ver el error</button><div class="sol clave teal">Al sacar −1 del segundo grupo, −x + 2 = −1 · (x − 2), no (x + 2). Correcta: (x − 2) · (x² − 1).</div></div>
+  <div class="det"><p><b>Caso 3.</b> 4x² − 8x + 3x − 6 = 4x · (x − 2) + 3 · (x − 2) = (x − 2) · 7x</p><button class="btn sec" data-det>Ver el error</button><div class="sol clave teal">4x y 3 no se pueden sumar: no son términos semejantes. Correcta: (x − 2) · (4x + 3).</div></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

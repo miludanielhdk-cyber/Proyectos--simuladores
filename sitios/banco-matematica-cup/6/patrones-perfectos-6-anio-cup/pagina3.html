@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubo perfecto y factorizar al máximo · Patrones perfectos</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: trinomio cuadrado perfecto, cuatrinomio cubo perfecto, diferencia de cuadrados, factorización al máximo, ecuaciones y expresiones racionales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · TCP</a><a href="pagina2.html" class="">2 · Diferencia</a><a href="pagina3.html" class="activo">3 · Cubo</a><a href="pagina4.html" class="">4 · Usos</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Patrones perfectos</span><h1>Cubo perfecto y factorizar al máximo</h1><p class="bajada">Del cuatrinomio al cubo de un binomio, y el árbol para combinar casos.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>🧊 Cuatrinomio cubo perfecto</h2>
+  <p>Recordá el cubo desarmable de la secuencia 02: (a + b)³ = a³ + 3a²b + 3ab² + b³. Para reconocerlo:</p>
+  <ol class="pasos">
+    <li>Buscá dos términos que sean <b>cubos</b> y sus bases. Ojo: un cubo puede ser negativo, −27 = (−3)³.</li>
+    <li>Calculá los dos <b>triples productos</b>: 3 · a² · b y 3 · a · b².</li>
+    <li>Si coinciden con los otros dos términos (con su signo), es el cubo de (a + b).</li>
+  </ol>
+  <div class="grid2">
+    <div><p class="resultado">x³ − 9x² + 27x − 27 = (x − 3)³</p><p>a = x, b = −3: 3 · x² · (−3) = −9x² y 3 · x · 9 = 27x ✔</p></div>
+    <div><p class="resultado">8x³ + 12x² + 6x + 1 = (2x + 1)³</p><p>a = 2x, b = 1: 3 · 4x² · 1 = 12x² y 3 · 2x · 1 = 6x ✔</p></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧪 Verificador de cubos perfectos</h2>
+  <p>Escribí los coeficientes enteros de a · x³ + b · x² + c · x + d.</p>
+  <div class="control">
+    <label for="cu-a">a =</label><input type="number" id="cu-a" value="27" style="width:70px">
+    <label for="cu-b">b =</label><input type="number" id="cu-b" value="-54" style="width:70px">
+    <label for="cu-c">c =</label><input type="number" id="cu-c" value="36" style="width:70px">
+    <label for="cu-d">d =</label><input type="number" id="cu-d" value="-8" style="width:70px">
+    <button class="btn" id="cu-ir">Analizar</button>
+  </div>
+  <p class="resultado" id="cu-vista"></p>
+  <div id="cu-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🌳 Asistente: factorizar al máximo</h2>
+  <p>Elegí un polinomio y tocá "Siguiente paso". El asistente sigue el árbol de decisión: <b>1)</b> ¿hay factor común? <b>2)</b> ¿cuántos términos tiene? <b>3)</b> ¿algún factor se puede seguir descomponiendo? Intentá anticipar cada paso antes de verlo.</p>
+  <div class="control">
+    <label for="as-sel">Polinomio:</label><select id="as-sel"></select>
+    <button class="btn" id="as-paso">Siguiente paso ▶</button><button class="btn sec" id="as-rein">Empezar de nuevo</button>
+  </div>
+  <ol class="pasos" id="as-pasos" aria-live="polite"></ol>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

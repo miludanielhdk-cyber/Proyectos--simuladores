@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diferencia de cuadrados · Patrones perfectos</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: trinomio cuadrado perfecto, cuatrinomio cubo perfecto, diferencia de cuadrados, factorización al máximo, ecuaciones y expresiones racionales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · TCP</a><a href="pagina2.html" class="activo">2 · Diferencia</a><a href="pagina3.html" class="">3 · Cubo</a><a href="pagina4.html" class="">4 · Usos</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Patrones perfectos</span><h1>Diferencia de cuadrados</h1><p class="bajada">Recortamos un cuadrado y lo reacomodamos en un rectángulo.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>#dc-svg{width:100%;max-width:520px;display:block;margin:auto}</style>
+<section class="bloque">
+  <h2>✂️ Del cuadrado recortado al rectángulo</h2>
+  <p>A un cuadrado de lado a le sacamos, en una esquina, un cuadrado de lado b. El área que queda es <b>a² − b²</b>. Mové el deslizador "Reacomodar": la tira de arriba gira y se apoya al costado. ¡Se forma un rectángulo de lados <b>a + b</b> y <b>a − b</b>!</p>
+  <div class="control">
+    <label for="dc-a">a =</label><input type="range" id="dc-a" min="5" max="10" value="8" style="width:120px"><span id="dc-av"><b>8</b></span>
+    <label for="dc-b">b =</label><input type="range" id="dc-b" min="1" max="4" value="3" style="width:100px"><span id="dc-bv"><b>3</b></span>
+  </div>
+  <div class="control"><label for="dc-t">Reacomodar:</label><input type="range" id="dc-t" min="0" max="100" value="0" style="width:200px"><button class="btn" id="dc-play">▶️ Animar</button></div>
+  <div style="overflow-x:auto"><svg id="dc-svg" viewBox="0 0 520 350" role="img" aria-label="Rompecabezas de la diferencia de cuadrados"></svg></div>
+  <p class="resultado" id="dc-res" aria-live="polite"></p>
+  <div class="clave teal"><strong>Diferencia de cuadrados</strong><br>a² − b² = (a + b) · (a − b). Las bases se suman en un factor y se restan en el otro: son <b>binomios conjugados</b>.</div>
+</section>
+<section class="bloque">
+  <h2>📝 Ejemplos</h2>
+  <div class="grid2">
+    <div><p class="resultado">9x² − 25 = (3x + 5) · (3x − 5)</p><p>Bases: 3x y 5.</p></div>
+    <div><p class="resultado">x² − <span class="fr"><span>1</span><span>16</span></span> = (x + <span class="fr"><span>1</span><span>4</span></span>) · (x − <span class="fr"><span>1</span><span>4</span></span>)</p><p>Bases: x y <span class="fr"><span>1</span><span>4</span></span>.</p></div>
+    <div><p class="resultado">x⁶ − 4 = (x³ + 2) · (x³ − 2)</p><p>x⁶ = (x³)²: toda potencia par es un cuadrado.</p></div>
+    <div><p class="resultado">51 · 49 = 50² − 1² = 2 499</p><p>¡Sirve para el cálculo mental!</p></div>
+  </div>
+  <div class="clave"><strong>TIP</strong> · Una <b>suma</b> de cuadrados, como x² + 25, no se factoriza en los reales. En cambio, x² − 5 sí: x² − 5 = (x + <math class="mat" display="inline" displaystyle="true"><msqrt><mn>5</mn></msqrt></math>) · (x − <math class="mat" display="inline" displaystyle="true"><msqrt><mn>5</mn></msqrt></math>).</div>
+</section>
+<section class="bloque">
+  <h2>🧪 Factorizador de diferencias de cuadrados</h2>
+  <p>Escribí los números enteros positivos m y n del binomio m · x² − n.</p>
+  <div class="control">
+    <label for="df-m">m =</label><input type="number" id="df-m" value="16" min="1" style="width:80px">
+    <label for="df-n">n =</label><input type="number" id="df-n" value="81" min="1" style="width:80px">
+    <button class="btn" id="df-ir">Factorizar</button>
+  </div>
+  <div id="df-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

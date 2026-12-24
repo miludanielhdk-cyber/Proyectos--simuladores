@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecuaciones, fracciones y el juego de los casos · Patrones perfectos</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: trinomio cuadrado perfecto, cuatrinomio cubo perfecto, diferencia de cuadrados, factorización al máximo, ecuaciones y expresiones racionales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · TCP</a><a href="pagina2.html" class="">2 · Diferencia</a><a href="pagina3.html" class="">3 · Cubo</a><a href="pagina4.html" class="activo">4 · Usos</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Patrones perfectos</span><h1>Ecuaciones, fracciones y el juego de los casos</h1><p class="bajada">Resolver, simplificar y entrenar el ojo con el juego "¿Qué caso es?".</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.caso-op{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.caso-op .btn{min-width:150px}.reloj{font-family:monospace;font-size:1.2rem;font-weight:800;background:var(--navy);color:#fff;border-radius:999px;padding:6px 14px;display:inline-block}.det{border:2px solid var(--borde);border-radius:14px;padding:10px 14px;margin:10px 0}</style>
+<section class="bloque">
+  <h2>🎯 Ecuaciones por factorización</h2>
+  <p>Si un producto es cero, alguno de los factores es cero. Por eso, para resolver una ecuación polinómica igualada a cero, <b>factorizamos al máximo</b> y despejamos cada factor.</p>
+  <div class="grid2">
+    <div><p class="resultado">2x³ − 8x² + 8x = 0</p><ol class="pasos"><li>2x · (x² − 4x + 4) = 0</li><li>2x · (x − 2)² = 0</li><li>x = 0 o x = 2 (raíz <b>doble</b>, porque el factor está al cuadrado)</li></ol></div>
+    <div class="clave"><strong>TIP</strong> · Nunca dividas los dos miembros por x: perdés la solución x = 0. Y en los problemas, descartá las soluciones que no tienen sentido (un lado o un tiempo negativos).</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>➗ Expresiones racionales</h2>
+  <p>Para simplificar una expresión racional: <b>1)</b> factorizá numerador y denominador; <b>2)</b> anotá los valores que anulan el denominador original; <b>3)</b> simplificá factores iguales.</p>
+  <p class="resultado"><span class="fr"><span>x³ − x</span><span>x² + x</span></span> = <span class="fr"><span>x · (x + 1) · (x − 1)</span><span>x · (x + 1)</span></span> = x − 1, con x ≠ 0 y x ≠ −1</p>
+  <div class="clave"><strong>TIP</strong> · Solo se simplifican <b>factores</b>, nunca términos sueltos: <span class="fr"><span>x + 5</span><span>x + 10</span></span> no se simplifica. Esta idea va a ser clave cuando estudiemos funciones racionales y límites.</div>
+</section>
+<section class="bloque no-print">
+  <h2>🎮 Juego: ¿Qué caso es?</h2>
+  <p>Aparece un polinomio y tenés que elegir, lo más rápido posible, <b>el primer paso</b> para factorizarlo. Tres niveles de 8 polinomios: para pasar de nivel necesitás 6 aciertos. Cada error suma 5 segundos.</p>
+  <div class="control"><button class="btn" id="qc-ir">▶️ Empezar nivel 1</button><span class="reloj" id="qc-reloj" aria-live="off">00:00</span><span class="marcador" id="qc-marc" aria-live="polite">Nivel 1 · 0 de 8</span></div>
+  <p class="resultado" id="qc-pol" style="font-size:1.6rem;min-height:2.2rem"></p>
+  <div class="caso-op" id="qc-ops"></div>
+  <p id="qc-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Para cada afirmación, decidí si es correcta. Si te equivocás, leé la explicación.</p>
+  <div id="de-lista"></div>
+  <p class="resultado" id="de-tot" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

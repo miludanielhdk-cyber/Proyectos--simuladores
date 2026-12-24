@@ -36,6 +36,18 @@
    "carpeta": "fabrica-de-factores-6-anio-cup",
    "emoji": "🏭",
    "revisada": "22/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "04",
+   "titulo": "Patrones perfectos",
+   "tema": "Factorización II: trinomio cuadrado perfecto, cuatrinomio cubo perfecto y diferencia de cuadrados",
+   "unidad": "Factorización de polinomios",
+   "descripcion": "Trinomio cuadrado perfecto, diferencia de cuadrados, cuatrinomio cubo perfecto, factorización al máximo, ecuaciones y expresiones racionales. Rompecabezas animado, juego \"¿Qué caso es?\" con niveles, asistente paso a paso y lista de cotejo.",
+   "carpeta": "patrones-perfectos-6-anio-cup",
+   "emoji": "🧩",
+   "revisada": "24/12/2026"
   }
  ]
 }

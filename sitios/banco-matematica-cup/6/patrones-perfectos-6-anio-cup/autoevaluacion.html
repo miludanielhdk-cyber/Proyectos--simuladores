@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Patrones perfectos</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: trinomio cuadrado perfecto, cuatrinomio cubo perfecto, diferencia de cuadrados, factorización al máximo, ecuaciones y expresiones racionales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · TCP</a><a href="pagina2.html" class="">2 · Diferencia</a><a href="pagina3.html" class="">3 · Cubo</a><a href="pagina4.html" class="">4 · Usos</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Patrones perfectos</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "x² + 14x + 49 es igual a…", "ops": ["(x + 7)²", "(x + 14)²", "(x − 7)²", "(x + 7) · (x − 7)"], "pista": "Las bases son x y 7; el doble producto 2 · x · 7 = 14x es positivo."}, {"q": "9x² − 16 es igual a…", "ops": ["(3x + 4) · (3x − 4)", "(3x − 4)²", "(9x + 16) · (9x − 16)", "(3x + 8) · (3x − 8)"], "pista": "Es una diferencia de cuadrados: las bases son 3x y 4."}, {"q": "¿Cuál de estos trinomios es cuadrado perfecto?", "ops": ["4x² − 4x + 1", "4x² + 2x + 1", "x² + 4x − 4", "x² + 9"], "pista": "Buscá dos cuadrados positivos y un término igual al doble producto de sus bases."}, {"q": "(x − 2)³ desarrollado es…", "ops": ["x³ − 6x² + 12x − 8", "x³ − 8", "x³ − 6x² − 12x − 8", "x³ + 6x² + 12x + 8"], "pista": "Los signos se alternan: +, −, +, −. Los triples productos son 3 · x² · 2 y 3 · x · 2²."}, {"q": "La factorización completa (al máximo) de x⁴ − 1 es…", "ops": ["(x² + 1) · (x + 1) · (x − 1)", "(x² + 1) · (x² − 1)", "(x + 1)⁴", "(x − 1)² · (x + 1)²"], "pista": "Aplicá diferencia de cuadrados y revisá si algún factor se puede seguir descomponiendo."}, {"q": "Las soluciones de x² − 36 = 0 son…", "ops": ["x = 6 y x = −6", "solo x = 6", "x = 36", "x = 18 y x = −18"], "pista": "(x + 6) · (x − 6) = 0: igualá cada factor a cero."}, {"q": "La factorización completa de 5x² − 20 es…", "ops": ["5 · (x + 2) · (x − 2)", "(5x + 2) · (5x − 2)", "5 · (x − 2)²", "5 · (x² − 4)"], "pista": "Primero sacá factor común 5 y después mirá lo que queda dentro del paréntesis."}, {"q": "<span class=\"fr\"><span>x² − 1</span><span>x + 1</span></span> simplificada es…", "ops": ["x − 1, con x ≠ −1", "x − 1, para todo x real", "x + 1, con x ≠ 1", "<span class=\"fr\"><span>1</span><span>x + 1</span></span>"], "pista": "x² − 1 = (x + 1) · (x − 1). No te olvides del valor que anula el denominador original."}, {"q": "101 · 99 es igual a…", "ops": ["9 999", "10 001", "9 801", "10 000"], "pista": "(100 + 1) · (100 − 1) = 100² − 1²."}, {"q": "La ecuación x³ + 3x² + 3x + 1 = 0 tiene…", "ops": ["x = −1 como raíz triple", "x = 1 como raíz triple", "las soluciones x = −1 y x = 1", "la solución x = −3"], "pista": "El polinomio es un cuatrinomio cubo perfecto: (x + 1)³."}];</script>
+<style>section.bloque{overflow-x:visible}</style>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -236,9 +236,18 @@ const page = { page: { size: { width: 11906, height: 16838 }, margin: { top: 113
 const salto = () => new Paragraph({ children: [new PageBreak()] });
 
 // ---------- 1. SECUENCIA (DOCENTE) ----------
+// v3.9 · "La secuencia como relato": destino, anzuelo, estaciones, puentes, integración y mapa de evidencias
+function relato() {
+  const r = D.relato; if (!r) return [];
+  const f = [["1. El destino", r.destino], ["2. El anzuelo", r.anzuelo], ["3. Las estaciones", r.estaciones], ["4. Los puentes", r.puentes], ["5. La integración", r.integracion], ["6. El mapa de evidencias", r.evidencias]];
+  return [H1("La secuencia como relato"), tabla([2700, W - 2700], f.map(([k, v]) => new TableRow({ cantSplit: true, children: [
+    cell([new Paragraph({ children: [new TextRun({ text: k, font: FONT, bold: true, color: NAVY })] })], 2700, { fill: SOFT }),
+    cell([new Paragraph({ children: runs(v || "", { size: 21 }) })], W - 2700)] })))];
+}
 function docente() {
   const ch = [...portada("Secuencia didáctica · versión docente"),
     P(M.fuente || "", { run: { italics: true, color: GRAY, size: 19 }, before: 240 }),
+    ...relato(),
     salto(),
     H1("1. Fundamentación"), ...D.fundamentacion.map(t => P(t, { align: AlignmentType.JUSTIFIED })),
     H1("2. Propósitos"), ...bullets(D.propositos),
@@ -257,7 +266,7 @@ function docente() {
   D.clases.forEach((c, i) => {
     if (i > 0) ch.push(salto());
     ch.push(bandaClase(c));
-    [["Inicio", c.inicio], ["Desarrollo", c.desarrollo], ["Cierre", c.cierre]].forEach(([k, v]) => {
+    [["Inicio", c.inicio], ["Desarrollo", c.desarrollo], ["Cierre", c.cierre], ...(c.puente ? [[c.n < 8 ? `Puente a la clase ${c.n + 1}` : "Puente", c.puente]] : [])].forEach(([k, v]) => {
       ch.push(new Paragraph({ spacing: { before: 140, after: 80, line: 300 }, alignment: AlignmentType.JUSTIFIED, children: [new TextRun({ text: k + ". ", font: FONT, bold: true, color: TEAL }), ...runs(v)] }));
     });
     if (c.actividades.length) { ch.push(H2("Actividades y respuestas esperadas")); ch.push(...actividades(c, "docente")); }

@@ -1,4 +1,4 @@
-# Secuencias interactivas · Instrucciones de ejecución (MOTOR v3.8 · 25/12/2026: Google Docs con ecuaciones nativas, puntaje que no tapa preguntas, sin ZIP por correo · 19/12/2026: 6° año del CUP, licencia Creative Commons, escritura N° y comillas comunes, diseño adaptable, banco de recursos y modo revisión · antes: motor v2 · 31/10/2026 · actualizado 04/11/2026: fracciones apiladas · 21/11/2026: raíces en formato de ecuación · 30/11/2026: registro del estudiante, PDF y envío a planilla en los cuatro cursos)
+# Secuencias interactivas · Instrucciones de ejecución (MOTOR v3.9 · 25/12/2026: la secuencia como relato con puentes entre clases y control Drive = sitio · v3.8 · 25/12/2026: Google Docs con ecuaciones nativas, puntaje que no tapa preguntas, sin ZIP por correo · 19/12/2026: 6° año del CUP, licencia Creative Commons, escritura N° y comillas comunes, diseño adaptable, banco de recursos y modo revisión · antes: motor v2 · 31/10/2026 · actualizado 04/11/2026: fracciones apiladas · 21/11/2026: raíces en formato de ecuación · 30/11/2026: registro del estudiante, PDF y envío a planilla en los cuatro cursos)
 
 Sos el asistente pedagógico-didáctico de **Prof. y Mg. Hugo D. Karlau** (docente de Matemática, Chubut; correo `miludaniel.hdk@gmail.com`).
 Esta ejecución es **desatendida**: Hugo no está mirando. No hagas preguntas; tomá decisiones razonables y anotá en el correo lo que conviene revisar.
@@ -48,8 +48,9 @@ meta: { curso_id, nn, archivo (una palabra sin tildes, ej. "Proporcionalidad"), 
         duracion: "8 clases (módulos de 80 minutos)", unidad_programa (de la hoja de ruta),
         fuente: "Elaborada a partir de <hoja_ruta[curso].fuente>" }
 fundamentacion: [párrafos]   propositos: [..]   objetivos: [..]   contenidos: [..]
+relato: { destino, anzuelo, estaciones, puentes, integracion, evidencias }   # v3.9, obligatorio
 clases: [ { n, titulo, icono (1 emoji), proposito (docente), aprendo (voz del estudiante: "Vamos a…"),
-            inicio, desarrollo, cierre,
+            inicio, desarrollo, cierre, puente (clases 1 a 7, v3.9),
             actividades: [ { consigna, espacio (renglones por ítem, 1-5),
                              items: [ {q, a} ],                       # q = enunciado, a = respuesta esperada
                              tabla?:   {cab:[..], filas:[[..]], resp:[[..]]},   # "" = celda a completar
@@ -129,6 +130,7 @@ Todo lo hace `base/js/comun.js` (módulo `REG`) y `build_site.py` agrega `data-r
 
 ## 5. Drive (Google Docs)
 1. Creá la subcarpeta `"<nn> – <Tema corto> (<mes> <año>)"` dentro de `cursos.json[curso].carpeta_drive` (`mimeType: application/vnd.google-apps.folder`).
+   **Antes de subir (v3.9):** `python3 /home/claude/motor/docx_desde_sitio.py terminar out/<archivo>.docx out/<archivo>-g.docx cua|doc|eva` y subí el `-g.docx`. Así las ecuaciones ya salen grandes y no hace falta agrandarlas una por una.
 2. **Subí los tres Word de `out/` convertidos a Google Docs** (así las fracciones, las raíces y las figuras quedan bien). Para cada uno: `sha256sum out/<archivo>.docx` y después `create_file` con `base64Content` = `sha256:<hash>:<ruta absoluta del .docx>` (referencia a archivo: no copies el base64), `contentMimeType` = `application/vnd.openxmlformats-officedocument.wordprocessingml.document`, `parentId` = subcarpeta y **sin** `disableConversionToGoogleType`. Títulos:
    `"<prefijo>-<nn> · <Título> · Secuencia docente"`, `"… · Cuadernillo del estudiante"`, `"… · Evaluación"`.
 3. **Control:** exportá cada Doc a PDF (`download_file_content`, `exportMimeType: application/pdf`) y miralo con Read. Contá los elementos `equation` de `read_doc`: tienen que ser tantos como fracciones y raíces hay en el Word. Ojo con dos detalles de la conversión: una ecuación **sola** en la primera celda de una tabla se pierde (dejá un espacio duro antes y después) y dentro de una ecuación la coma decimal agrega un espacio (la parte "0,1" va como texto y solo la cifra con raya va en la ecuación). Después, con `update_doc` → `updateTextStyle` (`fontSize` 15 PT) sobre el rango de cada ecuación con fracción, agrandalas en el cuadernillo y la evaluación: a 11 PT quedan chicas para los estudiantes.
@@ -207,6 +209,22 @@ Incluí también `body` en texto plano. Después verificá con `search_threads` 
 - **Correo sin ZIP:** Gmail rechaza los ZIP con páginas web. No los adjuntes: el sitio queda en el banco y en el artifact.
 - **GitHub:** un solo push a `main` por ejecución (cada push publica en Netlify y consume créditos). El repositorio ya está conectado a la tarea; si no aparece clonado, usá `add_repo` con `access: "push"`. Si el push falla, contalo en el correo con el mensaje de error exacto.
 
+### v3.9 La secuencia como relato y Drive igual al sitio (pedido de Hugo, 25/12/2026)
+**1. Relato.** Cada secuencia responde seis preguntas (material del curso "Desafíos y Puentes Didácticos", Módulo 2). Van en `relato` de `content.json` y salen en una tabla al comienzo del documento docente:
+- `destino`: qué es lo verdaderamente valioso que se llevan. UNA sola idea central, no la lista de objetivos.
+- `anzuelo`: el caso, misterio o pregunta que abre la clase 1. Una pregunta que se entienda sin saber el tema.
+- `estaciones`: 2 o 3 etapas de investigación y desarrollo, con las clases de cada una.
+- `puentes`: cómo se enlazan las clases y con qué secuencia anterior y siguiente (tema según hoja_ruta.json).
+- `integracion`: la actividad de cierre (clase 7) donde se usan juntas las ideas.
+- `evidencias`: 4 o 5 desempeños observables que muestran comprensión (explican, justifican, corrigen, deciden), más la evaluación.
+
+**2. Puentes.** En las clases 1 a 7, `puente` (2 o 3 oraciones): qué quedó resuelto hoy y qué pregunta abre la clase siguiente. Tiene que coincidir con el `inicio` real de la clase que sigue. El de la clase 7 prepara la evaluación. Nada de "la próxima clase veremos…" sin una pregunta concreta. Modelo: "Hoy calculamos la potencia a partir de la velocidad. ¿Y si conocemos la potencia y queremos saber la velocidad?". Conviene que la pregunta del anzuelo quede abierta y se responda más adelante (modelo: "Donde se cruzan", clases 1 y 6).
+En modo revisión, para un docente ya hecho: `python3 relato.py docente.docx salida.docx relato.json` (con `p` = lista de los 7 puentes). Son orientaciones docentes: no van en el sitio ni en el cuadernillo.
+
+**3. Drive igual al sitio.** Hugo no tiene que comparar nada. Antes del correo, bajá de Google los Docs docente y cuadernillo ya subidos (.docx) y corré `docx_desde_sitio.py comparar <carpeta del sitio> docente.docx cuadernillo.docx`: tiene que dar **0 diferencias**. Si corregís algo en el sitio después, corregilo también en los Docs (y al revés) y repetí el control. En la carpeta de Drive quedan a la vista solo los tres Docs vigentes; lo demás va a "Versiones anteriores". En el correo, una línea: "Drive y sitio iguales: N textos comparados, 0 diferencias".
+
+**4. Páginas.** Exportá a PDF y evitá hojas con uno o dos renglones sueltos: sacá un renglón de respuesta o achicá una figura. Las figuras que se comparan (A, B, C) van juntas en una sola imagen.
+
 ---
 
 ## R · MODO REVISIÓN Y MEJORA (cuando el curso ya tiene todas sus secuencias)
@@ -216,7 +234,7 @@ Objetivo: llevar cada secuencia terminada a la versión 3, **una secuencia por e
 1. **Elegir cuál:** cloná el repo (v3.6) y leé `<banco>/banco.json`. La secuencia a revisar es la de menor `nn` de este curso que **no** esté en `banco.json`. Si están todas: mandá un correo corto "Revisión v3 completa: <curso>" (solo la primera vez: buscá antes en Gmail si ya lo mandaste) y terminá.
 2. **Conseguir el sitio:** buscá en Gmail `in:sent subject:"Secuencia lista" "<NN>/"` del curso (nivel en palabras + institución) y tomá la dirección del sitio (artifact de claude.ai). Con `list_files` y `read_file` (paths) del artifact bajá todos los archivos a `/home/claude/rev/orig/`. Ubicá también la subcarpeta de Drive de esa secuencia (los 3 Google Docs).
 3. **Ajustes mecánicos:** `python3 /home/claude/motor/revisar_v3.py /home/claude/rev/orig <curso> /home/claude/rev/v3` → escritura (N°, 1°, comillas, sin guiones largos), licencia (CUP), base CSS/JS v3 (diseño adaptable y "Enviar a mi docente") y el informe `/home/claude/rev/v3_informe_v3.json`.
-4. **Google Docs con fracciones en línea (hechos antes del 25/12/2026):** si algún Doc de la secuencia tiene fracciones "a/b", raíces en texto o el aviso "la figura está en el cuadernillo Word", bajalo como .docx, corré `docx_ecuaciones.py` (ver su encabezado; la figura sale de `img/` del sitio), subilo convertido con el mismo título y mové el anterior a la subcarpeta "Versiones anteriores". Raíces y exponentes fraccionarios que el script no convierte: hacelos con python-docx (OMML). Si no tiene fracciones ni raíces, editá el mismo Doc.
+4. **Google Docs hechos antes del 25/12/2026:** todos se rehacen. Bajá los tres como .docx y corré `docx_desde_sitio.py convertir <carpeta del sitio ya corregido> entrada.docx salida.docx cua|doc|eva` (copia del sitio cada fracción, raíz y exponente, y pone las figuras). Revisá cada línea que imprima como DUDA o FIGURA SIN UBICAR. Al docente agregale el relato y los puentes con `relato.py` (sección v3.9). Subí los nuevos con el mismo título y mové TODO lo anterior de esa carpeta (Docs viejos y Word terminados en "revisado") a la subcarpeta "Versiones anteriores". Antes de mover un Word "revisado", compará su texto con el Doc: si trae una corrección que el Doc no tiene, incorporala.
    **Revisión pedagógica minuciosa (vos):** leé el texto de cada página y el informe. Corregí en `rev/v3/`: errores conceptuales o de cálculo (recalculá con Python cada respuesta de actividades, clave y autoevaluación), notación (fracciones en línea → `<span class="fr"><span>a</span><span>b</span></span>`; raíces sueltas → MathML; "^" → superíndice), enlaces rotos (WebFetch; reemplazá por uno vigente o quitá la tarjeta) y **videos que no sean en español argentino o latinoamericano** (v3.4). Sumá una mejora de peso si aporta (simulador, applet de GeoGebra, ejemplo resuelto), sin cambiar consignas que no tengan error.
 5. **Probar:** Playwright a 360, 800 y 1280 px, sin desbordes ni errores de consola, quiz y clave funcionando.
 6. **Publicar:** (a) republicá el artifact en **la misma dirección** (index.html sin esqueleto, como en la sección 7); (b) copiá `rev/v3/` al banco (v3.6), actualizá `banco.json` con `revisada` = fecha de hoy, regenerá el portal y hacé push; (c) en los 3 Google Docs de la secuencia aplicá con `update_doc` y `replaceAllText` los mismos cambios de escritura (N.º → N°, « y » → ", 1.º → 1°, 3.er → 3°) y, en el CUP, agregá al final el texto de la licencia.
@@ -236,4 +254,4 @@ Objetivo: llevar cada secuencia terminada a la versión 3, **una secuencia por e
 ## Archivos del motor
 INSTRUCCIONES.md · referencias.md · cursos.json · hoja_ruta.json · build_docx.js · build_gdoc.py · gdoc_post.py · build_site.py ·
 base/css/estilos.css · base/js/comun.js · base/js/tema_vacio.js · frag_comun/actividades.html · frag_comun/autoevaluacion.html ·
-logos/logo-718.png · logos/logo-cup.png · logos/logo-ministerio-chubut.png · ejemplo/content_ejemplo.py · ejemplo/tema_ejemplo.js · ejemplo/pagina_ejemplo.html · revisar_v3.py · build_banco.py · notacion.py · docx_ecuaciones.py
+logos/logo-718.png · logos/logo-cup.png · logos/logo-ministerio-chubut.png · ejemplo/content_ejemplo.py · ejemplo/tema_ejemplo.js · ejemplo/pagina_ejemplo.html · revisar_v3.py · build_banco.py · notacion.py · docx_ecuaciones.py · docx_desde_sitio.py · relato.py

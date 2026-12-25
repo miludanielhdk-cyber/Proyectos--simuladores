@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencias y raíces · Comodoro en cifras</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): números naturales, sistema de numeración, operaciones, potencias, raíces y cálculos combinados.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Operaciones</a><a href="pagina2.html" class="activo">Potencias y raíces</a><a href="pagina3.html" class="">Cálculos combinados</a><a href="pagina4.html" class="">Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro en cifras</span><h1>Potencias y raíces</h1><p class="bajada">Cuadrados, cubos y la operación inversa: la radicación.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="125" fill="#0E7C7B" opacity=".14"/><rect x="70" y="90" width="28" height="28" rx="4" fill="#FDE7B5"/><rect x="70" y="120" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="70" y="150" width="28" height="28" rx="4" fill="#FDE7B5"/><rect x="70" y="180" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="100" y="90" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="100" y="120" width="28" height="28" rx="4" fill="#FDE7B5"/><rect x="100" y="150" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="100" y="180" width="28" height="28" rx="4" fill="#FDE7B5"/><rect x="130" y="90" width="28" height="28" rx="4" fill="#FDE7B5"/><rect x="130" y="120" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="130" y="150" width="28" height="28" rx="4" fill="#FDE7B5"/><rect x="130" y="180" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="160" y="90" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="160" y="120" width="28" height="28" rx="4" fill="#FDE7B5"/><rect x="160" y="150" width="28" height="28" rx="4" fill="#F59E0B"/><rect x="160" y="180" width="28" height="28" rx="4" fill="#FDE7B5"/><text x="300" y="170" font-family="Baloo 2, sans-serif" font-size="64" font-weight="800" fill="#174A86" text-anchor="middle">4²</text><text x="300" y="225" font-family="Nunito, sans-serif" font-size="30" font-weight="800" fill="#0E7C7B" text-anchor="middle">= 16</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>🔲 Potencias</h2>
+  <p>Una <b>potencia</b> es una multiplicación de factores iguales: 2⁵ = 2 · 2 · 2 · 2 · 2 = 32. El 2 es la <b>base</b>, el 5 es el <b>exponente</b> y el 32 es la <b>potencia</b>.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Casos especiales</strong><br>a¹ = a &nbsp;·&nbsp; a⁰ = 1 (a ≠ 0)<br>"al cuadrado" porque 6² cuenta los cuadraditos de un cuadrado de lado 6; "al cubo" porque 3³ cuenta los cubitos de un cubo de arista 3.</div>
+    <div class="clave teal"><strong>Propiedades</strong><br>2³ · 2² = 2⁵ &nbsp; 5⁶ : 5⁴ = 5² &nbsp; (3²)² = 3⁴<br>⚠️ No es distributiva respecto de la suma: (4 + 3)² = 49, pero 4² + 3² = 25.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧱 Constructor de cuadrados y cubos</h2>
+  <p>Mové el deslizador para cambiar el lado y elegí si querés un cuadrado o un cubo.</p>
+  <div class="control"><label for="pc-l">Lado:</label><input type="range" id="pc-l" min="1" max="10" value="4"><b id="pc-lv">4</b>
+    <label><input type="radio" name="pc-t" value="2" checked> Cuadrado</label><label><input type="radio" name="pc-t" value="3"> Cubo</label></div>
+  <p class="resultado" id="pc-res" aria-live="polite"></p>
+  <div id="pc-dib" aria-hidden="true"></div>
+</section>
+<section class="bloque">
+  <h2>🌱 Raíces: la operación inversa</h2>
+  <p><math class="mat"><msqrt><mn>81</mn></msqrt></math> = 9 porque 9² = 81 · <math class="mat"><mroot><mrow><mn>27</mn></mrow><mn>3</mn></mroot></math> = 3 porque 3³ = 27. Escribí un número y el índice de la raíz.</p>
+  <div class="control"><label for="rz-n">Número:</label><input type="number" id="rz-n" min="0" value="144"><label for="rz-i">Índice:</label><select id="rz-i"><option value="2">2 (cuadrada)</option><option value="3">3 (cúbica)</option><option value="4">4</option></select><button class="btn" id="rz-calc">Calcular</button></div>
+  <div id="rz-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

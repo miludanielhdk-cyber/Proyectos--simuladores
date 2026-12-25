@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El cofre de Punta del Marqués · Los números de mi Patagonia</title>
+<meta name="description" content="Sitio de Matemática de 1° año: sistema de numeración decimal y operaciones con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Números grandes</a><a href="pagina2.html" class="">2 · Multiplicación</a><a href="pagina3.html" class="">3 · División</a><a href="pagina4.html" class="activo">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Los números de mi Patagonia</span><h1>El cofre de Punta del Marqués</h1><p class="bajada">Cuatro candados, cuatro cifras. ¿Podés abrir el cofre antes de que suba la marea?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 200 200' role='img' aria-hidden='true'><circle cx='100' cy='100' r='88' fill='#FDE7C1' stroke='#F59E0B' stroke-width='6'/><text x='100' y='130' font-size='88' text-anchor='middle'>🔐</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.candados{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.candado{border:3px solid var(--navy);border-radius:16px;padding:14px;background:#fff}
+.candado.abierto{border-color:var(--verde);background:#ECFDF5}
+.candado h3{margin:0 0 6px}
+.cif{display:inline-block;min-width:44px;text-align:center;font:800 2rem "Baloo 2",sans-serif;border:3px dashed var(--navy);border-radius:10px;margin:0 4px;color:var(--teal)}
+.marea{height:14px;background:#E5E7EB;border-radius:99px;overflow:hidden}
+.marea div{height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--navy));transition:width 1s linear}
+.cofre{font-size:4rem;text-align:center;margin:6px 0}
+</style>
+<section class="bloque">
+  <h2>🔐 El cofre de Punta del Marqués</h2>
+  <p>El zorro encontró un cofre en la restinga de Punta del Marqués, pero tiene un <b>código de 4 cifras</b>. Cada candado que abras te da una cifra. ¡Apurate: la marea sube en <b>10 minutos</b>!</p>
+  <div class="control"><button class="btn navy" id="er-start">▶️ Empezar partida</button><span class="marcador" id="er-reloj">10:00</span></div>
+  <div class="marea" aria-hidden="true"><div id="er-marea"></div></div>
+  <p style="margin-top:6px">Código: <span class="cif" id="er-c0">?</span><span class="cif" id="er-c1">?</span><span class="cif" id="er-c2">?</span><span class="cif" id="er-c3">?</span></p>
+</section>
+<section class="bloque">
+  <div class="candados" id="er-candados"><p>Apretá "Empezar partida" para ver los candados. Cada partida trae preguntas nuevas.</p></div>
+</section>
+<section class="bloque">
+  <div class="cofre" id="er-cofre" aria-hidden="true">🧰</div>
+  <div class="control" style="justify-content:center"><label for="er-cod">Código final:</label><input type="text" inputmode="numeric" maxlength="4" id="er-cod" style="width:110px;font:800 1.4rem inherit;text-align:center;padding:6px;border:2px solid var(--borde);border-radius:10px"><button class="btn" id="er-abrir">Abrir el cofre</button></div>
+  <p id="er-fin" aria-live="polite" style="text-align:center"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

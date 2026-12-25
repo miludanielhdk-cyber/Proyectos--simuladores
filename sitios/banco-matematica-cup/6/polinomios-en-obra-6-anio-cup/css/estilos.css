@@ -225,3 +225,8 @@ input,select,textarea,button{font-size:16px} /* evita el zoom automático en iPh
   .figs img{max-width:100%}
   .pie-licencia{text-align:center}
 }
+
+/* ===== Ajuste 25/12/2026: el puntaje de la autoevaluación es una franja propia; no tapa ninguna pregunta ===== */
+section.bloque:has(#marcador){overflow:visible}
+#marcador.marcador{display:block;position:sticky;top:57px;margin:0 0 16px;border-radius:12px;text-align:center;box-shadow:0 0 0 6px #fff}
+@media (max-width:760px){#marcador.marcador{position:static;box-shadow:none}}

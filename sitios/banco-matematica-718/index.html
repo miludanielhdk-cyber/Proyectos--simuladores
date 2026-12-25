@@ -42,8 +42,18 @@ footer{background:var(--navy);color:#DCE6F0;text-align:center;padding:22px 16px;
 <p>Todas las secuencias interactivas de Matemática, ordenadas por año. En cada sitio encontrás la teoría con ejemplos, simuladores, actividades con sus respuestas, autoevaluación y recursos para seguir aprendiendo. Podés descargar tu práctica en PDF y enviarla a tus docentes.</p>
 <div class="pilares"><div><b>👀 Ver y entender</b><br>Teoría breve, gráficos y simuladores para explorar.</div><div><b>✏️ Hacer y expresar</b><br>Actividades con respuestas para corroborar y PDF de tu práctica.</div><div><b>🎯 Motivarte</b><br>Autoevaluación, desafíos y la matemática de todos los días.</div></div></div></section>
 <main class="cont" id="recursos">
-<div class="barra" role="group" aria-label="Filtrar por año"><button class="filtro activo" data-anio="todos" aria-pressed="true">Todos</button><input class="buscar" id="buscar" type="search" placeholder="Buscar un tema (ej.: fracciones, logaritmos)" aria-label="Buscar un tema"></div>
-<div class="grid" id="grid"></div><p class="vacio" id="vacio" style="display:block">Las secuencias se van sumando a este banco a medida que se revisan. ¡Volvé pronto!</p>
+<div class="barra" role="group" aria-label="Filtrar por año"><button class="filtro activo" data-anio="todos" aria-pressed="true">Todos</button><button class="filtro" data-anio="1" aria-pressed="false">1° año</button><button class="filtro" data-anio="3" aria-pressed="false">3° año</button><input class="buscar" id="buscar" type="search" placeholder="Buscar un tema (ej.: fracciones, logaritmos)" aria-label="Buscar un tema"></div>
+<div class="grid" id="grid"><article class="tarjeta" data-anio="1" data-texto="los números de mi patagonia sistema de numeración y operaciones con números naturales números naturales">
+  <div class="t-cab"><span class="t-emoji" aria-hidden="true">🦊</span><span class="chip">1° año</span><span class="chip suave">Secuencia 01</span></div>
+  <h3>Los números de mi Patagonia</h3><p class="t-tema">Sistema de numeración y operaciones con números naturales</p><p>Leer, escribir y comparar números grandes con datos definitivos del Censo 2022, propiedades de la multiplicación y división con resto. Tablero de valor posicional, recta con zoom, división paso a paso y escape room.</p>
+  <p class="t-unidad">📂 Números naturales</p>
+  <a class="btn" href="1/los-numeros-de-mi-patagonia-1-anio-718/index.html">Abrir el sitio <span aria-hidden="true">→</span></a>
+</article><article class="tarjeta" data-anio="3" data-texto="racionales entre mareas números racionales: expresiones, recta y aproximación unidad 1 · números racionales">
+  <div class="t-cab"><span class="t-emoji" aria-hidden="true">🌊</span><span class="chip">3° año</span><span class="chip suave">Secuencia 01</span></div>
+  <h3>Racionales entre mareas</h3><p class="t-tema">Números racionales: expresiones, recta y aproximación</p><p>Decimales finitos y periódicos, pasaje a fracción, densidad, orden en la recta, truncamiento y redondeo. Reloj de restos, simuladores y tarjetas de repaso.</p>
+  <p class="t-unidad">📂 Unidad 1 · Números racionales</p>
+  <a class="btn" href="3/racionales-entre-mareas-3-anio-718/index.html">Abrir el sitio <span aria-hidden="true">→</span></a>
+</article></div><p class="vacio" id="vacio">No encontramos secuencias con ese criterio.</p>
 </main>
 <footer><div>Prof. y Mg. Hugo D. Karlau · Matemática · Escuela Provincial N° 718 &quot;Libertad&quot; · Rada Tilly · Nivel secundario</div><div class="ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
 <script>

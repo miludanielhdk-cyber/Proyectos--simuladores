@@ -173,7 +173,7 @@ window.REG = (() => {
   <label>Nombre<input id="reg-nombre" autocomplete="given-name" maxlength="40" value="${esc(d.nombre)}"></label>
   <label>Apellido<input id="reg-apellido" autocomplete="family-name" maxlength="40" value="${esc(d.apellido)}"></label>
   <label>Fecha<input id="reg-fecha" type="date" value="${esc(d.fecha || hoyISO())}"></label>
-  <label>Curso<input id="reg-curso" maxlength="20" placeholder="Ej.: 1.º A" value="${esc(d.curso)}"></label>
+  <label>Curso<input id="reg-curso" maxlength="20" placeholder="Ej.: ${ANIO ? ANIO[0] : "1"}° A" value="${esc(d.curso)}"></label>
 </div>
 <div class="reg-acciones">
   <button class="btn" id="reg-guardar">💾 Guardar mis datos</button>

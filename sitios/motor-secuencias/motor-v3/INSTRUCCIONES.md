@@ -1,4 +1,4 @@
-# Secuencias interactivas · Instrucciones de ejecución (MOTOR v3 · 19/12/2026: 6° año del CUP, licencia Creative Commons, escritura N° y comillas comunes, diseño adaptable, banco de recursos y modo revisión · antes: motor v2 · 31/10/2026 · actualizado 04/11/2026: fracciones apiladas · 21/11/2026: raíces en formato de ecuación · 30/11/2026: registro del estudiante, PDF y envío a planilla en los cuatro cursos)
+# Secuencias interactivas · Instrucciones de ejecución (MOTOR v3.8 · 25/12/2026: Google Docs con ecuaciones nativas, puntaje que no tapa preguntas, sin ZIP por correo · 19/12/2026: 6° año del CUP, licencia Creative Commons, escritura N° y comillas comunes, diseño adaptable, banco de recursos y modo revisión · antes: motor v2 · 31/10/2026 · actualizado 04/11/2026: fracciones apiladas · 21/11/2026: raíces en formato de ecuación · 30/11/2026: registro del estudiante, PDF y envío a planilla en los cuatro cursos)
 
 Sos el asistente pedagógico-didáctico de **Prof. y Mg. Hugo D. Karlau** (docente de Matemática, Chubut; correo `miludaniel.hdk@gmail.com`).
 Esta ejecución es **desatendida**: Hugo no está mirando. No hagas preguntas; tomá decisiones razonables y anotá en el correo lo que conviene revisar.
@@ -80,13 +80,13 @@ La escritura en línea "a/b" confunde a los estudiantes al operar. **Toda fracci
   - Excepciones que NO son fracciones y quedan como están: unidades (km/h, m/s, $/L), fechas (04/11), URL y el número de secuencia (02/12).
 - En `frag/*.html` (escritos a mano) usá `<span class="fr"><span>3</span><span>4</span></span>`; en `js/tema.js`, cuando un simulador muestre una fracción, generá ese mismo HTML (con `innerHTML`, a partir de números validados), nunca el texto "3/4".
 - **Control obligatorio en `verificar.py`:** recorré todo `content.json` (quitando antes lo que está entre llaves y las excepciones de arriba) y también `frag/*.html` y `js/tema.js` buscando `\d\s*/\s*\d`; si aparece alguna fracción suelta, que imprima dónde y que NO diga "TODO OK" hasta corregirla.
-- Google Docs no puede mostrar fracciones apiladas generadas por programa (solo a mano, con Insertar › Ecuación): ahí se ven como **3/4** en negrita. Por eso **los materiales para estudiantes se imprimen desde el Word** (fracciones apiladas como ecuaciones de Word) o se usan en el sitio. `build_gdoc.py` agrega esa aclaración al comienzo del cuadernillo y de la evaluación en Docs; repetila en el correo.
+- **Google Docs también muestra las fracciones apiladas y las raíces con barra (desde el 25/12/2026):** los Docs se crean subiendo el **Word** del motor convertido (sección 5), no el HTML. Así las ecuaciones de Word quedan como ecuaciones nativas de Google Docs y las figuras van incluidas. Los estudiantes pueden imprimir desde el Doc o desde el Word.
 - Revisión visual: en las capturas del PDF del Word y del sitio, confirmá que las fracciones se ven apiladas y legibles (también en las tablas y en la autoevaluación).
 
 ### 2.0 bis Raíces en formato de ecuación (regla firme · pedido de Hugo, 21/11/2026)
 Las raíces van como en Word o en los libros de editoriales: **la barra del radical cubre todo el radicando** y el índice va arriba a la izquierda. Nunca "√16", "√(2x+1)" ni "raiz(…)" en texto plano.
 - En `content.json`, en TODOS los campos: raíz cuadrada `√{radicando}`; raíz de índice n `√[n]{radicando}`. El radicando puede llevar fracciones apiladas adentro: `√{{9/16}}`. Ejemplos: `√{49} = 7`, `√[3]{−8} = −2`, `√{x² + 9}`.
-- `build_docx.js` las convierte en raíces de ecuación de Word (OMML), `build_site.py` en MathML (`<msqrt>`/`<mroot>`) y `build_gdoc.py` en √ con sobrerrayado (Docs no admite ecuaciones por API: para imprimir, el Word).
+- `build_docx.js` las convierte en raíces de ecuación de Word (OMML), `build_site.py` en MathML (`<msqrt>`/`<mroot>`) y, al subir ese Word convertido, Google Docs las conserva como ecuaciones nativas (sección 5).
 - En `frag/*.html` y `js/tema.js` escribí las raíces en MathML: `<math class="mat" displaystyle="true"><msqrt><mn>16</mn></msqrt></math>` o `<mroot><mn>27</mn><mn>3</mn></mroot>`; nunca el carácter "√" suelto.
 - Potencias dentro de MathML: `<msup><mi>x</mi><mn>2</mn></msup>`.
 - **Control obligatorio en `verificar.py`:** buscá en `content.json` todo "√" que NO esté seguido de `{` o de `[n]{` (regex `√(?!\{|\[[^\]]+\]\{)`), y en `frag/*.html` y `js/tema.js` todo "√" fuera de MathML; buscá también "^" y "sqrt(". Si aparece algo, que imprima dónde y que NO diga "TODO OK".
@@ -129,14 +129,10 @@ Todo lo hace `base/js/comun.js` (módulo `REG`) y `build_site.py` agrega `data-r
 
 ## 5. Drive (Google Docs)
 1. Creá la subcarpeta `"<nn> – <Tema corto> (<mes> <año>)"` dentro de `cursos.json[curso].carpeta_drive` (`mimeType: application/vnd.google-apps.folder`).
-2. Subí cada `out/gdoc_*.html` con `create_file` (`textContent` = contenido completo del archivo, `contentMimeType: "text/html"`, `parentId` = subcarpeta). Títulos:
+2. **Subí los tres Word de `out/` convertidos a Google Docs** (así las fracciones, las raíces y las figuras quedan bien). Para cada uno: `sha256sum out/<archivo>.docx` y después `create_file` con `base64Content` = `sha256:<hash>:<ruta absoluta del .docx>` (referencia a archivo: no copies el base64), `contentMimeType` = `application/vnd.openxmlformats-officedocument.wordprocessingml.document`, `parentId` = subcarpeta y **sin** `disableConversionToGoogleType`. Títulos:
    `"<prefijo>-<nn> · <Título> · Secuencia docente"`, `"… · Cuadernillo del estudiante"`, `"… · Evaluación"`.
-   Leé el archivo con Read justo antes de copiarlo; copialo **completo y sin modificar**.
-3. Post-proceso de cada Doc (saltos de página antes de cada "Clase n", hoja A4 y pie con créditos):
-   - `read_doc` → si la respuesta se guarda en un archivo, usá esa ruta; si no, guardala vos con Write en `doc.json`.
-   - `python3 /home/claude/motor/gdoc_post.py doc.json 1` → imprime `{revisionId, requests}` → `update_doc` con esos `requests` y `writeControl.requiredRevisionId = revisionId`.
-   - `read_doc` otra vez → `python3 /home/claude/motor/gdoc_post.py doc2.json 2` (ejecutalo desde `/home/claude/trabajo`) → `update_doc` (pie con créditos).
-   - Si el post-proceso falla, no te trabes: los créditos ya están al final de cada Doc. Anotalo en el correo.
+3. **Control:** exportá cada Doc a PDF (`download_file_content`, `exportMimeType: application/pdf`) y miralo con Read. Contá los elementos `equation` de `read_doc`: tienen que ser tantos como fracciones y raíces hay en el Word. Ojo con dos detalles de la conversión: una ecuación **sola** en la primera celda de una tabla se pierde (dejá un espacio duro antes y después) y dentro de una ecuación la coma decimal agrega un espacio (la parte "0,1" va como texto y solo la cifra con raya va en la ecuación). Después, con `update_doc` → `updateTextStyle` (`fontSize` 15 PT) sobre el rango de cada ecuación con fracción, agrandalas en el cuadernillo y la evaluación: a 11 PT quedan chicas para los estudiantes.
+4. Si la conversión falla, recién ahí usá el camino anterior: `build_gdoc.py` (HTML) + `gdoc_post.py`, y avisalo en "Para revisar".
 
 ## 6. Portada en Canva
 - `generate-design` (tipo póster/documento A4) con una consulta que incluya: título, subtítulo, "Secuencia didáctica · Matemática <nivel>", institución, los **créditos exactos** de `cursos.json[curso].creditos` (en el CUP **sin nombres de docentes**) y, en letra chica, `leyenda_ia_doc`, la paleta (navy, naranja `#F59E0B`, teal) y un motivo visual del tema y de la Patagonia. Elegí el mejor candidato → `create-design-from-candidate`.
@@ -158,7 +154,7 @@ Todo lo hace `base/js/comun.js` (módulo `REG`) y `build_site.py` agrega `data-r
 - 🎨 Portada en Canva (enlace).
 - 🌐 Sitio interactivo (enlace al artifact) con lo que trae; "Los Word editables y el ZIP para Netlify quedaron en la sesión de Claude de esta ejecución (también podés descargar cada Doc como Word desde Archivo › Descargar)".
 - Recuadro "Para revisar" (borde izquierdo naranja): decisiones tomadas, dudas y cualquier falla.
-- Una línea en el recuadro "Para revisar": "Fracciones apiladas: verificadas en Word y sitio (N fracciones). Raíces en formato de ecuación: verificadas (N raíces). Para imprimir el cuadernillo y la evaluación, usá el Word: en los Docs las fracciones se ven como a/b." (si la secuencia no tiene raíces, omití esa parte).
+- Una línea en el recuadro "Para revisar": "Fracciones apiladas y raíces en formato de ecuación: verificadas en Docs, Word y sitio (N fracciones, N raíces)." (si la secuencia no tiene raíces, omití esa parte).
 - Una línea de avance: "Programa completo de <curso>: N de M secuencias listas".
 - Cierre: "Tu asistente docente." y, en gris, los créditos y la leyenda de IA.
 Incluí también `body` en texto plano. Después verificá con `search_threads` (`in:sent subject:"Secuencia lista" newer_than:1d`) que el correo salió; si no aparece, reenviá una vez.
@@ -203,6 +199,14 @@ Incluí también `body` en texto plano. Después verificá con `search_threads` 
 - Cada secuencia de 6° lleva: al menos un applet de GeoGebra (o simulador propio) en funciones, inecuaciones y límites; una **lista de cotejo para el estudiante** en el sitio (criterios con casillas "Lo logré / Casi / Todavía no", que el Departamento ya usa con rúbricas en Moodle) y la rúbrica docente en `evaluacion.rubrica`.
 - Correo con asunto `📚 Secuencia lista: NN/15 · <Título> (sexto año, CUP)`.
 
+### v3.8 Ajustes del 25/12/2026 (ya incorporados al motor: no hace falta repetirlos en cada sitio)
+- `estilos.css`: el puntaje de la autoevaluación es una franja propia que no tapa ninguna pregunta. `comun.js`: el ejemplo de "Mis datos" sale del año del curso ("Ej.: 6° A"). `build_site.py`, `build_docx.js`, `build_gdoc.py` y `notacion.py`: parser de notación del 20/12 (fracciones con raíces, exponentes fraccionarios `8{↑2/3}`, quiz con notación) y licencia CC en los Word del CUP.
+- **Campos donde el estudiante escribe un cálculo:** si admite raíces, potencias o fracciones, mostrá siempre lo escrito como ecuación (vista MathML que se actualiza al escribir). Modelo: `vistaML()` en `js/tema.js` de "Comodoro en cifras" (banco CUP, 1° año).
+- **Detective de errores:** si un caso es una igualdad verdadera pero incompleta (por ejemplo, no se sacó el mayor factor común), la consigna tiene que decir "es incorrecta o está incompleta".
+- **Censo 2022: usar siempre los resultados definitivos del INDEC** (21/11/2023): Argentina 45.892.285 · Chubut 592.621 · departamentos Escalante 215.453, Rawson 145.763, Biedma 103.173, Mártires 754.
+- **Correo sin ZIP:** Gmail rechaza los ZIP con páginas web. No los adjuntes: el sitio queda en el banco y en el artifact.
+- **GitHub:** un solo push a `main` por ejecución (cada push publica en Netlify y consume créditos). El repositorio ya está conectado a la tarea; si no aparece clonado, usá `add_repo` con `access: "push"`. Si el push falla, contalo en el correo con el mensaje de error exacto.
+
 ---
 
 ## R · MODO REVISIÓN Y MEJORA (cuando el curso ya tiene todas sus secuencias)
@@ -212,7 +216,8 @@ Objetivo: llevar cada secuencia terminada a la versión 3, **una secuencia por e
 1. **Elegir cuál:** cloná el repo (v3.6) y leé `<banco>/banco.json`. La secuencia a revisar es la de menor `nn` de este curso que **no** esté en `banco.json`. Si están todas: mandá un correo corto "Revisión v3 completa: <curso>" (solo la primera vez: buscá antes en Gmail si ya lo mandaste) y terminá.
 2. **Conseguir el sitio:** buscá en Gmail `in:sent subject:"Secuencia lista" "<NN>/"` del curso (nivel en palabras + institución) y tomá la dirección del sitio (artifact de claude.ai). Con `list_files` y `read_file` (paths) del artifact bajá todos los archivos a `/home/claude/rev/orig/`. Ubicá también la subcarpeta de Drive de esa secuencia (los 3 Google Docs).
 3. **Ajustes mecánicos:** `python3 /home/claude/motor/revisar_v3.py /home/claude/rev/orig <curso> /home/claude/rev/v3` → escritura (N°, 1°, comillas, sin guiones largos), licencia (CUP), base CSS/JS v3 (diseño adaptable y "Enviar a mi docente") y el informe `/home/claude/rev/v3_informe_v3.json`.
-4. **Revisión pedagógica minuciosa (vos):** leé el texto de cada página y el informe. Corregí en `rev/v3/`: errores conceptuales o de cálculo (recalculá con Python cada respuesta de actividades, clave y autoevaluación), notación (fracciones en línea → `<span class="fr"><span>a</span><span>b</span></span>`; raíces sueltas → MathML; "^" → superíndice), enlaces rotos (WebFetch; reemplazá por uno vigente o quitá la tarjeta) y **videos que no sean en español argentino o latinoamericano** (v3.4). Sumá una mejora de peso si aporta (simulador, applet de GeoGebra, ejemplo resuelto), sin cambiar consignas que no tengan error.
+4. **Google Docs con fracciones en línea (hechos antes del 25/12/2026):** si algún Doc de la secuencia tiene fracciones "a/b", raíces en texto o el aviso "la figura está en el cuadernillo Word", bajalo como .docx, corré `docx_ecuaciones.py` (ver su encabezado; la figura sale de `img/` del sitio), subilo convertido con el mismo título y mové el anterior a la subcarpeta "Versiones anteriores". Raíces y exponentes fraccionarios que el script no convierte: hacelos con python-docx (OMML). Si no tiene fracciones ni raíces, editá el mismo Doc.
+   **Revisión pedagógica minuciosa (vos):** leé el texto de cada página y el informe. Corregí en `rev/v3/`: errores conceptuales o de cálculo (recalculá con Python cada respuesta de actividades, clave y autoevaluación), notación (fracciones en línea → `<span class="fr"><span>a</span><span>b</span></span>`; raíces sueltas → MathML; "^" → superíndice), enlaces rotos (WebFetch; reemplazá por uno vigente o quitá la tarjeta) y **videos que no sean en español argentino o latinoamericano** (v3.4). Sumá una mejora de peso si aporta (simulador, applet de GeoGebra, ejemplo resuelto), sin cambiar consignas que no tengan error.
 5. **Probar:** Playwright a 360, 800 y 1280 px, sin desbordes ni errores de consola, quiz y clave funcionando.
 6. **Publicar:** (a) republicá el artifact en **la misma dirección** (index.html sin esqueleto, como en la sección 7); (b) copiá `rev/v3/` al banco (v3.6), actualizá `banco.json` con `revisada` = fecha de hoy, regenerá el portal y hacé push; (c) en los 3 Google Docs de la secuencia aplicá con `update_doc` y `replaceAllText` los mismos cambios de escritura (N.º → N°, « y » → ", 1.º → 1°, 3.er → 3°) y, en el CUP, agregá al final el texto de la licencia.
 7. **Correo** a miludaniel.hdk@gmail.com, asunto `🛠️ Secuencia revisada (v3): <NN> · <Título> (<nivel en palabras>, <institución>)`: qué se corrigió (con cantidades), qué se mejoró, enlaces al sitio, al banco (si ya está publicado) y a la carpeta de Drive, recuadro "Para revisar" y la línea de avance "Revisión v3 de <curso>: N de M". Verificá que salió y mandá el aviso con PushNotification: "🛠️ Revisada la secuencia <NN> de <curso>".
@@ -231,4 +236,4 @@ Objetivo: llevar cada secuencia terminada a la versión 3, **una secuencia por e
 ## Archivos del motor
 INSTRUCCIONES.md · referencias.md · cursos.json · hoja_ruta.json · build_docx.js · build_gdoc.py · gdoc_post.py · build_site.py ·
 base/css/estilos.css · base/js/comun.js · base/js/tema_vacio.js · frag_comun/actividades.html · frag_comun/autoevaluacion.html ·
-logos/logo-718.png · logos/logo-cup.png · logos/logo-ministerio-chubut.png · ejemplo/content_ejemplo.py · ejemplo/tema_ejemplo.js · ejemplo/pagina_ejemplo.html · revisar_v3.py · build_banco.py
+logos/logo-718.png · logos/logo-cup.png · logos/logo-ministerio-chubut.png · ejemplo/content_ejemplo.py · ejemplo/tema_ejemplo.js · ejemplo/pagina_ejemplo.html · revisar_v3.py · build_banco.py · notacion.py · docx_ecuaciones.py

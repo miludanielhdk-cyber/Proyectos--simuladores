@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala de escape: la cabaña del Chenque · Comodoro bajo cero</title>
+<meta name="description" content="Sitio de Matemática de 2° año: números enteros (orden, recta numérica, módulo, adición y sustracción).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Recta y orden</a><a href="pagina2.html" class="">2 · Sumar y restar</a><a href="pagina3.html" class="activo">3 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro bajo cero</span><h1>Sala de escape: la cabaña del Chenque</h1><p class="bajada">Cuatro candados, cuatro códigos. ¿Podrás salir antes de que baje la temperatura?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#EAF4FB'/><line x1='30' y1='230' x2='370' y2='230' stroke='#174A86' stroke-width='5'/><line x1='50' y1='218' x2='50' y2='242' stroke='#174A86' stroke-width='4'/><text x='50' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−3</text><line x1='110' y1='218' x2='110' y2='242' stroke='#174A86' stroke-width='4'/><text x='110' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−2</text><line x1='170' y1='218' x2='170' y2='242' stroke='#174A86' stroke-width='4'/><text x='170' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−1</text><line x1='230' y1='218' x2='230' y2='242' stroke='#174A86' stroke-width='6'/><text x='230' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>0</text><line x1='290' y1='218' x2='290' y2='242' stroke='#174A86' stroke-width='4'/><text x='290' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>1</text><line x1='350' y1='218' x2='350' y2='242' stroke='#174A86' stroke-width='4'/><text x='350' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>2</text><circle cx='200' cy='110' r='78' fill='#7C5CC4' opacity='.2'/><circle cx='200' cy='110' r='58' fill='#fff'/><text x='200' y='138' text-anchor='middle' font-size='70'>🔐</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.candado{border:3px dashed var(--borde);border-radius:18px;padding:16px;margin:14px 0;opacity:.45;transition:.3s}
+.candado.activo{opacity:1;border-color:var(--naranja);border-style:solid}
+.candado.abierto{opacity:1;border-color:var(--verde);border-style:solid;background:#F0FAF4}
+.candado h3{margin:0 0 6px}
+input.ent{width:90px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px}
+.termo-barra{height:16px;border-radius:999px;background:linear-gradient(90deg,#9FD3EA,#F59E0B);position:relative;margin:8px 0}
+.termo-barra span{position:absolute;top:-6px;width:6px;height:28px;background:var(--navy);border-radius:4px;transition:left .5s}
+</style>
+<section class="bloque">
+  <h2>🏚️ La historia</h2>
+  <p>Una tarde de julio, el grupo quedó encerrado en una vieja cabaña en las laderas del cerro Chenque. Afuera hace frío y la temperatura sigue bajando… Para salir hay que abrir <b>cuatro candados</b>. Cada código es un número entero. ¡Resolvé en tu carpeta y escribí cada código!</p>
+  <div class="clave teal"><b>Temperatura dentro de la cabaña:</b> <span id="e-temp" aria-live="polite">2 °C</span> · Baja 1 °C cada 30 segundos. ¡Escapá antes de llegar a −10 °C!
+    <div class="termo-barra" aria-hidden="true"><span id="e-marca" style="left:100%"></span></div></div>
+  <div class="control"><button class="btn" id="e-empezar">🔓 Empezar (o nueva partida con otros números)</button></div>
+</section>
+<section class="bloque">
+  <div id="e-candados"></div>
+  <div id="e-fin" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

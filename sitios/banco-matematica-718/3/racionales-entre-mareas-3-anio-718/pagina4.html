@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truncar, redondear y medir el error · Racionales entre mareas</title>
+<meta name="description" content="Sitio de Matemática de 3° año: números racionales, expresión decimal y fraccionaria, recta, densidad y aproximación.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 3° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Reloj de restos</a><a href="pagina2.html" class="">2 · Decimal → fracción</a><a href="pagina3.html" class="">3 · Recta y densidad</a><a href="pagina4.html" class="activo">4 · Aproximar</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Racionales entre mareas</span><h1>Truncar, redondear y medir el error</h1><p class="bajada">Cortar o redondear no da lo mismo. Medí cuánto te equivocás.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.per{display:inline-block;border-top:2px solid currentColor;border-radius:50% 50% 0 0/7px 7px 0 0;padding:0 .08em;line-height:1.1}
+.ap input{width:150px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px}</style>
+<section class="bloque">
+  <h2>✂️ Cortar o redondear</h2>
+  <div class="grid2">
+    <div><p><b>Truncar</b> es cortar en la cifra pedida: 4,738 truncado a los centésimos es <b>4,73</b>.</p>
+      <p><b>Redondear</b> es mirar la cifra siguiente: si es <b>5 o más</b>, sumamos 1 a la última cifra que queda; si es menor que 5, queda igual. 4,738 redondeado a los centésimos es <b>4,74</b>.</p>
+      <p>El <b>error absoluto</b> es la distancia entre el valor exacto y la aproximación: |4,738 − 4,74| = 0,002.</p></div>
+    <div class="clave"><strong>📉 Un error muy caro</strong><br>En 1982, la Bolsa de Vancouver (Canadá) creó un índice que valía 1000. Se recalculaba unas 3000 veces por día y cada vez se <b>truncaba</b> a 3 decimales. En noviembre de 1983 marcaba 524,811… ¡pero el valor correcto era 1098,892! Los pequeños errores se acumularon.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🎯 Simulador: truncamiento, redondeo y error</h2>
+  <div class="control ap"><label for="ap-x">Número</label><input id="ap-x" inputmode="decimal" value="4,738"><label for="ap-o">Aproximar a los</label>
+    <select id="ap-o"><option value="0">unidades</option><option value="1">décimos</option><option value="2" selected>centésimos</option><option value="3">milésimos</option></select><button class="btn" id="ap-calc">Aproximar</button></div>
+  <div id="ap-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>⛽ Repartir la cuenta</h2>
+  <p>Varios amigos reparten en partes iguales el gasto de una salida a Punta del Marqués. ¿Cuánto pone cada uno? ¿Qué pasa con los centavos?</p>
+  <div class="control"><label for="rc-t">Total ($)</label><input type="number" id="rc-t" min="1" value="10000" style="width:120px"><label for="rc-p">Personas</label><input type="number" id="rc-p" min="2" max="30" value="3"><button class="btn" id="rc-calc">Repartir</button></div>
+  <div id="rc-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 3° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

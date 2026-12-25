@@ -9,3 +9,5 @@ Propuesta para sumar al artifact "Motor de secuencias" (no reemplaza nada por s�
 - `build_docx.js` y `build_gdoc.py`: agregan al final de cada documento los créditos, la leyenda de IA y la licencia CC BY-NC-SA 4.0 (cursos del CUP, regla v3.2).
 
 Para usarlas: copiar los cuatro archivos a la carpeta del motor (junto a `cursos.json`).
+
+**25/12/2026:** estas mejoras ya están incorporadas al motor (carpeta `motor-v3/` y artifact "Motor de secuencias").

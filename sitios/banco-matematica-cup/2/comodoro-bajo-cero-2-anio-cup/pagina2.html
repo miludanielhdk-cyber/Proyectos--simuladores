@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumar y restar enteros · Comodoro bajo cero</title>
+<meta name="description" content="Sitio de Matemática de 2° año: números enteros (orden, recta numérica, módulo, adición y sustracción).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Recta y orden</a><a href="pagina2.html" class="activo">2 · Sumar y restar</a><a href="pagina3.html" class="">3 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro bajo cero</span><h1>Sumar y restar enteros</h1><p class="bajada">Saltos en la recta, restas que son sumas y paréntesis sin trampas.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#EAF4FB'/><line x1='30' y1='230' x2='370' y2='230' stroke='#174A86' stroke-width='5'/><line x1='50' y1='218' x2='50' y2='242' stroke='#174A86' stroke-width='4'/><text x='50' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−3</text><line x1='110' y1='218' x2='110' y2='242' stroke='#174A86' stroke-width='4'/><text x='110' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−2</text><line x1='170' y1='218' x2='170' y2='242' stroke='#174A86' stroke-width='4'/><text x='170' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−1</text><line x1='230' y1='218' x2='230' y2='242' stroke='#174A86' stroke-width='6'/><text x='230' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>0</text><line x1='290' y1='218' x2='290' y2='242' stroke='#174A86' stroke-width='4'/><text x='290' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>1</text><line x1='350' y1='218' x2='350' y2='242' stroke='#174A86' stroke-width='4'/><text x='350' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>2</text><circle cx='200' cy='110' r='78' fill='#F59E0B' opacity='.2'/><circle cx='200' cy='110' r='58' fill='#fff'/><text x='200' y='138' text-anchor='middle' font-size='70'>🦘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.recta-svg{width:100%;height:auto;background:#fff;border-radius:14px}
+input.expr{width:min(100%,340px);font:inherit;font-weight:800;padding:8px 10px;border:2px solid var(--borde);border-radius:10px}
+.paso-det{display:block;width:100%;text-align:left;font:inherit;font-size:1.1rem;padding:10px 14px;margin:6px 0;border-radius:12px;border:2px solid var(--borde);background:#fff;cursor:pointer}
+.paso-det:hover{border-color:var(--naranja)}
+.paso-det.bien{border-color:var(--verde);background:#E9F7EF}
+.paso-det.mal{border-color:#B42318;background:#FDECEC}
+.ejemplos button{margin:3px}
+</style>
+<section class="bloque">
+  <h2>➕ Sumar es saltar en la recta</h2>
+  <p>Empezamos en el primer número. Un sumando <b>positivo</b> salta hacia la <b>derecha</b>; uno <b>negativo</b>, hacia la <b>izquierda</b>.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Igual signo</strong><br>Se suman los módulos y se conserva el signo.<br>(−6) + (−9) = −15 · 4 + 7 = 11</div>
+    <div class="clave teal"><strong>Distinto signo</strong><br>Se restan los módulos y se pone el signo del de mayor módulo.<br>(−12) + 7 = −5 · 8 + (−3) = 5</div>
+  </div>
+  <h2 style="margin-top:18px">➖ Restar es sumar el opuesto</h2>
+  <p><b>a − b = a + (−b)</b>. Por ejemplo: 4 − (−7) = 4 + 7 = 11 y (−3) − 6 = (−3) + (−6) = −9.</p>
+  <h2 style="margin-top:18px">🧩 Paréntesis</h2>
+  <ol class="pasos"><li>Precedido por <b>+</b>: se saca sin cambiar nada. −5 + (3 − 8) = −5 + 3 − 8</li><li>Precedido por <b>−</b>: se saca cambiando el signo de <b>todos</b> los términos. 7 − (4 − 9) = 7 − 4 + 9</li></ol>
+</section>
+<section class="bloque">
+  <h2>🌡️ Termómetro de la amplitud térmica</h2>
+  <p>La <b>amplitud térmica</b> es la diferencia entre la máxima y la mínima: <b>máxima − mínima</b>. Escribí las dos temperaturas de un día de Comodoro: el termómetro muestra la resta como una suma del opuesto y cuenta los grados que hay entre las dos marcas.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+    <label>Máxima (°C): <input id="amp-max" type="number" min="-30" max="40" value="6" style="width:80px"></label>
+    <label>Mínima (°C): <input id="amp-min" type="number" min="-30" max="40" value="-2" style="width:80px"></label>
+    <button class="btn" id="amp-btn">Calcular</button>
+    <button class="btn navy" id="amp-otro">Otro día</button>
+  </div>
+  <div style="overflow-x:auto"><svg id="amp-svg" viewBox="0 0 220 330" width="220" height="330" role="img" aria-label="Termómetro con la máxima y la mínima marcadas" style="display:block;margin:10px auto;max-width:100%"></svg></div>
+  <p id="amp-res" aria-live="polite" class="clave teal" style="margin-top:8px"></p>
+</section>
+<section class="bloque">
+  <h2>🎞️ Recta animada paso a paso</h2>
+  <p>Escribí una suma algebraica (podés usar paréntesis) o elegí un ejemplo. La recta muestra cada salto y el resultado.</p>
+  <div class="control ejemplos"><button class="btn sec" data-ej="-3 + 8 - 6">−3 + 8 − 6</button><button class="btn sec" data-ej="4 - (-7)">4 − (−7)</button><button class="btn sec" data-ej="7 - (4 - 9)">7 − (4 − 9)</button><button class="btn sec" data-ej="-(6 - 10) + 2">−(6 − 10) + 2</button></div>
+  <div class="control"><label for="r-exp">Cálculo:</label><input class="expr" id="r-exp" value="-3 + 8 - 6" autocomplete="off"><button class="btn" id="r-anim">▶️ Animar</button><button class="btn navy" id="r-paso">Paso a paso</button></div>
+  <svg class="recta-svg" id="r-svg" viewBox="0 0 820 170" role="img" aria-label="Recta numérica con los saltos de la suma"></svg>
+  <div id="r-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>🔎 Detective de errores</h2>
+  <p>Esta resolución tiene <b>un paso equivocado</b>. Tocá el renglón donde está el error.</p>
+  <p class="resultado" id="d-tit"></p>
+  <div id="d-pasos"></div>
+  <p id="d-fb" aria-live="polite"></p>
+  <div class="control"><button class="btn navy" id="d-sig">Siguiente caso ➜</button><span class="marcador" id="d-pts" aria-live="polite">Casos resueltos: 0</span></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

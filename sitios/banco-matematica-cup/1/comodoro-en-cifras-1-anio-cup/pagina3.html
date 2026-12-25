@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cálculos combinados · Comodoro en cifras</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): números naturales, sistema de numeración, operaciones, potencias, raíces y cálculos combinados.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Operaciones</a><a href="pagina2.html" class="">Potencias y raíces</a><a href="pagina3.html" class="activo">Cálculos combinados</a><a href="pagina4.html" class="">Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro en cifras</span><h1>Cálculos combinados</h1><p class="bajada">Separá en términos y resolvé paso a paso, sin errores.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect x="20" y="105" width="360" height="90" rx="20" fill="#fff" stroke="#174A86" stroke-width="3"/><rect x="34" y="118" width="60" height="64" rx="12" fill="#FDE7B5"/><rect x="128" y="118" width="96" height="64" rx="12" fill="#BFE3E2"/><rect x="258" y="118" width="108" height="64" rx="12" fill="#E3D9F6"/><text x="200" y="166" font-family="Baloo 2, sans-serif" font-size="38" font-weight="800" fill="#174A86" text-anchor="middle">4 + 5·3 − 12:2</text><text x="200" y="250" font-family="Nunito, sans-serif" font-size="30" font-weight="800" fill="#0E7C7B" text-anchor="middle">= 4 + 15 − 6 = 13</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.terminos{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:800 1.4rem "Baloo 2",sans-serif;margin:10px 0}
+.term{padding:4px 12px;border-radius:12px;color:var(--navy)}
+.t0{background:#FDE7B5}.t1{background:#BFE3E2}.t2{background:#E3D9F6}.t3{background:#FAD4D3}.t4{background:#D5EEDD}.t5{background:#E8F4FB}
+.sgn{color:var(--coral);font-size:1.6rem}
+#st-e{font:700 1.05rem "Nunito",sans-serif;padding:9px 12px;border-radius:12px;border:2px solid #CBD5E1}
+</style>
+<section class="bloque">
+  <h2>🧩 Separar en términos</h2>
+  <p>Los signos <b>+</b> y <b>−</b> que <b>no</b> están dentro de un paréntesis separan <b>términos</b>. Cada término se resuelve por separado y al final se suman y restan los resultados.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Orden dentro de cada término</strong><ol style="margin:.4em 0 0 1.1em;padding:0"><li>Paréntesis.</li><li>Potencias y raíces.</li><li>Multiplicaciones y divisiones, de izquierda a derecha.</li></ol>Por último: sumas y restas de los términos, de izquierda a derecha.</div>
+    <div><p class="resultado">4 + 5 · 3 − 12 : 2</p><ol class="pasos"><li>Separo: 4 | 5 · 3 | 12 : 2</li><li>Resuelvo cada término: 4 + 15 − 6</li><li>Sumo y resto: 13</li></ol></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🪄 Separador de términos paso a paso</h2>
+  <p>Escribí un cálculo con números naturales. Podés usar <b>+ − · : ( )</b>, los botones <b>²</b>, <b>³</b> y <b>⁴</b> para las potencias y el botón de la <b>raíz cuadrada</b>. Tu cálculo se va mostrando como en la carpeta, con la barra de la raíz sobre todo el radicando. También sirven <b>*</b>, <b>x</b> y <b>/</b>.</p>
+  <style>
+.st-caja{flex:1 1 260px;max-width:460px;min-width:0}
+.st-caja #st-vista{display:block;width:100%;min-height:52px;padding:8px 14px;border:2px solid var(--borde);border-radius:12px;background:#fff;font:inherit;font-size:1.3rem;font-weight:700;text-align:left;cursor:text;overflow-x:auto;color:var(--tinta)}
+.st-caja .st-edicion{display:none;margin-top:8px}
+.st-caja.editando .st-edicion{display:block}.st-caja.editando #st-vista{border-color:var(--naranja);background:var(--crema)}
+.st-caja #st-e{width:100%;min-width:0;box-sizing:border-box}
+.st-caja small{color:var(--gris)}.st-vacio{font-size:1rem;color:var(--gris);font-weight:600}
+</style>
+  <div class="control"><span>Cálculo:</span><div class="st-caja" id="st-caja"><button type="button" id="st-vista" aria-label="Cálculo. Tocá para editarlo"></button><div class="st-edicion"><label for="st-e"><small>Escribí acá (el radicando va entre los paréntesis; arriba se ve la raíz completa):</small></label><input type="text" id="st-e" value="2³ + √(49) · 3 − 10" autocomplete="off"></div></div><button class="btn" id="st-ir">Separar y resolver</button></div>
+  <div class="control" aria-label="Teclado de símbolos"><span>Insertar:</span><button class="btn sec st-ins" type="button" data-ins="²">x²</button><button class="btn sec st-ins" type="button" data-ins="³">x³</button><button class="btn sec st-ins" type="button" data-ins="⁴">x⁴</button><button class="btn sec st-ins" type="button" data-ins="√(" aria-label="Raíz cuadrada"><math class="mat"><msqrt><mi mathvariant="normal">□</mi></msqrt></math></button><button class="btn sec st-ins" type="button" data-ins=" · ">·</button><button class="btn sec st-ins" type="button" data-ins=" : ">:</button><button class="btn sec st-ins" type="button" data-ins=" − ">−</button></div>
+  <div class="control"><span>Ejemplos:</span><button class="btn sec" data-ej="36 : 4 + 3 · 7 − 5 · 2">36 : 4 + 3 · 7 − 5 · 2</button><button class="btn sec" data-ej="3 · (12 − 4) + 20 : (9 − 5)">3 · (12 − 4) + 20 : (9 − 5)</button><button class="btn sec" data-ej="(3 + 2)² − √(16 + 9)">(3 + 2)² − <math class="mat"><msqrt><mtext>16 + 9</mtext></msqrt></math></button></div>
+  <div id="st-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Cada resolución tiene un error. Elegí qué falló.</p>
+  <p class="resultado" id="de-enun"></p>
+  <div id="de-ops"></div>
+  <p id="de-fb" aria-live="polite"></p>
+  <button class="btn sec" id="de-otro">Otro caso</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

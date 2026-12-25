@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leer, escribir y ordenar números grandes · Los números de mi Patagonia</title>
+<meta name="description" content="Sitio de Matemática de 1° año: sistema de numeración decimal y operaciones con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Números grandes</a><a href="pagina2.html" class="">2 · Multiplicación</a><a href="pagina3.html" class="">3 · División</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Los números de mi Patagonia</span><h1>Leer, escribir y ordenar números grandes</h1><p class="bajada">Millones, miles y unidades: separamos de a tres y comparamos cifra a cifra.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 200 200' role='img' aria-hidden='true'><circle cx='100' cy='100' r='88' fill='#FDE7C1' stroke='#F59E0B' stroke-width='6'/><text x='100' y='130' font-size='88' text-anchor='middle'>📏</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.clases{border-collapse:collapse;margin:10px auto;font-size:1.05rem}
+.clases th,.clases td{border:2px solid var(--borde);padding:6px 10px;text-align:center}
+.clases th{background:var(--navy);color:#fff}.clases .m{background:#FEF3C7}.clases .k{background:#E7F5F4}
+.vs{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.vs .btn{font-size:1.25rem;flex:1 1 130px;max-width:220px}
+.recta-svg{width:100%;height:auto;max-width:760px;display:block;margin:auto}
+</style>
+<section class="bloque">
+  <h2>📰 Leer números grandes</h2>
+  <p>Para leer un número grande, primero lo separamos <b>de a tres cifras desde la derecha</b> (por eso usamos puntos) y después leemos de izquierda a derecha, clase por clase.</p>
+  <div style="overflow-x:auto"><table class="clases"><tr><th colspan="3">Millones</th><th colspan="3">Miles</th><th colspan="3">Unidades</th></tr>
+  <tr><td class="m">C</td><td class="m">D</td><td class="m">U</td><td class="k">C</td><td class="k">D</td><td class="k">U</td><td>C</td><td>D</td><td>U</td></tr>
+  <tr><td class="m"></td><td class="m">4</td><td class="m">5</td><td class="k">8</td><td class="k">9</td><td class="k">2</td><td>2</td><td>8</td><td>5</td></tr></table></div>
+  <p style="text-align:center"><b>45.892.285</b> se lee: <i>cuarenta y cinco <b>millones</b> ochocientos noventa y dos <b>mil</b> doscientos ochenta y cinco</i>.</p>
+  <div class="clave teal"><strong>¡Ojo con los ceros!</strong> En "trescientos cinco mil veinte" no hay centenas en la clase de las unidades: se escribe 305.<b>0</b>20.</div>
+</section>
+<section class="bloque">
+  <h2>⚖️ ¿Cuál es mayor? (juego de rachas)</h2>
+  <p>Tocá el número <b>mayor</b>. Pista: primero compará cuántas cifras tienen; si tienen las mismas, compará cifra a cifra desde la izquierda.</p>
+  <div class="vs"><button class="btn sec" id="cmp-a"></button><button class="btn sec" id="cmp-b"></button></div>
+  <p id="cmp-fb" aria-live="polite" style="text-align:center"></p>
+  <p style="text-align:center"><span class="marcador" id="cmp-racha">Racha: 0 · Mejor racha: 0</span></p>
+</section>
+<section class="bloque">
+  <h2>📏 La recta con zoom</h2>
+  <p>Elegí la escala y mové el deslizador para ubicar el número que pide el desafío. Fijate cuánto vale cada marca.</p>
+  <div class="control"><label for="rz-esc">Escala:</label><select id="rz-esc" style="max-width:100%"><option value="1000">0 a 10.000 (marcas de 1.000)</option><option value="10000">0 a 100.000 (marcas de 10.000)</option><option value="100000" selected>0 a 1.000.000 (marcas de 100.000)</option></select></div>
+  <p class="resultado">Desafío: ubicá el <b id="rz-meta"></b></p>
+  <svg class="recta-svg" id="rz-svg" viewBox="0 0 760 120" role="img" aria-label="Recta numérica"></svg>
+  <div class="control"><label for="rz-pos">Posición:</label><input type="range" id="rz-pos" min="0" max="100" value="50" style="width:min(420px,62vw)"><span id="rz-val" class="resultado"></span></div>
+  <div class="control"><button class="btn" id="rz-ok">Comprobar</button><button class="btn sec" id="rz-otro">Otro número</button></div>
+  <p id="rz-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

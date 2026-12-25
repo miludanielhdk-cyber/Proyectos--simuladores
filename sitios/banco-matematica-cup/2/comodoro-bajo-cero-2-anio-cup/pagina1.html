@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La recta numérica, el orden y el módulo · Comodoro bajo cero</title>
+<meta name="description" content="Sitio de Matemática de 2° año: números enteros (orden, recta numérica, módulo, adición y sustracción).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Recta y orden</a><a href="pagina2.html" class="">2 · Sumar y restar</a><a href="pagina3.html" class="">3 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro bajo cero</span><h1>La recta numérica, el orden y el módulo</h1><p class="bajada">Ubicamos enteros, comparamos y medimos la distancia al cero.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#EAF4FB'/><line x1='30' y1='230' x2='370' y2='230' stroke='#174A86' stroke-width='5'/><line x1='50' y1='218' x2='50' y2='242' stroke='#174A86' stroke-width='4'/><text x='50' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−3</text><line x1='110' y1='218' x2='110' y2='242' stroke='#174A86' stroke-width='4'/><text x='110' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−2</text><line x1='170' y1='218' x2='170' y2='242' stroke='#174A86' stroke-width='4'/><text x='170' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>−1</text><line x1='230' y1='218' x2='230' y2='242' stroke='#174A86' stroke-width='6'/><text x='230' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>0</text><line x1='290' y1='218' x2='290' y2='242' stroke='#174A86' stroke-width='4'/><text x='290' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>1</text><line x1='350' y1='218' x2='350' y2='242' stroke='#174A86' stroke-width='4'/><text x='350' y='272' text-anchor='middle' font-size='20' font-weight='700' fill='#174A86' font-family='Nunito,sans-serif'>2</text><circle cx='200' cy='110' r='78' fill='#0E7C7B' opacity='.2'/><circle cx='200' cy='110' r='58' fill='#fff'/><text x='200' y='138' text-anchor='middle' font-size='70'>📏</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.recta-svg{width:100%;height:auto;background:#fff;border-radius:14px}
+input.ent{width:90px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px}
+.fichas{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.ficha{font:inherit;font-size:1.3rem;font-weight:800;min-width:70px;padding:10px 14px;border-radius:14px;border:3px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.ficha.usada{background:var(--teal);color:#fff;border-color:var(--teal);cursor:default}
+.ficha.mal{animation:sacude .35s}
+@keyframes sacude{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+</style>
+<section class="bloque">
+  <h2>📏 La recta numérica</h2>
+  <p>Ubicamos el 0, elegimos una unidad y marcamos los <b>positivos a la derecha</b> y los <b>negativos a la izquierda</b>. De dos enteros, <b>es mayor el que está más a la derecha</b>.</p>
+  <div class="grid2">
+    <div><ol class="pasos"><li>−2 > −5, porque −2 está más a la derecha (¡hace menos frío a −2 °C!).</li><li>Todo negativo es menor que 0 y que cualquier positivo: −100 &lt; 1.</li><li>El <b>anterior</b> de −7 es −8 y el <b>siguiente</b> es −6: son <b>consecutivos</b>.</li></ol></div>
+    <div class="clave teal"><strong>Módulo y opuesto</strong><br>El <b>módulo</b> |a| es la distancia de a al cero: |−6| = 6 y |6| = 6.<br>El <b>opuesto</b> de a está a la misma distancia del cero, del otro lado: el opuesto de 6 es −6 y el de −6 es 6, o sea −(−6) = 6.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔍 Comparador en la recta</h2>
+  <p>Escribí dos enteros entre −20 y 20. El comparador los ubica en la recta, dice cuál es mayor y muestra sus módulos.</p>
+  <div class="control"><label for="c-a">a =</label><input class="ent" type="text" inputmode="numeric" id="c-a" value="-7"><label for="c-b">b =</label><input class="ent" type="text" inputmode="numeric" id="c-b" value="4"><button class="btn" id="c-ver">Comparar</button></div>
+  <svg class="recta-svg" id="c-svg" viewBox="0 0 820 120" role="img" aria-label="Recta numérica con los dos números"></svg>
+  <div id="c-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>⏱️ Contrarreloj: ordená las temperaturas</h2>
+  <p>Tocá las temperaturas <b>de menor a mayor</b>. ¡Cuanto más rápido, mejor! Cada error suma 3 segundos.</p>
+  <div class="control"><button class="btn navy" id="o-nuevo">▶️ Nueva ronda</button><span class="marcador" id="o-tiempo" aria-live="polite">Tiempo: 0,0 s</span></div>
+  <div class="fichas" id="o-fichas"></div>
+  <p id="o-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

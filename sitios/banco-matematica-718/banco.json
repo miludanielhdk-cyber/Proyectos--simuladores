@@ -1,1 +1,29 @@
-{"inst": "718", "secuencias": []}
+{
+ "inst": "718",
+ "secuencias": [
+  {
+   "curso_id": "718-1",
+   "anio": "1",
+   "nn": "01",
+   "titulo": "Los números de mi Patagonia",
+   "tema": "Sistema de numeración y operaciones con números naturales",
+   "unidad": "Números naturales",
+   "descripcion": "Leer, escribir y comparar números grandes con datos definitivos del Censo 2022, propiedades de la multiplicación y división con resto. Tablero de valor posicional, recta con zoom, división paso a paso y escape room.",
+   "carpeta": "los-numeros-de-mi-patagonia-1-anio-718",
+   "emoji": "🦊",
+   "revisada": "25/12/2026"
+  },
+  {
+   "curso_id": "718-3",
+   "anio": "3",
+   "nn": "01",
+   "titulo": "Racionales entre mareas",
+   "tema": "Números racionales: expresiones, recta y aproximación",
+   "unidad": "Unidad 1 · Números racionales",
+   "descripcion": "Decimales finitos y periódicos, pasaje a fracción, densidad, orden en la recta, truncamiento y redondeo. Reloj de restos, simuladores y tarjetas de repaso.",
+   "carpeta": "racionales-entre-mareas-3-anio-718",
+   "emoji": "🌊",
+   "revisada": "25/12/2026"
+  }
+ ]
+}

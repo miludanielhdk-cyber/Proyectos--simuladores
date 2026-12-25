@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio · Comodoro bajo cero</title>
+<meta name="description" content="Sitio de Matemática de 2° año: números enteros (orden, recta numérica, módulo, adición y sustracción).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Recta y orden</a><a href="pagina2.html" class="">2 · Sumar y restar</a><a href="pagina3.html" class="">3 · Sala de escape</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro bajo cero</span><h1>Comodoro bajo cero</h1><p class="bajada">Temperaturas bajo cero, subsuelos, el fondo del mar y saldos en rojo: los números enteros nos ayudan a describirlos.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Termómetro bajo cero y cerro junto al mar'><rect x='0' y='0' width='400' height='300' rx='24' fill='#EAF4FB'/><path d='M0 190 L60 120 L110 70 L160 125 L210 170 L260 190 L400 190 L400 300 L0 300Z' fill='#E7D7B5'/><rect x='230' y='190' width='170' height='110' fill='#9FD3EA'/><line x1='0' y1='190' x2='400' y2='190' stroke='#0E7C7B' stroke-width='3' stroke-dasharray='8 6'/><text x='392' y='184' text-anchor='end' font-size='14' fill='#0E7C7B' font-family='Nunito,sans-serif'>0 m</text><g transform='translate(300,40)'><rect x='-14' y='0' width='28' height='170' rx='14' fill='#fff' stroke='#174A86' stroke-width='4'/><circle cx='0' cy='190' r='24' fill='#F59E0B' stroke='#174A86' stroke-width='4'/><rect x='-6' y='110' width='12' height='80' fill='#F59E0B'/><line x1='-14' y1='90' x2='-26' y2='90' stroke='#174A86' stroke-width='3'/><text x='-32' y='95' text-anchor='end' font-size='15' fill='#174A86' font-family='Nunito,sans-serif' font-weight='700'>0 °C</text><text x='-32' y='125' text-anchor='end' font-size='15' fill='#F59E0B' font-family='Nunito,sans-serif' font-weight='800'>−4 °C</text></g><text x='110' y='58' text-anchor='middle' font-size='30'>❄️</text><text x='60' y='240' font-size='34' font-family='Baloo 2,sans-serif' fill='#174A86' font-weight='800'>ℤ</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.termo-wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.termo-svg{width:120px;height:auto}
+.dato-grande{font-size:2.4rem;font-weight:800;color:var(--navy);font-family:"Baloo 2",sans-serif}
+.chip{display:inline-block;background:var(--cielo);border-radius:999px;padding:4px 12px;margin:3px;font-weight:700}
+input.ent{width:90px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px}
+</style>
+<section class="bloque">
+  <h2>❄️ ¿Para qué sirven los números negativos?</h2>
+  <p>En Comodoro hay mañanas de invierno con <b>−4 °C</b>: cuatro grados <i>por debajo</i> del cero. Los números naturales no alcanzan para describir eso. Por eso usamos los <b>números enteros</b>:</p>
+  <p class="resultado" style="text-align:center">ℤ = { … ; −3 ; −2 ; −1 ; 0 ; 1 ; 2 ; 3 ; … }</p>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">🌡️</span><h3>Temperaturas</h3><p>0 °C es la referencia. −4 °C: bajo cero. 12 °C: sobre cero.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">🌊</span><h3>Alturas</h3><p>El nivel del mar es 0 m. Un buzo a 15 m de profundidad está a −15 m.</p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">🛗</span><h3>Pisos y saldos</h3><p>Planta baja = 0; subsuelos: −1, −2… Un saldo de −300 pesos es una deuda.</p></div>
+  </div>
+  <div class="clave">El <b>cero</b> separa los <b>positivos</b> (a veces se escriben con +, como +5) de los <b>negativos</b> (siempre con −). El cero no es positivo ni negativo.</div>
+</section>
+<section class="bloque">
+  <h2>🌡️ Termómetro interactivo</h2>
+  <p>Mové el deslizador para cambiar la temperatura. Mirá cómo se escribe, cuál es su opuesto y a cuántos grados está del cero.</p>
+  <div class="termo-wrap">
+    <svg class="termo-svg" viewBox="0 0 120 320" role="img" aria-label="Termómetro">
+      <rect x="45" y="10" width="30" height="250" rx="15" fill="#fff" stroke="var(--navy)" stroke-width="4"/>
+      <rect id="t-col" x="53" y="135" width="14" height="140" fill="#F59E0B"/>
+      <circle id="t-bulbo" cx="60" cy="285" r="26" fill="#F59E0B" stroke="var(--navy)" stroke-width="4"/>
+      <g id="t-marcas"></g>
+    </svg>
+    <div style="flex:1;min-width:220px">
+      <div class="control"><label for="t-rango">Temperatura:</label><input type="range" id="t-rango" min="-15" max="15" value="-4" style="width:220px"></div>
+      <p class="dato-grande" id="t-valor" aria-live="polite">−4 °C</p>
+      <p id="t-desc" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 ¿Qué número es?</h2>
+  <p>Leé la situación y escribí el número entero que la representa (usá el signo menos del teclado: -).</p>
+  <p class="resultado" id="q-enun"></p>
+  <div class="control"><label for="q-x">Número:</label><input class="ent" type="text" inputmode="numeric" id="q-x" autocomplete="off"><button class="btn navy" id="q-ver">Verificar</button><button class="btn sec" id="q-nuevo">Otra situación</button></div>
+  <p id="q-fb" aria-live="polite"></p>
+  <p>Aciertos: <span class="chip" id="q-pts">0</span></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

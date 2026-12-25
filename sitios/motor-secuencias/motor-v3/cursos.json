@@ -27,7 +27,8 @@
   "leyenda_ia_doc": "Material diseñado con inteligencia artificial y revisado por el docente.",
   "carpeta_drive_2026": "1CYqD88lkjPieuNy6KIe5LbkOWyyF_18Q",
   "registro_estudiante": true,
-  "banco": "banco-matematica-718"
+  "banco": "banco-matematica-718",
+  "banco_url": "https://banco-matematica-718.netlify.app"
  },
  "718-3": {
   "escuela": "Escuela Provincial N° 718 \"Libertad\"",
@@ -56,7 +57,8 @@
   "leyenda_ia_doc": "Material diseñado con inteligencia artificial y revisado por el docente.",
   "carpeta_drive_2026": "1EZoJ0zaG_7SojTlBfjp_oy4-6xjmPWKC",
   "registro_estudiante": true,
-  "banco": "banco-matematica-718"
+  "banco": "banco-matematica-718",
+  "banco_url": "https://banco-matematica-718.netlify.app"
  },
  "CUP-1": {
   "escuela": "Colegio Universitario Patagónico \"Profesora Adriana Librandi\"",
@@ -90,7 +92,8 @@
    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
    "sigla": "CC BY-NC-SA 4.0"
   },
-  "banco": "banco-matematica-cup"
+  "banco": "banco-matematica-cup",
+  "banco_url": "https://banco-matematica-cup.netlify.app"
  },
  "CUP-2": {
   "escuela": "Colegio Universitario Patagónico \"Profesora Adriana Librandi\"",
@@ -124,7 +127,8 @@
    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
    "sigla": "CC BY-NC-SA 4.0"
   },
-  "banco": "banco-matematica-cup"
+  "banco": "banco-matematica-cup",
+  "banco_url": "https://banco-matematica-cup.netlify.app"
  },
  "CUP-6": {
   "escuela": "Colegio Universitario Patagónico \"Profesora Adriana Librandi\"",
@@ -160,6 +164,7 @@
   },
   "banco": "banco-matematica-cup",
   "geogebra": true,
-  "rubrica_estudiante": true
+  "rubrica_estudiante": true,
+  "banco_url": "https://banco-matematica-cup.netlify.app"
  }
 }

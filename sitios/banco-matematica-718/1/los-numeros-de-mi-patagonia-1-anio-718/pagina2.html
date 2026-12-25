@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La multiplicación y sus propiedades · Los números de mi Patagonia</title>
+<meta name="description" content="Sitio de Matemática de 1° año: sistema de numeración decimal y operaciones con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Números grandes</a><a href="pagina2.html" class="activo">2 · Multiplicación</a><a href="pagina3.html" class="">3 · División</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Los números de mi Patagonia</span><h1>La multiplicación y sus propiedades</h1><p class="bajada">Trucos que funcionan siempre para multiplicar mentalmente.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 200 200' role='img' aria-hidden='true'><circle cx='100' cy='100' r='88' fill='#FDE7C1' stroke='#F59E0B' stroke-width='6'/><text x='100' y='130' font-size='88' text-anchor='middle'>✖️</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.area-svg{width:100%;max-width:640px;height:auto;display:block;margin:auto}
+.prop{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.prop div{background:var(--cielo);border-radius:12px;padding:10px 12px}
+.reloj{font:800 1.6rem "Baloo 2",sans-serif;color:var(--navy)}
+</style>
+<section class="bloque">
+  <h2>✖️ Propiedades que funcionan siempre</h2>
+  <div class="prop">
+    <div><b>Conmutativa</b><br>8 · 15 = 15 · 8</div>
+    <div><b>Asociativa</b><br>(25 · 4) · 7 = 25 · (4 · 7)</div>
+    <div><b>Elemento neutro</b><br>1 · 893 = 893</div>
+    <div><b>El cero</b><br>9 · 0 = 0</div>
+    <div><b>Distributiva</b><br>7 · (10 + 3) = 7 · 10 + 7 · 3<br>9 · (50 − 1) = 9 · 50 − 9 · 1</div>
+    <div><b>Por 10, 100, 1.000</b><br>Cada cifra se corre 1, 2 o 3 lugares: 52 · 100 = 5.200</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🟧 Modelo de área: la distributiva en un rectángulo</h2>
+  <p>Un rectángulo de <b>a</b> filas por <b>b</b> columnas tiene a · b cuadraditos. Si partimos b en decenas y unidades, el rectángulo queda en dos partes… ¡y la cuenta también!</p>
+  <div class="control"><label for="am-a">a =</label><input type="range" id="am-a" min="2" max="12" value="7"><b id="am-av"></b>
+    <label for="am-b">b =</label><input type="range" id="am-b" min="11" max="39" value="13"><b id="am-bv"></b></div>
+  <svg class="area-svg" id="am-svg" viewBox="0 0 640 300" role="img" aria-label="Modelo de área"></svg>
+  <p class="resultado" id="am-res" aria-live="polite" style="text-align:center"></p>
+</section>
+<section class="bloque">
+  <h2>⏱️ Cálculo mental contrarreloj</h2>
+  <p>Tenés <b>60 segundos</b>. Usá las propiedades para resolver la mayor cantidad posible. ¡Escribí el resultado y apretá Enter!</p>
+  <div class="control"><button class="btn navy" id="cm-start">▶️ Empezar</button><span class="reloj" id="cm-reloj">60</span><span class="marcador" id="cm-pts">Aciertos: 0</span></div>
+  <p class="resultado" id="cm-q" style="font-size:1.6rem;text-align:center">¿Listo?</p>
+  <div class="control" style="justify-content:center"><label for="cm-r">Resultado:</label><input type="number" id="cm-r" style="width:130px" disabled><button class="btn" id="cm-ok" disabled>OK</button></div>
+  <p id="cm-fb" aria-live="polite" style="text-align:center"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

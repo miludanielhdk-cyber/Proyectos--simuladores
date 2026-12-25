@@ -38,10 +38,10 @@ def _raiz(m):  # √{x} → <msqrt>, √[n]{x} → <mroot> (la barra cubre todo 
     cuerpo = f"<mroot>{_ml(rad)}<mn>{idx}</mn></mroot>" if idx else f"<msqrt>{_ml(rad)}</msqrt>"
     return f'<math class="mat" display="inline" displaystyle="true">{cuerpo}</math>'
 
-def fr(t):  # {a/b} → fracción apilada · √{x} y √[n]{x} → raíz en formato de ecuación
-    t = html.escape(str(t), quote=False)
-    t = re.sub(r"√(?:\[([^\]]+)\])?\{((?:[^{}]|\{[^{}]*\})*)\}", _raiz, t)
-    return re.sub(r"\{([^{}/]+)/([^{}]+)\}", r'<span class="fr"><span>\1</span><span>\2</span></span>', t)
+import sys; sys.path.insert(0, MOTOR)
+from notacion import a_html
+def fr(t):  # {a/b} → fracción apilada · √{x}, √[n]{x} → MathML · base{↑m/n} → exponente fraccionario (parser anidado, 20/12/2026)
+    return a_html(t)
 
 def hero_emoji(e, color):
     return (f'<svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="{color}" opacity=".18"/>'
@@ -70,6 +70,7 @@ def plantilla(p, cuerpo):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{{white-space:nowrap}}.potfr sup{{font-size:.62em;vertical-align:1.1em;line-height:0}}.potfr sup .fr>span:first-child{{border-bottom-width:1.5px}}math.mat mfrac{{font-size:.95em}}</style>
 <style>:root{{--navy:#{M.get("navy", "1E3A5F")}}}</style>
 </head>
 <body>
@@ -180,7 +181,7 @@ def cuerpo_de(archivo):
     else: c = open(os.path.join(MOTOR, "frag_comun", archivo), encoding="utf-8").read()
     if "{{ACTIVIDADES}}" in c:  # actividades + clave de corrección (oculta hasta que el estudiante la abre)
         c = c.replace("{{ACTIVIDADES}}", actividades_html()) + "<script>window.CLAVE=" + json.dumps(clave_html(), ensure_ascii=False) + ";</script>"
-    c = c.replace("{{QUIZ}}", "<script>window.QUIZ=" + json.dumps(D["quiz"], ensure_ascii=False) + ";</script>") if "{{QUIZ}}" in c else c
+    c = c.replace("{{QUIZ}}", "<script>window.QUIZ=" + json.dumps([{k: (fr(v) if isinstance(v, str) else [fr(x) for x in v]) for k, v in q.items()} for q in D["quiz"]], ensure_ascii=False) + ";</script>") if "{{QUIZ}}" in c else c
     c = c.replace("{{SECUENCIA}}", secuencia_html()) if "{{SECUENCIA}}" in c else c
     return c
 

@@ -2,6 +2,30 @@
  "inst": "CUP",
  "secuencias": [
   {
+   "curso_id": "CUP-1",
+   "anio": "1",
+   "nn": "01",
+   "titulo": "Comodoro en cifras",
+   "tema": "Números naturales: sistema de numeración y operaciones",
+   "unidad": "Números naturales",
+   "descripcion": "Valor posicional, recta numérica, propiedades, potencias, raíces y cálculos combinados. Separador de términos paso a paso, detective de errores y escape room.",
+   "carpeta": "comodoro-en-cifras-1-anio-cup",
+   "emoji": "🏙️",
+   "revisada": "25/12/2026"
+  },
+  {
+   "curso_id": "CUP-2",
+   "anio": "2",
+   "nn": "01",
+   "titulo": "Comodoro bajo cero",
+   "tema": "Números enteros: orden, recta, adición y sustracción",
+   "unidad": "Unidad 1 · Números enteros",
+   "descripcion": "Orden, módulo y opuestos, sumas y restas, sumas algebraicas y problemas con temperaturas, altitudes y saldos. Termómetro de amplitud térmica, saltos en la recta y sala de escape.",
+   "carpeta": "comodoro-bajo-cero-2-anio-cup",
+   "emoji": "❄️",
+   "revisada": "25/12/2026"
+  },
+  {
    "curso_id": "CUP-6",
    "anio": "6",
    "nn": "01",

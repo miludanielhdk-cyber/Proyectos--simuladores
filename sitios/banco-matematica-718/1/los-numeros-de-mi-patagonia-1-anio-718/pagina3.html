@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La división y sus partes · Los números de mi Patagonia</title>
+<meta name="description" content="Sitio de Matemática de 1° año: sistema de numeración decimal y operaciones con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Números grandes</a><a href="pagina2.html" class="">2 · Multiplicación</a><a href="pagina3.html" class="activo">3 · División</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Los números de mi Patagonia</span><h1>La división y sus partes</h1><p class="bajada">Dividendo, divisor, cociente y resto: ¿qué hacemos con lo que sobra?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 200 200' role='img' aria-hidden='true'><circle cx='100' cy='100' r='88' fill='#FDE7C1' stroke='#F59E0B' stroke-width='6'/><text x='100' y='130' font-size='88' text-anchor='middle'>🚐</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.combis{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.combi{border:2px solid var(--navy);border-radius:10px;padding:4px;display:grid;grid-template-columns:repeat(5,12px);gap:2px;background:#fff}
+.combi.inc{border-style:dashed;border-color:var(--naranja)}
+.asiento{width:12px;height:12px;border-radius:3px;background:#E5E7EB}
+.asiento.ocu{background:var(--teal)}
+.combi.inc .asiento.ocu{background:var(--naranja)}
+.galera{font:800 1.5rem "Baloo 2",monospace;color:var(--navy);display:inline-grid;grid-template-columns:auto auto;margin:8px 0}
+.galera .dv{border-left:3px solid var(--navy);border-bottom:3px solid var(--navy);padding:0 12px}
+.galera .co{border-left:3px solid var(--navy);padding:0 12px;color:var(--teal)}
+.galera .re{color:var(--naranja)}
+</style>
+<section class="bloque">
+  <h2>➗ Las partes de la división</h2>
+  <div class="grid2">
+    <div><p>En la división entera de números naturales:</p>
+      <p><b>dividendo = divisor · cociente + resto</b></p>
+      <p>y el <b>resto siempre es menor que el divisor</b>. Si el resto es 0, la división es <b>exacta</b>.</p></div>
+    <div class="clave"><strong>Ejemplo: 47 : 5</strong><br>5 · 9 = 45 y faltan 2 para 47.<br>Cociente 9, resto 2.<br>Comprobación: 5 · 9 + 2 = 47 ✔</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🚐 Máquina de dividir: viaje a Punta del Marqués</h2>
+  <p>¿Cuántas personas viajan y cuántos asientos tiene cada combi? La máquina hace la división, la comprueba y dibuja las combis.</p>
+  <div class="control"><label for="md-D">Personas (dividendo):</label><input type="number" id="md-D" min="0" max="999" value="138" style="width:90px">
+    <label for="md-d">Asientos por combi (divisor):</label><input type="number" id="md-d" min="1" max="30" value="15"><button class="btn" id="md-ok">Dividir</button></div>
+  <div id="md-res" aria-live="polite"></div>
+  <div class="combis" id="md-combis" aria-hidden="true"></div>
+</section>
+<section class="bloque">
+  <h2>🪜 La cuenta de dividir, paso a paso</h2>
+  <p>¿Cómo se hace la cuenta "larga" de dividir? Escribí el dividendo y el divisor, y avanzá de a un paso: vas a ver qué cifras se toman, cuántas veces entra el divisor, qué se resta y qué cifra se baja.</p>
+  <div class="control"><label for="dp-D">Dividendo:</label><input type="text" inputmode="numeric" id="dp-D" value="157" style="width:110px">
+    <label for="dp-d">Divisor:</label><input type="number" id="dp-d" min="1" max="99" value="6" style="width:80px"><button class="btn" id="dp-ok">Empezar</button></div>
+  <ol class="pasos-div" id="dp-lista" aria-live="polite"></ol>
+  <div class="control"><button class="btn navy" id="dp-sig">Siguiente paso ▶</button><button class="btn sec" id="dp-todo">Ver todos los pasos</button><span id="dp-estado" style="font-weight:700"></span></div>
+  <p style="font-size:.95rem">💡 Probá con las divisiones de la clase 5: 1.000 : 7, 2.345 : 15 y 4.800 : 24. ¿En cuál aparece un 0 en el cociente?</p>
+  <style>.pasos-div{margin:12px 0;padding-left:1.4em}.pasos-div li{margin:6px 0;padding:8px 10px;background:#F8FAFC;border-left:4px solid var(--teal,#0E7C7B);border-radius:8px}</style>
+</section>
+<section class="bloque">
+  <h2>🎯 Completá la división</h2>
+  <p>Resolvé en tu carpeta y escribí el cociente y el resto. Después comprobá.</p>
+  <p class="resultado" id="cd-enun" style="font-size:1.6rem"></p>
+  <div class="control"><label for="cd-c">Cociente:</label><input type="number" id="cd-c" min="0" style="width:90px"><label for="cd-r">Resto:</label><input type="number" id="cd-r" min="0"><button class="btn navy" id="cd-ver">Verificar</button><button class="btn sec" id="cd-nuevo">Otra</button></div>
+  <p id="cd-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

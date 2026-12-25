@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escapá del Chenque · Comodoro en cifras</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): números naturales, sistema de numeración, operaciones, potencias, raíces y cálculos combinados.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Operaciones</a><a href="pagina2.html" class="">Potencias y raíces</a><a href="pagina3.html" class="">Cálculos combinados</a><a href="pagina4.html" class="activo">Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro en cifras</span><h1>Escapá del Chenque</h1><p class="bajada">Cuatro candados, cuatro cálculos. ¿Te animás a salir antes de que se termine el tiempo?</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><path d="M0 250 L90 120 L150 170 L220 70 L310 180 L400 130 V300 H0Z" fill="#174A86" opacity=".85"/><rect x="150" y="140" width="100" height="90" rx="14" fill="#F59E0B"/><path d="M170 140 V110 a30 30 0 0 1 60 0 V140" fill="none" stroke="#F59E0B" stroke-width="14"/><circle cx="200" cy="178" r="12" fill="#174A86"/><rect x="195" y="182" width="10" height="26" rx="4" fill="#174A86"/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.candados{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.candado{border-radius:16px;padding:10px;text-align:center;background:var(--cielo);font-weight:800;color:var(--navy)}
+.candado span{display:block;font-size:2rem}
+.candado.abierto{background:#D5EEDD}.candado.actual{outline:3px solid var(--naranja)}
+.mision{background:var(--crema);border-left:6px solid var(--naranja);border-radius:12px;padding:14px 16px;margin:10px 0}
+@media(max-width:560px){.candados{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="bloque">
+  <h2>🔒 Escapá del Chenque</h2>
+  <p>Una tormenta de viento los dejó encerrados en la sala de mapas de una vieja estación en el cerro Chenque. La puerta tiene <b>cuatro candados</b> con código numérico. Cada código es el resultado de un cálculo. ¡El Albatros espera afuera!</p>
+  <div class="control"><label><input type="checkbox" id="er-reloj" checked> Jugar contrarreloj (10 minutos)</label><button class="btn" id="er-empezar">▶️ Empezar</button><span class="marcador" id="er-tiempo" aria-live="off">10:00</span></div>
+  <div class="candados" id="er-candados"></div>
+  <div id="er-juego" hidden>
+    <div class="mision"><b id="er-tit"></b><p id="er-txt" style="margin:.4em 0 0"></p></div>
+    <div class="control"><label for="er-cod">Código:</label><input type="number" id="er-cod" min="0"><button class="btn navy" id="er-probar">Probar código</button><button class="btn sec" id="er-pista">💡 Pista</button></div>
+    <p id="er-fb" aria-live="polite"></p>
+  </div>
+  <div id="er-fin" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>📋 Para jugar en equipo</h2>
+  <ul><li>Resuelvan cada cálculo en la carpeta, separando en términos.</li><li>Antes de probar un código, otra persona del equipo lo revisa.</li><li>Cada pista resta 30 segundos del reloj.</li></ul>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

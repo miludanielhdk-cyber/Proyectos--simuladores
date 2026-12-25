@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las cuatro operaciones · Comodoro en cifras</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): números naturales, sistema de numeración, operaciones, potencias, raíces y cálculos combinados.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">Operaciones</a><a href="pagina2.html" class="">Potencias y raíces</a><a href="pagina3.html" class="">Cálculos combinados</a><a href="pagina4.html" class="">Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Comodoro en cifras</span><h1>Las cuatro operaciones</h1><p class="bajada">Propiedades para calcular con estrategia y la división con su resto.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="125" fill="#F59E0B" opacity=".15"/><g font-family="Baloo 2, sans-serif" font-weight="800" text-anchor="middle" font-size="90"><text x="130" y="130" fill="#174A86">+</text><text x="270" y="130" fill="#0E7C7B">−</text><text x="130" y="245" fill="#F59E0B">·</text><text x="270" y="240" fill="#174A86">:</text></g></svg></div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque">
+  <h2>🧠 Propiedades que ayudan a calcular</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Conmutativa</strong> (suma y multiplicación): el orden no cambia el resultado. 37 + 63 = 63 + 37<br><strong>Asociativa</strong>: podemos agrupar como convenga. (5 · 2) · 9 = 5 · (2 · 9)<br><strong>Elemento neutro</strong>: a + 0 = a; a · 1 = a</div>
+    <div class="clave teal"><strong>Distributiva</strong> de la multiplicación respecto de la suma y la resta:<br>12 · 105 = 12 · 100 + 12 · 5 = 1 260<br>8 · 99 = 8 · 100 − 8 · 1 = 792<br><br>⚠️ La resta y la división <b>no</b> son conmutativas: 10 − 4 ≠ 4 − 10.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>⚡ Cálculo mental contrarreloj</h2>
+  <p>Tenés 60 segundos. Usá las propiedades para resolver la mayor cantidad posible de cálculos.</p>
+  <div class="control"><button class="btn" id="cm-empezar">▶️ Empezar</button><span class="marcador" id="cm-tiempo">60 s</span><span class="marcador" id="cm-puntos">Aciertos: 0</span></div>
+  <p class="resultado" id="cm-cuenta" style="font-size:1.7rem"></p>
+  <div class="control"><label for="cm-r">Resultado:</label><input type="number" id="cm-r" min="0" disabled><button class="btn navy" id="cm-ok" disabled>Responder</button></div>
+  <p id="cm-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>➗ La máquina de dividir</h2>
+  <p>En la división entera se cumple <b>D = d · c + r</b>, y el resto es <b>menor</b> que el divisor. Escribí el dividendo y el divisor.</p>
+  <div class="control"><label for="dv-D">Dividendo:</label><input type="number" id="dv-D" min="0" value="350"><label for="dv-d">Divisor:</label><input type="number" id="dv-d" min="1" value="24"><button class="btn" id="dv-calc">Dividir</button></div>
+  <div id="dv-res" aria-live="polite"></div>
+  <div id="dv-graf" aria-hidden="true" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

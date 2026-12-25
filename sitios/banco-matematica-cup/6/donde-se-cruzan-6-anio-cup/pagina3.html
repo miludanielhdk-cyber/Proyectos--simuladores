@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problemas y punto de equilibrio · Donde se cruzan</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: sistemas mixtos de una recta y una parábola, con explorador, resolvedor y punto de equilibrio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Gráfico</a><a href="pagina2.html" class="">2 · Sustitución</a><a href="pagina3.html" class="activo">3 · Problemas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Donde se cruzan</span><h1>Problemas y punto de equilibrio</h1><p class="bajada">Kits solares, médanos y rectángulos: los sistemas mixtos en situaciones reales.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;display:block;margin:8px auto;border-radius:14px;background:#fff;box-shadow:var(--sombra)}.desl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 16px;margin:10px 0}.desl label{display:flex;flex-direction:column;font-weight:700;color:var(--navy);font-size:.95rem}.desl input[type=range]{width:100%}.caso-det{background:#fff;border-radius:14px;box-shadow:var(--sombra);padding:14px 16px;margin:14px 0}.caso-det .opcion{display:block;margin:6px 0;cursor:pointer}</style>
+<section class="bloque">
+  <h2>☀️ Simulador del punto de equilibrio</h2>
+  <p>La cooperativa puede cambiar el precio de sus kits y sus costos. Ingreso: I(x) = −x² + p · x. Costo: C(x) = q · x + r (en cientos de miles de pesos; x = kits por semana). Mové los deslizadores y mirá cómo cambian los puntos de equilibrio y la zona de ganancia.</p>
+  <div class="desl">
+    <label>p (ingreso) = <output id="eq-p-v">14</output><input type="range" id="eq-p" min="6" max="20" step="1" value="14"></label>
+    <label>q (costo por kit) = <output id="eq-q-v">2</output><input type="range" id="eq-q" min="0" max="8" step="1" value="2"></label>
+    <label>r (costo fijo) = <output id="eq-r-v">20</output><input type="range" id="eq-r" min="0" max="60" step="1" value="20"></label>
+  </div>
+  <canvas id="eq-canvas" class="lienzo" width="640" height="420" role="img" aria-label="Gráfico del ingreso y el costo de la cooperativa"></canvas>
+  <div id="eq-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🏐 La pelota y el médano</h2>
+  <p>En la playa de Rada Tilly se lanza una pelota desde el pie de un médano. Su trayectoria es y = −x² + 4x y la ladera del médano sigue la recta y = <span class="fr"><span>1</span><span>2</span></span>x (en metros).</p>
+  <ol class="pasos"><li>Igualamos: −x² + 4x = <span class="fr"><span>1</span><span>2</span></span>x.</li><li>Ordenamos: −x² + <span class="fr"><span>7</span><span>2</span></span>x = 0, es decir, x · (−x + <span class="fr"><span>7</span><span>2</span></span>) = 0.</li><li>x = 0 (el punto de partida) o x = <span class="fr"><span>7</span><span>2</span></span>.</li><li>y = <span class="fr"><span>1</span><span>2</span></span> · <span class="fr"><span>7</span><span>2</span></span> = <span class="fr"><span>7</span><span>4</span></span>. La pelota cae en (<span class="fr"><span>7</span><span>2</span></span>; <span class="fr"><span>7</span><span>4</span></span>): a 3,5 m en horizontal y 1,75 m de altura.</li></ol>
+</section>
+<section class="bloque">
+  <h2>📐 Rectángulos con perímetro y área</h2>
+  <p>Si un rectángulo tiene perímetro P y área A, sus lados x e y cumplen x + y = <span class="fr"><span>P</span><span>2</span></span> ; x · y = A. Probá con distintos valores (por ejemplo P = 34 y A = 60).</p>
+  <div class="control"><label for="rc-p">P =</label><input type="number" id="rc-p" value="34" min="1" step="any"><label for="rc-a">A =</label><input type="number" id="rc-a" value="60" min="1" step="any"><button class="btn" id="rc-ok">Calcular lados</button></div>
+  <div id="rc-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Cada resolución tiene un error. Elegí dónde está.</p>
+  <div id="de-casos"></div>
+  <p class="marca" id="de-tot" aria-live="polite" style="font-weight:800;color:var(--navy)"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

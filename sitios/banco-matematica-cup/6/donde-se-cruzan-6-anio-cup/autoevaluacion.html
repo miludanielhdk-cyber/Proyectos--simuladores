@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Donde se cruzan</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: sistemas mixtos de una recta y una parábola, con explorador, resolvedor y punto de equilibrio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Gráfico</a><a href="pagina2.html" class="">2 · Sustitución</a><a href="pagina3.html" class="">3 · Problemas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Donde se cruzan</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "Un sistema formado por una recta y una parábola puede tener…", "ops": ["0, 1 o 2 soluciones", "siempre 2 soluciones", "infinitas soluciones", "siempre 1 solución"], "pista": "Pensá en una recta secante, una tangente y una que no toca la parábola."}, {"q": "Las soluciones del sistema y = x² ; y = x + 2 son…", "ops": ["(2; 4) y (−1; 1)", "solo (2; 4)", "(−2; 4) y (1; 1)", "(4; 2) y (1; −1)"], "pista": "Igualá: x² = x + 2, o sea x² − x − 2 = 0. Después calculá y."}, {"q": "Al igualar y = x² + 1 con y = 2x, la ecuación ordenada es…", "ops": ["x² − 2x + 1 = 0", "x² + 2x + 1 = 0", "x² − 2x − 1 = 0", "x² + 1 = 0"], "pista": "Pasá 2x al primer miembro restando."}, {"q": "Si al resolver un sistema mixto el discriminante es Δ = 0, la recta es…", "ops": ["tangente a la parábola (un punto)", "secante (dos puntos)", "exterior (ningún punto)", "siempre paralela al eje x"], "pista": "Con Δ = 0 la ecuación cuadrática tiene una única solución."}, {"q": "El discriminante de x² − 3x + 5 = 0 es…", "ops": ["−11", "29", "11", "−29"], "pista": "Δ = b² − 4ac = (−3)² − 4 · 1 · 5."}, {"q": "¿El par (1; 3) es solución del sistema y = x² + 2 ; y = 3x?", "ops": ["Sí, cumple las dos ecuaciones", "No, solo cumple la primera", "No, solo cumple la segunda", "No cumple ninguna"], "pista": "Reemplazá x = 1 en las dos ecuaciones."}, {"q": "Dos números suman 9 y su producto es 20. Los números son…", "ops": ["4 y 5", "2 y 10", "3 y 6", "1 y 20"], "pista": "x + y = 9 ; x · y = 20. Probá con pares que sumen 9."}, {"q": "¿Para qué valor de k la recta y = 2x + k es tangente a y = x²?", "ops": ["k = −1", "k = 1", "k = 0", "k = −2"], "pista": "x² − 2x − k = 0 y pedí Δ = 4 + 4k = 0."}, {"q": "La parábola y = x² − 4 y la recta y = −5…", "ops": ["no tienen puntos en común", "se cortan en (0; −4)", "se cortan en dos puntos", "son tangentes"], "pista": "x² − 4 = −5 lleva a x² = −1."}, {"q": "Si I(x) = −x² + 14x y C(x) = 2x + 20, los puntos de equilibrio están en…", "ops": ["x = 2 y x = 10", "x = 4 y x = 5", "x = 6", "x = 1 y x = 20"], "pista": "Igualá ingreso y costo: x² − 12x + 20 = 0."}];</script>
+<style>section.bloque{overflow-x:visible}</style>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

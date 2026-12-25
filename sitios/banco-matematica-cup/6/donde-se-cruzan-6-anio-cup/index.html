@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donde se cruzan · Donde se cruzan</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: sistemas mixtos de una recta y una parábola, con explorador, resolvedor y punto de equilibrio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Gráfico</a><a href="pagina2.html" class="">2 · Sustitución</a><a href="pagina3.html" class="">3 · Problemas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Donde se cruzan</span><h1>Donde se cruzan</h1><p class="bajada">Una recta y una parábola pueden cortarse en dos puntos, tocarse en uno o no encontrarse nunca. Descubrí cómo saberlo.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#EAF2FB'/><path d='M20 250 H380 M200 20 V280' stroke='#94A3B8' stroke-width='2'/><path d='M60 40 Q200 420 340 40' fill='none' stroke='#174A86' stroke-width='6'/><path d='M40 230 L360 70' stroke='#F59E0B' stroke-width='6' stroke-linecap='round'/><circle cx='98' cy='199' r='10' fill='#0E7C7B'/><circle cx='311' cy='93' r='10' fill='#0E7C7B'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;display:block;margin:8px auto;border-radius:14px;background:#fff;box-shadow:var(--sombra);touch-action:pan-y}.desl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 16px;margin:10px 0}.desl label{display:flex;flex-direction:column;font-weight:700;color:var(--navy);font-size:.95rem}.desl input[type=range]{width:100%}.leyenda-c{display:flex;flex-wrap:wrap;gap:14px;font-weight:700;font-size:.95rem}.leyenda-c span::before{content:"";display:inline-block;width:22px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--c)}</style>
+<section class="bloque">
+  <h2>☀️ La pregunta de la cooperativa</h2>
+  <p>Una cooperativa de Comodoro Rivadavia arma kits de energía solar. Si vende <b>x</b> kits por semana, su <b>ingreso</b> es I(x) = −x² + 14x y su <b>costo</b> es C(x) = 2x + 20 (en cientos de miles de pesos). El ingreso dibuja una <b>parábola</b> y el costo, una <b>recta</b>.</p>
+  <div class="clave"><strong>¿Con cuántos kits la cooperativa no gana ni pierde?</strong><br>Buscamos los valores de x donde el ingreso es igual al costo: los puntos donde la parábola y la recta <b>se cruzan</b>. Ese es el problema de esta secuencia.</div>
+</section>
+<section class="bloque">
+  <h2>🧩 ¿Qué es un sistema mixto?</h2>
+  <p>Un <b>sistema mixto</b> está formado por una ecuación <b>lineal</b> (una recta) y una ecuación <b>cuadrática</b> (una parábola). Por ejemplo:</p>
+  <p class="resultado" style="text-align:center">y = x² − 2x − 3 &nbsp;;&nbsp; y = x + 1</p>
+  <p>Una <b>solución</b> del sistema es un par ordenado (x; y) que cumple <b>las dos</b> ecuaciones a la vez. En el gráfico, cada solución es un <b>punto de intersección</b>. En este ejemplo, las soluciones son (−1; 0) y (4; 5).</p>
+  <div class="clave teal"><strong>TIP</strong><br>La respuesta nunca es solo "x = 4". La solución de un sistema es un <b>par ordenado</b>: hay que calcular también y.</div>
+</section>
+<section class="bloque">
+  <h2>📍 Tres posiciones posibles</h2>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">✂️</span><h3>Secante</h3><p>La recta corta a la parábola en <b>dos puntos</b>: el sistema tiene dos soluciones.</p></div>
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">🤏</span><h3>Tangente</h3><p>La recta toca a la parábola en <b>un solo punto</b>: el sistema tiene una solución.</p></div>
+    <div class="tarjeta" style="--c:var(--coral)"><span class="emoji">🚫</span><h3>Exterior</h3><p>La recta <b>no toca</b> a la parábola: el sistema no tiene solución real.</p></div>
+  </div>
+</section>
+<section class="bloque" id="explorador">
+  <h2>🧪 Explorador en vivo: mové la recta y la parábola</h2>
+  <p>Movés los deslizadores y el explorador dibuja la parábola y = ax² + bx + c y la recta y = mx + n, marca los puntos de corte y muestra la ecuación que resulta al igualar y su discriminante.</p>
+  <div class="desl">
+    <label>a = <output id="ex-a-v">1</output><input type="range" id="ex-a" min="-3" max="3" step="0.5" value="1"></label>
+    <label>b = <output id="ex-b-v">−2</output><input type="range" id="ex-b" min="-6" max="6" step="1" value="-2"></label>
+    <label>c = <output id="ex-c-v">−3</output><input type="range" id="ex-c" min="-6" max="6" step="1" value="-3"></label>
+    <label>m = <output id="ex-m-v">1</output><input type="range" id="ex-m" min="-5" max="5" step="0.5" value="1"></label>
+    <label>n = <output id="ex-n-v">1</output><input type="range" id="ex-n" min="-8" max="8" step="0.5" value="1"></label>
+  </div>
+  <div class="leyenda-c"><span style="--c:#174A86">Parábola</span><span style="--c:#F59E0B">Recta</span><span style="--c:#0E7C7B">Puntos de corte</span></div>
+  <canvas id="ex-canvas" class="lienzo" width="640" height="480" role="img" aria-label="Gráfico de la parábola y la recta elegidas"></canvas>
+  <div id="ex-res" aria-live="polite"></div>
+  <div class="control"><button class="btn sec" id="ex-tan">🎯 Hacer tangente la recta (ajusta n)</button><button class="btn sec" id="ex-ini">↺ Volver al ejemplo</button></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

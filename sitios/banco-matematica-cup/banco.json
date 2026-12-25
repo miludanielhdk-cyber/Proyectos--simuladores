@@ -48,6 +48,18 @@
    "carpeta": "patrones-perfectos-6-anio-cup",
    "emoji": "🧩",
    "revisada": "24/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "05",
+   "titulo": "Donde se cruzan",
+   "tema": "Sistemas de ecuaciones mixtos",
+   "unidad": "Diagnóstico · Sistemas de ecuaciones mixtos",
+   "descripcion": "Sistemas de una ecuación lineal y una cuadrática: resolución gráfica y por sustitución, discriminante y tangencia, punto de equilibrio y problemas. Explorador recta-parábola en vivo, juego contrarreloj \"¿Cuántos cortes?\", resolvedor paso a paso, simulador del punto de equilibrio y lista de cotejo.",
+   "carpeta": "donde-se-cruzan-6-anio-cup",
+   "emoji": "✳️",
+   "revisada": "25/12/2026"
   }
  ]
 }

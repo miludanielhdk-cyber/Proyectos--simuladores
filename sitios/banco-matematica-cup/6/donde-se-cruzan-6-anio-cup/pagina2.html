@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sustitución y discriminante · Donde se cruzan</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: sistemas mixtos de una recta y una parábola, con explorador, resolvedor y punto de equilibrio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Gráfico</a><a href="pagina2.html" class="activo">2 · Sustitución</a><a href="pagina3.html" class="">3 · Problemas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Donde se cruzan</span><h1>Sustitución y discriminante</h1><p class="bajada">Igualamos, ordenamos y resolvemos una ecuación cuadrática. El discriminante anticipa cuántas soluciones hay.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.desl2{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px 14px;margin:10px 0}.desl2 label{display:flex;flex-direction:column;font-weight:700;color:var(--navy)}.desl2 input{width:100%}.casos td,.casos th{padding:8px;border-bottom:1px solid var(--borde);text-align:left}</style>
+<section class="bloque">
+  <h2>🔁 El método de sustitución (o igualación)</h2>
+  <ol class="pasos">
+    <li>Despejamos y en la ecuación lineal (si no está despejada).</li>
+    <li>Reemplazamos (o igualamos) en la ecuación cuadrática: x² − 2x − 3 = x + 1.</li>
+    <li>Ordenamos e igualamos a cero: x² − 3x − 4 = 0.</li>
+    <li>Resolvemos la ecuación cuadrática (factorizando o con la fórmula resolvente): (x − 4) · (x + 1) = 0, entonces x = 4 o x = −1.</li>
+    <li>Calculamos y para cada x en la ecuación lineal: y = 4 + 1 = 5 ; y = −1 + 1 = 0.</li>
+    <li>Escribimos los pares y verificamos: (4; 5) y (−1; 0).</li>
+  </ol>
+  <div class="clave"><strong>Fórmula resolvente</strong><br>Para ax² + bx + c = 0: &nbsp; x = <span class="fr"><span>−b ± <math class="mat" display="inline" displaystyle="true"><msqrt><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></msqrt></math></span><span>2a</span></span></div>
+</section>
+<section class="bloque">
+  <h2>🔍 El discriminante anticipa la respuesta</h2>
+  <p>Al igualar siempre queda una ecuación ax² + bx + c = 0. Su <b>discriminante</b> es Δ = b² − 4ac.</p>
+  <div style="overflow-x:auto"><table class="tabla-sec casos" style="width:100%;border-collapse:collapse"><thead><tr style="background:var(--navy);color:#fff"><th>Discriminante</th><th>Soluciones del sistema</th><th>Posición de la recta</th></tr></thead><tbody>
+    <tr><td>Δ &gt; 0</td><td>Dos</td><td>Secante</td></tr><tr><td>Δ = 0</td><td>Una</td><td>Tangente</td></tr><tr><td>Δ &lt; 0</td><td>Ninguna real</td><td>Exterior</td></tr></tbody></table></div>
+  <div class="clave teal"><strong>Tangencia con un parámetro</strong><br>Para que y = 2x + k sea tangente a y = x², igualamos: x² − 2x − k = 0, y pedimos Δ = 4 + 4k = 0. Entonces k = −1 y el punto de tangencia es (1; 1).</div>
+</section>
+<section class="bloque">
+  <h2>🧮 Resolvedor paso a paso</h2>
+  <p>Escribí los coeficientes del sistema y = ax² + bx + c ; y = mx + n (podés usar decimales, por ejemplo 0.5). El resolvedor muestra cada paso, el discriminante, las soluciones exactas y la verificación.</p>
+  <div class="desl2">
+    <label>a <input type="number" id="rs-a" value="2" step="any"></label><label>b <input type="number" id="rs-b" value="-1" step="any"></label><label>c <input type="number" id="rs-c" value="0" step="any"></label>
+    <label>m <input type="number" id="rs-m" value="1" step="any"></label><label>n <input type="number" id="rs-n" value="1.5" step="any"></label>
+  </div>
+  <div class="control"><button class="btn" id="rs-ok">Resolver</button><button class="btn sec" id="rs-azar">🎲 Sistema al azar</button></div>
+  <div id="rs-res" aria-live="polite"></div>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 Buscador de tangencia</h2>
+  <p>Parábola y = x² + bx + c y recta y = mx + k. ¿Qué valor de k hace que la recta sea tangente? Calculalo en tu carpeta y comprobalo.</p>
+  <p class="resultado" id="tg-enun" style="text-align:center"></p>
+  <div class="control"><label for="tg-k">k =</label><input type="number" id="tg-k" step="any"><button class="btn navy" id="tg-ver">Comprobar</button><button class="btn sec" id="tg-otro">Otro</button></div>
+  <p id="tg-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+SITIO "Donde se cruzan" · Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi"
+Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario
+
+PUBLICAR EN NETLIFY
+1. Descomprimí el ZIP: queda una carpeta.
+2. Sitio nuevo: entrá a https://app.netlify.com/drop y arrastrá la carpeta completa.
+   Sitio existente: entrá al sitio > 'Deploys' > arrastrá la carpeta al recuadro.
+3. Arrastrá siempre la CARPETA, no los archivos sueltos ni el ZIP.
+
+PÁGINAS
+- index.html · Donde se cruzan
+- pagina1.html · Resolver con el gráfico
+- pagina2.html · Sustitución y discriminante
+- pagina3.html · Problemas y punto de equilibrio
+- cotejo.html · Lista de cotejo
+- actividades.html · Actividades para resolver
+- autoevaluacion.html · Autoevaluación
+- recursos.html · Recursos para seguir aprendiendo
+
+EDITAR
+- Colores: css/estilos.css (variables :root).
+- Autoevaluación: window.QUIZ dentro de autoevaluacion.html; la PRIMERA opción de cada pregunta es la correcta (el sitio las mezcla).

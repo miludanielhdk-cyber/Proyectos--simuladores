@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolver con el gráfico · Donde se cruzan</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: sistemas mixtos de una recta y una parábola, con explorador, resolvedor y punto de equilibrio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Gráfico</a><a href="pagina2.html" class="">2 · Sustitución</a><a href="pagina3.html" class="">3 · Problemas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Donde se cruzan</span><h1>Resolver con el gráfico</h1><p class="bajada">Los puntos de intersección son las soluciones del sistema.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:560px;display:block;margin:8px auto;border-radius:14px;background:#fff;box-shadow:var(--sombra)}.opc3{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.opc3 .btn{min-width:120px}.marca{font-weight:800;color:var(--navy)}</style>
+<section class="bloque">
+  <h2>📈 Resolver un sistema con el gráfico</h2>
+  <p>Para resolver gráficamente un sistema mixto:</p>
+  <ol class="pasos"><li>Graficamos la parábola (vértice, raíces, ordenada al origen) y la recta (ordenada al origen y pendiente) en los mismos ejes.</li><li>Leemos las coordenadas de los puntos de intersección.</li><li><b>Verificamos</b> cada punto reemplazando en las dos ecuaciones.</li></ol>
+  <div class="clave"><strong>Ejemplo</strong><br>y = x² ; y = x + 2. Los gráficos se cortan en (−1; 1) y (2; 4).<br>Verificación: (−1)² = 1 y −1 + 2 = 1 ✔ · 2² = 4 y 2 + 2 = 4 ✔</div>
+  <div class="clave teal"><strong>Limitación del método gráfico</strong><br>Si los puntos de corte no tienen coordenadas enteras, la lectura es aproximada. Por ejemplo, el sistema y = 2x² − x ; y = x + <span class="fr"><span>3</span><span>2</span></span> tiene la solución (<span class="fr"><span>3</span><span>2</span></span>; 3): en el gráfico cuesta leerla exacta. Para eso está el método analítico.</div>
+</section>
+<section class="bloque">
+  <h2>🧭 Applet de GeoGebra: intersección recta-parábola</h2>
+  <p>Explorá el applet: observá cómo cambian los puntos de corte cuando se modifica la recta. Después probá en la <a href="https://www.geogebra.org/graphing" target="_blank" rel="noopener">Calculadora gráfica de GeoGebra</a>: escribí f(x) = x² − 2x − 3 y g(x) = m x + b, aceptá crear los deslizadores y usá la herramienta <b>Intersección</b>.</p>
+  <div class="geogebra"><iframe src="https://www.geogebra.org/material/iframe/id/durukrh3/width/800/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false" title="Applet de GeoGebra: intersección recta-parábola" loading="lazy" allowfullscreen></iframe></div>
+  <p style="font-size:.9rem;color:#475569">Applet "Intersección recta-parábola" (José Luis Usero Vílchez, GeoGebra). Si no carga, abrilo en <a href="https://mat.geogebra.org/material/show/id/durukrh3" target="_blank" rel="noopener">geogebra.org</a>.</p>
+</section>
+<section class="bloque no-print">
+  <h2>⏱️ Juego: ¿cuántos cortes?</h2>
+  <p>Mirá el gráfico y elegí cuántas soluciones tiene el sistema. Tenés <b>60 segundos</b>: ¿cuántas acertás?</p>
+  <div class="control"><button class="btn navy" id="jc-empezar">▶ Empezar</button><span class="marca" id="jc-tiempo">⏱️ 60 s</span><span class="marca" id="jc-puntos">Aciertos: 0</span></div>
+  <p class="resultado" id="jc-sis" style="text-align:center"></p>
+  <canvas id="jc-canvas" class="lienzo" width="560" height="420" role="img" aria-label="Gráfico del sistema del juego"></canvas>
+  <div class="opc3"><button class="btn" data-jc="2" disabled>Dos</button><button class="btn" data-jc="1" disabled>Una</button><button class="btn" data-jc="0" disabled>Ninguna</button></div>
+  <p id="jc-fb" aria-live="polite" style="text-align:center;font-weight:700"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

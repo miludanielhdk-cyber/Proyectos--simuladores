@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de cotejo · Donde se cruzan</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: sistemas mixtos de una recta y una parábola, con explorador, resolvedor y punto de equilibrio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Gráfico</a><a href="pagina2.html" class="">2 · Sustitución</a><a href="pagina3.html" class="">3 · Problemas</a><a href="cotejo.html" class="activo">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Donde se cruzan</span><h1>Lista de cotejo</h1><p class="bajada">¿Cómo voy? Marcá tus logros con los criterios de la rúbrica.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>#lc-tabla td,#lc-tabla th{hyphens:none}@media(max-width:600px){#lc-tabla{min-width:0;width:100%;table-layout:fixed}#lc-tabla th,#lc-tabla td{padding:8px 4px;min-width:0;font-size:.88rem}#lc-tabla th:first-child{width:52%}#lc-tabla td label{flex-direction:column}}</style>
+<section class="bloque">
+  <h2>✅ Mi lista de cotejo</h2>
+  <p>Marcá con sinceridad cómo te sentís en cada criterio. Son los mismos criterios que usa el Departamento en la rúbrica de evaluación. Al final tocá <b>"Ver mi resumen"</b>: te sugiere qué repasar.</p>
+  <div style="overflow-x:auto"><table class="tabla-act" id="lc-tabla">
+    <thead><tr><th style="text-align:left">Criterio</th><th>Lo logré</th><th>Casi</th><th>Todavía no</th></tr></thead>
+    <tbody></tbody></table></div>
+  <div class="control" style="margin-top:12px"><button class="btn" id="lc-ver">Ver mi resumen</button><button class="btn sec" id="lc-borrar">Borrar mis marcas</button></div>
+  <div id="lc-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>💡 ¿Para qué sirve?</h2>
+  <p>La lista de cotejo te ayuda a <b>mirar tu propio aprendizaje</b> antes de la evaluación. Tus marcas se guardan solo en este dispositivo. Si querés compartirlas con tu docente, usá el botón "Descargar PDF" o anotalas en tu carpeta.</p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

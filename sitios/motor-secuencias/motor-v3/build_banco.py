@@ -55,7 +55,7 @@ header{{background:#fff;border-bottom:4px solid var(--naranja)}}.cont{{max-width
 .filtro.activo{{background:var(--navy);color:#fff}}
 .buscar{{flex:1 1 240px;min-height:44px;border:2px solid var(--borde);border-radius:12px;padding:8px 12px;font-size:16px}}
 .grid{{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:30px}}
-.tarjeta{{background:#fff;border-radius:var(--radio);box-shadow:0 6px 18px rgba(0,0,0,.07);padding:18px;display:flex;flex-direction:column;border-top:5px solid var(--naranja)}}
+.tarjeta[hidden]{{display:none!important}}.tarjeta{{background:#fff;border-radius:var(--radio);box-shadow:0 6px 18px rgba(0,0,0,.07);padding:18px;display:flex;flex-direction:column;border-top:5px solid var(--naranja)}}
 .tarjeta:nth-child(3n+2){{border-top-color:var(--teal)}}.tarjeta:nth-child(3n){{border-top-color:var(--navy)}}
 .t-cab{{display:flex;align-items:center;gap:8px;flex-wrap:wrap}}.t-emoji{{font-size:1.8rem}}
 .chip{{background:var(--navy);color:#fff;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700}}.chip.suave{{background:#EEF2F7;color:var(--navy)}}

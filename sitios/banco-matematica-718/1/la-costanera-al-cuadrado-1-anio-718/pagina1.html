@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencias, cuadrados y cubos · La costanera al cuadrado</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre potenciación, radicación y cálculos combinados. Los estudiantes leen explicaciones, usan simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: potenciación, radicación y cálculos combinados con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Potencias</a><a href="pagina2.html" class="">2 · Raíces</a><a href="pagina3.html" class="">3 · Cálculos combinados</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">La costanera al cuadrado</span><h1>Potencias, cuadrados y cubos</h1><p class="bajada">Una potencia es una multiplicación de factores iguales. ¡Armá cuadrados y cubos!</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#0E7C7B' opacity='.18'/><circle cx='200' cy='150' r='86' fill='#fff'/><text x='200' y='182' text-anchor='middle' font-size='96'>🧊</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.cc-figs{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:520px}.cc-figs svg{width:100%;height:auto;background:#fff;border:2px solid var(--borde);border-radius:14px}
+.ds-par{display:inline-flex;gap:10px;align-items:center}.ds-zona{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:18px;align-items:center}.ds-zona svg{width:100%;height:auto;display:block}.ds-ver{display:inline-flex;gap:8px;align-items:center;min-height:44px;font-weight:700;cursor:pointer}.ds-ver input{width:22px;height:22px}
+@media (max-width:640px){.ds-zona{grid-template-columns:1fr}.ds-zona>div:first-child{max-width:260px;margin:auto;width:100%}}
+.cc-figs p{text-align:center;margin:4px 0 0;font-weight:700;color:var(--navy)}</style>
+<section class="bloque">
+  <h2>📖 Lo que necesitamos conocer</h2>
+  <div class="grid2">
+    <div><p>Una <b>potencia</b> es una multiplicación de factores iguales: <b>aⁿ = a · a · … · a</b> (n veces).</p>
+      <ul><li>2² se lee "dos <b>al cuadrado</b>".</li><li>2³ se lee "dos <b>al cubo</b>".</li><li>2⁴ se lee "dos a la cuarta", y así.</li></ul></div>
+    <div class="clave"><strong>Casos especiales</strong><br>a¹ = a (por ejemplo, 9¹ = 9).<br>a⁰ = 1 si a no es 0 (por ejemplo, 5⁰ = 1).<br>1ⁿ = 1 y 0ⁿ = 0 (si n no es 0).<br><br>⚠️ <b>2³ no es 2 · 3</b>: 2³ = 2 · 2 · 2 = 8.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧱 Constructor de cuadrados y cubos</h2>
+  <p>Mové el deslizador: un cuadrado de n baldosas por lado tiene <b>n²</b> baldosas; un cubo de n cubitos por arista tiene <b>n³</b> cubitos.</p>
+  <div class="control"><label for="cc-n">n =</label><input type="range" id="cc-n" min="1" max="10" value="3"><b id="cc-n-v">3</b></div>
+  <div class="cc-figs"><div><div id="cc-cuad"></div><p>Cuadrado</p></div><div><div id="cc-cubo"></div><p>Cubo</p></div></div>
+  <p class="resultado" id="cc-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🧮 Calculadora de potencias</h2>
+  <div class="control"><label for="cp-b">Base</label><input type="number" id="cp-b" min="0" value="3"><label for="cp-e">Exponente</label><input type="number" id="cp-e" min="0" value="4"><button class="btn" id="cp-calc">Calcular</button></div>
+  <p class="resultado" id="cp-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🧩 Explorador de propiedades</h2>
+  <p>Elegí una propiedad y probá con distintos números. Mirá qué pasa con los exponentes.</p>
+  <div class="control"><label for="pp-tipo">Propiedad:</label>
+    <select id="pp-tipo"><option value="prod">Producto de igual base</option><option value="coc">Cociente de igual base</option><option value="pp">Potencia de potencia</option></select></div>
+  <div class="control"><label for="pp-a">Base</label><input type="number" id="pp-a" min="2" max="10" value="2"><label for="pp-m">1° exponente</label><input type="number" id="pp-m" min="1" max="6" value="3"><label for="pp-n">2° exponente</label><input type="number" id="pp-n" min="1" max="6" value="2"><button class="btn" id="pp-ver">Ver</button></div>
+  <p class="resultado" id="pp-res" aria-live="polite" style="font-size:1.1rem"></p>
+  <div class="clave coral"><strong>¡Cuidado! La potencia NO se distribuye en sumas ni restas.</strong><br>(3 + 2)² = 5² = 25, pero 3² + 2² = 9 + 4 = 13. Primero se resuelve el paréntesis.<br>Sí se distribuye en multiplicaciones y divisiones: (2 · 5)² = 2² · 5² = 100.</div>
+</section>
+
+<section class="bloque">
+  <h2>🟧 ¿Por qué no se reparte? El cuadrado cortado</h2>
+  <p>Armamos un patio cuadrado de <b>(a + b)</b> baldosas por lado. ¿Alcanza con un cuadrado de lado a y otro de lado b para cubrirlo? Mové los deslizadores y mirá.</p>
+  <div class="control"><span class="ds-par"><label for="ds-a">a =</label><input type="range" id="ds-a" min="1" max="6" value="3"><b id="ds-a-v">3</b></span>
+    <span class="ds-par"><label for="ds-b">b =</label><input type="range" id="ds-b" min="1" max="6" value="2"><b id="ds-b-v">2</b></span></div>
+  <div class="ds-zona"><div id="ds-fig"></div><div>
+    <p class="resultado" id="ds-tot" style="font-size:1.1rem"></p><p class="resultado" id="ds-sep" style="font-size:1.1rem"></p>
+    <p id="ds-falta" aria-live="polite"></p>
+    <label class="ds-ver"><input type="checkbox" id="ds-ver"> Mostrar las baldosas que faltan</label></div></div>
+  <div class="clave teal"><strong>Para pensar:</strong> ¿encontrás dos números naturales distintos de 0 con los que no falte ninguna baldosa? ¿Por qué?</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+<script src="js/raices.js"></script>
+</body>
+</html>

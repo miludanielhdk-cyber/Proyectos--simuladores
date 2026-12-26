@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raíces cuadradas y cúbicas · La costanera al cuadrado</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre potenciación, radicación y cálculos combinados. Los estudiantes leen explicaciones, usan simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: potenciación, radicación y cálculos combinados con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Potencias</a><a href="pagina2.html" class="activo">2 · Raíces</a><a href="pagina3.html" class="">3 · Cálculos combinados</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">La costanera al cuadrado</span><h1>Raíces cuadradas y cúbicas</h1><p class="bajada">El camino de vuelta: si sabés cuántas baldosas hay, ¿cuántas hay por lado?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#2E9E5B' opacity='.18'/><circle cx='200' cy='150' r='86' fill='#fff'/><text x='200' y='182' text-anchor='middle' font-size='96'>🌱</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#br-pasos li{animation:entra .35s both}
+.tj-carta{display:grid;width:min(320px,100%);height:150px;border:none;background:none;cursor:pointer;perspective:800px;padding:0;font:inherit}
+.tj-cara{grid-area:1/1;display:grid;place-items:center;border-radius:18px;font:800 2.2rem "Baloo 2",sans-serif;backface-visibility:hidden;transition:transform .5s;box-shadow:var(--sombra)}
+.tj-frente{background:var(--navy);color:#fff}.tj-dorso{background:var(--naranja);color:var(--navy);transform:rotateY(180deg)}
+.tj-carta.vuelta .tj-frente{transform:rotateY(180deg)}.tj-carta.vuelta .tj-dorso{transform:rotateY(360deg)}
+@media (prefers-reduced-motion:reduce){.tj-cara{transition:none}}
+</style>
+<section class="bloque">
+  <h2>📖 Lo que necesitamos conocer</h2>
+  <div class="grid2">
+    <div><p>La <b>radicación</b> es la operación inversa de la potenciación.</p>
+      <p class="resultado"><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>49</mtext></mrow></msqrt></math> = 7 porque 7² = 49</p><p class="resultado"><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>27</mtext></mrow><mn>3</mn></mroot></math> = 3 porque 3³ = 27</p>
+      <p>En <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>27</mtext></mrow><mn>3</mn></mroot></math>: el 3 chiquito es el <b>índice</b>, 27 es el <b>radicando</b> y 3 es la <b>raíz</b>. En la raíz cuadrada el índice 2 no se escribe.</p></div>
+    <div class="clave teal"><strong>Propiedad distributiva</strong><br>Se puede distribuir en multiplicaciones y divisiones:<br><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>4 · 25</mtext></mrow></msqrt></math> = <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>4</mtext></mrow></msqrt></math> · <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>25</mtext></mrow></msqrt></math> = 2 · 5 = 10.<br><br>⚠️ <b>No</b> se distribuye en sumas ni restas:<br><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>9 + 16</mtext></mrow></msqrt></math> = <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>25</mtext></mrow></msqrt></math> = 5, y no 3 + 4.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🟧 ¿Cuántas baldosas por lado?</h2>
+  <p>Escribí la cantidad total de baldosas (o de cubitos). El zorro prueba números hasta encontrar la raíz.</p>
+  <div class="control"><label for="br-n">Cantidad</label><input type="number" id="br-n" min="0" value="144" style="width:110px">
+    <label for="br-ind">Tipo:</label><select id="br-ind"><option value="2">Cuadrado (raíz cuadrada)</option><option value="3">Cubo (raíz cúbica)</option></select>
+    <button class="btn" id="br-buscar">Buscar la raíz</button></div>
+  <ol class="pasos" id="br-pasos"></ol>
+  <p class="resultado" id="br-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🃏 Tarjetas de repaso</h2>
+  <p>Pensá la respuesta, tocá la tarjeta para darla vuelta y decí la verdad: ¿lo sabías? Las que no sabías vuelven al final del mazo.</p>
+  <div id="tj-zona" aria-live="polite"></div>
+  <button class="btn sec" id="tj-nuevo" style="margin-top:10px">🔀 Mazo nuevo</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+<script src="js/raices.js"></script>
+</body>
+</html>

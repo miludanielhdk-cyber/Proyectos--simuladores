@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cálculos combinados y detective de errores · La costanera al cuadrado</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre potenciación, radicación y cálculos combinados. Los estudiantes leen explicaciones, usan simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: potenciación, radicación y cálculos combinados con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Potencias</a><a href="pagina2.html" class="">2 · Raíces</a><a href="pagina3.html" class="activo">3 · Cálculos combinados</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">La costanera al cuadrado</span><h1>Cálculos combinados y detective de errores</h1><p class="bajada">Separá en términos, mirá cada paso y cazá los errores escondidos.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#EF6F6C' opacity='.18'/><circle cx='200' cy='150' r='86' fill='#fff'/><text x='200' y='182' text-anchor='middle' font-size='96'>🔎</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.termino{padding:2px 6px;border-radius:8px;border-bottom:4px solid;white-space:nowrap}
+.termino.t0{background:#FFF4DC;border-color:var(--naranja)}.termino.t1{background:#E7F5F4;border-color:var(--teal)}
+.termino.t2{background:#FDECEC;border-color:var(--coral)}.termino.t3{background:#EFEAFB;border-color:var(--violeta)}
+.sp-exp{font-size:1.35rem;font-weight:800;color:var(--navy);margin-top:6px;line-height:2.1}
+#sp-exp{font:inherit;font-weight:800;font-size:1.15rem;padding:8px 10px;border:2px solid var(--borde);border-radius:10px;width:min(420px,100%)}
+.sp-vista{border:2px dashed var(--borde);border-radius:12px;padding:8px 12px;margin:8px 0;background:#fff}.sp-vista small{color:var(--gris)}#sp-vista{font-size:1.4rem;font-weight:800;color:var(--navy);min-height:2.1rem;overflow-x:auto}
+#sp-ej .btn{font-weight:700;padding:8px 14px}
+.teclas .btn{padding:6px 12px;min-width:44px}
+.dt-pasos{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.dt-ini{font-size:1.3rem;font-weight:800;color:var(--navy)}
+.dt-paso{font:inherit;font-size:1.25rem;font-weight:800;text-align:left;padding:8px 14px;border:3px solid var(--borde);border-radius:12px;background:#fff;color:var(--navy);cursor:pointer}
+.dt-paso span{color:var(--gris)}.dt-paso:hover{border-color:var(--naranja)}
+.dt-paso.mal{border-color:var(--coral);background:#FDECEC;text-decoration:line-through wavy var(--coral)}
+.dt-paso.bien{border-color:var(--verde);background:#EAF7EF;cursor:default}
+.btn:disabled{opacity:.45;cursor:default}
+</style>
+<section class="bloque">
+  <h2>📖 Lo que necesitamos conocer: la jerarquía</h2>
+  <div class="grid2">
+    <ol>
+      <li><b>Separamos en términos</b>: los signos + y − que no están dentro de paréntesis ni de raíces separan términos.</li>
+      <li>Resolvemos lo que está <b>dentro de paréntesis</b> y de las raíces que abarcan operaciones, como <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>10 + 6</mtext></mrow></msqrt></math>.</li>
+      <li>En cada término: <b>potencias y raíces</b>.</li>
+      <li>Después, <b>multiplicaciones y divisiones</b> (de izquierda a derecha).</li>
+      <li>Al final, <b>sumas y restas</b>.</li>
+    </ol>
+    <div class="clave"><strong>Ejemplo</strong><br><span class="termino t0">3 · 2⁴</span> − <span class="termino t1"><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>27</mtext></mrow><mn>3</mn></mroot></math> · 5</span><br>= 3 · 16 − 3 · 5<br>= 48 − 15<br>= <b>33</b></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>✂️ Separador de términos paso a paso</h2>
+  <p>Escribí un cálculo con números naturales o elegí un ejemplo. Cada término aparece con un color distinto y podés avanzar de a un paso.</p>
+  <p style="margin:0"><b>Ejemplos</b> (tocá uno):</p><div class="control" id="sp-ej" role="group" aria-label="Ejemplos"></div>
+  <div class="control"><label for="sp-exp">Cálculo:</label><input type="text" id="sp-exp" autocomplete="off" spellcheck="false" aria-describedby="sp-ayuda"></div>
+  <div class="sp-vista"><small>Así se escribe tu cálculo:</small><div id="sp-vista"></div></div>
+  <div class="control teclas" aria-label="Teclas de símbolos">
+    <button class="btn sec" data-ins="²" aria-label="al cuadrado">x²</button><button class="btn sec" data-ins="³" aria-label="al cubo">x³</button><button class="btn sec" data-ins="⁴" aria-label="a la cuarta">x⁴</button><button class="btn sec" data-ins="⁵" aria-label="a la quinta">x⁵</button>
+    <button class="btn sec" data-ins="√(" aria-label="raíz cuadrada"><math class="mat"><msqrt><mi>▢</mi></msqrt></math></button><button class="btn sec" data-ins="∛(" aria-label="raíz cúbica"><math class="mat"><mroot><mi>▢</mi><mn>3</mn></mroot></math></button>
+    <button class="btn sec" data-ins=" · " aria-label="por">·</button><button class="btn sec" data-ins=" : " aria-label="dividido">:</button>
+    <button class="btn sec" data-ins=" − " aria-label="menos">−</button><button class="btn sec" data-ins="(">(</button><button class="btn sec" data-ins=")">)</button>
+  </div>
+  <p id="sp-ayuda" style="color:var(--gris);font-size:.9rem;margin:0">Usá las teclas de arriba para los exponentes y las raíces. Desde el teclado también podés usar * o x para multiplicar y / para dividir.</p>
+  <div class="control"><button class="btn" id="sp-ir">Separar y resolver</button><button class="btn navy" id="sp-sig">Siguiente paso ➜</button><button class="btn sec" id="sp-todo">Ver todo</button></div>
+  <ol class="pasos" id="sp-pasos" aria-live="polite"></ol>
+  <p class="resultado" id="sp-fin" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🔎 Juego: Detective de errores</h2>
+  <p>En cada caso hay <b>un solo paso equivocado</b>. Encontralo, leé la explicación y pasá al siguiente. ¡Sumás un punto si lo encontrás al primer intento!</p>
+  <div class="control"><button class="btn sec" data-nivel="1">Nivel 1 · Potencias</button><button class="btn sec" data-nivel="2">Nivel 2 · Raíces</button><button class="btn sec" data-nivel="3">Nivel 3 · Combinados</button></div>
+  <p class="marcador" id="dt-marcador" aria-live="polite"></p>
+  <div id="dt-zona"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+<script src="js/raices.js"></script>
+</body>
+</html>

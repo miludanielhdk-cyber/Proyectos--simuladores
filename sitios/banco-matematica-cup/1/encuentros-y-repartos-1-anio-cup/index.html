@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Múltiplos y divisores · Encuentros y repartos en Comodoro</title>
+<meta name="claude:search" content="Sitio de Matemática para primer año del secundario sobre divisibilidad: múltiplos y divisores, criterios, números primos, factorización, MCM y DCM. El estudiante usa una criba, un contrarreloj, laboratorios de encuentros y de repartos y un diagrama de factores, resuelve actividades con clave de corrección y hace una autoevaluación.">
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): múltiplos, divisores, criterios de divisibilidad, primos, factorización, MCM y DCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">Primos y factorización</a><a href="pagina2.html" class="">MCM: encuentros</a><a href="pagina3.html" class="">DCM: repartos</a><a href="pagina4.html" class="">¿MCM o DCM?</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en Comodoro</span><h1>Múltiplos y divisores</h1><p class="bajada">Qué números "entran justo" en otros, y trucos para saberlo sin hacer la cuenta.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="24" fill="#E8F4FB"/><path d="M0 235 Q90 160 170 200 T400 190 V300 H0Z" fill="#174A86" opacity=".85"/><path d="M0 262 Q120 240 220 255 T400 250 V300 H0Z" fill="#0E7C7B"/><rect x="30" y="70" width="30" height="30" rx="7" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="45" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">2</text><rect x="66" y="70" width="30" height="30" rx="7" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="81" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">4</text><rect x="102" y="70" width="30" height="30" rx="7" fill="#F59E0B" stroke="#174A86" stroke-width="2"/><text x="117" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">6</text><rect x="138" y="70" width="30" height="30" rx="7" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="153" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">8</text><rect x="174" y="70" width="30" height="30" rx="7" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="189" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">10</text><rect x="210" y="70" width="30" height="30" rx="7" fill="#F59E0B" stroke="#174A86" stroke-width="2"/><text x="225" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">12</text><rect x="246" y="70" width="30" height="30" rx="7" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="261" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">14</text><rect x="282" y="70" width="30" height="30" rx="7" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="297" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">16</text><rect x="318" y="70" width="30" height="30" rx="7" fill="#F59E0B" stroke="#174A86" stroke-width="2"/><text x="333" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#174A86">18</text><text x="200" y="150" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#174A86">múltiplos de 2 y de 3</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:var(--cielo);border-radius:999px;padding:4px 12px;font-weight:800;color:var(--navy)}
+.chip.par{background:#FDE7B5}
+.crit td,.crit th{padding:6px 10px;border-bottom:1px solid var(--borde);text-align:left}
+</style>
+<section class="bloque">
+  <h2>🔢 Múltiplos y divisores</h2>
+  <p>En la terminal de Comodoro, un colectivo sale cada 6 minutos desde las 7:00: a las 7:06, 7:12, 7:18… Los minutos 0, 6, 12, 18… son los <b>múltiplos de 6</b>.</p>
+  <div class="grid2">
+    <div class="clave"><strong>¿Cuándo <i>a</i> es múltiplo de <i>b</i>?</strong><br>Cuando la división <i>a</i> : <i>b</i> es <b>exacta</b> (resto 0). En ese caso, también decimos que <i>b</i> es <b>divisor</b> de <i>a</i>.<br>48 : 8 = 6, resto 0 → 48 es múltiplo de 8 y 8 es divisor de 48.</div>
+    <div class="clave teal"><strong>Para recordar</strong><br>Los múltiplos de un número son <b>infinitos</b>. Los divisores son <b>finitos</b>: el 1 y el mismo número siempre están.<br>Los divisores vienen "de a parejas": 24 = 1 · 24 = 2 · 12 = 3 · 8 = 4 · 6.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧲 Buscador de múltiplos y divisores</h2>
+  <p>Escribí un número natural (del 1 al 1 000) y mirá sus divisores en parejas y sus primeros múltiplos.</p>
+  <div class="control"><label for="bd-n">Número:</label><input type="number" id="bd-n" min="1" max="1000" value="24"><button class="btn" id="bd-ver">Buscar</button></div>
+  <div id="bd-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🔎 Criterios de divisibilidad</h2>
+  <div style="overflow-x:auto"><table class="crit" style="width:100%;border-collapse:collapse">
+    <thead><tr style="background:var(--navy);color:#fff"><th>Un número es divisible por…</th><th>si…</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+    <tr><td><b>2</b></td><td>termina en cifra par (0, 2, 4, 6, 8)</td><td>1 236</td></tr>
+    <tr><td><b>3</b></td><td>la suma de sus cifras es múltiplo de 3</td><td>315 → 3 + 1 + 5 = 9</td></tr>
+    <tr><td><b>4</b></td><td>sus dos últimas cifras forman un múltiplo de 4 (o son 00)</td><td>1 236 → 36</td></tr>
+    <tr><td><b>5</b></td><td>termina en 0 o en 5</td><td>315</td></tr>
+    <tr><td><b>6</b></td><td>es divisible por 2 y por 3</td><td>438</td></tr>
+    <tr><td><b>9</b></td><td>la suma de sus cifras es múltiplo de 9</td><td>7 290 → 18</td></tr>
+    <tr><td><b>10</b></td><td>termina en 0</td><td>7 290</td></tr>
+    </tbody></table></div>
+</section>
+<section class="bloque">
+  <h2>⏱️ Contrarreloj de criterios</h2>
+  <p>Aparece un número y un divisor. Tocá <b>Sí</b> o <b>No</b> lo más rápido que puedas. Tenés 45 segundos.</p>
+  <div class="control"><button class="btn" id="cc-empezar">▶️ Empezar</button><span class="marcador" id="cc-tiempo">45 s</span><span class="marcador" id="cc-puntos">Aciertos: 0</span></div>
+  <p class="resultado" id="cc-preg" style="font-size:1.5rem"></p>
+  <div class="control"><button class="btn navy" id="cc-si" disabled>✔ Sí</button><button class="btn sec" id="cc-no" disabled>✘ No</button></div>
+  <p id="cc-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+
+
+</body>
+</html>

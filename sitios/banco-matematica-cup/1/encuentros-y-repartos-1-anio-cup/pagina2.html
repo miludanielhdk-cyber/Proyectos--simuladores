@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de encuentros · Encuentros y repartos en Comodoro</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): múltiplos, divisores, criterios de divisibilidad, primos, factorización, MCM y DCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Primos y factorización</a><a href="pagina2.html" class="activo">MCM: encuentros</a><a href="pagina3.html" class="">DCM: repartos</a><a href="pagina4.html" class="">¿MCM o DCM?</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en Comodoro</span><h1>Laboratorio de encuentros</h1><p class="bajada">¿Cuándo vuelven a coincidir dos cosas que se repiten? El mínimo común múltiplo.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect x="20" y="40" width="360" height="220" rx="24" fill="#fff" stroke="#174A86" stroke-width="3"/><line x1="50" y1="110" x2="350" y2="110" stroke="#F59E0B" stroke-width="6"/><line x1="50" y1="190" x2="350" y2="190" stroke="#0E7C7B" stroke-width="6"/><circle cx="50.0" cy="110" r="9" fill="#F59E0B"/><circle cx="150.0" cy="110" r="9" fill="#F59E0B"/><circle cx="250.0" cy="110" r="9" fill="#F59E0B"/><circle cx="350.0" cy="110" r="9" fill="#F59E0B"/><circle cx="50.0" cy="190" r="9" fill="#0E7C7B"/><circle cx="200.0" cy="190" r="9" fill="#0E7C7B"/><circle cx="350.0" cy="190" r="9" fill="#0E7C7B"/><line x1="350" y1="80" x2="350" y2="225" stroke="#174A86" stroke-width="3" stroke-dasharray="6 5"/><text x="350" y="250" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="22" fill="#174A86">36</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.pista-col{position:relative;height:150px;background:linear-gradient(#E8F4FB,#fff);border-radius:14px;margin:12px 0;overflow:hidden}
+.carril{position:absolute;left:12px;right:12px;height:3px;background:#CBD5E1}
+.bus{position:absolute;font-size:1.6rem;transition:left .25s linear}
+.marca{position:absolute;width:10px;height:10px;border-radius:50%;transform:translate(-5px,-4px)}
+</style>
+<section class="bloque">
+  <h2>🚌 Mínimo común múltiplo</h2>
+  <p>La línea A sale de la terminal cada 12 minutos y la línea B, cada 18. Salieron juntas a las 7:00. ¿Cuándo vuelven a salir juntas?</p>
+  <div class="grid2">
+    <div><p><b>Por listas</b></p><p>Múltiplos de 12: 0, 12, 24, <b>36</b>, 48, 60, 72…<br>Múltiplos de 18: 0, 18, <b>36</b>, 54, 72…<br>El menor múltiplo común (distinto de 0) es <b>36</b>.</p></div>
+    <div class="clave"><strong>Por factorización</strong><br>12 = 2² · 3 &nbsp;&nbsp; 18 = 2 · 3²<br>MCM = factores <b>comunes y no comunes</b> con su <b>mayor</b> exponente = 2² · 3² = <b>36</b><br>Vuelven a salir juntas a las <b>7:36</b>.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🎬 Laboratorio de encuentros</h2>
+  <p>Elegí cada cuántos minutos sale cada línea y tocá <b>Arrancar</b>. El reloj avanza minuto a minuto y marca cada salida. ¡Mirá en qué minuto coinciden!</p>
+  <div class="control">
+    <label for="le-a">Línea A cada</label><input type="number" id="le-a" min="2" max="30" value="12"><span>min</span>
+    <label for="le-b">Línea B cada</label><input type="number" id="le-b" min="2" max="30" value="18"><span>min</span>
+    <button class="btn" id="le-ir">▶️ Arrancar</button><button class="btn sec" id="le-paso">Paso a paso</button>
+  </div>
+  <div class="pista-col" id="le-pista" aria-hidden="true"></div>
+  <p class="resultado" id="le-reloj" aria-live="polite"></p>
+  <div id="le-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🧮 Calculadora de MCM con factorización</h2>
+  <div class="control"><label for="cm-n">Números (separados por coma):</label><input type="text" id="cm-n" value="6, 10, 15" style="font:700 1rem Nunito,sans-serif;padding:8px 10px;border-radius:10px;border:2px solid #CBD5E1"><button class="btn" id="cm-ir">Calcular</button></div>
+  <div id="cm-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

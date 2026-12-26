@@ -14,6 +14,18 @@
    "revisada": "25/12/2026"
   },
   {
+   "curso_id": "CUP-1",
+   "anio": "1",
+   "nn": "02",
+   "titulo": "Encuentros y repartos en Comodoro",
+   "tema": "Divisibilidad: múltiplos, divisores, MCM y DCM",
+   "unidad": "Números naturales · Divisibilidad",
+   "descripcion": "Múltiplos y divisores, criterios de divisibilidad, primos, factorización, MCM y DCM con colectivos, baldosas y repartos. Criba, contrarreloj, laboratorios y diagrama de factores.",
+   "carpeta": "encuentros-y-repartos-1-anio-cup",
+   "emoji": "🚌",
+   "revisada": "26/12/2026"
+  },
+  {
    "curso_id": "CUP-2",
    "anio": "2",
    "nn": "01",

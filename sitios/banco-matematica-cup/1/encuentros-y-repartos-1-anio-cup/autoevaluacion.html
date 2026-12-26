@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Encuentros y repartos en Comodoro</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): múltiplos, divisores, criterios de divisibilidad, primos, factorización, MCM y DCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Primos y factorización</a><a href="pagina2.html" class="">MCM: encuentros</a><a href="pagina3.html" class="">DCM: repartos</a><a href="pagina4.html" class="">¿MCM o DCM?</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en Comodoro</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "¿Cuál de estos números es múltiplo de 9?", "ops": ["81", "39", "93", "19"], "pista": "Sumá las cifras: tiene que dar un múltiplo de 9."}, {"q": "¿Cuántos divisores tiene el 12?", "ops": ["6", "4", "5", "12"], "pista": "Buscá parejas que multiplicadas den 12: 1 · 12, 2 · 6, 3 · 4."}, {"q": "¿Cuál de estos números es primo?", "ops": ["29", "27", "21", "39"], "pista": "Probá dividir por 2, 3 y 5."}, {"q": "¿Por cuál de estos números es divisible 4 512?", "ops": ["4", "5", "9", "10"], "pista": "Mirá las dos últimas cifras: 12."}, {"q": "¿Cuál es la factorización de 40?", "ops": ["2³ · 5", "4 · 10", "2 · 20", "2² · 5"], "pista": "Todos los factores tienen que ser primos, y el producto tiene que dar 40."}, {"q": "MCM (4; 6) =", "ops": ["12", "24", "2", "10"], "pista": "Es el menor número (distinto de 0) que aparece en las dos listas de múltiplos."}, {"q": "DCM (18; 24) =", "ops": ["6", "3", "72", "2"], "pista": "Es el mayor número que divide a los dos."}, {"q": "Dos alarmas suenan cada 5 y cada 8 minutos. Sonaron juntas. ¿Cuándo vuelven a sonar juntas?", "ops": ["A los 40 minutos", "A los 13 minutos", "A los 3 minutos", "Al minuto"], "pista": "Es un problema de encuentro: MCM."}, {"q": "¿Cuál es el único número primo par?", "ops": ["2", "4", "0", "No hay ninguno"], "pista": "Tiene exactamente dos divisores: 1 y él mismo."}, {"q": "Se reparten 30 manzanas y 45 naranjas en cajas iguales, la mayor cantidad posible, sin que sobre nada. ¿Cuántas cajas?", "ops": ["15", "5", "90", "3"], "pista": "Es un problema de reparto: DCM (30; 45)."}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primos y factorización · Encuentros y repartos en Comodoro</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): múltiplos, divisores, criterios de divisibilidad, primos, factorización, MCM y DCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">Primos y factorización</a><a href="pagina2.html" class="">MCM: encuentros</a><a href="pagina3.html" class="">DCM: repartos</a><a href="pagina4.html" class="">¿MCM o DCM?</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en Comodoro</span><h1>Primos y factorización</h1><p class="bajada">Los números primos son los ladrillos de todos los naturales.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="125" fill="#F59E0B" opacity=".15"/><rect x="80" y="60" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="101" y="88" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">1</text><rect x="130" y="60" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="151" y="88" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">2</text><rect x="180" y="60" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="201" y="88" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">3</text><rect x="230" y="60" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="251" y="88" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">4</text><rect x="280" y="60" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="301" y="88" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">5</text><rect x="80" y="110" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="101" y="138" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">6</text><rect x="130" y="110" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="151" y="138" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">7</text><rect x="180" y="110" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="201" y="138" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">8</text><rect x="230" y="110" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="251" y="138" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">9</text><rect x="280" y="110" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="301" y="138" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">10</text><rect x="80" y="160" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="101" y="188" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">11</text><rect x="130" y="160" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="151" y="188" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">12</text><rect x="180" y="160" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="201" y="188" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">13</text><rect x="230" y="160" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="251" y="188" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">14</text><rect x="280" y="160" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="301" y="188" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">15</text><rect x="80" y="210" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="101" y="238" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">16</text><rect x="130" y="210" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="151" y="238" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">17</text><rect x="180" y="210" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="201" y="238" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">18</text><rect x="230" y="210" width="42" height="42" rx="8" fill="#174A86" stroke="#174A86" stroke-width="2"/><text x="251" y="238" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#fff">19</text><rect x="280" y="210" width="42" height="42" rx="8" fill="#fff" stroke="#174A86" stroke-width="2"/><text x="301" y="238" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#9CA3AF">20</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.criba{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;max-width:520px;margin:10px 0}
+.criba button{min-width:0;padding:0;aspect-ratio:1;border:2px solid var(--borde);background:#fff;border-radius:8px;font-weight:800;color:var(--navy);cursor:pointer;font-size:.95rem}
+.criba button.tachado{background:#F3F4F6;color:#C0C4CC;text-decoration:line-through}
+.criba button.primo{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media(max-width:560px){.criba{gap:2px}.criba button{font-size:.75rem;border-radius:5px;border-width:1px}}
+.arbol{font:800 1.15rem "Nunito",sans-serif;color:var(--navy)}
+.arbol li{margin:6px 0}
+</style>
+<section class="bloque">
+  <h2>🧱 Primos y compuestos</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Número primo</strong>: tiene exactamente <b>dos</b> divisores, el 1 y él mismo (2, 3, 5, 7, 11…).<br><strong>Número compuesto</strong>: tiene <b>más de dos</b> divisores (4, 6, 8, 9…).<br>El <b>1</b> no es primo ni compuesto.</div>
+    <div class="clave teal"><strong>¿Por qué "ladrillos"?</strong><br>Todo número compuesto se puede escribir como producto de primos, y de una sola manera (sin contar el orden):<br>60 = 2 · 2 · 3 · 5 = 2² · 3 · 5</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🕸️ Criba de Eratóstenes</h2>
+  <p>Hace más de 2 000 años, Eratóstenes encontró los primos así: tocá un número primo y se tachan todos sus múltiplos. Empezá por el 2, después el 3, el 5 y el 7.</p>
+  <div class="criba" id="cr"></div>
+  <p id="cr-fb" aria-live="polite"></p>
+  <div class="control"><button class="btn sec" id="cr-reiniciar">🔄 Empezar de nuevo</button></div>
+</section>
+<section class="bloque">
+  <h2>🌳 Árbol de factorización</h2>
+  <p>Escribí un número (del 2 al 10 000) y tocá <b>Siguiente paso</b> para ver cómo se va "rompiendo" en factores primos.</p>
+  <div class="control"><label for="af-n">Número:</label><input type="number" id="af-n" min="2" max="10000" value="180"><button class="btn" id="af-empezar">Empezar</button><button class="btn navy" id="af-paso">Siguiente paso ➜</button></div>
+  <ol class="pasos" id="af-pasos" aria-live="polite"></ol>
+  <p class="resultado" id="af-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

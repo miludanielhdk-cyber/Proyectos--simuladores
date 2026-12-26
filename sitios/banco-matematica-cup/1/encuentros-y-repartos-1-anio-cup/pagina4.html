@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Encuentro o reparto? · Encuentros y repartos en Comodoro</title>
+<meta name="description" content="Sitio de Matemática de 1° año (CUP): múltiplos, divisores, criterios de divisibilidad, primos, factorización, MCM y DCM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Primos y factorización</a><a href="pagina2.html" class="">MCM: encuentros</a><a href="pagina3.html" class="">DCM: repartos</a><a href="pagina4.html" class="activo">¿MCM o DCM?</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en Comodoro</span><h1>¿Encuentro o reparto?</h1><p class="bajada">Clasificá problemas y resolvelos con la herramienta justa.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><rect width="400" height="300" rx="24" fill="#FFF8EC"/><rect x="40" y="170" width="120" height="60" rx="14" fill="#F59E0B"/><circle cx="70" cy="235" r="12" fill="#174A86"/><circle cx="130" cy="235" r="12" fill="#174A86"/><rect x="55" y="182" width="25" height="20" rx="4" fill="#fff"/><rect x="90" y="182" width="25" height="20" rx="4" fill="#fff"/><rect x="230" y="170" width="120" height="60" rx="14" fill="#0E7C7B"/><circle cx="260" cy="235" r="12" fill="#174A86"/><circle cx="320" cy="235" r="12" fill="#174A86"/><rect x="245" y="182" width="25" height="20" rx="4" fill="#fff"/><rect x="280" y="182" width="25" height="20" rx="4" fill="#fff"/><text x="200" y="110" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="34" fill="#174A86">¿Cuándo coinciden?</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.cajas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.caja{border:3px dashed var(--borde);border-radius:16px;padding:12px;min-height:120px}
+.caja h3{margin:0 0 6px}
+.prob{background:var(--cielo);border-radius:12px;padding:10px 12px;margin:6px 0;font-weight:700}
+.prob.bien{background:#D5EEDD}.prob.mal{background:#FAD4D3}
+@media(max-width:560px){.cajas{grid-template-columns:1fr}}
+</style>
+<section class="bloque">
+  <h2>🧭 ¿MCM o DCM?</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Encuentro → MCM</strong><br>Cosas que se repiten y queremos saber cuándo vuelven a coincidir. El resultado es <b>mayor o igual</b> que los datos.<br><i>"vuelven a coincidir", "la próxima vez juntos", "cada cuánto juntos"</i></div>
+    <div class="clave teal"><strong>Reparto → DCM</strong><br>Repartir en partes iguales, lo más grandes posible, sin que sobre. El resultado es <b>menor o igual</b> que los datos.<br><i>"lo más grande posible", "la mayor cantidad de grupos iguales", "sin que sobre"</i></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🗂️ Clasificador de problemas</h2>
+  <p>Leé el problema y elegí a qué caja va. Si acertás, aparece el resultado. ¡Son 8 problemas!</p>
+  <p class="resultado" id="cl-prob"></p>
+  <div class="control"><button class="btn" id="cl-mcm">🚌 Encuentro (MCM)</button><button class="btn navy" id="cl-dcm">🎁 Reparto (DCM)</button></div>
+  <p id="cl-fb" aria-live="polite"></p>
+  <div class="cajas"><div class="caja"><h3>🚌 MCM</h3><div id="cl-cmcm"></div></div><div class="caja"><h3>🎁 DCM</h3><div id="cl-cdcm"></div></div></div>
+  <button class="btn sec" id="cl-reiniciar">🔄 Empezar de nuevo</button>
+</section>
+<style>
+.dia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0;border:3px solid var(--navy);border-radius:28px;overflow:hidden}
+.dia>div{padding:10px 8px;min-height:150px;text-align:center}
+.dia .da{background:#FFF4DC}.dia .dc{background:#CFE8D8;border-left:2px dashed var(--navy);border-right:2px dashed var(--navy)}.dia .db{background:#E6F4F3}
+.dia h3{margin:0 0 8px;font-size:1rem}
+.dia .fs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.fac{min-width:44px;min-height:44px;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:800 1.1rem Nunito,sans-serif;cursor:pointer}
+.fac.sel{background:var(--naranja);color:#1F2937}
+@media(max-width:560px){.dia h3{font-size:.82rem}.dia>div{padding:10px 4px}}
+.dc .fac{background:var(--navy);color:#fff;cursor:default}
+</style>
+<section class="bloque">
+  <h2>⭕ Diagrama de factores: el MCM y el DCM en un mismo dibujo</h2>
+  <p>Cada número está desarmado en sus factores primos. Buscá los que se repiten: tocá un factor de la izquierda y después <b>el mismo factor</b> de la derecha para llevar la pareja al centro. Cuando no queden más parejas, tocá <b>No hay más comunes</b>.</p>
+  <div class="control">
+    <label for="df-a">Primer número:</label><input type="number" id="df-a" min="2" max="500" value="12">
+    <label for="df-b">Segundo número:</label><input type="number" id="df-b" min="2" max="500" value="18">
+    <button class="btn" id="df-armar">Armar</button><button class="btn sec" id="df-otro">🎲 Otro par</button>
+  </div>
+  <div class="dia"><div class="da"><h3 id="df-ta"></h3><div class="fs" id="df-fa"></div></div><div class="dc"><h3>Comunes</h3><div class="fs" id="df-fc"></div></div><div class="db"><h3 id="df-tb"></h3><div class="fs" id="df-fb"></div></div></div>
+  <button class="btn navy" id="df-listo">No hay más comunes</button>
+  <div id="df-fbk" aria-live="polite"></div>
+  <div id="df-calc" hidden>
+    <p>Ahora calculá mirando el diagrama:</p>
+    <div class="control"><label for="df-dcm">DCM (producto del centro):</label><input type="number" id="df-dcm" min="1"><label for="df-mcm">MCM (producto de todo el diagrama):</label><input type="number" id="df-mcm" min="1"><button class="btn" id="df-ver">Comprobar</button></div>
+    <div id="df-res" aria-live="polite"></div>
+  </div>
+</section>
+
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

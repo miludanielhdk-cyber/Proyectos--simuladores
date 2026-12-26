@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplicar y dividir enteros · Perforando signos</title>
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: multiplicación, división, potencias, raíces y cálculos combinados con números enteros.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Multiplicar y dividir</a><a href="pagina2.html" class="">2 · Potencias y raíces</a><a href="pagina3.html" class="">3 · Cálculos combinados</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Perforando signos</span><h1>Multiplicar y dividir enteros</h1><p class="bajada">¿Por qué negativo por negativo da positivo? Los patrones lo explican.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#0E7C7B' opacity='.16'/><circle cx='200' cy='150' r='92' fill='#fff'/><text x='200' y='150' text-anchor='middle' font-family='Baloo 2,Nunito,sans-serif' font-weight='800' font-size='54' fill='#174A86'>(−)·(−)</text><text x='200' y='200' text-anchor='middle' font-family='Baloo 2,Nunito,sans-serif' font-weight='800' font-size='34' fill='#0E7C7B'>= +</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#pt-tab{border-collapse:collapse;min-width:280px;font-size:1.1rem}
+#pt-tab th{background:var(--navy);color:#fff;padding:6px 12px}#pt-tab td{padding:6px 12px;border-bottom:1px solid var(--borde);text-align:center}
+#pt-tab tr.neg td{background:#E6F6F5}
+input[type=number]{width:96px}
+#cs-in{font:inherit;font-weight:700;padding:8px;border:2px solid var(--borde);border-radius:10px;width:min(100%,320px)}
+</style>
+<section class="bloque">
+  <h2>🔎 ¿Por qué negativo por negativo da positivo?</h2>
+  <p>Elegí un número negativo y completá la tabla fila por fila. Mirá cómo cambia el producto cada vez que el primer factor baja 1.</p>
+  <div class="control"><label for="pt-b">Segundo factor:</label>
+    <select id="pt-b"><option>-2</option><option selected>-3</option><option>-4</option><option>-5</option><option>-6</option><option>-7</option><option>-8</option><option>-9</option></select>
+    <button class="btn" id="pt-sig">Siguiente fila ▶</button><button class="btn sec" id="pt-reini">Empezar de nuevo</button></div>
+  <div style="overflow-x:auto"><table id="pt-tab"><thead><tr><th>Multiplicación</th><th>Producto</th><th>Cambio</th></tr></thead><tbody id="pt-tabla"></tbody></table></div>
+  <div id="pt-msg" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🧮 Muchos factores: contá los negativos</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Regla práctica</strong><br>Si la cantidad de factores negativos es <b>par</b>, el producto es <b>positivo</b>.<br>Si es <b>impar</b>, el producto es <b>negativo</b>.<br><br>(−2) · (−3) · (−5) = −30 → 3 negativos (impar).</div>
+    <div class="clave teal"><strong>Propiedades que ayudan</strong><br>Conmutativa: (−4) · 5 = 5 · (−4).<br>Asociativa: [(−2) · 5] · (−3) = (−2) · [5 · (−3)].<br>Distributiva: (−3) · (5 − 8) = −15 + 24.<br>Factor cero: cualquier número por 0 da 0.</div>
+  </div>
+  <p>Escribí los factores separados por espacios (por ejemplo: <b>−2 −3 5</b>) y el contador te dice el signo antes del resultado.</p>
+  <div class="control"><label for="cs-in">Factores:</label><input type="text" id="cs-in" value="-2 -3 -5" inputmode="numeric" autocomplete="off"><button class="btn" id="cs-calc">Contar y multiplicar</button></div>
+  <div id="cs-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>➗ Dividir enteros</h2>
+  <p>La división es la operación inversa de la multiplicación: 72 : (−9) = −8 porque (−8) · (−9) = 72. Por eso vale la misma regla de los signos. Pero ojo: <b>no todas las divisiones dan un número entero</b>. 40 : (−6) no es exacta en ℤ, porque ningún entero multiplicado por −6 da 40. Y nunca se divide por cero.</p>
+  <div class="control"><label for="dv-a">Dividendo:</label><input type="number" id="dv-a" value="-540"><label for="dv-b">Divisor:</label><input type="number" id="dv-b" value="45"><button class="btn" id="dv-calc">Dividir</button></div>
+  <div id="dv-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

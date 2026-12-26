@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El pozo que cambió Comodoro · Perforando signos</title>
+<meta name="claude:search" content="Sitio de Matemática de segundo año del CUP: Perforando signos. Multiplicación, división, potencias, raíces y cálculos combinados con números enteros, con simuladores, resolvedor paso a paso, juegos, actividades con respuestas y autoevaluación.">
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: multiplicación, división, potencias, raíces y cálculos combinados con números enteros.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Multiplicar y dividir</a><a href="pagina2.html" class="">2 · Potencias y raíces</a><a href="pagina3.html" class="">3 · Cálculos combinados</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Perforando signos</span><h1>El pozo que cambió Comodoro</h1><p class="bajada">En 1907 buscaban agua y encontraron petróleo a unos 540 m de profundidad. Con una perforadora vamos a descubrir cómo se multiplican los enteros.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='0' y='0' width='400' height='110' fill='#E8F4FB'/><rect x='0' y='110' width='400' height='190' fill='#F3E3C3'/><rect x='0' y='170' width='400' height='60' fill='#E9D3A6'/><rect x='0' y='230' width='400' height='70' fill='#DDBF86'/><polygon points='170,110 200,30 230,110' fill='none' stroke='#174A86' stroke-width='6'/><line x1='182' y1='80' x2='218' y2='80' stroke='#174A86' stroke-width='5'/><line x1='200' y1='110' x2='200' y2='250' stroke='#174A86' stroke-width='6' stroke-dasharray='10 6'/><polygon points='190,250 210,250 200,270' fill='#F59E0B'/><circle cx='200' cy='278' r='10' fill='#1F2937'/><g font-family='Nunito,sans-serif' font-weight='800' font-size='18' fill='#0E7C7B'><text x='245' y='117'>0 m</text><text x='245' y='177'>−180 m</text><text x='245' y='237'>−360 m</text><text x='245' y='296'>−540 m</text></g><g stroke='#0E7C7B' stroke-width='3'><line x1='225' y1='110' x2='240' y2='110'/><line x1='225' y1='170' x2='240' y2='170'/><line x1='225' y1='230' x2='240' y2='230'/><line x1='225' y1='290' x2='240' y2='290'/></g><circle cx='70' cy='55' r='26' fill='#F59E0B'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.pf-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:start}
+@media (max-width:760px){.pf-grid{grid-template-columns:1fr}}
+#pf-svg svg{width:100%;max-width:320px;display:block;margin:0 auto}
+.reglas{width:100%;border-collapse:collapse;font-size:1.1rem;text-align:center}
+.reglas th{background:var(--navy);color:#fff;padding:8px}.reglas td{padding:8px;border-bottom:1px solid var(--borde);font-weight:700}
+input[type=number]{width:90px}
+</style>
+<section class="bloque">
+  <h2>🛢️ Buscaban agua… y encontraron petróleo</h2>
+  <p>En diciembre de 1907, en Comodoro Rivadavia, una cuadrilla perforaba la tierra buscando agua. Cerca de los <b>540 metros de profundidad</b> apareció un líquido oscuro y aceitoso: ¡petróleo! Desde entonces, el 13 de diciembre es el Día Nacional del Petróleo.</p>
+  <p>Con números enteros podemos describir una perforación: <b>bajar es negativo</b> y <b>subir es positivo</b>. Y el tiempo también puede tener signo: <b>el futuro es positivo</b> y <b>el pasado es negativo</b>. ¿Qué pasa cuando multiplicamos una velocidad negativa por un tiempo negativo?</p>
+  <div class="clave">El Albatros del CUP pregunta: si la mecha baja 12 m por hora, ¿dónde estaba <b>hace 2 horas</b>? Pensalo antes de usar el simulador.</div>
+</section>
+<section class="bloque">
+  <h2>⚙️ Simulador: la perforadora</h2>
+  <p>Elegí la velocidad (negativa si baja, positiva si sube) y el tiempo (negativo si es en el pasado). El simulador multiplica y muestra dónde estaba o estará la mecha respecto de la posición actual (0).</p>
+  <div class="pf-grid">
+    <div>
+      <div class="control"><label for="pf-v">Velocidad (m por hora):</label><input type="number" id="pf-v" value="-12" min="-50" max="50"></div>
+      <div class="control"><label for="pf-t">Tiempo (horas):</label><input type="number" id="pf-t" value="-2" min="-12" max="12"><button class="btn" id="pf-calc">Calcular</button></div>
+      <div id="pf-res" aria-live="polite"></div>
+    </div>
+    <div id="pf-svg" aria-hidden="false"></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>📋 La regla de los signos</h2>
+  <p>Lo que muestra la perforadora vale para cualquier multiplicación o división de dos enteros:</p>
+  <div class="grid2">
+    <table class="reglas"><thead><tr><th>Signos</th><th>Resultado</th><th>Ejemplo</th></tr></thead><tbody>
+      <tr><td>+ por +</td><td>+</td><td>3 · 4 = 12</td></tr>
+      <tr><td>+ por −</td><td>−</td><td>3 · (−4) = −12</td></tr>
+      <tr><td>− por +</td><td>−</td><td>(−3) · 4 = −12</td></tr>
+      <tr><td>− por −</td><td>+</td><td>(−3) · (−4) = 12</td></tr>
+    </tbody></table>
+    <div class="clave teal"><strong>En palabras</strong><br>Signos <b>iguales</b>: resultado <b>positivo</b>.<br>Signos <b>distintos</b>: resultado <b>negativo</b>.<br><br>En la división pasa lo mismo: (−20) : (−4) = 5 y 20 : (−4) = −5.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🗺️ ¿Qué hay en este sitio?</h2>
+  <div class="grid3">
+    <a class="tarjeta" href="pagina1.html" style="--c:var(--teal)"><span class="emoji">✖️</span><h3>Multiplicar y dividir</h3><p>Patrones que explican la regla, varios factores y divisiones exactas.</p></a>
+    <a class="tarjeta" href="pagina2.html" style="--c:var(--naranja)"><span class="emoji">🔋</span><h3>Potencias y raíces</h3><p>Base negativa, exponente par o impar, y raíces que no existen en ℤ.</p></a>
+    <a class="tarjeta" href="pagina3.html" style="--c:var(--violeta)"><span class="emoji">🏭</span><h3>Cálculos combinados</h3><p>Resolvedor paso a paso y la Fábrica de cálculos con niveles.</p></a>
+  </div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+
+</body>
+</html>

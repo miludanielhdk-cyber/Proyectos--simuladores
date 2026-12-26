@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cálculos combinados · Perforando signos</title>
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: multiplicación, división, potencias, raíces y cálculos combinados con números enteros.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Multiplicar y dividir</a><a href="pagina2.html" class="">2 · Potencias y raíces</a><a href="pagina3.html" class="activo">3 · Cálculos combinados</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Perforando signos</span><h1>Cálculos combinados</h1><p class="bajada">Resolvedor paso a paso y Fábrica de cálculos: separá en términos y llegá al objetivo.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#7C5CC4' opacity='.16'/><circle cx='200' cy='150' r='92' fill='#fff'/><text x='200' y='150' text-anchor='middle' font-family='Baloo 2,Nunito,sans-serif' font-weight='800' font-size='54' fill='#174A86'>a · b + c</text><text x='200' y='200' text-anchor='middle' font-family='Baloo 2,Nunito,sans-serif' font-weight='800' font-size='34' fill='#7C5CC4'>términos</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#rs-in,#fb-in{font:inherit;font-size:1.15rem;font-weight:700;padding:10px;border:2px solid var(--borde);border-radius:12px;width:100%;max-width:520px}
+.teclas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.teclas button{font:inherit;font-weight:800;min-width:44px;padding:6px 10px;border-radius:10px;border:2px solid var(--borde);background:#fff;cursor:pointer;color:var(--navy)}
+.teclas button:hover,.teclas button:focus-visible{border-color:var(--naranja)}
+.ejemplos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ejemplos button{font:inherit;font-size:.92rem;padding:6px 10px;border-radius:999px;border:1px solid var(--teal);background:#E6F6F5;color:var(--teal);cursor:pointer;font-weight:700}
+.term{padding:2px 6px;border-radius:8px}
+.t0{background:#FDE7C2}.t1{background:#CDEDEA}.t2{background:#E6DDF6}.t3{background:#FBD9D8}
+.pasos li{font-size:1.15rem;font-weight:700;overflow-wrap:anywhere}
+.leyenda{font-size:.95rem;color:var(--gris)}
+.chip{display:inline-block;background:var(--navy);color:#fff;font-weight:800;font-size:1.3rem;border-radius:12px;padding:6px 14px;margin:4px}
+.objetivo{font-size:2.2rem;font-weight:800;color:var(--naranja);font-family:"Baloo 2",sans-serif}
+.vista-ec{min-height:2.4em;margin:8px 0;padding:8px 14px;border-left:5px solid var(--teal);background:#E7F5F4;border-radius:10px;font-size:1.25rem;font-weight:700;color:var(--navy);max-width:520px;overflow-x:auto}
+.pasos-lista{padding-left:1.2em}
+</style>
+<section class="bloque">
+  <h2>🧩 Separar en términos</h2>
+  <p>En un cálculo combinado, los signos <b>+</b> y <b>−</b> que no están dentro de un paréntesis separan <b>términos</b>. Cada término se resuelve por separado y al final se suman o restan los resultados.</p>
+  <div class="clave"><strong>Orden para resolver</strong>
+    <ol class="pasos-lista"><li>Separá en términos.</li><li>Resolvé lo que está entre paréntesis y corchetes (adentro también se separa en términos).</li><li>Resolvé potencias y raíces.</li><li>Resolvé multiplicaciones y divisiones de cada término, de izquierda a derecha.</li><li>Sumá y restá.</li></ol></div>
+  <p>Ejemplo: 12 − 4 · (−2) = 12 + 8 = 20. Si restáramos primero (12 − 4 = 8) llegaríamos a −16, ¡que está mal!</p>
+</section>
+<section class="bloque">
+  <h2>🪜 Resolvedor paso a paso</h2>
+  <p>Escribí un cálculo combinado con números enteros y mirá cómo se resuelve. Usá · para multiplicar, : para dividir, y los botones de abajo para las potencias y las raíces. Debajo del casillero vas a ver tu cálculo escrito como en la carpeta. Los negativos que son factores van entre paréntesis: 3 · (−4).</p>
+  <label for="rs-in">Cálculo:</label><br>
+  <input type="text" id="rs-in" value="(−2)³ + √49 − 3 · (−1)" autocomplete="off" spellcheck="false">
+  <div class="vista-ec" id="rs-vista" aria-label="Vista del cálculo"></div>
+  <div class="teclas" aria-label="Teclas de símbolos"><button data-ins="−">−</button><button data-ins=" · ">·</button><button data-ins=" : ">:</button><button data-ins="²">x²</button><button data-ins="³">x³</button><button data-ins="⁴">x⁴</button><button data-ins="⁵">x⁵</button><button data-ins="√(" aria-label="raíz cuadrada"><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>□</mtext></mrow></msqrt></math></button><button data-ins="∛(" aria-label="raíz cúbica"><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>□</mtext></mrow><mn>3</mn></mroot></math></button><button data-ins="(">(</button><button data-ins=")">)</button><button data-ins="[">[</button><button data-ins="]">]</button></div>
+  <div class="control"><button class="btn" id="rs-calc">Resolver paso a paso</button></div>
+  <div class="ejemplos"><span>Probá:</span>
+    <button data-ej="3 · (−4) + 20 : (−5)">3 · (−4) + 20 : (−5)</button>
+    <button data-ej="−3² + (−4)² : 8">−3² + (−4)² : 8</button>
+    <button data-ej="2 · [−5 + 3 · (4 − 6)]">2 · [−5 + 3 · (4 − 6)]</button>
+    <button data-ej="∛(−64) · (−5) − (−6)² : 4"><math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>−64</mtext></mrow><mn>3</mn></mroot></math> · (−5) − (−6)² : 4</button>
+    <button data-ej="√(5² − 9) + (−1)⁵ · 6"><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>5² − 9</mtext></mrow></msqrt></math> + (−1)⁵ · 6</button></div>
+  <div id="rs-res" aria-live="polite"></div>
+</section>
+<section class="bloque" id="fabrica">
+  <h2>🏭 Fábrica de cálculos</h2>
+  <p>Usá <b>cada número una sola vez</b> y las operaciones que quieras (+, −, ·, :, paréntesis) para armar un cálculo que dé el <b>número objetivo</b>. Con 3 aciertos subís de nivel. Hay muchas soluciones posibles: ¡inventá la tuya!</p>
+  <div class="control"><label for="fb-nivel-sel">Nivel:</label><select id="fb-nivel-sel"><option value="0">1 · Multiplicar y sumar</option><option value="1">2 · Con división</option><option value="2">3 · Con potencias</option></select></div>
+  <p class="marcador" id="fb-nivel">Nivel 1</p>
+  <p>Números: <span id="fb-nums"></span></p>
+  <p>Objetivo: <span class="objetivo" id="fb-obj"></span></p>
+  <p id="fb-pot" style="display:none" class="leyenda">En este nivel podés usar ² y ³ (los exponentes no cuentan como números).</p>
+  <label for="fb-in">Tu cálculo:</label><br>
+  <input type="text" id="fb-in" autocomplete="off" spellcheck="false" placeholder="Por ejemplo: (−2) · 5 + 4 · (−3)">
+  <div class="vista-ec" id="fb-vista" aria-label="Vista del cálculo"></div>
+  <div class="control"><button class="btn" id="fb-ver">Comprobar</button><button class="btn sec" id="fb-otro">Otros números</button><button class="btn navy" id="fb-ver-sol">Ver una solución</button></div>
+  <div id="fb-fb" aria-live="polite"></div><div id="fb-sol" aria-live="polite"></div>
+  <p id="fb-prog" class="leyenda"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

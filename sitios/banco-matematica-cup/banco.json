@@ -38,6 +38,18 @@
    "revisada": "25/12/2026"
   },
   {
+   "curso_id": "CUP-2",
+   "anio": "2",
+   "nn": "02",
+   "titulo": "Perforando signos",
+   "tema": "Números enteros: multiplicación, división y cálculos combinados",
+   "unidad": "Unidad 1 · Números enteros",
+   "descripcion": "Regla de los signos, división exacta, potencias, raíces y cálculos combinados con el pozo de 1907. Perforadora, comparador \"¿Se puede distribuir?\", resolvedor paso a paso y Fábrica de cálculos con niveles.",
+   "carpeta": "perforando-signos-2-anio-cup",
+   "emoji": "🛢️",
+   "revisada": "26/12/2026"
+  },
+  {
    "curso_id": "CUP-6",
    "anio": "6",
    "nn": "01",

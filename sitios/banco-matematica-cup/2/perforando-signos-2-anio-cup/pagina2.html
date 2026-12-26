@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencias y raíces en ℤ · Perforando signos</title>
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: multiplicación, división, potencias, raíces y cálculos combinados con números enteros.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Multiplicar y dividir</a><a href="pagina2.html" class="activo">2 · Potencias y raíces</a><a href="pagina3.html" class="">3 · Cálculos combinados</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Perforando signos</span><h1>Potencias y raíces en ℤ</h1><p class="bajada">Base negativa, exponente par o impar, y raíces que existen… o no.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#F59E0B' opacity='.16'/><circle cx='200' cy='150' r='92' fill='#fff'/><text x='200' y='150' text-anchor='middle' font-family='Baloo 2,Nunito,sans-serif' font-weight='800' font-size='54' fill='#174A86'>(−2)³</text><text x='200' y='200' text-anchor='middle' font-family='Baloo 2,Nunito,sans-serif' font-weight='800' font-size='34' fill='#C2410C'>= −8</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+input[type=number]{width:90px}
+#sg-enun{font-size:2.6rem;font-weight:800;color:var(--navy);text-align:center;font-family:"Baloo 2",sans-serif;margin:8px 0}
+.sg-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+</style>
+<section class="bloque">
+  <h2>🔋 Potencias con base negativa</h2>
+  <p>Una potencia es una multiplicación de factores iguales: (−2)³ = (−2) · (−2) · (−2) = −8. Como en cualquier producto, el signo depende de cuántos factores negativos hay.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Base negativa</strong><br>Exponente <b>par</b> → resultado <b>positivo</b>: (−2)⁴ = 16.<br>Exponente <b>impar</b> → resultado <b>negativo</b>: (−2)⁵ = −32.</div>
+    <div class="clave teal"><strong>¡Cuidado con los paréntesis!</strong><br>(−3)² = (−3) · (−3) = 9 → la base es −3.<br>−3² = −(3 · 3) = −9 → la base es 3.</div>
+  </div>
+  <div class="control"><label for="po-a">Base:</label><input type="number" id="po-a" value="-2" min="-20" max="20"><label for="po-n">Exponente:</label><input type="number" id="po-n" value="4" min="1" max="10"><button class="btn" id="po-calc">Calcular</button></div>
+  <div id="po-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>📐 Propiedades de la potenciación</h2>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">✖️</span><h3>Producto de igual base</h3><p>Se suman los exponentes: (−2)³ · (−2)² = (−2)⁵ = −32.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">➗</span><h3>Cociente de igual base</h3><p>Se restan los exponentes: (−3)⁷ : (−3)⁵ = (−3)² = 9.</p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">🔁</span><h3>Potencia de potencia</h3><p>Se multiplican los exponentes: [(−1)³]⁴ = (−1)¹² = 1.</p></div>
+  </div>
+  <p>Además, todo número distinto de cero elevado a la 0 da 1: (−5)⁰ = 1. Y la potencia <b>no es distributiva</b> respecto de la suma: (2 − 5)² = 9, pero 2² + (−5)² = 29.</p>
+</section>
+<section class="bloque">
+  <h2>🎯 Juego: ¿positivo o negativo?</h2>
+  <p>Mirá la potencia y decidí el signo del resultado sin calcularla. ¡Buscá una racha de 10!</p>
+  <p id="sg-enun" aria-live="polite"></p>
+  <div class="sg-btns"><button class="btn" id="sg-pos">➕ Positivo</button><button class="btn navy" id="sg-neg">➖ Negativo</button></div>
+  <p id="sg-fb" aria-live="polite" style="text-align:center"></p>
+  <p id="sg-marc" class="marcador" style="text-align:center">Aciertos: 0 de 0 · Racha: 0</p>
+</section>
+<section class="bloque">
+  <h2>🌱 Raíces en los enteros</h2>
+  <p>La radicación es la operación inversa de la potenciación: <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>−8</mtext></mrow><mn>3</mn></mroot></math> = −2 porque (−2)³ = −8. Pero ningún entero elevado al cuadrado da un número negativo: <b><math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>−9</mtext></mrow></msqrt></math> no existe en ℤ</b>. Además, 9 y −9 elevados al cuadrado dan 81; por convención, <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>81</mtext></mrow></msqrt></math> = 9.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Índice impar</strong> (como la raíz cúbica): existe la raíz de positivos y de negativos. <math class="mat" display="inline" displaystyle="true"><mroot><mrow><mtext>−125</mtext></mrow><mn>3</mn></mroot></math> = −5.</div>
+    <div class="clave teal"><strong>Índice par</strong> (como la raíz cuadrada): la raíz de un número negativo no existe en ℤ. <math class="mat" display="inline" displaystyle="true"><msqrt><mrow><mtext>−16</mtext></mrow></msqrt></math> no existe.</div>
+  </div>
+  <div class="control"><label for="ra-k">Raíz:</label><select id="ra-k"><option value="2">cuadrada (índice 2)</option><option value="3" selected>cúbica (índice 3)</option></select><label for="ra-x">Radicando:</label><input type="number" id="ra-x" value="-27"><button class="btn" id="ra-calc">Calcular</button></div>
+  <div id="ra-res" aria-live="polite"></div>
+</section>
+<section class="bloque" id="distribuir">
+  <h2>⚖️ ¿Se puede distribuir?</h2>
+  <p>Elegí una operación y dos números. El simulador calcula de las dos formas (primero lo de adentro, o distribuyendo) y vos comparás los resultados. Antes de tocar el botón, anticipá: ¿van a dar lo mismo?</p>
+  <div class="control"><label for="di-op">Operación:</label>
+    <select id="di-op"><option value="rp">Raíz cuadrada de un producto</option><option value="rs">Raíz cuadrada de una suma</option><option value="pp">Cuadrado de un producto</option><option value="ps">Cuadrado de una suma</option></select></div>
+  <div class="control"><label for="di-a">Primer número:</label><select id="di-a"></select><label for="di-b">Segundo número:</label><select id="di-b"></select><button class="btn" id="di-calc">Comparar</button></div>
+  <div id="di-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

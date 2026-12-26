@@ -86,13 +86,23 @@ def runs(p):
         if not t: continue
         o.append([t,bool(r.bold),bool(r.font.superscript),r])
     return o
-def dicc(k):
+def comp(x): return re.sub(r'[\s\u200b]','',PRE.sub('',x))   # igual que norm, pero conserva los paréntesis
+def variantes(k):
+    """norm -> [(es_respuesta, texto)]: la consigna y su respuesta pueden diferir SOLO en los paréntesis (Detective de errores, "colocá paréntesis")"""
     D={}
     for a in actos(k):
-        for x in [a['cons']]+a['q']+a['a']+a['t']+a['ta']:
-            if re.search(r'[{√]',x):
-                x=PRE.sub('',x); D[norm(x)]=x
+        for resp,L in((False,[a['cons']]+a['q']+a['t']),(True,a['a']+a['ta'])):
+            for x in L:
+                x=PRE.sub('',x); v=D.setdefault(norm(x),[])
+                if norm(x) and all(comp(y)!=comp(x) or z!=resp for z,y in v): v.append((resp,x))
     return D
+def dicc(k): return {n:v for n,v in variantes(k).items() if any(re.search(r'[{√]',x) for _,x in v)}
+def elegir(v,t,z):
+    """v: variantes; t: texto del párrafo; en el cuadernillo y la evaluación nunca se toma la respuesta si existe la consigna"""
+    preg=[x for q,x in v if not q]
+    if z!='doc' and preg: return preg[0]
+    esr=t.startswith('→'); par=lambda x:x.count('(')
+    return min(v,key=lambda y:(abs(par(y[1])-par(t)),y[0]!=esr))[1]
 def plano(p): return ''.join(r.text for r in p.runs)
 def interno(t):
     """t: texto de una corrida en negrita (una fracción o una raíz)"""
@@ -179,11 +189,11 @@ def cadena(x):
     if x[0]=='frac': return cadena(x[1])+'/'+cadena(x[2])
     if x[0]=='rad': return (x[1] or '')+'√'+cadena(x[2])
     return x[1]+cadena(x[2])+'/'+cadena(x[3])
-def convertir(p,D,simples):
+def convertir(p,D,simples,z='doc'):
     t=plano(p)
     if not MAT.search(cruda(t)): return 0
     pre=PRE.match(t); pre=pre[0] if pre else ''; c=norm(PRE.sub('',lim(t)))
-    if c in D: x=pre+D[c]
+    if c in D: x=pre+elegir(D[c],t,z)
     elif c in MANO: x=MANO[c]
     elif simples: x=simple(t)
     else: x,a=de_corridas(p,t.startswith('Actividad')); dudas.append(x) if a else None
@@ -270,6 +280,15 @@ def post(d,grande,chico):
                         if z not in 'ℝℚℤℕ': q.find(qn('w:t')).text=z; q.find(qn('w:t')).set(SP,'preserve')
                         r.addprevious(q)
                 p._p.remove(r)
+    # renglones de build_docx.js (tabulación con relleno de puntos): Google Docs los pierde, así que pasan a borde inferior punteado
+    for p in todos(d):
+        pr=p._p.pPr; tb=pr.find(qn('w:tabs')) if pr is not None else None
+        if tb is None or p.text.strip() or not any(x.get(qn('w:leader'))=='dot' for x in tb): continue
+        b=OxmlElement('w:pBdr')
+        for lado in('w:bottom','w:between'):
+            x=OxmlElement(lado); [x.set(qn('w:'+q),v) for q,v in(('val','dotted'),('sz','6'),('space','0'),('color','94A3B8'))]; b.append(x)
+        tb.addprevious(b); pr.remove(tb)
+        for r in p.runs: p._p.remove(r._r)
     for s in d.sections:
         if any(p.text.strip() for p in s.header.paragraphs) or s.header.tables: continue   # con encabezado, los márgenes quedan como están
         s.top_margin=Pt(36); s.bottom_margin=Pt(45); s.footer_distance=Pt(24)
@@ -288,7 +307,7 @@ def convertir_doc(carpeta,ent,sal,z='doc'):
             for r in list(p.runs): p._p.remove(r._r)
             ruta=carpeta+'/'+s[0]; w,h=Image.open(ruta).size
             p.add_run().add_picture(ruta,width=Cm(min(11,7.5*w/h))); p.alignment=AL.CENTER; f+=1; continue
-        n+=convertir(p,D,simples)
+        n+=convertir(p,D,simples,z)
     if z=='cua':
         for p in d.paragraphs:
             if re.match(r'(Actividad \d|[a-z]\) )',pt(p)): p.paragraph_format.keep_with_next=True; p.paragraph_format.keep_together=True
@@ -299,14 +318,19 @@ def comparar(carpeta,docente,cuad):
         o=set()
         for l in lineas(f):
             l=re.sub(r'^Respuestas: ','',l)
-            for x in [l]+re.split(r'; (?=[A-C]\) )',l): o.add(norm(re.sub(r'^([a-zA-Z]\)|→) ?','',x)))
+            for x in [l]+re.split(r'; (?=[A-C]\) )',l):
+                x=re.sub(r'^([a-zA-Z]\)|→) ?','',x); o.add(norm(x)); o.add('='+comp(x))
         return o
-    d,c=L(docente),L(cuad); n=0; mal=[]
+    d,c=L(docente),L(cuad); n=0; mal=[]; V=variantes(carpeta)
+    exacto=lambda x:len({comp(y) for _,y in V.get(norm(PRE.sub('',x)),[])})>1   # hay otra versión con otros paréntesis: tiene que coincidir también en eso
     for i,a in enumerate(actos(carpeta),1):
         for t in('cons','q','t','a','ta'):
             for x in ([a[t]] if t=='cons' else a[t]):
                 if not norm(x): continue
                 n+=1
+                if exacto(x):
+                    if '='+comp(x) not in d: mal.append(('docente, PARÉNTESIS','actividad',i,t,x))
+                    if t in('cons','q','t') and '='+comp(x) not in c: mal.append(('cuadernillo, PARÉNTESIS (¿quedó la respuesta?)','actividad',i,t,x))
                 if norm(x) not in d: mal.append(('docente','actividad',i,t,x))
                 if t in('cons','q','t') and norm(x) not in c: mal.append(('cuadernillo','actividad',i,t,x))
     print('textos comparados',n,'· diferencias',len(mal)); [print('  ',x) for x in mal]

@@ -392,7 +392,23 @@ window.REG = (() => {
   }
 
   /* --- envío a la planilla de los docentes --- */
-  const sinEtiquetas = h => { const d = document.createElement("div"); d.innerHTML = String(h || "").replace(/<span class="fr"><span>([^<]*)<\/span><span>([^<]*)<\/span><\/span>/g, "($1)/($2)"); d.querySelectorAll("math").forEach(m => m.replaceWith("√(" + m.textContent + ")")); return d.textContent.replace(/\s+/g, " ").trim(); };
+  // Pasa la notación del sitio a texto para la planilla: ³√(8), (1)/(2), 2^3, x_1 (textContent solo perdía índices y exponentes)
+  const aTexto = n => {
+    if (n.nodeType === 3) return n.nodeValue;
+    if (n.nodeType !== 1) return "";
+    const t = n.nodeName.toLowerCase(), k = [...n.children], hijos = x => [...x.childNodes].map(aTexto).join(""), limpio = x => hijos(x).trim();
+    const chico = x => /^[\wáéíóúñ]+$/i.test(x) ? x : `(${x})`, indice = x => /^\d+$/.test(x) ? x.replace(/\d/g, c => "⁰¹²³⁴⁵⁶⁷⁸⁹"[c]) : `[${x}]`;
+    if (t === "msqrt") return `√(${limpio(n)})`;
+    if (t === "mroot" && k.length > 1) return `${indice(aTexto(k[1]).trim())}√(${aTexto(k[0]).trim()})`;
+    if ((t === "mfrac" || n.classList.contains("fr")) && k.length > 1) return `(${aTexto(k[0]).trim()})/(${aTexto(k[1]).trim()})`;
+    if (t === "msup" && k.length > 1) return `${aTexto(k[0]).trim()}^${chico(aTexto(k[1]).trim())}`;
+    if (t === "msub" && k.length > 1) return `${aTexto(k[0]).trim()}_${chico(aTexto(k[1]).trim())}`;
+    if (t === "sup") return `^${chico(limpio(n))}`;
+    if (t === "sub") return `_${chico(limpio(n))}`;
+    if (t === "br") return " ";
+    return hijos(n);
+  };
+  const sinEtiquetas = h => { const d = document.createElement("div"); d.innerHTML = String(h || ""); return aTexto(d).replace(/\s+/g, " ").trim(); };
   function resumen() {
     const r = reg(); let txt = "", acts = 0, actsTot = 0, ex = 0, exTot = 0;
     Object.entries(r.paginas || {}).forEach(([pag, P]) => {

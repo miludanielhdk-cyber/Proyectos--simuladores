@@ -225,6 +225,8 @@ En modo revisión, para un docente ya hecho: `python3 relato.py docente.docx sal
 
 **4. Páginas.** Exportá a PDF y evitá hojas con uno o dos renglones sueltos: sacá un renglón de respuesta o achicá una figura. Las figuras que se comparan (A, B, C) van juntas en una sola imagen.
 
+**5. Arreglos del 26/12/2026 (ya están en el motor, no los repitas a mano).** (a) `docx_desde_sitio.py convertir` ya no pone en el cuadernillo la respuesta cuando difiere de la consigna solo en los paréntesis, y `comparar` lo controla (avisa "PARÉNTESIS"). Por eso pasá siempre `cua`, `doc` o `eva`. (b) `terminar` convierte los renglones punteados de `build_docx.js` en bordes que Google Docs conserva. (c) `comun.js` envía a la planilla los índices, exponentes y fracciones completos: ³√(8), 2^3, (1)/(2).
+
 ---
 
 ## R · MODO REVISIÓN Y MEJORA (cuando el curso ya tiene todas sus secuencias)

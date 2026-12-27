@@ -108,6 +108,18 @@
    "carpeta": "donde-se-cruzan-6-anio-cup",
    "emoji": "✳️",
    "revisada": "25/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "06",
+   "titulo": "Siempre cerca, nunca llega",
+   "tema": "Función racional y función homográfica",
+   "unidad": "Funciones racionales, exponenciales y logarítmicas",
+   "descripcion": "Asíntotas, corrimientos de la hipérbola, homográficas y cocientes de polinomios, con juego \"Imitá la gráfica\", analizadores, costo medio, GeoGebra y lista de cotejo.",
+   "carpeta": "siempre-cerca-nunca-llega-6-anio-cup",
+   "emoji": "📉",
+   "revisada": "27/12/2026"
   }
  ]
 }

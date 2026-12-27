@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siempre cerca, nunca llega · Siempre cerca, nunca llega</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función racional y función homográfica, asíntotas, corrimientos y modelos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Corrimientos</a><a href="pagina2.html" class="">2 · Homográfica</a><a href="pagina3.html" class="">3 · Racionales y modelos</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Siempre cerca, nunca llega</span><h1>Siempre cerca, nunca llega</h1><p class="bajada">Si un costo se reparte entre cada vez más personas, ¿puede llegar a cero? La función racional y sus asíntotas tienen la respuesta.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#EAF2FB'/><line x1='150' y1='20' x2='150' y2='280' stroke='#F59E0B' stroke-width='3' stroke-dasharray='10 8'/><line x1='20' y1='170' x2='380' y2='170' stroke='#0E7C7B' stroke-width='3' stroke-dasharray='10 8'/><path d='M160 25 Q168 140 230 155 T380 163' fill='none' stroke='#174A86' stroke-width='6' stroke-linecap='round'/><path d='M140 285 Q132 200 70 185 T20 177' fill='none' stroke='#174A86' stroke-width='6' stroke-linecap='round'/><circle cx='330' cy='70' r='26' fill='#F59E0B'/><g stroke='#F59E0B' stroke-width='4'><line x1='330' y1='30' x2='330' y2='38'/><line x1='370' y1='70' x2='362' y2='70'/><line x1='290' y1='70' x2='298' y2='70'/><line x1='330' y1='110' x2='330' y2='102'/></g></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:560px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.mini td,.mini th{padding:6px 10px;text-align:center}.zoom-num{font-size:1.4rem;font-weight:800;color:var(--navy)}</style>
+<section class="bloque">
+  <h2>🔋 La pregunta de la cooperativa</h2>
+  <p>Una cooperativa de Comodoro instala una planta solar comunitaria y reparte el costo fijo entre sus socios. Si se suman cada vez más socios, <b>¿el costo por socio puede llegar a cero?</b> Y si cada socio paga, además, un mantenimiento fijo, <b>¿hasta dónde puede bajar?</b></p>
+  <p>Para responder vamos a estudiar las <b>funciones racionales</b>: cocientes de polinomios cuya gráfica se acerca a ciertas rectas, las <b>asíntotas</b>, sin tocarlas nunca. Al final de la secuencia (clase 7) volvemos a esta pregunta con todas las herramientas.</p>
+  <div class="control"><label for="co-f">Costo fijo (millones de $):</label><input type="number" id="co-f" min="1" max="500" value="60">
+    <label for="co-m">Mantenimiento por socio (miles de $):</label><input type="number" id="co-m" min="0" max="500" value="0"></div>
+  <div class="control"><label for="co-x">Socios: <b id="co-xv">100</b></label><input type="range" id="co-x" min="10" max="2000" step="10" value="100" style="flex:1;min-width:160px"></div>
+  <p class="resultado" id="co-res" aria-live="polite"></p>
+  <canvas id="co-cv" class="lienzo" width="560" height="300" aria-label="Gráfico del costo por socio en función de la cantidad de socios"></canvas>
+</section>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: la función <span class="fr"><span>1</span><span>x</span></span></h2>
+  <div class="grid2">
+    <div>
+      <p>Cuando dos magnitudes son <b>inversamente proporcionales</b>, su producto es constante: x · y = k, es decir, y = <span class="fr"><span>k</span><span>x</span></span>. El caso más simple es f(x) = <span class="fr"><span>1</span><span>x</span></span>. Su gráfica es una <b>hipérbola</b>.</p>
+      <ul>
+        <li>x = 0 no tiene imagen: Dom f = ℝ − {0}.</li>
+        <li>f(x) nunca vale 0: Im f = ℝ − {0}. No tiene raíz.</li>
+        <li>Cerca de x = 0 los valores "se disparan": <b>A.V. en x = 0</b>.</li>
+        <li>Para x muy grandes, f(x) se acerca a 0: <b>A.H. en y = 0</b>.</li>
+      </ul>
+    </div>
+    <div class="clave teal"><strong>¿Qué es una asíntota?</strong><br>Es una recta a la que la gráfica se acerca cada vez más, tanto como queramos, a medida que nos alejamos sobre ella. En las funciones racionales, la gráfica <b>no corta</b> nunca a la asíntota vertical.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔎 Zoom al infinito</h2>
+  <p>Elegí hacia dónde acercarte y tocá <b>"Un paso más"</b>: x se acerca 10 veces más cada vez. Mirá qué hace <span class="fr"><span>1</span><span>x</span></span>.</p>
+  <div class="control">
+    <label for="zm-modo">Acercarse a:</label>
+    <select id="zm-modo"><option value="der">0 por la derecha (x = 0,1; 0,01…)</option><option value="izq">0 por la izquierda (x = −0,1; −0,01…)</option><option value="inf">valores muy grandes (x = 10; 100…)</option><option value="minf">valores muy negativos (x = −10; −100…)</option></select>
+    <button class="btn" id="zm-paso">Un paso más</button><button class="btn sec" id="zm-reini">Empezar de nuevo</button>
+  </div>
+  <div style="overflow-x:auto"><table class="tabla-act mini" id="zm-tabla"><thead><tr><th>x</th><th>f(x) = <span class="fr"><span>1</span><span>x</span></span></th></tr></thead><tbody></tbody></table></div>
+  <p id="zm-msj" aria-live="polite"></p>
+  <canvas id="zm-cv" class="lienzo" width="560" height="320" aria-label="Gráfico de la función uno sobre x con el punto que se acerca"></canvas>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La hipérbola se muda · Siempre cerca, nunca llega</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función racional y función homográfica, asíntotas, corrimientos y modelos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Corrimientos</a><a href="pagina2.html" class="">2 · Homográfica</a><a href="pagina3.html" class="">3 · Racionales y modelos</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Siempre cerca, nunca llega</span><h1>La hipérbola se muda</h1><p class="bajada">Corrimientos de la hipérbola, asíntotas y el juego "Imitá la gráfica".</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect width='400' height='300' rx='24' fill='#EAF2FB'/><line x1='200' y1='20' x2='200' y2='280' stroke='#F59E0B' stroke-width='3' stroke-dasharray='10 8'/><line x1='20' y1='150' x2='380' y2='150' stroke='#0E7C7B' stroke-width='3' stroke-dasharray='10 8'/><path d='M210 25 Q215 120 280 135 T380 143' fill='none' stroke='#174A86' stroke-width='6'/><path d='M190 275 Q185 180 120 165 T20 157' fill='none' stroke='#174A86' stroke-width='6'/><text x='300' y='250' font-size='64' text-anchor='middle'>↔️</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.tabla-act th,.tabla-act td{hyphens:manual}.lienzo{width:100%;max-width:560px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.desl label{min-width:70px}.desl input[type=range]{flex:1;min-width:150px}</style>
+<section class="bloque">
+  <h2>↔️ Corrimientos de <span class="fr"><span>1</span><span>x</span></span></h2>
+  <p>Toda función de la forma f(x) = <span class="fr"><span>k</span><span>x − h</span></span> + v tiene la misma forma que <span class="fr"><span>1</span><span>x</span></span>, pero corrida:</p>
+  <div style="overflow-x:auto"><table class="tabla-act"><thead><tr><th>En la fórmula</th><th>La gráfica…</th><th>Asíntota</th></tr></thead><tbody>
+    <tr><td><span class="fr"><span>1</span><span>x − h</span></span>, con h &gt; 0</td><td>se corre h unidades a la derecha</td><td>A.V. en x = h</td></tr>
+    <tr><td><span class="fr"><span>1</span><span>x + h</span></span>, con h &gt; 0</td><td>se corre h unidades a la izquierda</td><td>A.V. en x = −h</td></tr>
+    <tr><td><span class="fr"><span>1</span><span>x</span></span> + v</td><td>se corre v unidades arriba (v &gt; 0) o abajo (v &lt; 0)</td><td>A.H. en y = v</td></tr>
+    <tr><td><span class="fr"><span>k</span><span>x</span></span>, con k &lt; 0</td><td>se refleja: ramas en el 2° y el 4° cuadrante</td><td>no cambian</td></tr>
+  </tbody></table></div>
+  <div class="clave"><strong>TIP</strong><br>El signo "engaña": en <span class="fr"><span>1</span><span>x − 3</span></span> la gráfica va a la <b>derecha</b> y la A.V. es x = 3 (el valor que anula el denominador). Dom f = ℝ − {h} e Im f = ℝ − {v}.</div>
+</section>
+<section class="bloque">
+  <h2>🎚️ Explorador de corrimientos</h2>
+  <div class="control desl"><label for="ex-k">k = <b id="ex-kv">1</b></label><input type="range" id="ex-k" min="-6" max="6" step="1" value="1"></div>
+  <div class="control desl"><label for="ex-h">h = <b id="ex-hv">0</b></label><input type="range" id="ex-h" min="-5" max="5" step="1" value="0"></div>
+  <div class="control desl"><label for="ex-v">v = <b id="ex-vv">0</b></label><input type="range" id="ex-v" min="-4" max="4" step="1" value="0"></div>
+  <p class="resultado" id="ex-form" aria-live="polite"></p>
+  <canvas id="ex-cv" class="lienzo" width="560" height="380" aria-label="Gráfico de la función con sus asíntotas"></canvas>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 Juego: Imitá la gráfica</h2>
+  <p>En el gráfico aparece una hipérbola <b>punteada en naranja</b>. Mové los deslizadores hasta que tu función (azul) quede exactamente encima. Tenés 3 intentos por nivel para "Comprobar". Cada nivel suma un parámetro nuevo.</p>
+  <p class="resultado" id="jg-estado" aria-live="polite"></p>
+  <div class="control desl"><label for="jg-k">k = <b id="jg-kv">1</b></label><input type="range" id="jg-k" min="-6" max="6" step="1" value="1"></div>
+  <div class="control desl"><label for="jg-h">h = <b id="jg-hv">0</b></label><input type="range" id="jg-h" min="-5" max="5" step="1" value="0"></div>
+  <div class="control desl"><label for="jg-v">v = <b id="jg-vv">0</b></label><input type="range" id="jg-v" min="-4" max="4" step="1" value="0"></div>
+  <canvas id="jg-cv" class="lienzo" width="560" height="380" aria-label="Gráfico del juego con la hipérbola objetivo y la tuya"></canvas>
+  <div class="control"><button class="btn navy" id="jg-comp">Comprobar</button><button class="btn sec" id="jg-nuevo">Otro desafío</button></div>
+  <p id="jg-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>📐 Con GeoGebra</h2>
+  <p>Applet "Asíntotas de función homográfica" (Marcela Bambace y Franklin Vargas, en geogebra.org): mové los deslizadores y observá cómo cambian las dos asíntotas.</p>
+  <div class="geogebra"><iframe src="https://www.geogebra.org/material/iframe/id/gb9ra6du/width/800/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false" title="Applet de GeoGebra: asíntotas de función homográfica" loading="lazy" allowfullscreen></iframe></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

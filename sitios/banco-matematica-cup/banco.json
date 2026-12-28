@@ -50,6 +50,18 @@
    "revisada": "26/12/2026"
   },
   {
+   "curso_id": "CUP-2",
+   "anio": "2",
+   "nn": "03",
+   "titulo": "Letras con viento a favor",
+   "tema": "Álgebra: lenguaje simbólico y expresiones algebraicas",
+   "unidad": "Unidad 2 · Álgebra",
+   "descripcion": "Lenguaje simbólico, patrones, valor numérico, términos semejantes, distributiva y factor común con una huerta solar. Laboratorio de fichas algebraicas, traductor, comparador \"¿Son equivalentes?\" y detective de errores.",
+   "carpeta": "letras-con-viento-a-favor-2-anio-cup",
+   "emoji": "🔆",
+   "revisada": "28/12/2026"
+  },
+  {
    "curso_id": "CUP-6",
    "anio": "6",
    "nn": "01",

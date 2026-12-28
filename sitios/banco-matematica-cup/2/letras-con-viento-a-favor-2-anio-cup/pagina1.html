@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrones y valor numérico · Letras con viento a favor</title>
+<meta name="description" content="Sitio de Matemática de 2° año: lenguaje simbólico y expresiones algebraicas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Patrones y valor numérico</a><a href="pagina2.html" class="">2 · Laboratorio de fichas</a><a href="pagina3.html" class="">3 · Distributiva y factor común</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Letras con viento a favor</span><h1>Patrones y valor numérico</h1><p class="bajada">Descubrí la fórmula de un patrón y reemplazá letras por números, también negativos.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Patrón de paneles'><circle cx='200' cy='150' r='120' fill='#F59E0B' opacity='.15'/><g fill='#DCEBF7' stroke='#F59E0B' stroke-width='6'><rect x='80' y='120' width='60' height='60'/><rect x='140' y='120' width='60' height='60'/><rect x='200' y='120' width='60' height='60'/><rect x='260' y='120' width='60' height='60'/></g><text x='200' y='95' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='44' font-weight='800' fill='#174A86'>3n + 1</text><text x='200' y='235' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='30' font-weight='800' fill='#0E7C7B'>n = 4 → 13</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.expr-in{font:inherit;font-weight:800;font-size:1.15rem;padding:8px 12px;border:2px solid var(--borde);border-radius:10px;width:min(320px,100%)}
+#pat-svg{width:100%;height:auto;max-height:170px;background:#F8FBFE;border-radius:12px}
+.subst{font-size:1.2rem;font-weight:800;color:var(--navy);background:var(--cielo);border-radius:12px;padding:10px 14px;margin:8px 0}
+.tabla-pat{border-collapse:collapse;margin:8px 0}
+.tabla-pat td,.tabla-pat th{border:1px solid var(--borde);padding:6px 10px;text-align:center}
+.tabla-pat th{background:var(--navy);color:#fff}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+.vista-ec{min-height:2.6em;margin:8px 0;padding:8px 14px;border-left:5px solid var(--teal);background:#E7F5F4;border-radius:10px;font-size:1.25rem;font-weight:700;color:var(--navy);max-width:520px;overflow-x:auto}
+.vista-ec .leyenda{font-size:.95rem;color:var(--gris);font-weight:600}
+.teclas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.teclas button{font:inherit;font-weight:800;min-width:44px;min-height:44px;padding:4px 10px;border-radius:10px;border:2px solid var(--borde);background:#fff;cursor:pointer;color:var(--navy)}
+.teclas button:hover,.teclas button:focus-visible{border-color:var(--naranja)}
+</style>
+<section class="bloque">
+  <h2>🔆 El patrón de los paneles</h2>
+  <p>Cada panel solar se enmarca con varillas y los paneles vecinos <b>comparten</b> una varilla. Mové el deslizador y mirá cómo crece el patrón.</p>
+  <div class="control"><label for="pat-n">Paneles (n):</label><input type="range" id="pat-n" min="1" max="12" value="3"><span class="resultado" id="pat-nv">3</span></div>
+  <svg id="pat-svg" viewBox="0 0 640 150" role="img" aria-label="Fila de paneles enmarcados con varillas"></svg>
+  <p class="resultado" id="pat-res" aria-live="polite"></p>
+  <div class="clave"><strong>¿Por qué 3n + 1?</strong><br>La primera varilla vertical está sola (1). Después, cada panel agrega 3 varillas: arriba, abajo y a la derecha. Entonces, para n paneles: <b>3 · n + 1</b>. Otras formas equivalentes: 4 + 3 · (n − 1) o 4n − (n − 1).</div>
+  <div class="control"><label for="pat-q">Con 100 paneles, ¿cuántas varillas?</label><input type="number" id="pat-q"><button class="btn navy" id="pat-ver">Verificar</button></div>
+  <p id="pat-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🧱 Las partes de una expresión algebraica</h2>
+  <div class="grid2">
+    <div><p class="resultado">−5x² + 3x − 7</p>
+      <ul><li>Tiene <b>3 términos</b>: −5x², 3x y −7.</li><li>En −5x², el <b>coeficiente</b> es −5 y la <b>parte literal</b> es x².</li><li>En 3x, el coeficiente es 3 y la parte literal es x.</li><li>−7 es el <b>término independiente</b> (no tiene letra).</li></ul></div>
+    <div class="clave teal"><strong>Coeficientes "escondidos"</strong><br>En <b>a</b> el coeficiente es 1, y en <b>−y³</b> es −1.<br>En <span class="fr"><span>3</span><span>4</span></span>ab el coeficiente es <span class="fr"><span>3</span><span>4</span></span> y la parte literal es ab.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔢 Calculadora de valor numérico paso a paso</h2>
+  <p>Escribí una expresión con <b>x</b> (y, si querés, con <b>y</b>), elegí los valores y mirá el reemplazo con paréntesis.</p>
+  <div class="control"><label for="vn-exp">Expresión:</label><input class="expr-in" id="vn-exp" value="2x² − 3x + 1" autocomplete="off" spellcheck="false"></div>
+  <div class="control"><label for="vn-x">x =</label><input type="number" id="vn-x" value="-2"><label for="vn-y">y =</label><input type="number" id="vn-y" value="1"><button class="btn" id="vn-calc">Calcular</button></div>
+  <div id="vn-res" aria-live="polite"></div>
+  <div class="clave coral"><strong>Cuidado con el signo menos</strong><br>Si x = −3: <b>x² = (−3)² = 9</b>, pero <b>−x² = −(−3)² = −9</b>. El menos de adelante no está elevado al cuadrado.</div>
+</section>
+<section class="bloque no-print">
+  <h2>🎯 Desafío: ¿cuánto vale?</h2>
+  <p>Calculá en tu carpeta y escribí el resultado. Cada desafío es distinto.</p>
+  <p class="resultado" id="dv-enun"></p>
+  <div class="control"><label for="dv-r">Resultado:</label><input type="number" id="dv-r"><button class="btn navy" id="dv-ver">Verificar</button><button class="btn sec" id="dv-otro">Otro desafío</button></div>
+  <p id="dv-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

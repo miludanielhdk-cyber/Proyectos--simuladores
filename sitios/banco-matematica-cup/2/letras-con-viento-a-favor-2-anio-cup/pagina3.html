@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distributiva, factor común y detective de errores · Letras con viento a favor</title>
+<meta name="description" content="Sitio de Matemática de 2° año: lenguaje simbólico y expresiones algebraicas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Patrones y valor numérico</a><a href="pagina2.html" class="">2 · Laboratorio de fichas</a><a href="pagina3.html" class="activo">3 · Distributiva y factor común</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Letras con viento a favor</span><h1>Distributiva, factor común y detective de errores</h1><p class="bajada">Rectángulos que explican la distributiva, el camino de vuelta con el factor común y errores para cazar.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Modelo de área'><circle cx='200' cy='150' r='120' fill='#F59E0B' opacity='.15'/><rect x='90' y='100' width='130' height='90' fill='#DCEBF7' stroke='#174A86' stroke-width='3'/><rect x='220' y='100' width='90' height='90' fill='#FFF1D6' stroke='#174A86' stroke-width='3'/><text x='155' y='90' text-anchor='middle' font-size='22' font-weight='800' fill='#0E7C7B'>x</text><text x='265' y='90' text-anchor='middle' font-size='22' font-weight='800' fill='#B45309'>5</text><text x='75' y='152' text-anchor='end' font-size='22' font-weight='800' fill='#174A86'>4</text><text x='200' y='240' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='28' font-weight='800' fill='#174A86'>4 · (x + 5) = 4x + 20</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#am-svg{width:100%;height:auto;max-height:260px}
+.expr-in{font:inherit;font-weight:800;font-size:1.1rem;padding:8px 12px;border:2px solid var(--borde);border-radius:10px;width:min(240px,100%)}
+.paso-det{display:block;width:100%;text-align:left;font:inherit;font-weight:700;font-size:1.1rem;background:#fff;border:2px solid var(--borde);border-radius:12px;padding:10px 14px;margin:8px 0;cursor:pointer}
+.paso-det:hover{background:var(--cielo)}
+.paso-det.bien{border-color:var(--verde);background:#E8F7EE}
+.paso-det.mal{border-color:var(--coral);background:#FDECEC}
+.lupa{display:inline-block;background:var(--navy);color:#fff;font-weight:800;border-radius:999px;padding:4px 12px}
+.ejemplos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ejemplos button{font:inherit;font-size:.95rem;min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid var(--teal);background:#E6F6F5;color:#0B5F5E;cursor:pointer;font-weight:700}
+.tabla-eq{border-collapse:collapse;margin:10px 0;min-width:min(420px,100%)}
+.tabla-eq th,.tabla-eq td{border:1px solid var(--borde);padding:6px 10px;text-align:center;font-weight:700}
+.tabla-eq th{background:var(--navy);color:#fff}
+.tabla-eq tr.si td{background:#E8F7EE}.tabla-eq tr.no td{background:#FDECEC}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+.vista-ec{min-height:2.6em;margin:8px 0;padding:8px 14px;border-left:5px solid var(--teal);background:#E7F5F4;border-radius:10px;font-size:1.25rem;font-weight:700;color:var(--navy);max-width:520px;overflow-x:auto}
+.vista-ec .leyenda{font-size:.95rem;color:var(--gris);font-weight:600}
+.teclas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.teclas button{font:inherit;font-weight:800;min-width:44px;min-height:44px;padding:4px 10px;border-radius:10px;border:2px solid var(--borde);background:#fff;cursor:pointer;color:var(--navy)}
+.teclas button:hover,.teclas button:focus-visible{border-color:var(--naranja)}
+</style>
+<section class="bloque">
+  <h2>📐 Modelo de área: la propiedad distributiva</h2>
+  <p>El rectángulo tiene altura <b>a</b> y base <b>b · x + c</b>. Su área se puede calcular de dos maneras: como un producto o como la suma de las partes. Mové los deslizadores.</p>
+  <div class="control">
+    <span style="white-space:nowrap"><label for="am-a">a</label><input type="range" id="am-a" min="1" max="6" value="4"><b id="am-av">4</b></span>
+    <span style="white-space:nowrap"><label for="am-b">b</label><input type="range" id="am-b" min="1" max="3" value="1"><b id="am-bv">1</b></span>
+    <span style="white-space:nowrap"><label for="am-c">c</label><input type="range" id="am-c" min="1" max="8" value="5"><b id="am-cv">5</b></span>
+    <span style="white-space:nowrap"><label for="am-x">x</label><input type="range" id="am-x" min="1" max="8" value="3"><b id="am-xv">3</b></span>
+  </div>
+  <svg id="am-svg" viewBox="0 0 640 260" role="img" aria-label="Rectángulo partido para mostrar la propiedad distributiva"></svg>
+  <div id="am-res" aria-live="polite"></div>
+  <div class="clave"><strong>Propiedad distributiva</strong><br>a · (b + c) = a · b + a · c  y  a · (b − c) = a · b − a · c.<br>Si el factor es negativo, cuidado con los signos: −3 · (x − 4) = −3x <b>+ 12</b>.<br>Un menos delante del paréntesis cambia todos los signos: −(2x − 7) = −2x + 7.</div>
+</section>
+<section class="bloque">
+  <h2>🧲 Factor común: el camino de vuelta</h2>
+  <p>Sacar factor común es aplicar la distributiva "al revés": buscamos lo que se repite en todos los términos y lo escribimos afuera del paréntesis. Usá el <b>mayor</b> factor posible.</p>
+  <p class="resultado" id="fc-enun"></p>
+  <div class="control"><input class="expr-in" id="fc-f" aria-label="Factor común" placeholder="factor" style="width:110px"> <b>· (</b> <input class="expr-in" id="fc-p" aria-label="Lo que queda dentro del paréntesis" placeholder="lo que queda"> <b>)</b></div>
+  <div class="vista-ec" id="fc-vista"></div>
+  <div class="control"><button class="btn navy" id="fc-ver">Comprobar</button><button class="btn sec" id="fc-otro">Otra expresión</button></div>
+  <p id="fc-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>⚖️ ¿Son equivalentes?</h2>
+  <p>Dos expresiones son <b>equivalentes</b> si dan el mismo resultado para <b>cualquier</b> valor de la letra. Escribí dos expresiones con <b>x</b>, o elegí un ejemplo, y comparalas.</p>
+  <div class="ejemplos" id="eq-ej" role="group" aria-label="Ejemplos para comparar"></div>
+  <div class="control"><label for="eq-a">Expresión A:</label><input class="expr-in" id="eq-a" autocomplete="off" spellcheck="false" value="4x + 3"></div>
+  <div class="control"><label for="eq-b">Expresión B:</label><input class="expr-in" id="eq-b" autocomplete="off" spellcheck="false" value="7x"></div>
+  <div class="control"><button class="btn navy" id="eq-ver">Comparar</button></div>
+  <div id="eq-res" aria-live="polite"></div>
+  <div class="clave coral"><strong>Un solo valor no alcanza</strong><br>Si las expresiones dan distinto para <b>un</b> valor, ya sabemos que no son equivalentes. Pero si coinciden en un valor, puede ser casualidad: para estar seguros hay que reducirlas y ver si queda la misma expresión.</div>
+</section>
+<section class="bloque no-print">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Cada resolución tiene <b>un paso con error</b>. Tocá el renglón donde está el error. Después leé la explicación.</p>
+  <p><span class="lupa" id="det-marcador">Caso 1 de 8 · Puntaje: 0</span></p>
+  <p class="resultado" id="det-enun"></p>
+  <div id="det-pasos"></div>
+  <div id="det-fb" aria-live="polite"></div>
+  <div class="control"><button class="btn sec" id="det-sig">Siguiente caso ➜</button></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

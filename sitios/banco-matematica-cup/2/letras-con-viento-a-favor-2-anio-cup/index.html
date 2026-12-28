@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letras con viento a favor · Matemática 2° año</title>
+<meta name="claude:search" content="Sitio de Matemática de segundo año del CUP: Letras con viento a favor. Lenguaje simbólico, patrones, valor numérico, términos semejantes, distributiva y factor común, con fichas algebraicas, simuladores, juegos, actividades con respuestas y autoevaluación.">
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: lenguaje simbólico y expresiones algebraicas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Patrones y valor numérico</a><a href="pagina2.html" class="">2 · Laboratorio de fichas</a><a href="pagina3.html" class="">3 · Distributiva y factor común</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Letras con viento a favor</span><h1>Letras con viento a favor</h1><p class="bajada">Una huerta solar, un parque eólico y muchas cuentas: las letras nos dejan decir "para cualquier número".</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Aerogenerador y paneles solares con letras'><rect x='0' y='230' width='400' height='70' fill='#E7F5F4'/><rect x='40' y='60' width='10' height='175' fill='#174A86'/><g transform='translate(45 60)'><g><path d='M0 0 L-6 -70 L6 -70 Z' fill='#F59E0B'/><path d='M0 0 L-6 -70 L6 -70 Z' fill='#F59E0B' transform='rotate(120)'/><path d='M0 0 L-6 -70 L6 -70 Z' fill='#F59E0B' transform='rotate(240)'/><animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='6s' repeatCount='indefinite'/></g><circle r='9' fill='#174A86'/></g><g fill='#174A86' stroke='#F59E0B' stroke-width='4'><rect x='130' y='170' width='60' height='45'/><rect x='190' y='170' width='60' height='45'/><rect x='250' y='170' width='60' height='45'/></g><text x='220' y='150' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='40' font-weight='800' fill='#0E7C7B'>3n + 1</text><text x='330' y='80' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='54' font-weight='800' fill='#F59E0B'>x²</text><text x='140' y='70' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='34' font-weight='800' fill='#174A86'>2x</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.dicc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+.dicc div{background:var(--cielo);border-radius:12px;padding:10px 12px}
+.dicc b{display:block;color:var(--navy);font-size:1.15rem}
+.expr-in{font:inherit;font-weight:800;font-size:1.15rem;padding:8px 12px;border:2px solid var(--borde);border-radius:10px;width:min(320px,100%)}
+.expr-in:focus{outline:3px solid var(--naranja2);border-color:var(--naranja)}
+.frase{font-size:1.3rem;font-weight:800;color:var(--teal);margin:8px 0}
+.racha{display:inline-block;background:var(--naranja);color:var(--navy);font-weight:800;border-radius:999px;padding:4px 12px}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+.vista-ec{min-height:2.6em;margin:8px 0;padding:8px 14px;border-left:5px solid var(--teal);background:#E7F5F4;border-radius:10px;font-size:1.25rem;font-weight:700;color:var(--navy);max-width:520px;overflow-x:auto}
+.vista-ec .leyenda{font-size:.95rem;color:var(--gris);font-weight:600}
+.teclas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.teclas button{font:inherit;font-weight:800;min-width:44px;min-height:44px;padding:4px 10px;border-radius:10px;border:2px solid var(--borde);background:#fff;cursor:pointer;color:var(--navy)}
+.teclas button:hover,.teclas button:focus-visible{border-color:var(--naranja)}
+</style>
+<section class="bloque">
+  <h2>🌬️ La huerta solar del colegio</h2>
+  <p>Imaginemos que el colegio quiere armar una <b>huerta solar</b> en el patio: paneles enmarcados con varillas, un terreno en forma de L y un presupuesto para el mantenimiento. Cada pregunta del proyecto ("¿cuántas varillas para 40 paneles?", "¿cuánto alambre para cercar el terreno?") se responde más rápido si usamos <b>letras</b> que representan <b>cualquier número</b>.</p>
+  <div class="grid2">
+    <div class="clave"><strong>¿Para qué sirven las letras?</strong><br>
+      • Para <b>generalizar</b>: "3n + 1 varillas para n paneles" vale para 5, para 40 o para 1 000 paneles.<br>
+      • Para <b>calcular</b>: si n = 40, reemplazamos y obtenemos 121.<br>
+      • Para <b>operar</b> sin saber el número: 3x + 5x = 8x para cualquier x.</div>
+    <div class="clave teal"><strong>El Albatros del CUP avisa 🪶</strong><br>
+      Escribir 2n es lo mismo que escribir 2 · n: el punto de la multiplicación se puede omitir entre un número y una letra.<br>
+      Pero ojo: 2 · (n + 7) no es lo mismo que 2n + 7. <b>¡El paréntesis importa!</b></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>📖 Diccionario coloquial-simbólico</h2>
+  <p>Llamamos <b>n</b> a un número cualquiera.</p>
+  <div class="dicc">
+    <div>el doble<b>2n</b></div><div>el triple<b>3n</b></div><div>la mitad<b><span class="fr"><span>n</span><span>2</span></span></b></div>
+    <div>el cuadrado<b>n²</b></div><div>el cubo<b>n³</b></div><div>el consecutivo<b>n + 1</b></div>
+    <div>el anterior<b>n − 1</b></div><div>el opuesto<b>−n</b></div><div>aumentado en 5<b>n + 5</b></div>
+    <div>disminuido en 5<b>n − 5</b></div><div>el doble de la suma entre n y 7<b>2 · (n + 7)</b></div><div>la suma de un número y su consecutivo<b>n + (n + 1)</b></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔁 Traductor con corrección inmediata</h2>
+  <p>Escribí la frase en lenguaje simbólico usando la letra <b>n</b>. Podés escribir <b>2n</b> o <b>2 · n</b>. Con los botones agregás potencias y fracciones, y en el recuadro verde ves tu expresión como se escribe en la carpeta. El traductor acepta cualquier escritura <b>equivalente</b>.</p>
+  <p class="frase" id="tr-frase"></p>
+  <div class="control">
+    <label for="tr-in">Tu expresión:</label><input class="expr-in" id="tr-in" autocomplete="off" spellcheck="false" placeholder="por ejemplo: 3n − 5">
+    <button class="btn navy" id="tr-ver">Comprobar</button><button class="btn sec" id="tr-otra">Otra frase</button>
+  </div>
+  <p id="tr-fb" aria-live="polite"></p>
+  <p><span class="racha" id="tr-racha">Aciertos: 0</span></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

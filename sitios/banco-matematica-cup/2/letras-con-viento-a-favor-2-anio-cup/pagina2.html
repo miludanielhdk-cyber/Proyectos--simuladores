@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de fichas algebraicas · Letras con viento a favor</title>
+<meta name="description" content="Sitio de Matemática de 2° año: lenguaje simbólico y expresiones algebraicas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Patrones y valor numérico</a><a href="pagina2.html" class="activo">2 · Laboratorio de fichas</a><a href="pagina3.html" class="">3 · Distributiva y factor común</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Letras con viento a favor</span><h1>Laboratorio de fichas algebraicas</h1><p class="bajada">Arrastrá fichas, formá pares nulos y reducí expresiones juntando términos semejantes.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Fichas algebraicas'><circle cx='200' cy='150' r='120' fill='#0E7C7B' opacity='.12'/><rect x='70' y='90' width='100' height='100' fill='#0E7C7B' stroke='#174A86' stroke-width='3'/><text x='120' y='150' text-anchor='middle' fill='#fff' font-size='30' font-weight='800'>x²</text><rect x='190' y='90' width='32' height='100' fill='#0E7C7B' stroke='#174A86' stroke-width='3'/><text x='206' y='147' text-anchor='middle' fill='#fff' font-size='18' font-weight='800'>x</text><rect x='240' y='90' width='32' height='100' fill='#FDECEC' stroke='#B42318' stroke-width='3'/><text x='256' y='147' text-anchor='middle' fill='#B42318' font-size='16' font-weight='800'>−x</text><rect x='290' y='158' width='32' height='32' fill='#0E7C7B' stroke='#174A86' stroke-width='3'/><text x='306' y='181' text-anchor='middle' fill='#fff' font-size='16' font-weight='800'>1</text><text x='200' y='240' text-anchor='middle' font-family='Baloo 2, sans-serif' font-size='28' font-weight='800' fill='#174A86'>x + (−x) = 0</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.bandeja{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.bandeja .btn{padding:8px 14px}
+.bandeja .btn.neg{background:#FDECEC;color:#B42318;box-shadow:0 3px 0 #E7B4B4}
+.tablero{position:relative;height:340px;border:3px dashed #9CB8D6;border-radius:16px;background:#F8FBFE;overflow:hidden;touch-action:none}
+.tablero .vacio{position:absolute;inset:0;display:grid;place-items:center;color:var(--gris);font-weight:700;text-align:center;padding:20px;pointer-events:none}
+.ficha{position:absolute;display:grid;place-items:center;font-weight:800;border-radius:6px;cursor:grab;user-select:none;touch-action:none;border:2px solid var(--navy);background:var(--teal);color:#fff;transition:box-shadow .15s}
+.ficha:focus{outline:3px solid var(--naranja)}
+.ficha.neg{background:repeating-linear-gradient(45deg,#FDECEC 0 6px,#F7C9C9 6px 9px);color:#B42318;border-color:#B42318}
+.ficha.arrastrando{cursor:grabbing;box-shadow:0 8px 18px rgba(0,0,0,.25);z-index:5}
+.ficha.t2{width:78px;height:78px;font-size:1.2rem}.ficha.t1{width:26px;height:78px;font-size:.85rem}.ficha.t0{width:26px;height:26px;font-size:.8rem}
+.ficha.chau{animation:chau .45s forwards}
+@keyframes chau{to{transform:scale(0) rotate(90deg);opacity:0}}
+.lectura{font-size:1.15rem;font-weight:800;color:var(--navy);background:var(--cielo);border-radius:12px;padding:10px 14px;margin:10px 0}
+.expr-in{font:inherit;font-weight:800;font-size:1.15rem;padding:8px 12px;border:2px solid var(--borde);border-radius:10px;width:min(320px,100%)}
+.nivel{display:inline-block;background:var(--naranja);color:var(--navy);font-weight:800;border-radius:999px;padding:4px 12px}
+.vista-ec{min-height:2.6em;margin:8px 0;padding:8px 14px;border-left:5px solid var(--teal);background:#E7F5F4;border-radius:10px;font-size:1.25rem;font-weight:700;color:var(--navy);max-width:520px;overflow-x:auto}
+.vista-ec .leyenda{font-size:.95rem;color:var(--gris);font-weight:600}
+.teclas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.teclas button{font:inherit;font-weight:800;min-width:44px;min-height:44px;padding:4px 10px;border-radius:10px;border:2px solid var(--borde);background:#fff;cursor:pointer;color:var(--navy)}
+.teclas button:hover,.teclas button:focus-visible{border-color:var(--naranja)}
+</style>
+<section class="bloque">
+  <h2>🧩 Las fichas algebraicas</h2>
+  <div class="grid3">
+    <div class="clave"><strong>Cuadrado grande = x²</strong><br>Es un cuadrado de lado x.</div>
+    <div class="clave"><strong>Barra = x</strong><br>Es un rectángulo de lados x y 1.</div>
+    <div class="clave"><strong>Cuadradito = 1</strong><br>Es un cuadrado de lado 1.</div>
+  </div>
+  <div class="clave teal"><strong>Fichas negativas y pares nulos</strong><br>Las fichas rayadas son negativas. Una ficha y su opuesta juntas valen <b>0</b>: son un <b>par nulo</b>. Por ejemplo, x + (−x) = 0. Solo se pueden juntar fichas <b>del mismo tipo</b>: por eso 3x + 2 no se puede escribir como una sola ficha (no son términos semejantes).</div>
+</section>
+<section class="bloque">
+  <h2>🔬 Laboratorio de fichas</h2>
+  <p><b>Agregá fichas</b> con los botones. <b>Arrastrá</b> una ficha encima de su opuesta para formar un par nulo y ver cómo desaparecen. Con el teclado: elegí una ficha con Tab, movela con las flechas y quitala con Supr.</p>
+  <div class="bandeja" role="group" aria-label="Agregar fichas">
+    <button class="btn" data-add="2,1">+ x²</button><button class="btn" data-add="1,1">+ x</button><button class="btn" data-add="0,1">+ 1</button>
+    <button class="btn neg" data-add="2,-1">− x²</button><button class="btn neg" data-add="1,-1">− x</button><button class="btn neg" data-add="0,-1">− 1</button>
+  </div>
+  <div class="tablero" id="lab" aria-label="Tablero de fichas"><div class="vacio" id="lab-vacio">El tablero está vacío. Agregá fichas o elegí un reto.</div></div>
+  <div class="control">
+    <button class="btn navy" id="lab-pares">✨ Juntar todos los pares nulos</button>
+    <button class="btn sec" id="lab-ordenar">↔️ Ordenar por tipo</button>
+    <button class="btn sec" id="lab-vaciar">🗑️ Vaciar</button>
+  </div>
+  <div class="lectura" aria-live="polite"><div>Fichas en el tablero: <span id="lab-larga">0</span></div><div>Expresión reducida: <span id="lab-red">0</span></div></div>
+  <p id="lab-msg" aria-live="polite"></p>
+</section>
+<section class="bloque no-print">
+  <h2>🏅 Retos del laboratorio</h2>
+  <p><span class="nivel" id="reto-nivel">Reto 1 de 8</span></p>
+  <p class="resultado" id="reto-enun"></p>
+  <p id="reto-ayuda"></p>
+  <div id="reto-escribir"><div class="control"><label for="reto-in">Expresión reducida:</label><input class="expr-in" id="reto-in" autocomplete="off" spellcheck="false"></div></div>
+  <div class="control"><button class="btn navy" id="reto-ver">Comprobar</button><button class="btn sec" id="reto-sig">Siguiente reto ➜</button></div>
+  <p id="reto-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

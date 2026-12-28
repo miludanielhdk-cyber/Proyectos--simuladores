@@ -60,6 +60,18 @@
    "carpeta": "del-grano-de-arena-al-viento-3-anio-718",
    "emoji": "🌬️",
    "revisada": "26/12/2026"
+  },
+  {
+   "curso_id": "718-3",
+   "anio": "3",
+   "nn": "03",
+   "titulo": "Álgebra con baldosas",
+   "tema": "Expresiones algebraicas y polinomios",
+   "unidad": "Unidad 2 · Expresiones algebraicas",
+   "descripcion": "Lenguaje simbólico, valor numérico, operaciones con polinomios, cuadrado y cubo de un binomio y diferencia de cuadrados. Taller de baldosas, la caja sin tapa y detective de errores.",
+   "carpeta": "algebra-con-baldosas-3-anio-718",
+   "emoji": "🧱",
+   "revisada": "28/12/2026"
   }
  ]
 }

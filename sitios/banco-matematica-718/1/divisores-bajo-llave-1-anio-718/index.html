@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio · Divisores bajo llave</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre múltiplos, divisores, criterios de divisibilidad, números primos y factorización. Los estudiantes leen explicaciones, usan simuladores, juegan un escape room, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplos, divisores, criterios de divisibilidad, números primos y factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Múltiplos y divisores</a><a href="pagina2.html" class="">2 · Criterios</a><a href="pagina3.html" class="">3 · Primos y factorización</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Divisores bajo llave</span><h1>La caja fuerte del centro de estudiantes</h1><p class="bajada">Cada candado se abre con una "llave" matemática: múltiplos, divisores, criterios, primos y factorización. ¿Te animás a abrirla?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#F59E0B' opacity='.16'/><path d='M150 140 v-38 a50 50 0 0 1 100 0 v38' fill='none' stroke='#1E3A5F' stroke-width='18' stroke-linecap='round'/><rect x='118' y='132' width='164' height='128' rx='22' fill='#1E3A5F'/><rect x='138' y='170' width='38' height='52' rx='8' fill='#fff'/><rect x='181' y='170' width='38' height='52' rx='8' fill='#fff'/><rect x='224' y='170' width='38' height='52' rx='8' fill='#fff'/><text x='157' y='207' text-anchor='middle' font-size='30' font-weight='800' fill='#0E7C7B' font-family='sans-serif'>2</text><text x='200' y='207' text-anchor='middle' font-size='30' font-weight='800' fill='#0E7C7B' font-family='sans-serif'>3</text><text x='243' y='207' text-anchor='middle' font-size='30' font-weight='800' fill='#0E7C7B' font-family='sans-serif'>5</text><circle cx='320' cy='70' r='22' fill='#F59E0B'/><text x='320' y='79' text-anchor='middle' font-size='24' font-weight='800' fill='#1E3A5F' font-family='sans-serif'>7</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.llaves{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:12px}
+.llave{display:block;text-decoration:none;color:inherit;background:var(--crema);border-radius:16px;padding:14px;border:2px solid var(--borde);transition:transform .15s}
+.llave:hover{transform:translateY(-3px);border-color:var(--naranja)}
+.llave b{display:block;color:var(--navy);font-size:1.05rem}
+.llave span{font-size:1.8rem}
+.veredicto{font-size:1.15rem;font-weight:800;padding:12px 14px;border-radius:12px;background:var(--cielo);margin-top:8px}
+</style>
+<section class="bloque">
+  <h2>🔐 Situación inicial de aprendizaje</h2>
+  <p>El centro de estudiantes guardó el premio del torneo en una <b>caja fuerte con cuatro candados</b>. Nadie anotó los códigos, pero dejaron pistas: cada una se resuelve con una "llave" matemática. En estas páginas vas a ir juntando las llaves y, al final, vas a poder abrir la caja en el <a href="pagina4.html">escape room</a>.</p>
+  <p>Antes de empezar, pensá: en el kiosco de la costanera los alfajores vienen en cajas de 6. ¿Se pueden comprar exactamente 30 alfajores sin abrir ninguna caja? ¿Y 40? ¿Cómo te das cuenta?</p>
+  <div class="llaves">
+    <a class="llave" href="pagina1.html"><span>🐾</span><b>Llave 1 · Múltiplos</b>Saltos de igual tamaño sobre la recta.</a>
+    <a class="llave" href="pagina1.html#rectangulos"><span>🏐</span><b>Llave 2 · Divisores</b>Armar grupos sin que sobre nadie.</a>
+    <a class="llave" href="pagina2.html"><span>🔍</span><b>Llave 3 · Criterios</b>Saber si la división es exacta sin hacerla.</a>
+    <a class="llave" href="pagina3.html"><span>🧮</span><b>Llave 4 · Primos</b>Los números con solo dos divisores.</a>
+    <a class="llave" href="pagina3.html#arbol"><span>🌳</span><b>Llave 5 · Factorización</b>Los "ladrillos" primos de cada número.</a>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🤝 ¿Múltiplo o divisor?</h2>
+  <p>Escribí dos números naturales y el simulador te dice cómo se relacionan. Recordá: si la división <b>a : b</b> da resto 0, entonces <b>a es múltiplo de b</b> y <b>b es divisor de a</b>.</p>
+  <div class="control">
+    <label for="md-a">a =</label><input type="number" id="md-a" min="1" max="100000" value="48">
+    <label for="md-b">b =</label><input type="number" id="md-b" min="1" max="100000" value="6">
+    <button class="btn" id="md-ver">Comparar</button>
+  </div>
+  <div id="md-res" aria-live="polite"></div>
+  <div class="clave teal"><strong>Para no confundirse</strong><br>Los <b>múltiplos</b> de un número son infinitos y "crecen" (6, 12, 18, 24…). Los <b>divisores</b> son pocos y "caben" en el número (1, 2, 3 y 6 son los divisores de 6). El 0 es múltiplo de todos los números y el 1 es divisor de todos.</div>
+</section>
+<section class="bloque">
+  <h2>🦊 Consejo del zorro</h2>
+  <p>En cada página hay simuladores para explorar. Primero pensá tu respuesta en la carpeta y después comprobala. En <a href="actividades.html">Actividades</a> están las consignas de las clases con sus respuestas para corroborar, y en <a href="autoevaluacion.html">Autoevaluación</a> podés medir cuánto aprendiste.</p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+
+</body></html>

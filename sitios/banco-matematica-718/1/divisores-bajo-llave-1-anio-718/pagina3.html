@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primos, criba y árboles de factores · Divisores bajo llave</title>
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplos, divisores, criterios de divisibilidad, números primos y factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Múltiplos y divisores</a><a href="pagina2.html" class="">2 · Criterios</a><a href="pagina3.html" class="activo">3 · Primos y factorización</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Divisores bajo llave</span><h1>Primos, criba y árboles de factores</h1><p class="bajada">Los "ladrillos" con los que se arman todos los números.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#0E7C7B' opacity='.14'/><g stroke='#1E3A5F' stroke-width='5'><line x1='200' y1='70' x2='140' y2='150'/><line x1='200' y1='70' x2='260' y2='150'/><line x1='140' y1='150' x2='110' y2='230'/><line x1='140' y1='150' x2='170' y2='230'/></g><g font-family='sans-serif' font-weight='800' font-size='24' text-anchor='middle'><circle cx='200' cy='70' r='28' fill='#fff' stroke='#1E3A5F' stroke-width='4'/><text x='200' y='79' fill='#1E3A5F'>18</text><circle cx='140' cy='150' r='26' fill='#fff' stroke='#1E3A5F' stroke-width='4'/><text x='140' y='159' fill='#1E3A5F'>6</text><circle cx='260' cy='150' r='26' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><text x='260' y='159' fill='#1E3A5F'>3</text><circle cx='110' cy='230' r='26' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><text x='110' y='239' fill='#1E3A5F'>2</text><circle cx='170' cy='230' r='26' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><text x='170' y='239' fill='#1E3A5F'>3</text></g></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.criba{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;max-width:560px;margin:12px 0}
+.criba button{font:800 .95rem "Nunito",sans-serif;aspect-ratio:1;border:2px solid var(--borde);border-radius:8px;background:#fff;color:var(--navy);cursor:pointer;padding:0;transition:background .3s,color .3s,transform .2s}
+.criba button.tachado{background:#F1F5F9;color:#CBD5E1;text-decoration:line-through;border-color:#E2E8F0}
+.criba button.primo{background:var(--naranja);color:var(--navy);border-color:#C47F08}
+.criba button.foco{transform:scale(1.18);box-shadow:0 0 0 3px var(--teal)}
+.arbol{display:flex;justify-content:safe center;overflow-x:auto;padding:10px 0}
+.nodo{display:flex;flex-direction:column;align-items:center}
+.nodo>.val{min-width:46px;height:46px;padding:0 6px;border-radius:999px;border:3px solid var(--navy);display:grid;place-items:center;font-weight:800;background:#fff;color:var(--navy)}
+.nodo>.val.primo{background:var(--naranja)}
+.nodo>.val.actual{outline:4px solid var(--teal)}
+.hijos{display:flex;gap:18px;margin-top:22px;position:relative}
+.hijos::before{content:"";position:absolute;top:-22px;left:50%;height:8px;border-left:3px solid var(--navy)}
+.hijos>.nodo::after{content:"";position:absolute;top:-14px;border-top:3px solid var(--navy)}
+.hijos>.nodo:first-child::after{left:50%;right:-9px}
+.hijos>.nodo:last-child::after{left:-9px;right:50%}
+.hijos>.nodo{position:relative}
+.hijos>.nodo::before{content:"";position:absolute;top:-14px;left:50%;height:14px;border-left:3px solid var(--navy)}
+</style>
+<section class="bloque">
+  <h2>🧮 Números primos y compuestos</h2>
+  <p>Un número es <b>primo</b> si tiene exactamente <b>dos divisores</b>: el 1 y él mismo (como 2, 3, 5, 7, 11…). Es <b>compuesto</b> si tiene más de dos divisores (como 4, 6, 8, 9…). El <b>1 no es primo ni compuesto</b>: tiene un solo divisor.</p>
+  <div class="clave teal"><strong>Conexión con la Historia</strong><br>Eratóstenes de Cirene, sabio griego del siglo III a. C., inventó un "colador" para encontrar primos: se tachan los múltiplos de cada primo y lo que "no se cuela" son los primos. Se llama <b>criba de Eratóstenes</b>.</div>
+</section>
+<section class="bloque">
+  <h2>🎞️ Criba de Eratóstenes animada (del 1 al 100)</h2>
+  <p>Tocá "Siguiente paso": el simulador marca un primo y tacha sus múltiplos. También podés tocar los números para tacharlos vos y después comprobar.</p>
+  <div class="control"><button class="btn" id="cb-paso">▶️ Siguiente paso</button><button class="btn sec" id="cb-comprobar">✔️ Comprobar mi criba</button><button class="btn navy" id="cb-reiniciar">🔄 Reiniciar</button></div>
+  <p id="cb-msg" class="resultado" aria-live="polite">Empezamos: el 1 no es primo.</p>
+  <div class="criba" id="cb-tablero"></div>
+  <p id="cb-lista" aria-live="polite"></p>
+</section>
+<section class="bloque" id="arbol">
+  <h2>🌳 Árbol de factores interactivo</h2>
+  <p>Escribí un número compuesto. En cada paso, el número resaltado en verde se parte en dos factores: escribí un divisor que no sea 1 ni el mismo número, o pedí una pista. Las hojas naranjas son primos.</p>
+  <div class="control"><label for="ar-n">Número:</label><input type="number" id="ar-n" min="4" max="9999" value="72"><button class="btn navy" id="ar-nuevo">Plantar el árbol</button></div>
+  <div class="control"><label for="ar-d">Dividir por:</label><input type="number" id="ar-d" min="2"><button class="btn" id="ar-partir">Partir</button><button class="btn sec" id="ar-pista">💡 Pista</button></div>
+  <p id="ar-msg" aria-live="polite"></p>
+  <div class="arbol" id="ar-dib"></div>
+  <p class="resultado" id="ar-res" aria-live="polite"></p>
+  <div class="clave"><strong>Método de la columna</strong><br>También se puede factorizar dividiendo siempre por el menor primo posible: 72 : 2 = 36; 36 : 2 = 18; 18 : 2 = 9; 9 : 3 = 3; 3 : 3 = 1. Entonces 72 = 2³ · 3². ¡Siempre se llega a la misma factorización!</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

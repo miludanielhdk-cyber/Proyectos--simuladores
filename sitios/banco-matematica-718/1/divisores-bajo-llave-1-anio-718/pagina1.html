@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Múltiplos y divisores · Divisores bajo llave</title>
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplos, divisores, criterios de divisibilidad, números primos y factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Múltiplos y divisores</a><a href="pagina2.html" class="">2 · Criterios</a><a href="pagina3.html" class="">3 · Primos y factorización</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Divisores bajo llave</span><h1>Múltiplos y divisores</h1><p class="bajada">Saltos sobre la recta, rectángulos de baldosas y equipos sin que sobre nadie.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#0E7C7B' opacity='.14'/><rect x='110' y='95' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='146' y='95' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='182' y='95' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='218' y='95' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='110' y='131' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='146' y='131' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='182' y='131' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='218' y='131' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='110' y='167' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='146' y='167' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='182' y='167' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><rect x='218' y='167' width='34' height='34' rx='4' fill='#F59E0B' opacity='.85'/><text x='200' y='245' text-anchor='middle' font-size='28' font-weight='800' fill='#1E3A5F' font-family='sans-serif'>3 · 4 = 12</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.recta-m{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.recta-m span{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-weight:800;background:#F1F5F9;color:#94A3B8;font-size:.95rem}
+.recta-m span.a{background:var(--naranja);color:var(--navy)}
+.recta-m span.b{background:var(--teal);color:#fff}
+.recta-m span.ab{background:var(--navy);color:#fff;outline:3px solid var(--naranja)}
+.rects{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-end;margin:12px 0}
+.rect{display:grid;gap:2px}
+.rects{--t:16px}
+.rect i{width:var(--t);height:var(--t);background:var(--naranja);border-radius:3px;display:block}
+.rects figure{max-width:100%;overflow-x:auto;margin:0;text-align:center;font-weight:800;color:var(--navy)}
+.leyenda-m{display:flex;gap:14px;flex-wrap:wrap;font-weight:700;font-size:.95rem}
+.leyenda-m b{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:middle;margin-right:4px}
+@media(max-width:560px){.rects{--t:10px;gap:14px}}
+</style>
+<section class="bloque">
+  <h2>🐾 Múltiplos: de a saltos</h2>
+  <p>Los <b>múltiplos</b> de un número se obtienen multiplicándolo por 0, 1, 2, 3, 4… Por ejemplo, los múltiplos de 6 son 0, 6, 12, 18, 24, 30… Son como los lugares donde cae un animal que salta siempre la misma distancia.</p>
+  <div class="clave"><strong>Un número es múltiplo de otro</strong> si se obtiene multiplicándolo por un número natural, o sea, si la división da resto 0. Ejemplo: 30 es múltiplo de 6 porque 6 · 5 = 30.</div>
+</section>
+<section class="bloque">
+  <h2>🐾 Simulador: el choique y el guanaco</h2>
+  <p>Elegí el tamaño de los saltos de cada animal. Los dos parten del 0. ¿Dónde coinciden?</p>
+  <div class="control">
+    <label for="sa-a">Choique salta de</label><input type="number" id="sa-a" min="1" max="20" value="3">
+    <label for="sa-b">Guanaco salta de</label><input type="number" id="sa-b" min="1" max="20" value="4">
+    <label for="sa-h">hasta el</label><input type="number" id="sa-h" min="10" max="100" value="60">
+    <button class="btn" id="sa-ver">Saltar</button>
+  </div>
+  <div class="leyenda-m"><span><b style="background:var(--naranja)"></b>Solo choique</span><span><b style="background:var(--teal)"></b>Solo guanaco</span><span><b style="background:var(--navy)"></b>Los dos</span></div>
+  <div class="recta-m" id="sa-recta" aria-hidden="true"></div>
+  <p id="sa-res" aria-live="polite"></p>
+</section>
+<section class="bloque" id="rectangulos">
+  <h2>🧱 Divisores: rectángulos de baldosas</h2>
+  <p>Un número es <b>divisor</b> de otro si lo divide en forma exacta. Con 12 baldosas se pueden armar rectángulos de 1 por 12, 2 por 6 y 3 por 4: por eso los divisores de 12 son 1, 2, 3, 4, 6 y 12. ¡Aparecen de a pares!</p>
+  <div class="control">
+    <label for="re-n">Cantidad de baldosas:</label><input type="number" id="re-n" min="1" max="60" value="24">
+    <button class="btn" id="re-ver">Armar rectángulos</button>
+  </div>
+  <div id="re-res" aria-live="polite"></div>
+  <div class="rects" id="re-dib" aria-hidden="true"></div>
+  <div class="clave teal"><strong>Estrategia de los pares</strong><br>Probá con 1, 2, 3, 4… y anotá cada divisor junto con su "compañero". Cuando los pares se empiezan a repetir, ya encontraste todos. Si un número tiene <b>solo dos</b> divisores, es <b>primo</b> (lo vemos en la página 3).</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

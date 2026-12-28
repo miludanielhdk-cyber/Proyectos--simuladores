@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criterios de divisibilidad · Divisores bajo llave</title>
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplos, divisores, criterios de divisibilidad, números primos y factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Múltiplos y divisores</a><a href="pagina2.html" class="activo">2 · Criterios</a><a href="pagina3.html" class="">3 · Primos y factorización</a><a href="pagina4.html" class="">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Divisores bajo llave</span><h1>Criterios de divisibilidad</h1><p class="bajada">Trucos para saber si una división es exacta… sin hacer la cuenta.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#F59E0B' opacity='.16'/><text x='150' y='150' text-anchor='middle' font-size='44' font-weight='800' fill='#1E3A5F' font-family='sans-serif'>7 29</text><circle cx='240' cy='135' r='46' fill='none' stroke='#0E7C7B' stroke-width='12'/><line x1='272' y1='168' x2='318' y2='214' stroke='#0E7C7B' stroke-width='16' stroke-linecap='round'/><text x='240' y='150' text-anchor='middle' font-size='44' font-weight='800' fill='#F59E0B' font-family='sans-serif'>0</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.crit{width:100%;border-collapse:collapse;margin:10px 0}
+.crit th{background:var(--navy);color:#fff;padding:8px;text-align:left}
+.crit td{border-bottom:1px solid var(--borde);padding:8px}
+.det{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:10px}
+.det div{border-radius:12px;padding:10px 12px;border:2px solid var(--borde);animation:entra .35s both}
+.det div.si{border-color:var(--verde);background:#E8F7EE}
+.det div.no{border-color:var(--coral);background:#FDECEC}
+.det b{color:var(--navy)}
+.ejs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:700}
+.ejs .btn{padding:6px 14px}
+.cajas{display:grid;gap:10px;margin:14px 0}
+.fila-c{border:2px solid var(--borde);border-radius:14px;padding:10px 12px}
+.fila-c h4{margin:0 0 6px;color:var(--navy);font-size:1rem}
+.fila-c .cs{display:flex;flex-wrap:wrap;gap:8px}
+.cj{display:inline-flex;align-items:stretch;border-radius:10px;overflow:hidden;border:2px solid #C47F08;font-weight:800;color:var(--navy)}
+.cj span{padding:6px 10px;background:#FCDDA6}
+.cj span.r{background:var(--teal);color:#fff}
+.cj.sep{border-color:transparent;gap:4px;overflow:visible}
+.cj.sep span{border-radius:10px}
+.cj.ido span.g{opacity:.35;text-decoration:line-through}
+.veredicto{font-size:1.08rem;font-weight:800;padding:12px 14px;border-radius:12px;background:var(--cielo)}
+.reloj{font:800 1.4rem "Baloo 2",sans-serif;color:var(--navy)}
+.pregunta-cr{font-size:1.5rem;font-weight:800;color:var(--navy);margin:10px 0;min-height:2em}
+</style>
+<section class="bloque">
+  <h2>🔍 Los criterios de divisibilidad</h2>
+  <p>Los criterios son "trucos" para saber si una división va a ser exacta <b>sin hacerla</b>.</p>
+  <div style="overflow-x:auto"><table class="crit">
+    <thead><tr><th>Divisible por…</th><th>si…</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+      <tr><td><b>2</b></td><td>termina en cifra par (0, 2, 4, 6 u 8)</td><td>3 458</td></tr>
+      <tr><td><b>5</b></td><td>termina en 0 o en 5</td><td>1 015</td></tr>
+      <tr><td><b>10</b></td><td>termina en 0</td><td>7 290</td></tr>
+      <tr><td><b>4</b></td><td>sus dos últimas cifras forman un múltiplo de 4 (o son 00)</td><td>2 324 (24 = 4 · 6)</td></tr>
+      <tr><td><b>3</b></td><td>la suma de sus cifras es múltiplo de 3</td><td>1 236 (1 + 2 + 3 + 6 = 12)</td></tr>
+      <tr><td><b>9</b></td><td>la suma de sus cifras es múltiplo de 9</td><td>2 457 (2 + 4 + 5 + 7 = 18)</td></tr>
+      <tr><td><b>6</b></td><td>es divisible por 2 y por 3 a la vez</td><td>534 (par y 5 + 3 + 4 = 12)</td></tr>
+    </tbody></table></div>
+  <p>Los criterios del 3 y del 9 parecen magia: ¿qué tiene que ver la suma de las cifras? Descubrilo más abajo, en <a href="#nueves">La máquina de los nueves</a>.</p>
+  <div class="clave"><strong>¿Por qué funciona el criterio del 4?</strong><br>Porque 100 es múltiplo de 4: todas las centenas, unidades de mil, etc., "ya están" en la tabla del 4. Solo hay que mirar lo que queda: las dos últimas cifras.</div>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detector de criterios</h2>
+  <p>Escribí un número (hasta 9 cifras). El detector aplica cada criterio y te muestra por qué.</p>
+  <div class="control"><label for="dc-n">Número:</label><input type="number" id="dc-n" min="1" max="999999999" value="7290" style="width:150px"><button class="btn" id="dc-ver">Analizar</button></div>
+  <p id="dc-sum" class="resultado" aria-live="polite"></p>
+  <div class="det" id="dc-res" aria-live="polite"></div>
+</section>
+<section class="bloque" id="nueves">
+  <h2>📦 La máquina de los nueves: ¿por qué sumamos las cifras?</h2>
+  <p>Querés repartir alfajores entre 9 amigos. Mirá qué pasa con cada caja: de 10 alfajores se reparten 9 y <b>sobra 1</b>; de 100 se reparten 99 y <b>sobra 1</b>; de 1&nbsp;000 se reparten 999 y <b>sobra 1</b>.</p>
+  <div class="control"><label for="mn-n">Alfajores:</label><input type="number" id="mn-n" min="10" max="9999" value="243" style="width:110px"><button class="btn" id="mn-armar">Armar las cajas</button><button class="btn navy" id="mn-paso">▶️ Siguiente paso</button></div>
+  <div class="ejs" role="group" aria-label="Ejemplos"><span>Probá con:</span><button type="button" class="btn sec" data-mn="243">243</button><button type="button" class="btn sec" data-mn="125">125</button><button type="button" class="btn sec" data-mn="2457">2 457</button><button type="button" class="btn sec" data-mn="1236">1 236</button></div>
+  <div class="cajas" id="mn-dib"></div>
+  <p id="mn-msg" class="veredicto" aria-live="polite"></p>
+  <div class="clave teal"><strong>La idea</strong><br>Los grupos de 9, 99 y 999 siempre se pueden repartir entre 9 y también entre 3. Por eso solo importa lo que sobra: <b>1 por cada caja, más los sueltos</b>. Eso es la <b>suma de las cifras</b>. Si esa suma se puede repartir justo, el número entero también.</div>
+</section>
+<section class="bloque no-print">
+  <h2>⏱️ Contrarreloj: ¿divisible o no?</h2>
+  <p>Tenés <b>60 segundos</b>. Aparece un número y un divisor: decidí con los criterios si la división es exacta. ¡Sumá todos los puntos que puedas!</p>
+  <div class="control"><button class="btn navy" id="cr-empezar">▶️ Empezar</button><span class="reloj" id="cr-reloj" aria-live="off">60 s</span><span class="marcador" id="cr-puntos" aria-live="polite">Puntos: 0</span></div>
+  <p class="pregunta-cr" id="cr-preg">Tocá "Empezar".</p>
+  <div class="control"><button class="btn" id="cr-si" disabled>✅ Sí, es divisible</button><button class="btn sec" id="cr-no" disabled>❌ No es divisible</button></div>
+  <p id="cr-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

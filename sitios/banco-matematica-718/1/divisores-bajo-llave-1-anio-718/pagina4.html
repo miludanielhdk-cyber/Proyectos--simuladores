@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escape room: divisores bajo llave · Divisores bajo llave</title>
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplos, divisores, criterios de divisibilidad, números primos y factorización.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Múltiplos y divisores</a><a href="pagina2.html" class="">2 · Criterios</a><a href="pagina3.html" class="">3 · Primos y factorización</a><a href="pagina4.html" class="activo">🔐 Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Divisores bajo llave</span><h1>Escape room: divisores bajo llave</h1><p class="bajada">Cuatro candados, un código final. Resolvé en equipo y abrí la caja fuerte.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#F59E0B' opacity='.16'/><circle cx='130' cy='150' r='48' fill='none' stroke='#1E3A5F' stroke-width='18'/><rect x='170' y='140' width='150' height='20' rx='6' fill='#1E3A5F'/><rect x='280' y='158' width='16' height='34' fill='#1E3A5F'/><rect x='250' y='158' width='16' height='24' fill='#1E3A5F'/><text x='130' y='160' text-anchor='middle' font-size='28' font-weight='800' fill='#0E7C7B' font-family='sans-serif'>919</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.candado{border:3px solid var(--borde);border-radius:18px;padding:16px;margin:14px 0;transition:all .3s}
+.candado.bloq{opacity:.45;pointer-events:none;filter:grayscale(.6)}
+.candado.abierto{border-color:var(--verde);background:#F0FAF4}
+.candado h3{margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.candado .ico{font-size:1.7rem}
+.caja{text-align:center;font-size:4rem;transition:transform .5s}
+.caja.abre{transform:scale(1.25) rotate(-6deg)}
+.crono{font:800 1.3rem "Baloo 2",sans-serif;color:var(--navy)}
+</style>
+<section class="bloque">
+  <h2>🔐 Las reglas</h2>
+  <p>Jueguen en equipo. Cada candado se abre con un código numérico; cuando aciertan, se desbloquea el siguiente. Anoten en la carpeta los cálculos que justifican cada código: ¡el código sin justificación no vale! El cronómetro arranca cuando escriben el primer código.</p>
+  <div class="control"><span class="crono" id="er-crono" aria-live="off">⏱️ 00:00</span><span class="marcador" id="er-estado" aria-live="polite">Candados abiertos: 0 de 4</span></div>
+</section>
+<section class="bloque">
+  <div class="candado" data-n="1"><h3><span class="ico">🔒</span> Candado 1 · Criterios</h3>
+    <p>El código es el <b>menor número de tres cifras</b> divisible por 2, por 3 y por 5 a la vez.</p>
+    <div class="control"><label for="er-c1">Código:</label><input type="number" id="er-c1" min="0"><button class="btn" data-probar="1">Probar</button><button class="btn sec" data-pista="1">💡 Pista</button></div>
+    <p class="fb" aria-live="polite"></p><p class="pista-er" hidden>Si es divisible por 2, por 3 y por 5, es múltiplo de 30. ¿Cuál es el primer múltiplo de 30 con tres cifras?</p></div>
+  <div class="candado bloq" data-n="2"><h3><span class="ico">🔒</span> Candado 2 · Primos</h3>
+    <p>El código es la <b>suma de todos los números primos</b> que hay entre 30 y 50.</p>
+    <div class="control"><label for="er-c2">Código:</label><input type="number" id="er-c2" min="0"><button class="btn" data-probar="2">Probar</button><button class="btn sec" data-pista="2">💡 Pista</button></div>
+    <p class="fb" aria-live="polite"></p><p class="pista-er" hidden>Son cinco primos. Usá la criba de la página 3: el primero es 31.</p></div>
+  <div class="candado bloq" data-n="3"><h3><span class="ico">🔒</span> Candado 3 · Divisores</h3>
+    <p>El código es la <b>cantidad de divisores</b> de 60.</p>
+    <div class="control"><label for="er-c3">Código:</label><input type="number" id="er-c3" min="0"><button class="btn" data-probar="3">Probar</button><button class="btn sec" data-pista="3">💡 Pista</button></div>
+    <p class="fb" aria-live="polite"></p><p class="pista-er" hidden>Buscalos de a pares: 1 y 60, 2 y 30, 3 y 20… ¡Contá los dos de cada par!</p></div>
+  <div class="candado bloq" data-n="4"><h3><span class="ico">🔒</span> Candado 4 · Factorización</h3>
+    <p>El código es el número cuya factorización es <b>2² · 3 · 7²</b>.</p>
+    <div class="control"><label for="er-c4">Código:</label><input type="number" id="er-c4" min="0"><button class="btn" data-probar="4">Probar</button><button class="btn sec" data-pista="4">💡 Pista</button></div>
+    <p class="fb" aria-live="polite"></p><p class="pista-er" hidden>2² = 4 y 7² = 49. Multiplicá 4 · 3 · 49.</p></div>
+  <div class="candado bloq" data-n="5"><h3><span class="ico">🧰</span> La caja fuerte</h3>
+    <p>El código final es la <b>suma de los cuatro códigos</b>. Y una pregunta extra: ¿es un número primo?</p>
+    <div class="control"><label for="er-c5">Código final:</label><input type="number" id="er-c5" min="0"><button class="btn navy" data-probar="5">Abrir la caja</button></div>
+    <p class="fb" aria-live="polite"></p>
+    <div class="caja" id="er-caja" aria-hidden="true">🧰</div></div>
+  <div class="control"><button class="btn sec" id="er-reiniciar">🔄 Volver a jugar</button></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

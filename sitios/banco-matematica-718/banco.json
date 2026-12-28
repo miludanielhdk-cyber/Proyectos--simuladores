@@ -26,6 +26,18 @@
    "revisada": "26/12/2026"
   },
   {
+   "curso_id": "718-1",
+   "anio": "1",
+   "nn": "03",
+   "titulo": "Divisores bajo llave",
+   "tema": "Divisibilidad: múltiplos, divisores, primos y factorización",
+   "unidad": "Números naturales",
+   "descripcion": "Múltiplos, divisores, criterios de divisibilidad, criba de Eratóstenes y factorización en primos. La máquina de los nueves, árbol de factores, contrarreloj de criterios y un escape room con cuatro candados.",
+   "carpeta": "divisores-bajo-llave-1-anio-718",
+   "emoji": "🔐",
+   "revisada": "28/12/2026"
+  },
+  {
    "curso_id": "718-3",
    "anio": "3",
    "nn": "01",

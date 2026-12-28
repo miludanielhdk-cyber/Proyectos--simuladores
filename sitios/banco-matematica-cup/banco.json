@@ -144,6 +144,18 @@
    "carpeta": "siempre-cerca-nunca-llega-6-anio-cup",
    "emoji": "📉",
    "revisada": "27/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "07",
+   "titulo": "El arte de contar ceros",
+   "tema": "Logaritmos: definición y propiedades",
+   "unidad": "Funciones racionales, exponenciales y logarítmicas",
+   "descripcion": "Logaritmo como exponente, log y ln, propiedades y cambio de base, con regla de cálculo virtual, juego de estimación, sismos, decibeles, pH y lista de cotejo.",
+   "carpeta": "el-arte-de-contar-ceros-6-anio-cup",
+   "emoji": "🔢",
+   "revisada": "28/12/2026"
   }
  ]
 }

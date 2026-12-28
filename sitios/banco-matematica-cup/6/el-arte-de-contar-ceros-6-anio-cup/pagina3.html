@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cambio de base y escalas logarítmicas · El arte de contar ceros</title>
+<meta name="description" content="Logaritmos: definición, log y ln, propiedades y cambio de base, con regla de cálculo virtual, juego de estimación, sismos, decibeles, pH y lista de cotejo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Calcular</a><a href="pagina2.html" class="">2 · Propiedades</a><a href="pagina3.html" class="activo">3 · Escalas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">El arte de contar ceros</span><h1>Cambio de base y escalas logarítmicas</h1><p class="bajada">Logaritmos en cualquier base y las escalas de los sismos, el sonido y la acidez.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}</style>
+<section class="bloque">
+  <h2>🔄 Calculadora de cambio de base</h2>
+  <p>La calculadora solo trae LOG y LN. Para otra base usamos log<sub>a</sub> b = <span class="fr"><span>log b</span><span>log a</span></span> = <span class="fr"><span>ln b</span><span>ln a</span></span>.</p>
+  <div class="control"><label for="cb-a">Base a:</label><input type="text" id="cb-a" value="2" inputmode="decimal" size="6"><label for="cb-b">Argumento b:</label><input type="text" id="cb-b" value="50" inputmode="decimal" size="8"><button class="btn" id="cb-ok">Calcular</button></div>
+  <div class="resultado" id="cb-res" aria-live="polite"></div>
+  <p id="cb-ctrl" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🌋 Sismos: la respuesta al sismógrafo</h2>
+  <p>En la escala de magnitud, cada unidad multiplica por 10 la <b>amplitud</b> de las ondas registradas y por <math class="mat" displaystyle="true"><msqrt><mn>1000</mn></msqrt></math> ≈ 31,6 la <b>energía</b> liberada. Mové las magnitudes y compará.</p>
+  <div class="control"><label for="si-a">Sismo A: <b id="si-av">3</b></label><input type="range" id="si-a" min="1" max="9" step="0.1" value="3" style="flex:1;min-width:140px"></div>
+  <div class="control"><label for="si-b">Sismo B: <b id="si-bv">6</b></label><input type="range" id="si-b" min="1" max="9" step="0.1" value="6" style="flex:1;min-width:140px"></div>
+  <p class="resultado" id="si-res" aria-live="polite"></p>
+  <canvas id="si-cv" class="lienzo" width="640" height="200" aria-label="Barras que comparan amplitud y energía de los dos sismos"></canvas>
+  <div class="clave"><strong>Respuesta a la pregunta de la clase 1.</strong> Un sismo de magnitud 6 no es el doble que uno de magnitud 3: su amplitud es 10<sup>3</sup> = 1 000 veces mayor y su energía, unas 31 600 veces mayor. Por eso usamos una escala logarítmica: con números chicos (de 1 a 9) describe energías que van de lo imperceptible a lo catastrófico.</div>
+</section>
+<section class="bloque">
+  <h2>🔊 Mezclador de decibeles</h2>
+  <p>El nivel de sonido es L = 10 · log <span class="fr"><span>I</span><span>I<sub>0</sub></span></span>, con I<sub>0</sub> = 10<sup>−12</sup> W/m². Si se suman n parlantes iguales, la intensidad se multiplica por n y el nivel aumenta 10 · log n.</p>
+  <div class="control"><label for="db-l">Nivel de un parlante (dB):</label><input type="number" id="db-l" value="80" min="0" max="130" style="width:90px"><label for="db-n">Cantidad de parlantes iguales:</label><input type="number" id="db-n" value="2" min="1" max="1000" style="width:90px"><button class="btn" id="db-ok">Mezclar</button></div>
+  <p class="resultado" id="db-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🧪 Acidez: la escala de pH</h2>
+  <p>pH = −log [H<sup>+</sup>], donde [H<sup>+</sup>] es la concentración de iones hidrógeno en mol/L. Bajar una unidad de pH es multiplicar por 10 la concentración.</p>
+  <div class="control"><label for="ph-v">pH: <b id="ph-vv">7</b></label><input type="range" id="ph-v" min="0" max="14" step="1" value="7" style="flex:1;min-width:140px"></div>
+  <p class="resultado" id="ph-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

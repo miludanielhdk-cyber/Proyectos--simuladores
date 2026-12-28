@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · El arte de contar ceros</title>
+<meta name="description" content="Logaritmos: definición, log y ln, propiedades y cambio de base, con regla de cálculo virtual, juego de estimación, sismos, decibeles, pH y lista de cotejo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Calcular</a><a href="pagina2.html" class="">2 · Propiedades</a><a href="pagina3.html" class="">3 · Escalas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">El arte de contar ceros</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "log₂ 64 = …", "ops": ["6", "32", "12", "8"], "pista": "¿A qué exponente hay que elevar 2 para obtener 64?"}, {"q": "log 0,01 = …", "ops": ["−2", "2", "−1", "0"], "pista": "0,01 = 10⁻²."}, {"q": "log₉ 3 = …", "ops": ["<span class=\"fr\"><span>1</span><span>2</span></span>", "3", "2", "<span class=\"fr\"><span>1</span><span>3</span></span>"], "pista": "3 es la raíz cuadrada de 9: <span class=\"potfr\">9<sup><span class=\"fr\"><span>1</span><span>2</span></span></sup></span> = 3."}, {"q": "¿Cuál de estos logaritmos NO existe?", "ops": ["log₂ (−4)", "log₂ <span class=\"fr\"><span>1</span><span>4</span></span>", "log₄ 2", "log 1"], "pista": "Una potencia de base positiva nunca da un número negativo."}, {"q": "Si log₃ x = 4, entonces…", "ops": ["x = 81", "x = 12", "x = 64", "x = <span class=\"fr\"><span>4</span><span>3</span></span>"], "pista": "Pasá a la forma exponencial: 3⁴ = x."}, {"q": "log (a · b) es igual a…", "ops": ["log a + log b", "log a · log b", "log (a + b)", "<span class=\"fr\"><span>log a</span><span>log b</span></span>"], "pista": "El logaritmo transforma productos en sumas."}, {"q": "log₅ 25³ = …", "ops": ["6", "5", "9", "15"], "pista": "log₅ 25³ = 3 · log₅ 25."}, {"q": "Si log 2 ≈ 0,3010, entonces log 8 ≈ …", "ops": ["0,9030", "0,0903", "0,6020", "2,4080"], "pista": "8 = 2³, así que log 8 = 3 · log 2."}, {"q": "log₂ 50 está entre…", "ops": ["5 y 6", "2 y 3", "25 y 26", "6 y 7"], "pista": "2⁵ = 32 y 2⁶ = 64."}, {"q": "La amplitud de un sismo de magnitud 6, comparada con la de uno de magnitud 4, es…", "ops": ["100 veces mayor", "2 veces mayor", "20 veces mayor", "1,5 veces mayor"], "pista": "Cada unidad de magnitud multiplica la amplitud por 10."}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

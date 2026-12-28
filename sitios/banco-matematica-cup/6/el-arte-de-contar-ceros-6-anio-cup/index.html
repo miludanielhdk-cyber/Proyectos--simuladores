@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El arte de contar ceros · El arte de contar ceros</title>
+<meta name="description" content="Logaritmos: definición, log y ln, propiedades y cambio de base, con regla de cálculo virtual, juego de estimación, sismos, decibeles, pH y lista de cotejo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Calcular</a><a href="pagina2.html" class="">2 · Propiedades</a><a href="pagina3.html" class="">3 · Escalas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">El arte de contar ceros</span><h1>El arte de contar ceros</h1><p class="bajada">¿Un sismo de magnitud 6 es el doble de fuerte que uno de magnitud 3? Para responder, vamos a aprender qué es un logaritmo.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Escala logarítmica con potencias de diez'><rect width='400' height='300' rx='24' fill='#EAF2FB'/><line x1='30' y1='200' x2='370' y2='200' stroke='#174A86' stroke-width='4'/><g fill='#174A86' font-family='sans-serif' font-size='18' text-anchor='middle'><circle cx='50' cy='200' r='7'/><text x='50' y='235'>1</text><circle cx='125' cy='200' r='7'/><text x='125' y='235'>10</text><circle cx='200' cy='200' r='7'/><text x='200' y='235'>100</text><circle cx='275' cy='200' r='7'/><text x='275' y='235'>1 000</text><circle cx='350' cy='200' r='7'/><text x='350' y='235'>10 000</text></g><g fill='#F59E0B' font-family='sans-serif' font-size='17' font-weight='bold' text-anchor='middle'><text x='50' y='180'>0</text><text x='125' y='180'>1</text><text x='200' y='180'>2</text><text x='275' y='180'>3</text><text x='350' y='180'>4</text></g><path d='M40 110 L70 110 L80 70 L92 140 L104 60 L116 130 L128 95 L140 110 L360 110' fill='none' stroke='#0E7C7B' stroke-width='4' stroke-linejoin='round'/><text x='200' y='280' text-anchor='middle' font-family='sans-serif' font-size='16' fill='#174A86'>log 1 000 = 3: contar ceros</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.tabla-sec td,.tabla-sec th{padding:8px 10px;text-align:left}.voto .btn{margin:4px}</style>
+<section class="bloque">
+  <h2>🌋 La pregunta del sismógrafo</h2>
+  <p>Una estación sismológica registró dos sismos: uno de <b>magnitud 3</b> y otro de <b>magnitud 6</b>. En los medios se lee "el segundo fue el doble de fuerte". ¿Es así?</p>
+  <p class="voto">¿Qué pensás vos? Elegí una opción:<br>
+    <button class="btn sec" data-voto="0">Sí, es el doble</button><button class="btn sec" data-voto="1">Es un poco más que el doble</button><button class="btn sec" data-voto="2">Es muchísimo más que el doble</button></p>
+  <p id="voto-res" aria-live="polite"></p>
+  <p>Para responder con argumentos necesitamos una herramienta nueva: el <b>logaritmo</b>. En la clase 7 (pestaña "Escalas") volvemos a esta pregunta.</p>
+</section>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: el logaritmo es un exponente</h2>
+  <p>1 000 = 10<sup>3</sup>: para obtener 1 000 hay que elevar 10 al exponente 3. Decimos que <b>el logaritmo en base 10 de 1 000 es 3</b>. En general:</p>
+  <div class="clave"><strong>Definición.</strong> log<sub>a</sub> b = c ⇔ a<sup>c</sup> = b, con a &gt; 0, a ≠ 1 y b &gt; 0.<br>a es la <b>base</b>, b es el <b>argumento</b> y c es el <b>logaritmo</b>: el exponente al que hay que elevar a para obtener b.</div>
+  <div style="overflow-x:auto"><table class="tabla-act tabla-sec">
+    <thead><tr><th>Caso</th><th>Simbolización</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Logaritmo decimal</td><td>log b = log<sub>10</sub> b</td><td>log 0,01 = −2, porque 10<sup>−2</sup> = 0,01</td></tr>
+      <tr><td>Logaritmo natural</td><td>ln b = log<sub>e</sub> b (e ≈ 2,718)</td><td>ln 1 = 0, porque e<sup>0</sup> = 1</td></tr>
+      <tr><td>Logaritmo de 1</td><td>log<sub>a</sub> 1 = 0</td><td>log<sub>7</sub> 1 = 0, porque 7<sup>0</sup> = 1</td></tr>
+      <tr><td>Logaritmo de la base</td><td>log<sub>a</sub> a = 1</td><td>log<sub>5</sub> 5 = 1, porque 5<sup>1</sup> = 5</td></tr>
+      <tr><td>Logaritmo de una potencia de la base</td><td>log<sub>a</sub> a<sup>n</sup> = n</td><td>log<sub>2</sub> <span class="fr"><span>1</span><span>8</span></span> = −3, porque 2<sup>−3</sup> = <span class="fr"><span>1</span><span>8</span></span></td></tr>
+    </tbody></table></div>
+  <div class="clave teal"><strong>TIP.</strong> No existen log<sub>2</sub> (−8), log<sub>5</sub> 0 ni log<sub>1</sub> 5: una potencia de base positiva nunca da 0 ni un número negativo, y 1 elevado a cualquier exponente da 1.</div>
+</section>
+<section class="bloque">
+  <h2>🔁 Traductor potencia ⇄ logaritmo</h2>
+  <p>Escribí una base y un argumento. El traductor te dice cuánto vale el logaritmo y la potencia que lo justifica, o por qué no existe.</p>
+  <div class="control"><label for="tr-a">Base a:</label><input type="text" id="tr-a" value="2" inputmode="decimal" size="6">
+    <label for="tr-b">Argumento b:</label><input type="text" id="tr-b" value="32" inputmode="decimal" size="8">
+    <button class="btn" id="tr-ok">Traducir</button></div>
+  <p class="resultado" id="tr-res" aria-live="polite"></p>
+  <p id="tr-exp" aria-live="polite"></p>
+  <p style="font-size:.9rem">Podés usar coma decimal (0,25) o una fracción escrita como 1:8.</p>
+</section>
+<section class="bloque">
+  <h2>🔢 Contar ceros</h2>
+  <p>¿Entre qué potencias de 10 está un número? Probá con la población de Chubut (592 621) o de la Argentina (45 892 285) según el Censo 2022.</p>
+  <div class="control"><label for="cc-n">Número positivo:</label><input type="text" id="cc-n" value="592621" inputmode="decimal" size="14"><button class="btn" id="cc-ok">Ubicar</button></div>
+  <p class="resultado" id="cc-res" aria-live="polite"></p>
+  <canvas id="cc-cv" class="lienzo" width="640" height="150" aria-label="Recta con potencias de 10 y el número ubicado"></canvas>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

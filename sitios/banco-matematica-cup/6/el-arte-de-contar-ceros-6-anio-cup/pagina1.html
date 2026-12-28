@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcular y estimar logaritmos · El arte de contar ceros</title>
+<meta name="description" content="Logaritmos: definición, log y ln, propiedades y cambio de base, con regla de cálculo virtual, juego de estimación, sismos, decibeles, pH y lista de cotejo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Calcular</a><a href="pagina2.html" class="">2 · Propiedades</a><a href="pagina3.html" class="">3 · Escalas</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">El arte de contar ceros</span><h1>Calcular y estimar logaritmos</h1><p class="bajada">Logaritmos exactos, estimación entre enteros, log y ln con calculadora y cuántas cifras tiene un número gigante.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.big{font-size:1.6rem;font-weight:800;color:var(--navy);text-align:center;margin:12px 0}</style>
+<section class="bloque">
+  <h2>🎯 Juego: ¿entre qué enteros está?</h2>
+  <p>Aparece un logaritmo. Sin calculadora, escribí el <b>entero que queda justo por debajo</b> (por ejemplo, para log 500 escribí 2, porque 10<sup>2</sup> &lt; 500 &lt; 10<sup>3</sup>). Son 8 rondas por nivel.</p>
+  <div class="control"><label for="ju-niv">Nivel:</label><select id="ju-niv"><option value="1">1 · Base 10</option><option value="2">2 · Bases 2, 3 y 5</option><option value="3">3 · Argumentos menores que 1</option></select><button class="btn" id="ju-nuevo">Empezar</button></div>
+  <p class="big" id="ju-q" aria-live="polite">Tocá "Empezar"</p>
+  <div class="control"><label for="ju-r">Está entre</label><input type="number" id="ju-r" step="1" style="width:90px"><span id="ju-r2">y …</span><button class="btn" id="ju-ok">Comprobar</button></div>
+  <p id="ju-fb" aria-live="polite"></p>
+  <p id="ju-pts"></p>
+</section>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: log y ln en la calculadora</h2>
+  <div class="grid2">
+    <div><p>La tecla <b>LOG</b> calcula el logaritmo decimal (base 10), el de las tablas de Henry Briggs. La tecla <b>LN</b> calcula el logaritmo natural, de base <b>e ≈ 2,718</b>, un número irracional que aparece en el crecimiento continuo (lo vas a encontrar en la función exponencial).</p>
+    <p>Antes de calcular, <b>estimá</b>: log 500 está entre 2 y 3. Si la calculadora da 26,99 o 0,2699, te equivocaste de tecla o de número.</p></div>
+    <div class="clave teal"><strong>TIP.</strong> Si 0 &lt; b &lt; 1, el logaritmo (en base mayor que 1) es <b>negativo</b>: hay que elevar la base a un exponente negativo para obtener un número menor que 1. Por ejemplo, log 0,5 ≈ −0,3010.</div>
+  </div>
+  <div class="control"><label for="ca-x">Número x:</label><input type="text" id="ca-x" value="500" inputmode="decimal" size="10"><button class="btn" id="ca-ok">Calcular log y ln</button></div>
+  <p class="resultado" id="ca-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🧮 Contador de cifras de números gigantes</h2>
+  <p>¿Cuántas cifras tiene a<sup>n</sup>? Como log a<sup>n</sup> = n · log a, la parte entera del logaritmo más 1 da la cantidad de cifras. El simulador lo controla con la cuenta exacta.</p>
+  <div class="control"><label for="gi-a">Base a (2 a 99):</label><input type="number" id="gi-a" value="2" min="2" max="99" style="width:80px"><label for="gi-n">Exponente n (1 a 2000):</label><input type="number" id="gi-n" value="100" min="1" max="2000" style="width:90px"><button class="btn" id="gi-ok">Contar cifras</button></div>
+  <p class="resultado" id="gi-res" aria-live="polite"></p>
+  <p id="gi-num" style="word-break:break-all;font-family:monospace;font-size:.9rem"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

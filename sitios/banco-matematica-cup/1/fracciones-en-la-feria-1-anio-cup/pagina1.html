@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El muro de las fracciones · Fracciones en la feria del Km 3</title>
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: significado, equivalencia, orden y expresión decimal de las fracciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Equivalentes</a><a href="pagina2.html" class="">2 · Orden y recta</a><a href="pagina3.html" class="">3 · Mixtos y decimales</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fracciones en la feria del Km 3</span><h1>El muro de las fracciones</h1><p class="bajada">Fracciones distintas que valen lo mismo: amplificar, simplificar y llegar a la irreducible.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='128' fill='#F59E0B' opacity='.15'/><rect x='50.0' y='110' width='75.0' height='80' rx='6' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><rect x='125.0' y='110' width='75.0' height='80' rx='6' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><rect x='200.0' y='110' width='75.0' height='80' rx='6' fill='#fff' stroke='#1E3A5F' stroke-width='4'/><rect x='275.0' y='110' width='75.0' height='80' rx='6' fill='#fff' stroke='#1E3A5F' stroke-width='4'/><text x='200' y='241' text-anchor='middle' font-size='29' font-weight='800' fill='#1E3A5F' font-family='Baloo 2, sans-serif'>2</text><line x1='186' y1='247' x2='214' y2='247' stroke='#1E3A5F' stroke-width='4' stroke-linecap='round'/><text x='200' y='273' text-anchor='middle' font-size='29' font-weight='800' fill='#1E3A5F' font-family='Baloo 2, sans-serif'>4</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.sim{background:#fff;border:2px solid var(--borde);border-radius:16px;padding:14px 16px;margin:12px 0}
+.barras-sim .barra{height:40px}
+.lectura{font-size:1.1rem;color:var(--teal);font-weight:800}
+.pizzas{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.pizzas svg{width:92px;height:92px}
+.ley{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem;color:var(--gris)}
+.ley i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1px solid var(--navy)}
+/* muro */
+.muro{display:grid;gap:4px;margin:10px 0;user-select:none}
+.muro .fila{display:flex;gap:0;align-items:stretch}
+.muro .fila .rot{width:64px;flex:none;font-weight:800;color:var(--navy);display:flex;align-items:center;font-size:.95rem}
+.muro .piezas{display:flex;flex:1;border:2px solid var(--navy);border-radius:8px;overflow:hidden}
+.muro button{flex:1;min-width:0;border:none;border-right:1.5px solid var(--navy);background:#fff;font:700 .78rem "Nunito",sans-serif;color:var(--navy);padding:9px 0;cursor:pointer;transition:background .2s}
+.muro button:last-child{border-right:none}
+.muro button.on{background:var(--c,var(--naranja));color:#fff}
+.muro button:focus-visible{outline:3px solid var(--naranja2);outline-offset:-3px}
+.muro .fila.eq .piezas{box-shadow:0 0 0 3px var(--verde)}
+.muro .valor{width:58px;flex:none;text-align:right;font-weight:800;color:var(--teal);display:flex;align-items:center;justify-content:flex-end}
+@media (max-width:600px){.muro button{font-size:0;padding:12px 0}.muro .fila .rot{width:44px}}
+/* recta para arrastrar */
+.recta-juego svg{width:100%;height:auto;touch-action:none;display:block}
+.recta-juego .marcador-r{cursor:grab}
+.recta-juego .marcador-r:focus{outline:none}
+.recta-juego .marcador-r:focus circle{stroke:var(--naranja2);stroke-width:5}
+.nivel-chip{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;padding:3px 12px;font-weight:800;font-size:.9rem}
+.estrellas{font-size:1.4rem;letter-spacing:2px}
+/* tarjetas de repaso */
+.mazo{perspective:1000px;max-width:520px;margin:12px auto}
+.tarjeta-r{position:relative;height:210px;cursor:pointer;transform-style:preserve-3d;transition:transform .5s}
+.tarjeta-r.girada{transform:rotateY(180deg)}
+.tarjeta-r .cara{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;box-shadow:var(--sombra);font-size:1.2rem;font-weight:700}
+.tarjeta-r .frente{background:#fff;border:3px solid var(--naranja);color:var(--navy)}
+.tarjeta-r .dorso{background:var(--navy);color:#fff;transform:rotateY(180deg)}
+.tarjeta-r .cara small{display:block;font-size:.8rem;opacity:.75;margin-top:10px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.tarjeta-r{transition:none}}
+.periodo{text-decoration:overline}
+.fr-in{display:inline-flex;flex-direction:column;align-items:center;gap:5px;vertical-align:middle}
+.fr-in i{display:block;width:78px;height:3px;border-radius:2px;background:var(--navy)}
+.muro button .fr{pointer-events:none;font-size:1em;margin:0}
+@media (max-width:600px){.muro button .fr{display:none}}
+</style>
+<section class="bloque">
+  <h2>🧱 Fracciones que valen lo mismo</h2>
+  <p>Dos fracciones son <b>equivalentes</b> cuando representan la misma cantidad. En el muro se ve que <span class="fr"><span>1</span><span>2</span></span> = <span class="fr"><span>2</span><span>4</span></span> = <span class="fr"><span>3</span><span>6</span></span> = <span class="fr"><span>4</span><span>8</span></span>: ocupan el mismo largo.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Amplificar</strong>: multiplicar numerador y denominador por el mismo número.<br><span class="fr"><span>2</span><span>3</span></span> = <span class="fr"><span>2 · 4</span><span>3 · 4</span></span> = <span class="fr"><span>8</span><span>12</span></span><br><strong>Simplificar</strong>: dividirlos por el mismo número.<br><span class="fr"><span>12</span><span>18</span></span> = <span class="fr"><span>12 : 6</span><span>18 : 6</span></span> = <span class="fr"><span>2</span><span>3</span></span></div>
+    <div class="clave teal"><strong>¿Son equivalentes? Producto cruzado</strong><br><span class="fr"><span>a</span><span>b</span></span> = <span class="fr"><span>c</span><span>d</span></span> cuando a · d = b · c.<br>Ejemplo: <span class="fr"><span>4</span><span>6</span></span> y <span class="fr"><span>6</span><span>9</span></span> → 4 · 9 = 36 y 6 · 6 = 36 ✔<br><strong>Irreducible</strong>: se simplifica de una vez dividiendo por el <b>DCM</b>.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🧩 El muro de fracciones interactivo</h2>
+  <p>Tocá una pieza para pintar la fila hasta ahí (volvé a tocar la última pieza pintada para borrar). Las filas que quedan <b>con el mismo largo</b> se marcan en verde: ¡son equivalentes!</p>
+  <div class="sim">
+    <div class="muro" id="muro"></div>
+    <div class="control"><button class="btn" id="muro-eq">✨ Completar las equivalentes de la última fila que toqué</button><button class="btn sec" id="muro-limpiar">🧽 Limpiar</button></div>
+    <div id="muro-res" aria-live="polite"></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🎯 Simplificador con DCM</h2>
+  <p>Escribí una fracción. El simplificador busca el DCM, la lleva a la irreducible y te muestra algunas equivalentes amplificadas.</p>
+  <div class="sim">
+    <div class="control"><label for="sp-a">Numerador:</label><input type="number" id="sp-a" min="1" max="999" value="18"><label for="sp-b">Denominador:</label><input type="number" id="sp-b" min="1" max="999" value="24"><button class="btn" id="sp-ok">Simplificar</button></div>
+    <div id="sp-res" aria-live="polite"></div>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>🕵️ ¿Son equivalentes?</h2>
+  <p>Decidí si el par de fracciones es equivalente. Pensalo en tu carpeta con el producto cruzado.</p>
+  <p class="resultado" id="pe-enun" style="font-size:1.5rem"></p>
+  <div class="control"><button class="btn navy" id="pe-si">Sí, son equivalentes</button><button class="btn navy" id="pe-no">No lo son</button><button class="btn sec" id="pe-otro">Otro par</button><span class="marcador" id="pe-pts">Aciertos: 0</span></div>
+  <p id="pe-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

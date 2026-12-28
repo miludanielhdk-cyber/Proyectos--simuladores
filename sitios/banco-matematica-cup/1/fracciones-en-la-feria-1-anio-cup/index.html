@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La feria del Km 3 · Fracciones en la feria del Km 3</title>
+<meta name="claude:search" content="Sitio de Matemática para primer año del secundario sobre fracciones: parte de un todo, reparto, razón, equivalentes, irreducible, orden, recta numérica, números mixtos y expresión decimal. El estudiante usa un muro de fracciones, dos jarras de jugo para comparar razones, una recta para arrastrar, un convertidor y tarjetas de repaso, resuelve actividades con clave de corrección y hace una autoevaluación.">
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: significado, equivalencia, orden y expresión decimal de las fracciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Equivalentes</a><a href="pagina2.html" class="">2 · Orden y recta</a><a href="pagina3.html" class="">3 · Mixtos y decimales</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fracciones en la feria del Km 3</span><h1>La feria del Km 3</h1><p class="bajada">Pizzas, tortas y jugos para repartir: las fracciones nos ayudan a contar lo que no es entero.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='128' fill='#F59E0B' opacity='.15'/><g transform='translate(150,150)'><circle r='95' fill='#FDE7B0' stroke='#1E3A5F' stroke-width='5'/><path d='M0 0 L0 -95 A95 95 0 0 1 67.2 -67.2 Z' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><path d='M0 0 L67.2 -67.2 A95 95 0 0 1 95 0 Z' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><path d='M0 0 L95 0 A95 95 0 0 1 67.2 67.2 Z' fill='#F59E0B' stroke='#1E3A5F' stroke-width='4'/><line x1='0' y1='0' x2='0' y2='95' stroke='#1E3A5F' stroke-width='4'/><line x1='0' y1='0' x2='-67.2' y2='67.2' stroke='#1E3A5F' stroke-width='4'/><line x1='0' y1='0' x2='-95' y2='0' stroke='#1E3A5F' stroke-width='4'/><line x1='0' y1='0' x2='-67.2' y2='-67.2' stroke='#1E3A5F' stroke-width='4'/><line x1='0' y1='0' x2='67.2' y2='67.2' stroke='#1E3A5F' stroke-width='4'/></g><text x='318' y='128' text-anchor='middle' font-size='54' font-weight='800' fill='#0E7C7B' font-family='Baloo 2, sans-serif'>3</text><line x1='290' y1='142' x2='346' y2='142' stroke='#1E3A5F' stroke-width='6' stroke-linecap='round'/><text x='318' y='196' text-anchor='middle' font-size='54' font-weight='800' fill='#0E7C7B' font-family='Baloo 2, sans-serif'>8</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.sim{background:#fff;border:2px solid var(--borde);border-radius:16px;padding:14px 16px;margin:12px 0}
+.barras-sim .barra{height:40px}
+.lectura{font-size:1.1rem;color:var(--teal);font-weight:800}
+.pizzas{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.pizzas svg{width:92px;height:92px}
+.ley{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem;color:var(--gris)}
+.ley i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1px solid var(--navy)}
+/* muro */
+.muro{display:grid;gap:4px;margin:10px 0;user-select:none}
+.muro .fila{display:flex;gap:0;align-items:stretch}
+.muro .fila .rot{width:64px;flex:none;font-weight:800;color:var(--navy);display:flex;align-items:center;font-size:.95rem}
+.muro .piezas{display:flex;flex:1;border:2px solid var(--navy);border-radius:8px;overflow:hidden}
+.muro button{flex:1;min-width:0;border:none;border-right:1.5px solid var(--navy);background:#fff;font:700 .78rem "Nunito",sans-serif;color:var(--navy);padding:9px 0;cursor:pointer;transition:background .2s}
+.muro button:last-child{border-right:none}
+.muro button.on{background:var(--c,var(--naranja));color:#fff}
+.muro button:focus-visible{outline:3px solid var(--naranja2);outline-offset:-3px}
+.muro .fila.eq .piezas{box-shadow:0 0 0 3px var(--verde)}
+.muro .valor{width:58px;flex:none;text-align:right;font-weight:800;color:var(--teal);display:flex;align-items:center;justify-content:flex-end}
+@media (max-width:600px){.muro button{font-size:0;padding:12px 0}.muro .fila .rot{width:44px}}
+/* recta para arrastrar */
+.recta-juego svg{width:100%;height:auto;touch-action:none;display:block}
+.recta-juego .marcador-r{cursor:grab}
+.recta-juego .marcador-r:focus{outline:none}
+.recta-juego .marcador-r:focus circle{stroke:var(--naranja2);stroke-width:5}
+.nivel-chip{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;padding:3px 12px;font-weight:800;font-size:.9rem}
+.estrellas{font-size:1.4rem;letter-spacing:2px}
+/* tarjetas de repaso */
+.mazo{perspective:1000px;max-width:520px;margin:12px auto}
+.tarjeta-r{position:relative;height:210px;cursor:pointer;transform-style:preserve-3d;transition:transform .5s}
+.tarjeta-r.girada{transform:rotateY(180deg)}
+.tarjeta-r .cara{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;box-shadow:var(--sombra);font-size:1.2rem;font-weight:700}
+.tarjeta-r .frente{background:#fff;border:3px solid var(--naranja);color:var(--navy)}
+.tarjeta-r .dorso{background:var(--navy);color:#fff;transform:rotateY(180deg)}
+.tarjeta-r .cara small{display:block;font-size:.8rem;opacity:.75;margin-top:10px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.tarjeta-r{transition:none}}
+.periodo{text-decoration:overline}
+.fr-in{display:inline-flex;flex-direction:column;align-items:center;gap:5px;vertical-align:middle}
+.fr-in i{display:block;width:78px;height:3px;border-radius:2px;background:var(--navy)}
+.muro button .fr{pointer-events:none;font-size:1em;margin:0}
+@media (max-width:600px){.muro button .fr{display:none}}
+.jarras{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0}
+.jarra{border:2px solid var(--borde);border-radius:14px;padding:10px 12px;text-align:center;min-width:0}
+.jarra h3{margin:0 0 4px}
+.jarra svg{width:100%;max-width:170px;height:auto}
+.jarra label{display:block;font-size:.95rem;text-align:left}
+.jarra input[type=range]{width:100%}
+@media (max-width:600px){.jarras{gap:8px}.jarra{padding:8px 6px}.jarra label{font-size:.85rem}}
+</style>
+<section class="bloque">
+  <h2>🍕 ¿Qué es una fracción?</h2>
+  <p>En la feria del Km 3 se cortan pizzas, se reparten tortas y se preparan jugos. Para contar lo que <b>no es un entero</b> usamos fracciones. En la fracción <span class="fr"><span>3</span><span>8</span></span>:</p>
+  <div class="grid2">
+    <div class="clave"><strong>El denominador (8)</strong> dice en cuántas <b>partes iguales</b> se dividió el entero.<br><strong>El numerador (3)</strong> dice cuántas de esas partes tomamos.<br>Se lee "tres octavos".</div>
+    <div class="clave teal"><strong>¡Ojo! Las partes tienen que ser iguales.</strong><br>Si una pizza se corta en 3 pedazos de distinto tamaño, un pedazo <b>no</b> es <span class="fr"><span>1</span><span>3</span></span> de la pizza.</div>
+  </div>
+  <h3>Tres maneras de mirar una fracción</h3>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">🍕</span><h3>Parte de un todo</h3><p>Sofía comió 3 de las 8 porciones iguales: <span class="fr"><span>3</span><span>8</span></span> de la pizza. El entero también puede ser un grupo: 5 de 12 empanadas son <span class="fr"><span>5</span><span>12</span></span>.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">➗</span><h3>Resultado de un reparto</h3><p>3 pizzas entre 4 chicos: a cada uno le toca <span class="fr"><span>3</span><span>4</span></span> de pizza. En general, a : b = <span class="fr"><span>a</span><span>b</span></span>.</p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">🧃</span><h3>Una razón</h3><p>1 vaso de concentrado cada 4 de agua: la razón es <span class="fr"><span>1</span><span>4</span></span>. Pero el concentrado es <span class="fr"><span>1</span><span>5</span></span> de la jarra (1 vaso de 5).</p></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🎛️ Constructor de fracciones</h2>
+  <p>Mové los deslizadores. Mirá cómo se pinta la fracción, cómo se lee y si es mayor o menor que un entero.</p>
+  <div class="sim">
+    <div class="control"><label for="cf-n">Numerador: <b id="cf-nv">3</b></label><input type="range" id="cf-n" min="0" max="24" value="3">
+      <label for="cf-d">Denominador: <b id="cf-dv">8</b></label><input type="range" id="cf-d" min="1" max="12" value="8"></div>
+    <div id="cf-barras" class="barras-sim" aria-hidden="true"></div>
+    <p class="resultado" id="cf-res" aria-live="polite"></p>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🍕 Repartos en la feria</h2>
+  <p>Elegí cuántas pizzas y cuántos chicos hay. El simulador corta cada pizza en tantas porciones como chicos y le da a cada uno una porción de cada pizza.</p>
+  <div class="sim">
+    <div class="control"><label for="rp-p">Pizzas:</label><input type="number" id="rp-p" min="1" max="8" value="3">
+      <label for="rp-c">Chicos:</label><input type="number" id="rp-c" min="2" max="8" value="4"><button class="btn" id="rp-ok">Repartir</button></div>
+    <div class="pizzas" id="rp-dib" aria-hidden="true"></div>
+    <p class="ley"><span><i style="background:var(--naranja)"></i>lo que le toca a un chico</span><span><i style="background:#FDE7B0"></i>lo que reciben los demás</span></p>
+    <div id="rp-res" aria-live="polite"></div>
+  </div>
+  <p>🐦 <i>El Albatros del CUP te da una pista:</i> si hay más pizzas que chicos, a cada uno le toca más de una pizza entera… ¡y aparece una fracción mayor que 1!</p>
+</section>
+<section class="bloque">
+  <h2>🧃 La jarra de jugo: ¿cuál tiene más gusto?</h2>
+  <p>Una <b>razón</b> compara dos cantidades. Elegí cuántos vasos de concentrado y de agua lleva cada jarra y mirá dos fracciones distintas: la razón entre el concentrado y el agua, y la parte de la jarra que es concentrado.</p>
+  <div class="sim">
+    <div class="jarras">
+      <div class="jarra"><h3>Jarra A</h3><div id="jj-da" aria-hidden="true"></div>
+        <label for="jj-ca">Concentrado: <b id="jj-cav">1</b></label><input type="range" id="jj-ca" min="1" max="6" value="1">
+        <label for="jj-aa">Agua: <b id="jj-aav">4</b></label><input type="range" id="jj-aa" min="1" max="12" value="4"></div>
+      <div class="jarra"><h3>Jarra B</h3><div id="jj-db" aria-hidden="true"></div>
+        <label for="jj-cb">Concentrado: <b id="jj-cbv">2</b></label><input type="range" id="jj-cb" min="1" max="6" value="2">
+        <label for="jj-ab">Agua: <b id="jj-abv">6</b></label><input type="range" id="jj-ab" min="1" max="12" value="6"></div>
+    </div>
+    <p class="ley"><span><i style="background:var(--naranja)"></i>concentrado</span><span><i style="background:#CFE8F7"></i>agua</span></p>
+    <div id="jj-res" aria-live="polite"></div>
+  </div>
+  <div class="clave"><strong>🎯 Misión:</strong> sin tocar la jarra A, armá en la jarra B un jugo con <b>el mismo gusto</b>, pero con otra cantidad de vasos. ¿Cuántas maneras encontrás?</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+
+</body>
+</html>

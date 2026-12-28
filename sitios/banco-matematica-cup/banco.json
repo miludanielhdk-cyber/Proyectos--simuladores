@@ -26,6 +26,18 @@
    "revisada": "26/12/2026"
   },
   {
+   "curso_id": "CUP-1",
+   "anio": "1",
+   "nn": "03",
+   "titulo": "Fracciones en la feria del Km 3",
+   "tema": "Fracciones: significado, equivalencia y orden",
+   "unidad": "Números racionales positivos · Fracciones",
+   "descripcion": "La fracción como parte de un todo, reparto y razón; equivalentes, irreducible, orden, recta numérica, números mixtos y expresión decimal. Muro de fracciones, jarras de jugo, recta para arrastrar con niveles y tarjetas de repaso.",
+   "carpeta": "fracciones-en-la-feria-1-anio-cup",
+   "emoji": "🍕",
+   "revisada": "28/12/2026"
+  },
+  {
    "curso_id": "CUP-2",
    "anio": "2",
    "nn": "01",

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cuál es mayor? La recta lo dice · Fracciones en la feria del Km 3</title>
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: significado, equivalencia, orden y expresión decimal de las fracciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Equivalentes</a><a href="pagina2.html" class="activo">2 · Orden y recta</a><a href="pagina3.html" class="">3 · Mixtos y decimales</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fracciones en la feria del Km 3</span><h1>¿Cuál es mayor? La recta lo dice</h1><p class="bajada">Comparamos con denominador común y ubicamos fracciones en la recta numérica arrastrando.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='128' fill='#0E7C7B' opacity='.15'/><line x1='40' y1='170' x2='365' y2='170' stroke='#1E3A5F' stroke-width='5' stroke-linecap='round'/><path d='M365 160 L380 170 L365 180 Z' fill='#1E3A5F'/><line x1='60' y1='155' x2='60' y2='185' stroke='#1E3A5F' stroke-width='5'/><line x1='130' y1='160' x2='130' y2='180' stroke='#1E3A5F' stroke-width='3'/><line x1='200' y1='155' x2='200' y2='185' stroke='#1E3A5F' stroke-width='5'/><line x1='270' y1='160' x2='270' y2='180' stroke='#1E3A5F' stroke-width='3'/><line x1='340' y1='155' x2='340' y2='185' stroke='#1E3A5F' stroke-width='5'/><text x='60' y='215' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F'>0</text><text x='200' y='215' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F'>1</text><text x='340' y='215' text-anchor='middle' font-size='26' font-weight='800' fill='#1E3A5F'>2</text><circle cx='235' cy='170' r='13' fill='#F59E0B' stroke='#1E3A5F' stroke-width='3'/><text x='235' y='127' text-anchor='middle' font-size='22' font-weight='800' fill='#0E7C7B'>5</text><line x1='224' y1='132' x2='246' y2='132' stroke='#0E7C7B' stroke-width='4' stroke-linecap='round'/><text x='235' y='151' text-anchor='middle' font-size='22' font-weight='800' fill='#0E7C7B'>4</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.sim{background:#fff;border:2px solid var(--borde);border-radius:16px;padding:14px 16px;margin:12px 0}
+.barras-sim .barra{height:40px}
+.lectura{font-size:1.1rem;color:var(--teal);font-weight:800}
+.pizzas{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.pizzas svg{width:92px;height:92px}
+.ley{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem;color:var(--gris)}
+.ley i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1px solid var(--navy)}
+/* muro */
+.muro{display:grid;gap:4px;margin:10px 0;user-select:none}
+.muro .fila{display:flex;gap:0;align-items:stretch}
+.muro .fila .rot{width:64px;flex:none;font-weight:800;color:var(--navy);display:flex;align-items:center;font-size:.95rem}
+.muro .piezas{display:flex;flex:1;border:2px solid var(--navy);border-radius:8px;overflow:hidden}
+.muro button{flex:1;min-width:0;border:none;border-right:1.5px solid var(--navy);background:#fff;font:700 .78rem "Nunito",sans-serif;color:var(--navy);padding:9px 0;cursor:pointer;transition:background .2s}
+.muro button:last-child{border-right:none}
+.muro button.on{background:var(--c,var(--naranja));color:#fff}
+.muro button:focus-visible{outline:3px solid var(--naranja2);outline-offset:-3px}
+.muro .fila.eq .piezas{box-shadow:0 0 0 3px var(--verde)}
+.muro .valor{width:58px;flex:none;text-align:right;font-weight:800;color:var(--teal);display:flex;align-items:center;justify-content:flex-end}
+@media (max-width:600px){.muro button{font-size:0;padding:12px 0}.muro .fila .rot{width:44px}}
+/* recta para arrastrar */
+.recta-juego svg{width:100%;height:auto;touch-action:none;display:block}
+.recta-juego .marcador-r{cursor:grab}
+.recta-juego .marcador-r:focus{outline:none}
+.recta-juego .marcador-r:focus circle{stroke:var(--naranja2);stroke-width:5}
+.nivel-chip{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;padding:3px 12px;font-weight:800;font-size:.9rem}
+.estrellas{font-size:1.4rem;letter-spacing:2px}
+/* tarjetas de repaso */
+.mazo{perspective:1000px;max-width:520px;margin:12px auto}
+.tarjeta-r{position:relative;height:210px;cursor:pointer;transform-style:preserve-3d;transition:transform .5s}
+.tarjeta-r.girada{transform:rotateY(180deg)}
+.tarjeta-r .cara{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;box-shadow:var(--sombra);font-size:1.2rem;font-weight:700}
+.tarjeta-r .frente{background:#fff;border:3px solid var(--naranja);color:var(--navy)}
+.tarjeta-r .dorso{background:var(--navy);color:#fff;transform:rotateY(180deg)}
+.tarjeta-r .cara small{display:block;font-size:.8rem;opacity:.75;margin-top:10px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.tarjeta-r{transition:none}}
+.periodo{text-decoration:overline}
+.fr-in{display:inline-flex;flex-direction:column;align-items:center;gap:5px;vertical-align:middle}
+.fr-in i{display:block;width:78px;height:3px;border-radius:2px;background:var(--navy)}
+.muro button .fr{pointer-events:none;font-size:1em;margin:0}
+@media (max-width:600px){.muro button .fr{display:none}}
+</style>
+<section class="bloque">
+  <h2>⚖️ ¿Cuál es mayor?</h2>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">🟰</span><h3>Igual denominador</h3><p>Es mayor la de mayor numerador: <span class="fr"><span>5</span><span>7</span></span> &gt; <span class="fr"><span>3</span><span>7</span></span>.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">🍰</span><h3>Igual numerador</h3><p>Es mayor la de <b>menor</b> denominador, porque las partes son más grandes: <span class="fr"><span>4</span><span>5</span></span> &gt; <span class="fr"><span>4</span><span>9</span></span>.</p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">🔁</span><h3>Distinto denominador</h3><p>Buscamos un denominador común con el <b>MCM</b>: <span class="fr"><span>2</span><span>3</span></span> = <span class="fr"><span>8</span><span>12</span></span> y <span class="fr"><span>3</span><span>4</span></span> = <span class="fr"><span>9</span><span>12</span></span>, entonces <span class="fr"><span>2</span><span>3</span></span> &lt; <span class="fr"><span>3</span><span>4</span></span>.</p></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🔍 Comparador</h2>
+  <p>Escribí dos fracciones. El comparador busca el denominador común y dibuja las dos barras.</p>
+  <div class="sim">
+    <div class="control"><span class="fr-in"><input type="number" id="cp-a" min="0" max="99" value="2" aria-label="Numerador de la primera fracción"><i></i><input type="number" id="cp-b" min="1" max="99" value="3" aria-label="Denominador de la primera fracción"></span>
+      <span style="font-weight:800;margin:0 8px">y</span>
+      <span class="fr-in"><input type="number" id="cp-c" min="0" max="99" value="3" aria-label="Numerador de la segunda fracción"><i></i><input type="number" id="cp-d" min="1" max="99" value="4" aria-label="Denominador de la segunda fracción"></span><button class="btn" id="cp-ok">Comparar</button></div>
+    <div id="cp-res" aria-live="polite"></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>📏 La recta numérica</h2>
+  <div class="clave teal"><strong>Para ubicar una fracción:</strong> 1) elegí la unidad (la distancia del 0 al 1); 2) dividila en tantas partes iguales como dice el denominador; 3) contá desde el 0 tantas partes como dice el numerador. Si la fracción es mayor que 1, seguís contando después del 1.</div>
+</section>
+<section class="bloque no-print">
+  <h2>🎮 Juego: ¡arrastrá a su lugar!</h2>
+  <p>Arrastrá el punto naranja (o usá las flechas del teclado) hasta donde va la fracción y tocá <b>Comprobar</b>. Cada nivel tiene 5 desafíos. En el nivel 1, un cartel te dice dónde está el punto; en el 2 tenés que contar las partes, y en el 3 desaparecen las marcas intermedias… ¡a calcular a ojo!</p>
+  <div class="sim recta-juego">
+    <p><span class="nivel-chip" id="rj-nivel">Nivel 1</span> <span class="estrellas" id="rj-estrellas" aria-label="Progreso del nivel"></span></p>
+    <p class="resultado">Ubicá: <span id="rj-obj"></span> <span style="font-size:.95rem;color:var(--gris);font-weight:600" id="rj-pos"></span></p>
+    <div id="rj-svg"></div>
+    <div class="control"><button class="btn navy" id="rj-comp">Comprobar</button><button class="btn sec" id="rj-saltar">Otra fracción</button><button class="btn sec" id="rj-reiniciar">Volver al nivel 1</button></div>
+    <p id="rj-fb" aria-live="polite"></p>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>🧠 Desafío: una fracción en el medio</h2>
+  <p>Escribí una fracción que esté <b>entre</b> las dos que aparecen. ¡Hay infinitas respuestas correctas!</p>
+  <p class="resultado" id="em-enun" style="font-size:1.5rem"></p>
+  <div class="control"><span class="fr-in"><input type="number" id="em-n" min="0" max="999" aria-label="Numerador"><i></i><input type="number" id="em-d" min="1" max="999" aria-label="Denominador"></span><button class="btn navy" id="em-ver">Verificar</button><button class="btn sec" id="em-otro">Otro desafío</button></div>
+  <p id="em-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

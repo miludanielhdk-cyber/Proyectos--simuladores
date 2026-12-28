@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixtos, decimales y tarjetas de repaso · Fracciones en la feria del Km 3</title>
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: significado, equivalencia, orden y expresión decimal de las fracciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Equivalentes</a><a href="pagina2.html" class="">2 · Orden y recta</a><a href="pagina3.html" class="activo">3 · Mixtos y decimales</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Fracciones en la feria del Km 3</span><h1>Mixtos, decimales y tarjetas de repaso</h1><p class="bajada">Fracciones mayores que 1, su expresión decimal y un mazo de tarjetas para repasar.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='128' fill='#7C5CC4' opacity='.15'/><rect x='70' y='95' width='120' height='110' rx='16' fill='#fff' stroke='#1E3A5F' stroke-width='5'/><text x='130' y='145' text-anchor='middle' font-size='38' font-weight='800' fill='#0E7C7B'>3</text><line x1='105' y1='156' x2='155' y2='156' stroke='#1E3A5F' stroke-width='5'/><text x='130' y='192' text-anchor='middle' font-size='38' font-weight='800' fill='#0E7C7B'>4</text><path d='M200 150 L240 150' stroke='#F59E0B' stroke-width='8' stroke-linecap='round'/><path d='M232 138 L248 150 L232 162' fill='none' stroke='#F59E0B' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><rect x='255' y='110' width='100' height='80' rx='16' fill='#fff' stroke='#1E3A5F' stroke-width='5'/><text x='305' y='164' text-anchor='middle' font-size='34' font-weight='800' fill='#7C5CC4'>0,75</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.sim{background:#fff;border:2px solid var(--borde);border-radius:16px;padding:14px 16px;margin:12px 0}
+.barras-sim .barra{height:40px}
+.lectura{font-size:1.1rem;color:var(--teal);font-weight:800}
+.pizzas{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.pizzas svg{width:92px;height:92px}
+.ley{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem;color:var(--gris)}
+.ley i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1px solid var(--navy)}
+/* muro */
+.muro{display:grid;gap:4px;margin:10px 0;user-select:none}
+.muro .fila{display:flex;gap:0;align-items:stretch}
+.muro .fila .rot{width:64px;flex:none;font-weight:800;color:var(--navy);display:flex;align-items:center;font-size:.95rem}
+.muro .piezas{display:flex;flex:1;border:2px solid var(--navy);border-radius:8px;overflow:hidden}
+.muro button{flex:1;min-width:0;border:none;border-right:1.5px solid var(--navy);background:#fff;font:700 .78rem "Nunito",sans-serif;color:var(--navy);padding:9px 0;cursor:pointer;transition:background .2s}
+.muro button:last-child{border-right:none}
+.muro button.on{background:var(--c,var(--naranja));color:#fff}
+.muro button:focus-visible{outline:3px solid var(--naranja2);outline-offset:-3px}
+.muro .fila.eq .piezas{box-shadow:0 0 0 3px var(--verde)}
+.muro .valor{width:58px;flex:none;text-align:right;font-weight:800;color:var(--teal);display:flex;align-items:center;justify-content:flex-end}
+@media (max-width:600px){.muro button{font-size:0;padding:12px 0}.muro .fila .rot{width:44px}}
+/* recta para arrastrar */
+.recta-juego svg{width:100%;height:auto;touch-action:none;display:block}
+.recta-juego .marcador-r{cursor:grab}
+.recta-juego .marcador-r:focus{outline:none}
+.recta-juego .marcador-r:focus circle{stroke:var(--naranja2);stroke-width:5}
+.nivel-chip{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;padding:3px 12px;font-weight:800;font-size:.9rem}
+.estrellas{font-size:1.4rem;letter-spacing:2px}
+/* tarjetas de repaso */
+.mazo{perspective:1000px;max-width:520px;margin:12px auto}
+.tarjeta-r{position:relative;height:210px;cursor:pointer;transform-style:preserve-3d;transition:transform .5s}
+.tarjeta-r.girada{transform:rotateY(180deg)}
+.tarjeta-r .cara{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;box-shadow:var(--sombra);font-size:1.2rem;font-weight:700}
+.tarjeta-r .frente{background:#fff;border:3px solid var(--naranja);color:var(--navy)}
+.tarjeta-r .dorso{background:var(--navy);color:#fff;transform:rotateY(180deg)}
+.tarjeta-r .cara small{display:block;font-size:.8rem;opacity:.75;margin-top:10px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.tarjeta-r{transition:none}}
+.periodo{text-decoration:overline}
+.fr-in{display:inline-flex;flex-direction:column;align-items:center;gap:5px;vertical-align:middle}
+.fr-in i{display:block;width:78px;height:3px;border-radius:2px;background:var(--navy)}
+.muro button .fr{pointer-events:none;font-size:1em;margin:0}
+@media (max-width:600px){.muro button .fr{display:none}}
+</style>
+<section class="bloque">
+  <h2>🥧 Fracciones mayores que 1 y números mixtos</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Propias e impropias</strong><br>Si el numerador es menor que el denominador, la fracción es <b>propia</b> (menor que 1): <span class="fr"><span>3</span><span>4</span></span>.<br>Si es mayor, es <b>impropia</b> (mayor que 1): <span class="fr"><span>7</span><span>4</span></span>.</div>
+    <div class="clave teal"><strong>Número mixto</strong><br>7 : 4 da cociente 1 y resto 3, entonces <span class="fr"><span>7</span><span>4</span></span> = 1 <span class="fr"><span>3</span><span>4</span></span>.<br>Al revés: 2 <span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>2 · 3 + 1</span><span>3</span></span> = <span class="fr"><span>7</span><span>3</span></span>.</div>
+  </div>
+  <h3>🔢 Expresión decimal</h3>
+  <p>Toda fracción es una división: <span class="fr"><span>3</span><span>4</span></span> = 3 : 4 = 0,75. Las fracciones con denominador 10, 100, 1 000… se llaman <b>fracciones decimales</b>: <span class="fr"><span>75</span><span>100</span></span> = 0,75. Algunas divisiones no terminan nunca: <span class="fr"><span>1</span><span>3</span></span> = 0,333… (el 3 se repite: es una expresión <b>periódica</b>).</p>
+</section>
+<section class="bloque">
+  <h2>🔄 Convertidor</h2>
+  <p>Escribí una fracción y mirá todas sus caras: irreducible, número mixto y expresión decimal (con la división paso a paso).</p>
+  <div class="sim">
+    <div class="control"><label for="cv-a">Numerador:</label><input type="number" id="cv-a" min="0" max="9999" value="17"><label for="cv-b">Denominador:</label><input type="number" id="cv-b" min="1" max="999" value="5"><button class="btn" id="cv-ok">Convertir</button></div>
+    <div id="cv-res" aria-live="polite"></div>
+  </div>
+  <div class="sim">
+    <p style="margin-top:0"><b>Del decimal a la fracción</b></p>
+    <div class="control"><label for="dc-x">Decimal:</label><input type="text" id="dc-x" value="0,45" inputmode="decimal" style="width:110px;font:inherit;font-weight:800;text-align:center;padding:7px;border:2px solid var(--borde);border-radius:10px"><button class="btn" id="dc-ok">Pasar a fracción</button></div>
+    <div id="dc-res" aria-live="polite"></div>
+  </div>
+</section>
+<section class="bloque no-print">
+  <h2>🃏 Tarjetas de repaso</h2>
+  <p>Leé la pregunta, respondé en voz alta o en tu carpeta y tocá la tarjeta para ver la respuesta. Después elegí: <b>"La sabía"</b> la saca del mazo; <b>"Repasar otra vez"</b> la manda al final.</p>
+  <div class="mazo">
+    <div class="tarjeta-r" id="fc-tar" tabindex="0" role="button" aria-label="Tarjeta: tocá para dar vuelta">
+      <div class="cara frente" id="fc-frente"></div>
+      <div class="cara dorso" id="fc-dorso"></div>
+    </div>
+  </div>
+  <div class="control" style="justify-content:center"><button class="btn navy" id="fc-si">✔ La sabía</button><button class="btn sec" id="fc-no">↻ Repasar otra vez</button><button class="btn sec" id="fc-mezclar">🔀 Mezclar de nuevo</button></div>
+  <p style="text-align:center" id="fc-prog" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

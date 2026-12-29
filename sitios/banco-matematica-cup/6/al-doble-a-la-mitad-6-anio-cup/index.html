@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al doble, a la mitad · Al doble, a la mitad</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función exponencial, corrimientos, interés compuesto y decaimiento radiactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">Familia y corrimientos</a><a href="pagina2.html" class="">Dinero</a><a href="pagina3.html" class="">Tiempo y temperatura</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Al doble, a la mitad</span><h1>Al doble, a la mitad</h1><p class="bajada">¿Cómo se sabe la edad de un carbón de hace miles de años? Todo empieza doblando una hoja.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Curva exponencial creciente y otra decreciente sobre un paisaje patagónico'><rect width='400' height='300' rx='24' fill='#EAF2FB'/><path d='M0 250 Q100 225 200 240 T400 232 V300 H0Z' fill='#0E7C7B' opacity='.25'/><line x1='40' y1='250' x2='370' y2='250' stroke='#174A86' stroke-width='3'/><line x1='200' y1='270' x2='200' y2='30' stroke='#174A86' stroke-width='3'/><path d='M40 244 C150 240 190 232 220 210 S290 120 330 40' fill='none' stroke='#F59E0B' stroke-width='7' stroke-linecap='round'/><path d='M70 40 C110 120 180 210 230 230 S330 244 370 246' fill='none' stroke='#0E7C7B' stroke-width='7' stroke-linecap='round'/><circle cx='200' cy='222' r='8' fill='#174A86'/><text x='250' y='70' font-size='26' font-family='Baloo 2,sans-serif' fill='#174A86'>×2</text><text x='92' y='70' font-size='26' font-family='Baloo 2,sans-serif' fill='#174A86'>÷2</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.voto .btn{margin:4px}.desl label{min-width:120px}.desl input[type=range]{flex:1;min-width:150px}.tabla-act td,.tabla-act th{padding:6px 8px}</style>
+<section class="bloque">
+  <h2>🔥 La pregunta del carbón</h2>
+  <p>En un sitio arqueológico de la Patagonia aparece un fogón con restos de carbón. Nadie anotó cuándo se apagó ese fuego. Sin embargo, en el informe se lee: "unos 11.000 años de antigüedad". ¿Cómo pueden saberlo?</p>
+  <p class="voto">¿Qué pensás vos? Elegí una opción:<br>
+    <button class="btn sec" data-voto="0">Por la capa de tierra donde estaba</button><button class="btn sec" data-voto="1">Midiendo algo que cambia con el tiempo dentro del carbón</button><button class="btn sec" data-voto="2">Por los objetos que había alrededor</button></p>
+  <p id="voto-res" aria-live="polite"></p>
+  <p>Para responder con argumentos necesitamos una herramienta: la <b>función exponencial</b>. En la clase 6 (pestaña "Tiempo y temperatura") volvemos a esta pregunta.</p>
+</section>
+<section class="bloque">
+  <h2>📄 Doblá la hoja: ¿se llega a la Luna?</h2>
+  <p>Una hoja común tiene unos 0,1 mm de grosor. Cada vez que la doblás por la mitad, el grosor se <b>duplica</b>: G(n) = 0,1 · 2<sup>n</sup> mm. Mové el deslizador.</p>
+  <div class="control desl"><label for="dh-n">Dobleces: <b id="dh-nv">0</b></label><input type="range" id="dh-n" min="0" max="50" step="1" value="0"></div>
+  <p class="resultado" id="dh-res" aria-live="polite"></p>
+  <p id="dh-comp" aria-live="polite"></p>
+  <canvas id="dh-cv" class="lienzo" width="640" height="260" aria-label="Barras con el grosor de la hoja en cada doblez"></canvas>
+</section>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: ¿lineal o exponencial?</h2>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Modelo</th><th>¿Qué pasa en cada paso?</th><th>Fórmula</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Lineal</td><td>Se <b>suma</b> siempre lo mismo: la diferencia es constante.</td><td>f(x) = m · x + b</td><td>1.000; 1.500; 2.000; 2.500 (suma 500)</td></tr>
+      <tr><td>Exponencial</td><td>Se <b>multiplica</b> siempre por lo mismo: el cociente es constante.</td><td>f(x) = k · a<sup>x</sup></td><td>100; 200; 400; 800 (multiplica por 2)</td></tr>
+    </tbody></table></div>
+  <div class="clave teal"><strong>TIP.</strong> Al principio un modelo exponencial puede ir "atrás" de uno lineal, pero tarde o temprano lo supera… ¡y por mucho!</div>
+</section>
+<section class="bloque">
+  <h2>🎯 Juego: ¿suma o multiplica?</h2>
+  <p>Mirá la tabla (x = 0, 1, 2, 3) y decidí qué modelo es. Sumá 5 aciertos seguidos.</p>
+  <p class="resultado" id="lx-tabla" aria-live="polite"></p>
+  <div class="control"><button class="btn" data-lx="Lineal">Lineal</button><button class="btn" data-lx="Exponencial">Exponencial</button><button class="btn" data-lx="Ninguno">Ninguno</button><button class="btn sec" id="lx-otra">Otra tabla</button></div>
+  <p id="lx-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

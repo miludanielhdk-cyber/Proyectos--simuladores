@@ -156,6 +156,18 @@
    "carpeta": "el-arte-de-contar-ceros-6-anio-cup",
    "emoji": "🔢",
    "revisada": "28/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "08",
+   "titulo": "Al doble, a la mitad",
+   "tema": "Función exponencial",
+   "unidad": "Funciones racionales, exponenciales y logarítmicas",
+   "descripcion": "Crecimiento lineal y exponencial, la familia k · aˣ + c con graficador y análisis completo, interés compuesto, carbono 14, laboratorio del termo con datos propios y lista de cotejo.",
+   "carpeta": "al-doble-a-la-mitad-6-anio-cup",
+   "emoji": "📈",
+   "revisada": "29/12/2026"
   }
  ]
 }

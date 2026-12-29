@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La familia k · aˣ + c · Al doble, a la mitad</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función exponencial, corrimientos, interés compuesto y decaimiento radiactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">Familia y corrimientos</a><a href="pagina2.html" class="">Dinero</a><a href="pagina3.html" class="">Tiempo y temperatura</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Al doble, a la mitad</span><h1>La familia k · aˣ + c</h1><p class="bajada">Mové los deslizadores y mirá cómo cambian la gráfica, la asíntota y todas las características.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:600px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.desl label{min-width:80px}.desl input[type=range]{flex:1;min-width:150px}.analisis td,.analisis th{padding:6px 10px;text-align:left}</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: la función exponencial</h2>
+  <p>Una <b>función exponencial</b> tiene la forma f(x) = k · a<sup>x</sup> + c, con a &gt; 0 y a ≠ 1 (y k ≠ 0). La más sencilla es f(x) = a<sup>x</sup>:</p>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Característica</th><th>f(x) = a<sup>x</sup></th><th>Ejemplo: 2<sup>x</sup></th></tr></thead>
+    <tbody>
+      <tr><td>Dominio (D<sub>f</sub>)</td><td>Dom f = ℝ</td><td>se puede calcular 2<sup>x</sup> para cualquier x</td></tr>
+      <tr><td>Imagen (I<sub>f</sub>)</td><td>Im f = (0; +∞)</td><td>2<sup>x</sup> siempre es positivo</td></tr>
+      <tr><td>Ordenada al origen</td><td>f(0) = 1</td><td>2<sup>0</sup> = 1</td></tr>
+      <tr><td>Asíntota</td><td>A.H. en y = 0</td><td>2<sup>−10</sup> = <span class="fr"><span>1</span><span>1024</span></span>, muy cerca de 0</td></tr>
+      <tr><td>Crecimiento</td><td>crece si a &gt; 1; decrece si 0 &lt; a &lt; 1</td><td>2<sup>x</sup> crece; (<span class="fr"><span>1</span><span>2</span></span>)<sup>x</sup> decrece</td></tr>
+    </tbody></table></div>
+  <h3>Corrimientos según la fórmula</h3>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>En la fórmula</th><th>La gráfica de a<sup>x</sup>…</th><th>Asíntota</th></tr></thead>
+    <tbody>
+      <tr><td>a<sup>x</sup> + c, con c &gt; 0</td><td>se corre c unidades hacia arriba</td><td>A.H. en y = c</td></tr>
+      <tr><td>a<sup>x</sup> + c, con c &lt; 0</td><td>se corre hacia abajo</td><td>A.H. en y = c</td></tr>
+      <tr><td>k · a<sup>x</sup>, con k &gt; 0</td><td>se estira o se comprime verticalmente</td><td>no cambia</td></tr>
+      <tr><td>k · a<sup>x</sup>, con k &lt; 0</td><td>se refleja respecto de la asíntota (queda por debajo)</td><td>no cambia</td></tr>
+    </tbody></table></div>
+  <div class="clave"><strong>TIP.</strong> f(0) = k + c, porque a<sup>0</sup> = 1. Si k &gt; 0, Im f = (c; +∞); si k &lt; 0, Im f = (−∞; c).</div>
+</section>
+<section class="bloque">
+  <h2>🎚️ Graficador de k · a<sup>x</sup> + c con análisis completo</h2>
+  <div class="control desl"><label for="gf-k">k = <b id="gf-kv">1</b></label><input type="range" id="gf-k" min="-4" max="4" step="0.5" value="1"></div>
+  <div class="control desl"><label for="gf-a">a = <b id="gf-av">2</b></label><input type="range" id="gf-a" min="0.25" max="4" step="0.25" value="2"></div>
+  <div class="control desl"><label for="gf-c">c = <b id="gf-cv">0</b></label><input type="range" id="gf-c" min="-5" max="5" step="1" value="0"></div>
+  <p class="resultado" id="gf-form" aria-live="polite"></p>
+  <canvas id="gf-cvs" class="lienzo" width="600" height="400" aria-label="Gráfico de la función exponencial con su asíntota"></canvas>
+  <div style="overflow-x:auto"><table class="tabla-act analisis" aria-live="polite"><tbody id="gf-tab"></tbody></table></div>
+</section>
+<section class="bloque">
+  <h2>📐 Con GeoGebra</h2>
+  <p>Applet "Función exponencial con deslizadores": mové los parámetros y comprobá lo que anotaste en la carpeta.</p>
+  <div class="geogebra"><iframe src="https://www.geogebra.org/material/iframe/id/YkWgrxgP/width/800/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false" title="Applet de GeoGebra: función exponencial con deslizadores" loading="lazy" allowfullscreen></iframe></div>
+</section>
+<section class="bloque">
+  <h2>🧩 Desafío: ¿cuál es la fórmula?</h2>
+  <p>Con la asíntota y dos puntos, encontrá k, a y c de f(x) = k · a<sup>x</sup> + c.</p>
+  <p class="resultado" id="ff-dat" aria-live="polite"></p>
+  <div class="control"><label for="ff-k">k =</label><input type="text" id="ff-k" size="4" inputmode="decimal"><label for="ff-a">a =</label><input type="text" id="ff-a" size="4" inputmode="decimal"><label for="ff-c">c =</label><input type="text" id="ff-c" size="4" inputmode="decimal">
+    <button class="btn" id="ff-ok">Comprobar</button><button class="btn sec" id="ff-otro">Otro desafío</button></div>
+  <p id="ff-res" aria-live="polite"></p>
+  <p style="font-size:.9rem">Podés escribir una fracción como 1:2 y usar coma decimal.</p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

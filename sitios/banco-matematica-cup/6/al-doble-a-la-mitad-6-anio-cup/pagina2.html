@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interés compuesto · Al doble, a la mitad</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función exponencial, corrimientos, interés compuesto y decaimiento radiactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Familia y corrimientos</a><a href="pagina2.html" class="activo">Dinero</a><a href="pagina3.html" class="">Tiempo y temperatura</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Al doble, a la mitad</span><h1>Interés compuesto</h1><p class="bajada">El dinero que se reinvierte crece multiplicando: comparalo con el interés simple y decidí.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:600px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.tabla-act td,.tabla-act th{padding:6px 8px}</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: interés compuesto</h2>
+  <p>Si un capital C<sub>0</sub> se deposita a una tasa i por período y los intereses se <b>reinvierten</b>, en cada período el capital se multiplica por (1 + i):</p>
+  <div class="clave"><strong>Interés compuesto:</strong> C(t) = C<sub>0</sub> · (1 + i)<sup>t</sup> &nbsp;·&nbsp; <strong>Interés simple:</strong> S(t) = C<sub>0</sub> + C<sub>0</sub> · i · t</div>
+  <p>Ejemplo: $200.000 al 3 % mensual. El factor es 1 + 0,03 = 1,03, entonces C(t) = 200.000 · 1,03<sup>t</sup>. A los 2 meses: 200.000 · 1,03<sup>2</sup> = 212.180 pesos.</p>
+  <div class="clave teal"><strong>TIP.</strong> La tasa se escribe como decimal: 3 % = 0,03; 2,5 % = 0,025. ¡No es lo mismo 1,03 que 1,3!</div>
+</section>
+<section class="bloque">
+  <h2>💰 Plazo fijo: simple o compuesto</h2>
+  <div class="control"><label for="pf-c">Capital ($):</label><input type="text" id="pf-c" value="200000" inputmode="decimal" size="9">
+    <label for="pf-i">Tasa por mes (%):</label><input type="text" id="pf-i" value="3" inputmode="decimal" size="5">
+    <label for="pf-t">Meses:</label><input type="text" id="pf-t" value="24" inputmode="numeric" size="4"><button class="btn" id="pf-ok">Calcular</button></div>
+  <p class="resultado" id="pf-res" aria-live="polite"></p>
+  <canvas id="pf-cv" class="lienzo" width="600" height="320" aria-label="Gráfico del capital con interés simple y con interés compuesto"></canvas>
+  <p style="font-size:.9rem">🟠 Compuesto (exponencial) · 🟢 Simple (lineal). Las tasas son de ejemplo, no de un banco real.</p>
+</section>
+<section class="bloque">
+  <h2>🏦 ¿Qué oferta conviene?</h2>
+  <p>Compará una tasa <b>mensual con interés compuesto</b> con una tasa <b>anual con interés simple</b> para el mismo capital y la misma cantidad de meses.</p>
+  <div class="control"><label for="of-c">Capital ($):</label><input type="text" id="of-c" value="100000" inputmode="decimal" size="9">
+    <label for="of-m">Meses:</label><input type="text" id="of-m" value="12" inputmode="numeric" size="4"></div>
+  <div class="control"><label for="of-a">Banco A: % mensual compuesto</label><input type="text" id="of-a" value="2,5" inputmode="decimal" size="5">
+    <label for="of-b">Banco B: % anual simple</label><input type="text" id="of-b" value="32" inputmode="decimal" size="5"><button class="btn" id="of-ok">Comparar</button></div>
+  <div id="of-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

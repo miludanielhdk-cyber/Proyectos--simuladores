@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decaimiento y enfriamiento · Al doble, a la mitad</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función exponencial, corrimientos, interés compuesto y decaimiento radiactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Familia y corrimientos</a><a href="pagina2.html" class="">Dinero</a><a href="pagina3.html" class="activo">Tiempo y temperatura</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Al doble, a la mitad</span><h1>Decaimiento y enfriamiento</h1><p class="bajada">Fechá restos arqueológicos con el carbono 14 y armá tu propio modelo con los datos de un termo.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:600px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.desl label{min-width:150px}.desl input[type=range]{flex:1;min-width:150px}#lt-datos input{width:4.5em}.tabla-act td,.tabla-act th{padding:5px 6px}</style>
+<section class="bloque">
+  <h2>☢️ La respuesta a la pregunta del carbón</h2>
+  <p>Mientras un ser vivo respira o se alimenta, renueva su carbono. Cuando muere, el <b>carbono 14</b> que contiene se desintegra: cada <b>5.730 años</b> (su <b>vida media</b>) queda la mitad. Si P es el porcentaje que queda y n la cantidad de vidas medias:</p>
+  <div class="clave"><strong>Decaimiento:</strong> P(n) = 100 · (<span class="fr"><span>1</span><span>2</span></span>)<sup>n</sup>, con n = t : 5.730 (t en años). Es una exponencial <b>decreciente</b>: la base está entre 0 y 1.</div>
+  <p>Así, un carbón que conserva el 25 % pasó por 2 vidas medias: tiene unos 11.460 años. ¡Eso respondía la pregunta del inicio!</p>
+</section>
+<section class="bloque">
+  <h2>🔬 Datador de radiocarbono</h2>
+  <div class="control desl"><label for="dr-p">Carbono 14 que queda: <b id="dr-pv">25</b> %</label><input type="range" id="dr-p" min="1" max="99" step="0.5" value="25"></div>
+  <p class="resultado" id="dr-res" aria-live="polite"></p>
+  <p id="dr-exp" aria-live="polite"></p>
+  <canvas id="dr-cv" class="lienzo" width="600" height="300" aria-label="Curva de decaimiento del carbono 14 con la muestra marcada"></canvas>
+</section>
+<section class="bloque">
+  <h2>🧪 Laboratorio del termo: del dato al modelo</h2>
+  <p>El agua caliente se enfría acercándose a la temperatura ambiente: T(t) = k · a<sup>t</sup> + c, donde c es la temperatura ambiente, k la diferencia inicial y a el factor por minuto. Cargá tus mediciones (o usá las de ejemplo) y tocá <b>"Obtener modelo"</b>.</p>
+  <div class="control"><label for="lt-amb">Temperatura ambiente (°C):</label><input type="text" id="lt-amb" value="20" inputmode="decimal" size="5"></div>
+  <div style="overflow-x:auto"><table class="tabla-act" id="lt-datos"><thead><tr><th>t (min)</th><th>T (°C)</th><th>t (min)</th><th>T (°C)</th></tr></thead><tbody></tbody></table></div>
+  <div class="control"><button class="btn" id="lt-ok">Obtener modelo</button><button class="btn sec" id="lt-ej">Datos de ejemplo</button><button class="btn sec" id="lt-borrar">Borrar</button></div>
+  <p class="resultado" id="lt-res" aria-live="polite"></p>
+  <p id="lt-exp" aria-live="polite"></p>
+  <canvas id="lt-cv" class="lienzo" width="600" height="320" aria-label="Datos medidos y curva del modelo exponencial"></canvas>
+  <div class="clave teal"><strong>Para la carpeta.</strong> ¿Qué significa cada número del modelo? ¿Qué temperatura predice para los 30 minutos? ¿Por qué nunca baja de la temperatura ambiente?</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencias y raíces · Ecuaciones bajo llave</title>
+<meta name="description" content="Sitio de Matemática de 2° año: ecuaciones en ℤ y análisis del conjunto solución, con un escape room interactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Paso a paso</a><a href="pagina2.html" class="activo">2 · Potencias y raíces</a><a href="pagina3.html" class="">3 · ¿Cuántas soluciones?</a><a href="pagina4.html" class="">🗝️ Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Ecuaciones bajo llave</span><h1>Potencias y raíces</h1><p class="bajada">¿Dos soluciones, una o ninguna? Depende del exponente y del signo.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#pot-fila{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#pot-fila .celda{display:grid;place-items:center;min-width:52px;padding:6px 4px;border-radius:10px;background:var(--cielo);font-size:.9rem}
+#pot-fila .celda small{color:var(--gris)}
+#pot-fila .celda.on{background:var(--naranja);color:var(--navy)}
+#pot-fila .celda.on small{color:var(--navy);font-weight:800}
+</style>
+<section class="bloque">
+  <h2>🔢 ¿Cuántas soluciones tiene?</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Potencias de exponente par (x²)</strong><br>x² = 49 → x = 7 o x = −7: <b>dos soluciones opuestas</b>.<br>x² = 0 → x = 0: una sola.<br>x² = −25 → <b>ninguna</b>: un cuadrado nunca es negativo. S = ∅.</div>
+    <div class="clave teal"><strong>Potencias de exponente impar (x³)</strong><br>x³ = −27 → x = −3: <b>una sola solución</b>, porque el signo se conserva.<br><br><strong>Raíces</strong><br><math class="mat" displaystyle="true"><msqrt><mi>x</mi></msqrt></math> = 6 → x = 36 · <math class="mat" displaystyle="true"><mroot><mrow><mi>x</mi></mrow><mn>3</mn></mroot></math> = −4 → x = −64<br><math class="mat" displaystyle="true"><msqrt><mi>x</mi></msqrt></math> = −2 → <b>ninguna</b> (la raíz cuadrada no da negativa).</div>
+  </div>
+  <p><b>Ejemplo con paréntesis:</b> (x − 3)² = 16 → x − 3 = 4 o x − 3 = −4 → x = 7 o x = −1. S = {−1; 7}.</p>
+  <p><b>Ojo con el contexto:</b> si x² = 81 es el área de un panel cuadrado, el lado mide 9 dm; descartamos −9 porque una longitud no es negativa.</p>
+</section>
+<section class="bloque">
+  <h2>🔍 Simulador de potencias y raíces</h2>
+  <div class="control"><label for="pot-tipo">Ecuación:</label>
+    <select id="pot-tipo"><option value="x2">x² = k</option><option value="x3">x³ = k</option><option value="r2">raíz cuadrada de x = k</option><option value="r3">raíz cúbica de x = k</option><option value="bin">(x − p)² = k</option></select>
+    <span id="pot-p-w"><label for="pot-p">p =</label> <input type="number" id="pot-p" value="3"></span>
+    <label for="pot-k">k =</label> <input type="number" id="pot-k" value="49">
+    <button class="btn" id="pot-calc">Resolver</button></div>
+  <div id="pot-out" aria-live="polite"></div>
+  <p id="pot-fila-tit" style="font-weight:700;color:var(--navy);margin-bottom:0"></p>
+  <div id="pot-fila"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

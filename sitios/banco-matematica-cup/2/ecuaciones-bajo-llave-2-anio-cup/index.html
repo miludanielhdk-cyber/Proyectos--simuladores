@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecuaciones bajo llave · Matemática 2° año</title>
+<meta name="claude:search" content="Sitio de Matemática de 2° año: ecuaciones con números enteros. Balanza con pesas y globos, resolvedor paso a paso, potencias y raíces, buscador de soluciones, escape room con cronómetro, actividades con clave, autoevaluación y recursos.">
+<meta name="description" content="Sitio de Matemática de 2° año: ecuaciones en ℤ y análisis del conjunto solución, con un escape room interactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Paso a paso</a><a href="pagina2.html" class="">2 · Potencias y raíces</a><a href="pagina3.html" class="">3 · ¿Cuántas soluciones?</a><a href="pagina4.html" class="">🗝️ Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Ecuaciones bajo llave</span><h1>Ecuaciones bajo llave</h1><p class="bajada">La sala de control del parque eólico está cerrada. Cada candado se abre con la solución de una ecuación. ¿Te animás?</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#F59E0B' opacity='.15'/><rect x='130' y='140' width='140' height='110' rx='18' fill='#174A86'/><path d='M155 140 v-35 a45 45 0 0 1 90 0 v35' fill='none' stroke='#174A86' stroke-width='18'/><circle cx='200' cy='185' r='16' fill='#F59E0B'/><rect x='194' y='190' width='12' height='32' rx='5' fill='#F59E0B'/><text x='70' y='90' font-size='34' font-family='Baloo 2, sans-serif' fill='#0E7C7B' font-weight='800'>x = ?</text><text x='272' y='70' font-size='26' font-family='Baloo 2, sans-serif' fill='#EF6F6C' font-weight='800'>S = ∅</text><text x='290' y='120' font-size='26' font-family='Baloo 2, sans-serif' fill='#7C5CC4' font-weight='800'>ℤ</text><g transform='translate(330 200)'><line x1='0' y1='0' x2='0' y2='70' stroke='#174A86' stroke-width='5'/><circle cx='0' cy='0' r='6' fill='#174A86'/><path d='M0 0 L-6 -42 L6 -42 Z' fill='#0E7C7B'/><path d='M0 0 L38 18 L34 28 Z' fill='#0E7C7B'/><path d='M0 0 L-34 22 L-28 30 Z' fill='#0E7C7B'/></g></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#bal-svg{width:100%;max-width:600px;height:auto;display:block;margin:8px auto;background:#fff;border-radius:16px}
+.mapa{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.mapa a{display:block;text-decoration:none;color:inherit}
+</style>
+<section class="bloque">
+  <h2>🔐 El desafío</h2>
+  <p>El club de ciencias armó un <b>escape room</b>: "la sala de control del parque eólico". Para entrar, hay que abrir candados cuyos códigos son <b>soluciones de ecuaciones con números enteros</b>. El Albatros ya probó el primero: <b>3x + 20 = 5</b>. ¿Cuál es el código?</p>
+  <details class="resp"><summary>👀 Ver cómo se abre el primer candado</summary><div class="resp-cuerpo">Restamos 20 en los dos miembros: 3x = −15. Dividimos por 3: x = −5. Verificación: 3 · (−5) + 20 = −15 + 20 = 5 ✔</div></details>
+  <div class="grid2" style="margin-top:14px">
+    <div class="clave"><strong>Palabras clave</strong><br><b>Ecuación:</b> igualdad con un valor desconocido (la incógnita).<br><b>Solución:</b> valor que hace verdadera la igualdad.<br><b>Verificar:</b> reemplazar la solución en la ecuación original.<br><b>Conjunto solución (S):</b> todas las soluciones. Puede ser S = {5}, S = {−6; 6}, S = ∅ (ninguna) o S = ℤ (infinitas).</div>
+    <div class="clave teal"><strong>Propiedad uniforme</strong><br>Si hacemos <b>lo mismo en los dos miembros</b> (sumar, restar, multiplicar o dividir por un número distinto de cero), la igualdad se mantiene. Cuando decimos "el 20 pasa restando", en realidad <b>restamos 20 en los dos miembros</b>.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>⚖️ La balanza con pesas y globos</h2>
+  <p>Cada <b>caja</b> vale x, cada <b>pesa</b> vale +1 y tira hacia abajo, y cada <b>globo</b> vale −1 y tira hacia arriba. Una pesa y un globo juntos se anulan (valen 0). Elegí qué hay en cada platillo y resolvé la ecuación como en la balanza.</p>
+  <div class="control">
+    <label for="bal-a">Cajas a la izquierda</label><input type="number" id="bal-a" min="1" max="5" value="2">
+    <label for="bal-b">Pesas (+) o globos (−) a la izquierda</label><input type="number" id="bal-b" min="-9" max="9" value="3">
+  </div>
+  <div class="control">
+    <label for="bal-c">Cajas a la derecha</label><input type="number" id="bal-c" min="0" max="4" value="0">
+    <label for="bal-d">Pesas (+) o globos (−) a la derecha</label><input type="number" id="bal-d" min="-9" max="9" value="-5">
+  </div>
+  <svg id="bal-svg" viewBox="20 30 560 230" role="img" aria-label="Balanza en equilibrio con cajas, pesas y globos"></svg>
+  <p class="resultado" id="bal-ec" aria-live="polite"></p>
+  <button class="btn" id="bal-resolver">⚖️ Resolver con la balanza</button>
+  <ol class="pasos" id="bal-pasos" aria-live="polite"></ol>
+</section>
+<section class="bloque">
+  <h2>🗺️ ¿Qué hay en este sitio?</h2>
+  <div class="mapa">
+    <a class="tarjeta" href="pagina1.html" style="--c:var(--naranja)"><span class="emoji">🪜</span><h3>Paso a paso</h3><p>Resolvedor de ecuaciones con enteros y desafío relámpago.</p></a>
+    <a class="tarjeta" href="pagina2.html" style="--c:var(--teal)"><span class="emoji">🔢</span><h3>Potencias y raíces</h3><p>¿Dos soluciones, una o ninguna?</p></a>
+    <a class="tarjeta" href="pagina3.html" style="--c:var(--coral)"><span class="emoji">🧺</span><h3>¿Cuántas soluciones?</h3><p>Buscador de soluciones y juego para clasificar ecuaciones según su conjunto solución.</p></a>
+    <a class="tarjeta" href="pagina4.html" style="--c:var(--violeta)"><span class="emoji">🗝️</span><h3>Escape room</h3><p>Cinco candados, un cronómetro y una puerta para abrir.</p></a>
+  </div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

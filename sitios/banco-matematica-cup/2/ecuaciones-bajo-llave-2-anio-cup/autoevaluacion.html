@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Ecuaciones bajo llave</title>
+<meta name="description" content="Sitio de Matemática de 2° año: ecuaciones en ℤ y análisis del conjunto solución, con un escape room interactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Paso a paso</a><a href="pagina2.html" class="">2 · Potencias y raíces</a><a href="pagina3.html" class="">3 · ¿Cuántas soluciones?</a><a href="pagina4.html" class="">🗝️ Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Ecuaciones bajo llave</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "¿Cuál es la solución de x + 8 = 3?", "ops": ["x = −5", "x = 5", "x = 11", "x = −11"], "pista": "Restá 8 en los dos miembros: x = 3 − 8."}, {"q": "¿Cuál es la solución de −3x = 21?", "ops": ["x = −7", "x = 7", "x = 24", "x = −24"], "pista": "Dividí por −3 en los dos miembros. Positivo dividido negativo da negativo."}, {"q": "¿Cuál es la solución de 2x − 5 = x + 1?", "ops": ["x = 6", "x = −4", "x = 4", "x = −6"], "pista": "Restá x en los dos miembros y después sumá 5: x = 1 + 5."}, {"q": "¿Cuál es el conjunto solución de x² = 81 en ℤ?", "ops": ["S = {−9; 9}", "S = {9}", "S = {−9}", "S = ∅"], "pista": "9² = 81 y también (−9)² = 81."}, {"q": "¿Cuál es el conjunto solución de 2x + 4 = 2 · (x + 2)?", "ops": ["S = ℤ (infinitas soluciones)", "S = ∅", "S = {0}", "S = {2}"], "pista": "Aplicá la distributiva en el segundo miembro: queda la misma expresión de los dos lados."}, {"q": "¿Cuál es el conjunto solución de 3x + 1 = 3x − 2?", "ops": ["S = ∅", "S = ℤ", "S = {−1}", "S = {1}"], "pista": "Al restar 3x en los dos miembros queda 1 = −2, que es falso."}, {"q": "¿Qué valor de x cumple <math class=\"mat\" displaystyle=\"true\"><msqrt><mi>x</mi></msqrt></math> = 7?", "ops": ["x = 49", "x = 14", "x = −49", "x = 7"], "pista": "Pensá qué número tiene raíz cuadrada 7: elevá 7 al cuadrado."}, {"q": "¿Cuál es la solución de −2 · (x − 3) = 10?", "ops": ["x = −2", "x = 8", "x = −8", "x = 2"], "pista": "Distributiva: −2x + 6 = 10. Ojo: −2 · (−3) = +6."}, {"q": "Tres números enteros consecutivos suman −6. ¿Cuál es el menor?", "ops": ["−3", "−2", "−1", "−4"], "pista": "x + (x + 1) + (x + 2) = −6, o sea, 3x + 3 = −6."}, {"q": "¿En cuál de estas ecuaciones la solución NO es un número entero?", "ops": ["2x = 9", "3x = −12", "−x = 5", "4x = 0"], "pista": "Buscá la división que no es exacta."}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

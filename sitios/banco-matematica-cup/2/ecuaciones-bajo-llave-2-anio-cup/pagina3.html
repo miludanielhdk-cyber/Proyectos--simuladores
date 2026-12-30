@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cuántas soluciones? · Ecuaciones bajo llave</title>
+<meta name="description" content="Sitio de Matemática de 2° año: ecuaciones en ℤ y análisis del conjunto solución, con un escape room interactivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Paso a paso</a><a href="pagina2.html" class="">2 · Potencias y raíces</a><a href="pagina3.html" class="activo">3 · ¿Cuántas soluciones?</a><a href="pagina4.html" class="">🗝️ Escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Ecuaciones bajo llave</span><h1>¿Cuántas soluciones?</h1><p class="bajada">Única, ninguna o infinitas: aprendé a mirar el conjunto solución.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.expr-in{font:inherit;font-weight:800;font-size:1.1rem;padding:8px 12px;border:2px solid var(--borde);border-radius:10px;width:min(240px,100%)}
+.ejemplos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ejemplos button{font:inherit;font-size:.95rem;min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid var(--teal);background:#E6F6F5;color:#0B5F5E;cursor:pointer;font-weight:700}
+.tabla-eq{border-collapse:collapse;margin:10px 0;min-width:min(420px,100%)}
+.tabla-eq th,.tabla-eq td{border:1px solid var(--borde);padding:6px 10px;text-align:center;font-weight:700}
+.tabla-eq th{background:var(--navy);color:#fff}
+.tabla-eq tr.si td{background:#E8F7EE}.tabla-eq tr.no td{background:#FDECEC}
+.vista-ec{min-height:2.6em;margin:8px 0;padding:8px 14px;border-left:5px solid var(--teal);background:#E7F5F4;border-radius:10px;font-size:1.25rem;font-weight:700;color:var(--navy);max-width:520px;overflow-x:auto}
+.vista-ec .leyenda{font-size:.95rem;color:var(--gris);font-weight:600}
+.teclas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.teclas button{font:inherit;font-weight:800;min-width:44px;min-height:44px;padding:4px 10px;border-radius:10px;border:2px solid var(--borde);background:#fff;cursor:pointer;color:var(--navy)}
+.teclas button:hover,.teclas button:focus-visible{border-color:var(--naranja)}
+.tabla-eq th{hyphens:none;overflow-wrap:normal;word-break:normal}
+@media(max-width:480px){.tabla-eq th,.tabla-eq td{padding:6px;font-size:.92rem}}
+.tabla-eq caption{caption-side:top;text-align:left;font-weight:700;color:var(--navy);padding:4px 0}
+</style>
+<section class="bloque">
+  <h2>🧺 Tres resultados posibles</h2>
+  <p>Al resolver una ecuación lineal, después de juntar las x pueden pasar tres cosas:</p>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--verde)"><span class="emoji">🎯</span><h3>Una solución</h3><p>4x − 1 = 2x + 9 → 2x = 10 → x = 5.<br><b>S = {5}</b></p></div>
+    <div class="tarjeta" style="--c:var(--coral)"><span class="emoji">🚫</span><h3>Ninguna</h3><p>3x − 6 = 3x + 2 → −6 = 2 (¡falso!).<br><b>S = ∅</b></p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">♾️</span><h3>Infinitas</h3><p>2 · (x + 3) = 2x + 6 → 6 = 6 (siempre verdadero). Es una <b>identidad</b>.<br><b>S = ℤ</b></p></div>
+  </div>
+  <div class="clave"><strong>¡Atención en ℤ!</strong> La ecuación 2x = 7 tiene solución x = <span class="fr"><span>7</span><span>2</span></span>, pero ese número no es entero. Si resolvemos en ℤ, <b>S = ∅</b>.</div>
+</section>
+<section class="bloque">
+  <h2>🔎 Buscador de soluciones</h2>
+  <p>Resolver una ecuación es buscar <b>todos</b> los valores de x que igualan los dos miembros. Escribí una ecuación (o elegí un ejemplo), mirá la tabla y anotá en tu carpeta cuántas soluciones creés que tiene. Después comprobalo.</p>
+  <div class="ejemplos" id="bus-ej" role="group" aria-label="Ejemplos de ecuaciones"></div>
+  <div class="control"><label for="bus-ec">Ecuación:</label><input class="expr-in" id="bus-ec" autocomplete="off" spellcheck="false" value="4x − 1 = 2x + 9" style="width:min(320px,100%)"></div>
+  <div class="control"><button class="btn navy" id="bus-ver">Armar la tabla</button></div>
+  <div id="bus-tabla" aria-live="polite"></div>
+  <div class="control" id="bus-mover" hidden>
+    <button class="btn sec" id="bus-menos">◀ Valores menores</button><button class="btn sec" id="bus-mas">Valores mayores ▶</button>
+    <button class="btn" id="bus-s">Ver el conjunto solución</button></div>
+  <div id="bus-res" aria-live="polite"></div>
+  <div class="clave coral"><strong>La tabla da pistas, no pruebas</strong><br>Muestra solo algunos enteros: una solución puede estar más lejos. Mirá la última columna: si la <b>diferencia</b> entre los miembros es siempre la misma y no es 0, los miembros nunca se van a igualar; si siempre es 0, la igualdad se cumple con todos. Para estar seguros, hay que resolver.</div>
+</section>
+<section class="bloque">
+  <h2>🎮 Clasificador: ¿cuántas soluciones?</h2>
+  <p>Mirá la ecuación, resolvela en tu carpeta (o mentalmente) y elegí. Son 10 rondas con ecuaciones al azar.</p>
+  <span class="marcador" id="cla-ronda" aria-live="polite"></span>
+  <p class="resultado" id="cla-ec" style="font-size:1.6rem"></p>
+  <div class="control">
+    <button class="btn cla-op" data-r="una">🎯 Una</button>
+    <button class="btn cla-op" data-r="nin">🚫 Ninguna (S = ∅)</button>
+    <button class="btn cla-op" data-r="inf">♾️ Infinitas (S = ℤ)</button>
+  </div>
+  <div id="cla-fb" aria-live="polite"></div>
+  <button class="btn navy" id="cla-sig" hidden>Siguiente ecuación ➜</button>
+  <button class="btn sec" id="cla-reiniciar">🔄 Empezar de nuevo</button>
+</section>
+<section class="bloque">
+  <h2>✍️ Inventá vos</h2>
+  <p>Completá el casillero: 4x + 3 = 4x + □. ¿Qué número hace que haya infinitas soluciones? ¿Y ninguna? Escribilo en tu carpeta y comprobalo con el buscador de esta página.</p>
+  <details class="resp"><summary>✅ Ver respuesta</summary><div class="resp-cuerpo">Con □ = 3 queda una identidad (S = ℤ). Con cualquier otro número, por ejemplo 5, queda 3 = 5, falso (S = ∅).</div></details>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

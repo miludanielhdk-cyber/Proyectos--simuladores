@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divisor común mayor (DCM) · Encuentros y repartos en la costanera</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre múltiplo común menor y divisor común mayor. Los estudiantes leen explicaciones, usan simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplo común menor y divisor común mayor, problemas de encuentros y repartos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · MCM</a><a href="pagina2.html" class="activo">2 · DCM</a><a href="pagina3.html" class="">3 · Detectives</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en la costanera</span><h1>Divisor común mayor (DCM)</h1><p class="bajada">Repartir y cortar en partes iguales, lo más grandes posible, sin que sobre.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#0E7C7B' opacity='.18'/><circle cx='200' cy='150' r='86' fill='#fff'/><text x='200' y='182' text-anchor='middle' font-size='96'>🧱</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>mark{background:#FFE7B3;border-radius:4px;padding:0 3px;color:inherit;font-weight:700}</style>
+<style>
+.df-ejemplos{display:flex;flex-wrap:wrap;gap:8px}
+.df{display:grid;grid-template-columns:1fr 1fr 1fr;border:3px solid var(--navy);border-radius:18px;overflow:hidden;background:#fff;margin:12px 0}
+.df-zona{padding:10px 8px 14px;text-align:center;min-height:150px;min-width:0}
+.df-zona+.df-zona{border-left:2px dashed #94A3B8}
+.df-zona h3{font-size:1rem;margin:0 0 8px}
+.df-a{background:#FFF4DC}.df-m{background:#EDE7F8}.df-b{background:#E7F5F4}
+.df-fichas{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.ficha{min-width:44px;min-height:44px;padding:4px 8px;border-radius:12px;border:3px solid var(--navy);font:800 1.15rem "Baloo 2",sans-serif;color:var(--navy);cursor:pointer;background:var(--naranja2)}
+.df-b .ficha{background:#8FD3D1}
+.df-m .ficha{background:linear-gradient(135deg,var(--naranja2) 50%,#8FD3D1 50%)}
+.ficha[aria-pressed="true"]{outline:4px solid var(--coral);outline-offset:2px}
+.ficha:focus-visible{outline:4px solid var(--violeta);outline-offset:2px}
+.ficha:disabled{cursor:default;opacity:1}
+.patio{width:100%;max-width:560px;height:auto;display:block;margin:8px auto;background:#fff;border-radius:12px}
+</style>
+<section class="bloque">
+  <h2>📋 Lo que necesitamos conocer: divisores comunes</h2>
+  <p>Un <b>divisor</b> de un número lo divide en forma exacta (resto 0). Si un número divide a dos números a la vez, es un <b>divisor común</b>.</p>
+  <div class="grid2">
+    <div>
+      <p><b>Divisores de 24:</b> <mark>1</mark>, <mark>2</mark>, <mark>3</mark>, <mark>4</mark>, <mark>6</mark>, 8, <mark>12</mark>, 24</p>
+      <p><b>Divisores de 36:</b> <mark>1</mark>, <mark>2</mark>, <mark>3</mark>, <mark>4</mark>, <mark>6</mark>, 9, <mark>12</mark>, 18, 36</p>
+      <p>El mayor de los divisores comunes es el <b>divisor común mayor</b>:</p>
+      <p class="resultado">DCM(24; 36) = 12</p>
+    </div>
+    <div class="clave teal"><strong>DCM por factorización</strong><br>24 = 2³ · 3 &nbsp;&nbsp; 36 = 2² · 3²<br>Tomamos <b>solo los factores comunes</b>, cada uno con el <b>menor exponente</b>:<br>DCM(24; 36) = 2² · 3 = 12<br><br>Si no hay factores comunes, el DCM es 1 y los números son <b>coprimos</b>.</div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🧮 Calculadora de DCM paso a paso</h2>
+  <p>Escribí dos o tres números (del 2 al 999). También te muestra el MCM, para comparar.</p>
+  <div class="control">
+    <label for="d-a">a =</label><input type="number" id="d-a" min="2" max="999" value="48">
+    <label for="d-b">b =</label><input type="number" id="d-b" min="2" max="999" value="72">
+    <label for="d-c">c =</label><input type="number" id="d-c" min="0" max="999" value="0" title="Opcional: dejá 0">
+    <button class="btn" id="d-calc">Calcular DCM</button>
+  </div>
+  <div id="d-res" aria-live="polite"></div>
+</section>
+
+<section class="bloque">
+  <h2>🧩 El diagrama de factores</h2>
+  <p>Cada número se arma multiplicando sus <b>fichas de factores primos</b>. Tocá una ficha de <b>a</b> y otra igual de <b>b</b>: se juntan en el medio, porque son un factor común. Cuando ya no queden iguales, el dibujo te muestra el DCM y el MCM.</p>
+  <div class="control">
+    <label for="f-a">a =</label><input type="number" id="f-a" min="2" max="200" value="12">
+    <label for="f-b">b =</label><input type="number" id="f-b" min="2" max="200" value="18">
+    <button class="btn" id="f-armar">Armar las fichas</button>
+  </div>
+  <div class="df-ejemplos" id="f-ejemplos"></div>
+  <div class="df">
+    <div class="df-zona df-a"><h3 id="f-ta">Solo de a</h3><div class="df-fichas" id="f-za"></div></div>
+    <div class="df-zona df-m"><h3>Comunes</h3><div class="df-fichas" id="f-zm"></div></div>
+    <div class="df-zona df-b"><h3 id="f-tb">Solo de b</h3><div class="df-fichas" id="f-zb"></div></div>
+  </div>
+  <p id="f-msj" aria-live="polite" style="min-height:3em"></p>
+  <button class="btn navy" id="f-listo">Ya no quedan fichas iguales</button>
+  <div id="f-preg" hidden>
+    <p><b>Ahora leé el diagrama.</b> El <b>DCM</b> es el producto de las fichas del medio. El <b>MCM</b> es el producto de todas las fichas que quedaron en el diagrama.</p>
+    <div class="control"><label for="f-d">DCM =</label><input type="number" id="f-d" min="1"><label for="f-m">MCM =</label><input type="number" id="f-m" min="1" style="width:100px"><button class="btn" id="f-ver">Verificar</button></div>
+  </div>
+  <div id="f-res" aria-live="polite"></div>
+</section>
+
+<section class="bloque">
+  <h2>🧱 Embaldosador del escenario</h2>
+  <p>Escribí las medidas del rectángulo y el lado de la baldosa cuadrada. ¿Entran justas? ¿Es la más grande posible?</p>
+  <div class="control">
+    <label for="b-l">Largo (cm)</label><input type="number" id="b-l" min="10" max="900" value="360">
+    <label for="b-w">Ancho (cm)</label><input type="number" id="b-w" min="10" max="900" value="240">
+    <label for="b-s">Lado de la baldosa (cm)</label><input type="number" id="b-s" min="1" max="900" value="60">
+  </div>
+  <div class="control">
+    <button class="btn" id="b-probar">Probar baldosa</button>
+    <button class="btn sec" id="b-mejor">Mostrar la baldosa más grande</button>
+  </div>
+  <svg class="patio" id="b-svg" viewBox="0 0 560 380" role="img" aria-label="Rectángulo cubierto con baldosas"></svg>
+  <div id="b-res" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

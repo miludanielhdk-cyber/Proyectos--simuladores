@@ -38,6 +38,18 @@
    "revisada": "28/12/2026"
   },
   {
+   "curso_id": "718-1",
+   "anio": "1",
+   "nn": "04",
+   "titulo": "Encuentros y repartos en la costanera",
+   "tema": "MCM y DCM: problemas de encuentros y repartos",
+   "unidad": "Números naturales",
+   "descripcion": "Múltiplo común menor y divisor común mayor por listas y por factorización, para resolver encuentros, repartos y embaldosados. Línea de tiempo animada, diagrama de factores, embaldosador y detectives de errores.",
+   "carpeta": "encuentros-y-repartos-1-anio-718",
+   "emoji": "🚌",
+   "revisada": "30/12/2026"
+  },
+  {
    "curso_id": "718-3",
    "anio": "3",
    "nn": "01",

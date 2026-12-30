@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Múltiplo común menor (MCM) · Encuentros y repartos en la costanera</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre múltiplo común menor y divisor común mayor. Los estudiantes leen explicaciones, usan simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplo común menor y divisor común mayor, problemas de encuentros y repartos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · MCM</a><a href="pagina2.html" class="">2 · DCM</a><a href="pagina3.html" class="">3 · Detectives</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en la costanera</span><h1>Múltiplo común menor (MCM)</h1><p class="bajada">¿Cuándo vuelven a coincidir? Listas de múltiplos y factorización.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#F59E0B' opacity='.18'/><circle cx='200' cy='150' r='86' fill='#fff'/><text x='200' y='182' text-anchor='middle' font-size='96'>🚌</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>mark{background:#FFE7B3;border-radius:4px;padding:0 3px;color:inherit;font-weight:700}</style>
+<section class="bloque">
+  <h2>📋 Lo que necesitamos conocer: múltiplos comunes</h2>
+  <p>Los <b>múltiplos</b> de un número se obtienen multiplicándolo por 1, 2, 3, 4… Si un número es múltiplo de dos números a la vez, es un <b>múltiplo común</b>.</p>
+  <div class="grid2">
+    <div>
+      <p><b>Múltiplos de 12:</b> 12, 24, <mark>36</mark>, 48, 60, <mark>72</mark>, …</p>
+      <p><b>Múltiplos de 18:</b> 18, <mark>36</mark>, 54, <mark>72</mark>, 90, …</p>
+      <p>Los múltiplos comunes son 36, 72, 108… El menor (sin contar el 0) es el <b>múltiplo común menor</b>:</p>
+      <p class="resultado">MCM(12; 18) = 36</p>
+    </div>
+    <div class="clave"><strong>MCM por factorización</strong><br>12 = 2² · 3 &nbsp;&nbsp; 18 = 2 · 3²<br>Tomamos los factores <b>comunes y no comunes</b>, cada uno con el <b>mayor exponente</b>:<br>MCM(12; 18) = 2² · 3² = 36<br><br>✔ Control: 36 : 12 = 3 y 36 : 18 = 2.</div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🧮 Calculadora de MCM paso a paso</h2>
+  <p>Escribí dos o tres números (del 2 al 999). La calculadora muestra la factorización, la regla y el control.</p>
+  <div class="control">
+    <label for="m-a">a =</label><input type="number" id="m-a" min="2" max="999" value="36">
+    <label for="m-b">b =</label><input type="number" id="m-b" min="2" max="999" value="60">
+    <label for="m-c">c =</label><input type="number" id="m-c" min="0" max="999" value="0" title="Opcional: dejá 0">
+    <button class="btn" id="m-calc">Calcular MCM</button>
+  </div>
+  <div id="m-res" aria-live="polite"></div>
+</section>
+
+<section class="bloque no-print">
+  <h2>🎯 Desafío relámpago</h2>
+  <p>Calculá en tu carpeta y escribí el resultado. Si acertás, ¡festejamos!</p>
+  <p class="resultado" id="dm-enun" style="font-size:1.6rem"></p>
+  <div class="control"><label for="dm-x">MCM =</label><input type="number" id="dm-x" min="1"><button class="btn navy" id="dm-ver">Verificar</button><button class="btn sec" id="dm-nuevo">Otro desafío</button></div>
+  <p id="dm-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Encuentros y repartos en la costanera</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre múltiplo común menor y divisor común mayor. Los estudiantes leen explicaciones, usan simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplo común menor y divisor común mayor, problemas de encuentros y repartos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · MCM</a><a href="pagina2.html" class="">2 · DCM</a><a href="pagina3.html" class="">3 · Detectives</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en la costanera</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "¿Cuánto es MCM(4; 6)?", "ops": ["12", "24", "2", "10"], "pista": "Escribí los múltiplos de 6 (6, 12, 18…) y buscá el primero que también sea múltiplo de 4."}, {"q": "¿Cuánto es DCM(12; 18)?", "ops": ["6", "36", "3", "2"], "pista": "3 y 2 dividen a los dos, pero buscamos el MAYOR divisor común."}, {"q": "¿Cuánto es MCM(5; 7)?", "ops": ["35", "12", "1", "70"], "pista": "5 y 7 no tienen factores comunes: el MCM es su producto."}, {"q": "¿Cuánto es DCM(9; 16)?", "ops": ["1", "0", "144", "3"], "pista": "El único divisor común de 9 y 16 es el 1: son coprimos."}, {"q": "Para calcular el MCM por factorización se toman…", "ops": ["los factores comunes y no comunes, con el mayor exponente", "solo los factores comunes, con el menor exponente", "solo los factores no comunes", "los factores comunes, con el mayor exponente"], "pista": "El MCM tiene que ser múltiplo de todos: necesita TODOS los factores, con el exponente más alto."}, {"q": "¿Cuánto es DCM(2³ · 3; 2² · 3²)?", "ops": ["2² · 3 = 12", "2³ · 3² = 72", "2 · 3 = 6", "2⁵ · 3³"], "pista": "Para el DCM: solo los factores comunes, con el MENOR exponente."}, {"q": "Dos alarmas suenan cada 8 y cada 12 minutos. Si sonaron juntas, ¿cuándo vuelven a sonar juntas?", "ops": ["A los 24 minutos", "A los 96 minutos", "A los 4 minutos", "A los 20 minutos"], "pista": "Es un encuentro: buscá el MCM(8; 12)."}, {"q": "Dos cintas de 18 cm y 24 cm se cortan en trozos iguales, lo más largos posible, sin que sobre. ¿Cuánto mide cada trozo?", "ops": ["6 cm", "72 cm", "3 cm", "2 cm"], "pista": "Es un corte en partes iguales: buscá el DCM(18; 24)."}, {"q": "¿Qué problema se resuelve con el DCM?", "ops": ["Armar la mayor cantidad de bolsitas iguales con 20 alfajores y 30 caramelos", "Saber cuándo vuelven a coincidir dos colectivos", "Saber cuándo dos luces titilan juntas otra vez", "Saber cuándo dos corredores vuelven a cruzarse en la largada"], "pista": "El DCM aparece en repartos y cortes en partes iguales."}, {"q": "El MCM de 12 y otro número es 60, y su DCM es 2. ¿Cuál es el otro número?", "ops": ["10", "5", "24", "120"], "pista": "Para dos números, MCM · DCM = producto: 60 · 2 = 12 · ?"}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

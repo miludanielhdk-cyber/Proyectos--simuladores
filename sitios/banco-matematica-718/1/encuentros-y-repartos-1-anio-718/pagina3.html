@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detectives de errores · Encuentros y repartos en la costanera</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre múltiplo común menor y divisor común mayor. Los estudiantes leen explicaciones, usan simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuadernillo escolar con tarjetas y botones.">
+<meta name="description" content="Sitio de Matemática de 1° año: múltiplo común menor y divisor común mayor, problemas de encuentros y repartos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · MCM</a><a href="pagina2.html" class="">2 · DCM</a><a href="pagina3.html" class="activo">3 · Detectives</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Encuentros y repartos en la costanera</span><h1>Detectives de errores</h1><p class="bajada">¿MCM o DCM? Encontrá el error en cada resolución y explicá por qué.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='120' fill='#EF6F6C' opacity='.18'/><circle cx='200' cy='150' r='86' fill='#fff'/><text x='200' y='182' text-anchor='middle' font-size='96'>🕵️</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.caso{background:var(--crema);border-left:6px solid var(--coral);border-radius:12px;padding:14px 16px;margin:14px 0}
+.caso h3{margin:0 0 6px}
+.caso .opcion{display:block}
+.fb{margin-top:8px;min-height:1.4em}
+.botones-clas{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.botones-clas .btn{min-width:150px;font-size:1.15rem}
+#c-enun{font-size:1.2rem;font-weight:700;background:var(--cielo);border-radius:12px;padding:14px;min-height:3.5em}
+</style>
+<section class="bloque">
+  <h2>🕵️ Detectives de errores</h2>
+  <p>Cada "sospechoso" resolvió un problema y cometió un error. Leé la resolución, elegí cuál es el error y mirá la explicación. Después, escribí la corrección en tu carpeta.</p>
+  <div id="detective"></div>
+  <p class="marcador" id="det-marcador" aria-live="polite">Casos resueltos: 0</p>
+</section>
+
+<section class="bloque no-print">
+  <h2>🔎 ¿MCM o DCM? Clasificador</h2>
+  <p>Leé el enunciado y decidí, <b>sin hacer cuentas</b>, qué herramienta corresponde. Son 8 enunciados.</p>
+  <p id="c-enun" aria-live="polite"></p>
+  <div class="botones-clas">
+    <button class="btn" id="c-mcm">🚌 MCM (encuentro)</button>
+    <button class="btn navy" id="c-dcm">🛍️ DCM (reparto)</button>
+  </div>
+  <p id="c-fb" class="fb" aria-live="polite"></p>
+  <div class="control"><span class="marcador" id="c-marcador">Aciertos: 0 de 0</span><button class="btn sec" id="c-reiniciar">🔄 Empezar de nuevo</button></div>
+</section>
+
+<section class="bloque">
+  <h2>🧠 Las pistas del zorro</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Es MCM cuando…</strong><br>• algo se repite cada cierto tiempo y preguntan cuándo vuelve a coincidir;<br>• hay que comprar paquetes distintos para tener la misma cantidad;<br>• el resultado es <b>mayor o igual</b> que los números del problema.</div>
+    <div class="clave teal"><strong>Es DCM cuando…</strong><br>• hay que repartir o cortar en partes iguales, lo más grandes posible;<br>• se buscan baldosas, trozos o grupos sin que sobre nada;<br>• el resultado es <b>menor o igual</b> que los números del problema.</div>
+  </div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

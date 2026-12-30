@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencias, raíces y decimales · La torta galesa en fracciones</title>
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: operaciones con fracciones y decimales con el té galés de Chubut.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Multiplicar y dividir</a><a href="pagina2.html" class="activo">2 · Potencias y decimales</a><a href="pagina3.html" class="">3 · Combinados y escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">La torta galesa en fracciones</span><h1>Potencias, raíces y decimales</h1><p class="bajada">Elevamos fracciones, calculamos raíces y hacemos las cuentas del almacén con la coma en su lugar.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Potencias y decimales'><circle cx='200' cy='150' r='125' fill='#F59E0B' opacity='.15'/><rect x='120' y='70' width='160' height='170' rx='12' fill='#fff' stroke='#174A86' stroke-width='3'/><g font-family='ui-monospace,Consolas,monospace' font-size='17' fill='#174A86'><text x='135' y='105'>Harina   2,5</text><text x='135' y='135'>Manteca  7,1</text><text x='135' y='165'>Azúcar   2,9</text><line x1='135' y1='180' x2='265' y2='180' stroke='#174A86' stroke-dasharray='4'/><text x='135' y='210' font-weight='800'>TOTAL   12,5</text></g><text x='300' y='80' font-family='Nunito,Arial' font-weight='800' font-size='46' fill='#0E7C7B'>x²</text><text x='200' y='275' text-anchor='middle' font-family='Nunito,Arial' font-weight='800' font-size='20' fill='#174A86'>La coma en su lugar</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.frin{display:inline-flex;flex-direction:column;gap:4px;align-items:center;vertical-align:middle}
+.frin input{width:64px;text-align:center}
+.frin hr{width:64px;border:0;border-top:3px solid var(--navy);margin:0}
+.ticket{background:#FFFDF5;border:2px dashed #CBD5E1;border-radius:12px;padding:14px;max-width:560px;font-family:ui-monospace,Consolas,monospace}
+.ticket td{padding:4px 6px}
+.ticket input{width:56px}
+@media (max-width:520px){.ticket{font-size:.82rem;padding:10px}.ticket td{padding:3px}}
+.ticket{box-sizing:border-box;max-width:100%;overflow-x:auto}
+</style>
+<section class="bloque">
+  <h2>🔲 Potencias y raíces de fracciones</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Potencia</strong><br>Se elevan el numerador y el denominador:<br><span style="font-size:1.2rem">(<span class="fr"><span>2</span><span>3</span></span>)² = <span class="fr"><span>4</span><span>9</span></span></span><br>⚠️ No es <span class="fr"><span>4</span><span>6</span></span>: el denominador también se eleva.</div>
+    <div class="clave teal"><strong>Raíz</strong><br>Se calcula la raíz del numerador y la del denominador:<br><span style="font-size:1.2rem"><math class="mat" display="inline" displaystyle="true"><msqrt><mfrac><mn>9</mn><mn>16</mn></mfrac></msqrt></math> = <span class="fr"><span>3</span><span>4</span></span></span> porque (<span class="fr"><span>3</span><span>4</span></span>)² = <span class="fr"><span>9</span><span>16</span></span>.</div>
+  </div>
+  <p>Ojo: si la fracción es menor que 1, su cuadrado es <b>más chico</b>: (<span class="fr"><span>1</span><span>2</span></span>)² = <span class="fr"><span>1</span><span>4</span></span>.</p>
+</section>
+<section class="bloque">
+  <h2>🔬 Calculadora de potencias y raíces</h2>
+  <div class="control">
+    <span class="frin"><input type="number" id="p-n" min="0" max="30" value="2" aria-label="Numerador"><hr><input type="number" id="p-d" min="1" max="30" value="3" aria-label="Denominador"></span>
+    <select id="p-op" aria-label="Operación"><option value="2">al cuadrado</option><option value="3">al cubo</option><option value="0">a la cero</option><option value="r2">raíz cuadrada</option><option value="r3">raíz cúbica</option></select>
+    <button class="btn" id="p-calc">Calcular</button>
+  </div>
+  <ol class="pasos" id="p-pasos" aria-live="polite"></ol>
+</section>
+<section class="bloque">
+  <h2>🧾 Cuentas con decimales</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Sumar y restar</strong><br>Encolumnamos las comas: 3,75 + 2,6 = 6,35.<br><strong>Multiplicar</strong><br>Multiplicamos sin coma y contamos las cifras decimales: 2,5 · 1,4 → 25 · 14 = 350; hay dos cifras decimales en total → 3,50 = 3,5.</div>
+    <div class="clave teal"><strong>Dividir</strong><br>Multiplicamos dividendo y divisor por 10, 100… hasta que el divisor no tenga coma: 7,2 : 0,8 = 72 : 8 = 9.<br><strong>Fracción ↔ decimal</strong><br><span class="fr"><span>3</span><span>4</span></span> = 3 : 4 = 0,75<br>0,35 = <span class="fr"><span>35</span><span>100</span></span> = <span class="fr"><span>7</span><span>20</span></span>.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🛒 El ticket del almacén</h2>
+  <p>Cambiá las cantidades (podés usar coma: 1,5) y mirá cómo se calculan los subtotales. Los precios son inventados para practicar.</p>
+  <div class="ticket"><table id="t-tabla" style="width:100%"></table>
+    <p style="margin:8px 0 0"><label for="t-paga">Pago con $</label> <input type="text" id="t-paga" value="20000" inputmode="decimal"> <button class="btn sec" id="t-calc">Calcular vuelto</button></p>
+    <p class="resultado" id="t-res" aria-live="polite"></p></div>
+</section>
+
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

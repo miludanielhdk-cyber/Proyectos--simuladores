@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplicar y dividir fracciones · La torta galesa en fracciones</title>
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: operaciones con fracciones y decimales con el té galés de Chubut.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Multiplicar y dividir</a><a href="pagina2.html" class="">2 · Potencias y decimales</a><a href="pagina3.html" class="">3 · Combinados y escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">La torta galesa en fracciones</span><h1>Multiplicar y dividir fracciones</h1><p class="bajada">Pintamos rectángulos para multiplicar y contamos cuántas veces entra una porción para dividir.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Modelo de área'><circle cx='200' cy='150' r='125' fill='#0E7C7B' opacity='.12'/><g stroke='#174A86' stroke-width='3'><rect x='110' y='60' width='60' height='45' fill='#F9C784'/><rect x='110' y='105' width='60' height='45' fill='#B7791F'/><rect x='110' y='150' width='60' height='45' fill='#B7791F'/><rect x='110' y='195' width='60' height='45' fill='#B7791F'/><rect x='170' y='60' width='60' height='45' fill='#F9C784'/><rect x='170' y='105' width='60' height='45' fill='#B7791F'/><rect x='170' y='150' width='60' height='45' fill='#B7791F'/><rect x='170' y='195' width='60' height='45' fill='#B7791F'/><rect x='230' y='60' width='60' height='45' fill='#fff'/><rect x='230' y='105' width='60' height='45' fill='#7FBDBC'/><rect x='230' y='150' width='60' height='45' fill='#7FBDBC'/><rect x='230' y='195' width='60' height='45' fill='#7FBDBC'/></g><text x='200' y='270' text-anchor='middle' font-family='Nunito,Arial' font-weight='800' font-size='20' fill='#174A86'>Pintar dos veces = multiplicar</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#a-svg{width:100%;max-width:360px;display:block;margin:auto}
+.desl{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;max-width:460px}
+.desl input[type=range]{width:100%;min-width:0}
+.desl .der{text-align:right}
+.tira{display:flex;flex-wrap:wrap;gap:0;margin:10px 0}
+.tira span{height:40px;border:2px solid var(--navy);margin-right:-2px;display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.tira span.p{background:var(--naranja)}
+.tira span.q{background:#FDE68A}
+.tira span.r{background:#fff;color:#6B7280}
+.tira span.s{background:repeating-linear-gradient(45deg,#fff,#fff 5px,#94A3B8 5px,#94A3B8 8px)}
+.ley{font-size:.92rem;margin:0}
+.receta td,.receta th{padding:8px;text-align:center}
+.frin{display:inline-flex;flex-direction:column;gap:4px;align-items:center;vertical-align:middle}
+.frin input{width:64px;text-align:center}
+.frin hr{width:64px;border:0;border-top:3px solid var(--navy);margin:0}
+</style>
+<section class="bloque">
+  <h2>🟧 Multiplicar es pintar un rectángulo</h2>
+  <p>¿Cuánto es <span class="fr"><span>3</span><span>4</span></span> de <span class="fr"><span>1</span><span>2</span></span> kg de harina? Pintamos <span class="fr"><span>1</span><span>2</span></span> del rectángulo en un sentido y <span class="fr"><span>3</span><span>4</span></span> en el otro: la parte pintada <b>dos veces</b> es el producto.</p>
+  <div class="clave"><strong>Regla</strong><br>Se multiplican los numeradores entre sí y los denominadores entre sí: <span class="fr"><span>3</span><span>4</span></span> · <span class="fr"><span>1</span><span>2</span></span> = <span class="fr"><span>3</span><span>8</span></span>.<br>Si se puede, <b>simplificamos antes</b> de multiplicar: <span class="fr"><span>3</span><span>4</span></span> · <span class="fr"><span>2</span><span>9</span></span> → simplificamos 3 con 9 y 2 con 4 → <span class="fr"><span>1</span><span>2</span></span> · <span class="fr"><span>1</span><span>3</span></span> = <span class="fr"><span>1</span><span>6</span></span>.<br>"<span class="fr"><span>2</span><span>3</span></span> de 600" significa <span class="fr"><span>2</span><span>3</span></span> · 600 = 400.</div>
+</section>
+<section class="bloque">
+  <h2>🎚️ Modelo de área interactivo</h2>
+  <p>Mové los deslizadores. Las columnas naranjas son la primera fracción; las filas verdes, la segunda. Contá las casillas pintadas dos veces.</p>
+  <div class="desl">
+    <span>Primera: numerador</span><input type="range" id="a-n1" min="0" max="10" value="2" aria-label="Numerador de la primera fracción"><span id="a-v1"></span>
+    <span class="der">denominador</span><input type="range" id="a-d1" min="1" max="10" value="3" aria-label="Denominador de la primera fracción"><span></span>
+    <span>Segunda: numerador</span><input type="range" id="a-n2" min="0" max="10" value="3" aria-label="Numerador de la segunda fracción"><span id="a-v2"></span>
+    <span class="der">denominador</span><input type="range" id="a-d2" min="1" max="10" value="4" aria-label="Denominador de la segunda fracción"><span></span>
+  </div>
+  <svg id="a-svg" viewBox="0 0 320 260" role="img" aria-label="Modelo de área de la multiplicación"></svg>
+  <p class="resultado" id="a-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>➗ ¿Cuántas veces entra?</h2>
+  <p>Dividir 3 : <span class="fr"><span>1</span><span>4</span></span> es preguntarse cuántas porciones de <span class="fr"><span>1</span><span>4</span></span> kg entran en 3 kg. Respuesta: 12. ¡Dividir por una fracción menor que 1 da un número mayor!</p>
+  <div class="clave teal"><strong>Regla</strong><br>Para dividir, multiplicamos por el <b>inverso</b> del divisor (damos vuelta la fracción): <span class="fr"><span>3</span><span>4</span></span> : <span class="fr"><span>1</span><span>2</span></span> = <span class="fr"><span>3</span><span>4</span></span> · <span class="fr"><span>2</span><span>1</span></span> = <span class="fr"><span>3</span><span>2</span></span>.</div>
+  <div class="control">
+    <span class="frin"><input type="number" id="d-a" min="0" max="12" value="3" aria-label="Numerador del dividendo"><hr><input type="number" id="d-b" min="1" max="12" value="1" aria-label="Denominador del dividendo"></span>
+    <b style="font-size:1.4rem">:</b>
+    <span class="frin"><input type="number" id="d-c" min="1" max="12" value="1" aria-label="Numerador del divisor"><hr><input type="number" id="d-d" min="1" max="12" value="4" aria-label="Denominador del divisor"></span>
+    <button class="btn" id="d-calc">¿Cuántas veces entra?</button>
+  </div>
+  <div class="tira" id="d-tira" aria-hidden="true"></div>
+  <p class="ley" id="d-ley"></p>
+  <ol class="pasos" id="d-pasos" aria-live="polite"></ol>
+</section>
+<section class="bloque">
+  <h2>👩‍🍳 Escalador de recetas</h2>
+  <p>Elegí cuántas veces la receta querés preparar y la tabla se recalcula multiplicando cada ingrediente.</p>
+  <div class="control"><label for="r-f">Preparar:</label>
+    <select id="r-f"><option value="1,2">media receta</option><option value="2,3">dos tercios de la receta</option><option value="1,1" selected>la receta completa</option><option value="3,2">una receta y media</option><option value="2,1">el doble</option></select></div>
+  <div style="overflow-x:auto"><table class="tabla-act receta" id="r-tabla"></table></div>
+</section>
+
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

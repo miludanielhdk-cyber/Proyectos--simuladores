@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumar y restar fracciones · La torta galesa en fracciones</title>
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: operaciones con fracciones y decimales con el té galés de Chubut.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Multiplicar y dividir</a><a href="pagina2.html" class="">2 · Potencias y decimales</a><a href="pagina3.html" class="">3 · Combinados y escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">La torta galesa en fracciones</span><h1>Sumar y restar fracciones</h1><p class="bajada">Preparamos un té galés: para combinar ingredientes hay que sumar fracciones con distinto denominador.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Torta galesa cortada en porciones'><circle cx='200' cy='155' r='128' fill='#F59E0B' opacity='.15'/><ellipse cx='200' cy='205' rx='150' ry='28' fill='#E5E7EB'/><rect x='95' y='110' width='210' height='90' rx='10' fill='#5B3A1E'/><rect x='95' y='110' width='210' height='16' rx='8' fill='#7A4E2A'/><g stroke='#FDE68A' stroke-width='3'><line x1='147' y1='112' x2='147' y2='198'/><line x1='200' y1='112' x2='200' y2='198'/><line x1='253' y1='112' x2='253' y2='198'/></g><g fill='#F59E0B'><circle cx='120' cy='150' r='5'/><circle cx='170' cy='170' r='4'/><circle cx='228' cy='145' r='5'/><circle cx='280' cy='172' r='4'/><circle cx='130' cy='182' r='4'/><circle cx='265' cy='140' r='4'/></g><rect x='253' y='126' width='52' height='74' fill='#0E7C7B' opacity='.35'/><g font-family='Nunito,Arial' font-weight='800' text-anchor='middle'><text x='279' y='88' font-size='26' fill='#0E7C7B'>1</text><line x1='266' y1='95' x2='292' y2='95' stroke='#0E7C7B' stroke-width='3'/><text x='279' y='120' font-size='26' fill='#0E7C7B' dy='-4'>4</text></g><text x='200' y='268' text-anchor='middle' font-family='Nunito,Arial' font-weight='800' font-size='20' fill='#174A86'>Sumar · multiplicar · repartir</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.barras-sim .fila{display:grid;grid-template-columns:90px 1fr;gap:10px;align-items:center}
+.barras-sim .rot{font-weight:800;color:var(--navy);text-align:right}
+.mini{width:70px}
+.frin{display:inline-flex;flex-direction:column;gap:4px;align-items:center;vertical-align:middle}
+.frin input{width:64px;text-align:center}
+.frin hr{width:64px;border:0;border-top:3px solid var(--navy);margin:0}
+.chip{display:inline-block;background:#FFF4DC;border-radius:999px;padding:4px 12px;font-weight:800;color:var(--navy);margin:2px}
+</style>
+<section class="bloque">
+  <h2>🥧 El problema de la harina</h2>
+  <p>Para la torta galesa del curso mezclamos <span class="fr"><span>1</span><span>2</span></span> kg de harina común con <span class="fr"><span>1</span><span>4</span></span> kg de harina integral. ¿Cuánta harina hay? Una respuesta tentadora es sumar "arriba con arriba y abajo con abajo": <span class="fr"><span>2</span><span>6</span></span>. Pero <span class="fr"><span>2</span><span>6</span></span> es <b>menos</b> que <span class="fr"><span>1</span><span>2</span></span>. ¡No puede ser que al agregar harina quede menos!</p>
+  <div class="grid2">
+    <div class="clave"><strong>Con igual denominador</strong><br>Se suman (o restan) los numeradores y se deja el mismo denominador:<br><span style="font-size:1.25rem"><span class="fr"><span>2</span><span>7</span></span> + <span class="fr"><span>3</span><span>7</span></span> = <span class="fr"><span>5</span><span>7</span></span></span></div>
+    <div class="clave teal"><strong>Con distinto denominador</strong><br>Primero buscamos fracciones equivalentes con un denominador común. El más cómodo es el <b>MCM</b> de los denominadores:<br><span style="font-size:1.25rem"><span class="fr"><span>1</span><span>2</span></span> + <span class="fr"><span>1</span><span>4</span></span> = <span class="fr"><span>2</span><span>4</span></span> + <span class="fr"><span>1</span><span>4</span></span> = <span class="fr"><span>3</span><span>4</span></span></span></div>
+  </div>
+  <p>Al final, siempre <b>simplificamos</b> el resultado hasta llegar a la fracción irreducible.</p>
+</section>
+<section class="bloque">
+  <h2>🧮 Barras para sumar y restar</h2>
+  <p>Elegí dos fracciones y la operación. Las barras se parten en el denominador común y te muestran el resultado, paso a paso.</p>
+  <div class="control">
+    <span class="frin"><input type="number" id="s-a" min="0" max="20" value="1" aria-label="Numerador de la primera fracción"><hr><input type="number" id="s-b" min="1" max="12" value="2" aria-label="Denominador de la primera fracción"></span>
+    <select id="s-op" aria-label="Operación"><option value="+">+</option><option value="-">−</option></select>
+    <span class="frin"><input type="number" id="s-c" min="0" max="20" value="1" aria-label="Numerador de la segunda fracción"><hr><input type="number" id="s-d" min="1" max="12" value="4" aria-label="Denominador de la segunda fracción"></span>
+    <button class="btn" id="s-calc">Calcular</button>
+  </div>
+  <div class="barras-sim" id="s-barras"></div>
+  <ol class="pasos" id="s-pasos" aria-live="polite"></ol>
+</section>
+<section class="bloque">
+  <h2>🚶 Números mixtos en la costanera</h2>
+  <p>Tomás quería caminar 3 <span class="fr"><span>1</span><span>4</span></span> km y ya hizo 1 <span class="fr"><span>1</span><span>2</span></span> km. ¿Cuánto le falta? Hay dos caminos y los dos dan lo mismo:</p>
+  <div class="grid2">
+    <div class="clave"><strong>Pasar todo a fracción</strong><br>3 <span class="fr"><span>1</span><span>4</span></span> − 1 <span class="fr"><span>1</span><span>2</span></span> = <span class="fr"><span>13</span><span>4</span></span> − <span class="fr"><span>3</span><span>2</span></span> = <span class="fr"><span>13</span><span>4</span></span> − <span class="fr"><span>6</span><span>4</span></span> = <span class="fr"><span>7</span><span>4</span></span> = 1 <span class="fr"><span>3</span><span>4</span></span></div>
+    <div class="clave teal"><strong>Pedir prestado un entero</strong><br>A <span class="fr"><span>1</span><span>4</span></span> no le podemos quitar <span class="fr"><span>2</span><span>4</span></span>. Entonces escribimos 3 <span class="fr"><span>1</span><span>4</span></span> como 2 <span class="fr"><span>5</span><span>4</span></span>:<br>2 <span class="fr"><span>5</span><span>4</span></span> − 1 <span class="fr"><span>2</span><span>4</span></span> = 1 <span class="fr"><span>3</span><span>4</span></span></div>
+  </div>
+  <p>Le faltan 1 <span class="fr"><span>3</span><span>4</span></span> km. <b>Control:</b> 1 <span class="fr"><span>1</span><span>2</span></span> + 1 <span class="fr"><span>3</span><span>4</span></span> = 3 <span class="fr"><span>1</span><span>4</span></span> ✔</p>
+</section>
+<section class="bloque">
+  <h2>🎯 Contrarreloj de sumas</h2>
+  <p>Resolvé en tu carpeta, escribí el resultado <b>simplificado</b> y tocá "Verificar". Podés practicar sin apuro y sumar una racha, o tocar "Jugar 2 minutos" y ver cuántas resolvés antes de que termine el tiempo.</p>
+  <div class="control"><button class="btn" id="c-jugar">⏱️ Jugar 2 minutos</button><span class="chip" id="c-tiempo" role="timer">Sin reloj</span></div>
+  <p class="resultado" id="c-enun" style="font-size:1.6rem"></p>
+  <div class="control">
+    <span class="frin"><input type="number" id="c-n" min="0" aria-label="Numerador de tu respuesta"><hr><input type="number" id="c-d" min="1" aria-label="Denominador de tu respuesta"></span>
+    <button class="btn navy" id="c-ver">Verificar</button><button class="btn sec" id="c-otro">Otra cuenta</button>
+    <span class="chip" id="c-racha">Racha: 0</span>
+  </div>
+  <p id="c-fb" aria-live="polite"></p>
+  <div id="c-fin" aria-live="polite"></div>
+</section>
+
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

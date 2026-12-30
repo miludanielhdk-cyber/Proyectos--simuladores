@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cálculos combinados y escape room · La torta galesa en fracciones</title>
+<meta name="description" content="Sitio de Matemática de 1° año del CUP: operaciones con fracciones y decimales con el té galés de Chubut.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Multiplicar y dividir</a><a href="pagina2.html" class="">2 · Potencias y decimales</a><a href="pagina3.html" class="activo">3 · Combinados y escape room</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">La torta galesa en fracciones</span><h1>Cálculos combinados y escape room</h1><p class="bajada">Primero separamos en términos. Después, a escapar de la casa de té: cinco candados, un reloj y una puerta.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-label='Candado y tetera'><circle cx='200' cy='150' r='125' fill='#174A86' opacity='.12'/><path d='M165 130 v-30 a35 35 0 0 1 70 0 v30' fill='none' stroke='#174A86' stroke-width='14'/><rect x='140' y='125' width='120' height='100' rx='16' fill='#F59E0B' stroke='#174A86' stroke-width='4'/><circle cx='200' cy='165' r='12' fill='#174A86'/><rect x='194' y='170' width='12' height='30' rx='4' fill='#174A86'/><text x='200' y='270' text-anchor='middle' font-family='Nunito,Arial' font-weight='800' font-size='20' fill='#174A86'>5 candados · 1 puerta</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.calc{font-size:1.45rem;display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--cielo);border-radius:14px;padding:16px;font-weight:800;color:var(--navy)}
+.calc button{font:inherit;min-width:44px;min-height:44px;border:2px dashed var(--navy);border-radius:10px;background:#fff;color:var(--navy);cursor:pointer}
+.calc button[aria-pressed=true]{background:var(--naranja);border-style:solid}
+.calc button:disabled{opacity:1;cursor:default}
+.termino{display:flex;flex-wrap:wrap;gap:12px;align-items:center;border:2px solid var(--borde);border-left:6px solid var(--teal);border-radius:12px;padding:12px;margin:10px 0;font-size:1.15rem}
+.termino.hecho{background:#E7F5F4}
+.escape{background:linear-gradient(135deg,#0F2440,#174A86);color:#fff;border-radius:18px;padding:18px}
+.escape h2{color:#fff}
+.candados{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.candado{width:54px;height:54px;border-radius:12px;display:grid;place-items:center;font-size:1.6rem;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.3)}
+.candado.abierto{background:var(--verde);border-color:#fff}
+.candado.actual{border-color:var(--naranja);box-shadow:0 0 0 3px rgba(245,158,11,.4)}
+.reto-caja{background:#fff;color:var(--tinta);border-radius:14px;padding:16px;margin-top:10px}
+.reloj{font-size:1.6rem;font-weight:800;color:var(--naranja)}
+.frin{display:inline-flex;flex-direction:column;gap:4px;align-items:center;vertical-align:middle}
+.frin input{width:64px;text-align:center}
+.frin hr{width:64px;border:0;border-top:3px solid var(--navy);margin:0}
+.codigo input{width:46px;font-size:1.4rem;text-align:center}
+</style>
+<section class="bloque">
+  <h2>🧭 ¿Por dónde se empieza?</h2>
+  <p>En <span class="fr"><span>1</span><span>4</span></span> + <span class="fr"><span>3</span><span>4</span></span> · <span class="fr"><span>2</span><span>3</span></span> hay una suma y una multiplicación. Si calculamos de izquierda a derecha, da <span class="fr"><span>2</span><span>3</span></span>. Pero la multiplicación se resuelve antes: por eso, primero <b>separamos en términos</b>.</p>
+  <div class="grid2">
+    <div class="clave"><strong>Separar en términos</strong><br>Los signos + y − que <b>no están dentro de un paréntesis</b> separan términos.<br>1° término: <span class="fr"><span>1</span><span>4</span></span><br>2° término: <span class="fr"><span>3</span><span>4</span></span> · <span class="fr"><span>2</span><span>3</span></span></div>
+    <div class="clave teal"><strong>Resolver</strong><br>Dentro de cada término: paréntesis, después potencias y raíces, y después multiplicaciones y divisiones.<br><span class="fr"><span>3</span><span>4</span></span> · <span class="fr"><span>2</span><span>3</span></span> = <span class="fr"><span>1</span><span>2</span></span>. Al final: <span class="fr"><span>1</span><span>4</span></span> + <span class="fr"><span>1</span><span>2</span></span> = <span class="fr"><span>3</span><span>4</span></span></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>✂️ Separador de términos</h2>
+  <p>Elegí un cálculo y seguí los tres pasos: marcá los signos que separan términos, resolvé cada término y calculá el resultado.</p>
+  <div class="control"><label for="x-sel">Cálculo:</label><select id="x-sel"></select></div>
+  <div class="calc" id="x-calc" role="group" aria-label="Cálculo para separar en términos"></div>
+  <div class="control"><button class="btn" id="x-sep">Verificar separación</button></div>
+  <p id="x-fb" aria-live="polite"></p>
+  <div id="x-term"></div>
+  <p id="x-fb2" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🔐 Cómo se juega</h2>
+  <p>Quedaste encerrado en la casa de té galés después del cierre. Para salir hay que abrir <b>cinco candados</b>: cada uno se abre con el resultado de un cálculo. Cuando abrís uno, aparece el siguiente. Al final, la puerta pide un <b>código de cuatro cifras</b> que se arma con tus resultados. ¡Anotá todo en la carpeta!</p>
+  <div class="clave"><strong>Reglas</strong><br>• Las fracciones van <b>simplificadas</b>.<br>• Si te equivocás, aparece una pista, y el reloj suma 30 segundos de penalización.<br>• Pueden jugar en grupo: uno lee, otro calcula, otro controla.</div>
+</section>
+<section class="bloque no-print">
+  <div class="escape">
+    <h2>🫖 Escapá de la casa de té</h2>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <div class="candados" id="e-candados" aria-label="Candados"></div>
+      <div>⏱️ <span class="reloj" id="e-reloj" aria-live="off">00:00</span></div>
+    </div>
+    <button class="btn" id="e-empezar">▶️ Empezar</button>
+    <div class="reto-caja" id="e-caja" hidden>
+      <p style="margin:0 0 6px;font-weight:800;color:var(--teal)" id="e-titulo"></p>
+      <p id="e-enun" style="font-size:1.15rem"></p>
+      <div class="control" id="e-entrada"></div>
+      <button class="btn navy" id="e-probar">🔑 Probar</button>
+      <p id="e-fb" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

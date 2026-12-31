@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De la gráfica a la fórmula · Del susurro al terremoto</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función logarítmica como inversa de la exponencial, corrimientos, análisis completo y escalas de Richter, pH y decibeles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · La gráfica</a><a href="pagina2.html" class="activo">2 · Gráfica y fórmula</a><a href="pagina3.html" class="">3 · Escalas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del susurro al terremoto</span><h1>De la gráfica a la fórmula</h1><p class="bajada">Descubrí a, b y c, y calculá la inversa de una exponencial.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='20' y='20' width='360' height='260' rx='24' fill='#E4F4F3'/><line x1='60' y1='240' x2='360' y2='240' stroke='#174A86' stroke-width='3'/><line x1='80' y1='260' x2='80' y2='40' stroke='#174A86' stroke-width='3'/><line x1='70' y1='250' x2='340' y2='50' stroke='#999' stroke-width='2' stroke-dasharray='8 6'/><path d='M90 260 C 95 140, 120 110, 170 92 S 300 70, 360 64' fill='none' stroke='#F59E0B' stroke-width='6'/><path d='M60 238 C 160 236, 190 226, 210 200 S 228 120, 236 40' fill='none' stroke='#0E7C7B' stroke-width='5'/><path d='M250 250 l12 -30 l10 50 l12 -70 l10 80 l12 -50 l10 20' fill='none' stroke='#174A86' stroke-width='4' stroke-linejoin='round'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.control input[type=text]{max-width:90px}.paso{margin:4px 0}</style>
+<section class="bloque">
+  <h2>🧭 De la gráfica a la fórmula</h2>
+  <p>Si la gráfica corresponde a f(x) = log<sub>b</sub>(x − a) + c, cada dato da una pista:</p>
+  <div class="clave"><strong>1.</strong> La <b>A.V.</b> en x = a da el valor de a.<br><strong>2.</strong> El punto con x − a = 1 da c, porque log<sub>b</sub> 1 = 0.<br><strong>3.</strong> Otro punto de la gráfica da b, usando la definición.</div>
+  <p><b>Ejemplo.</b> A.V. en x = −3, puntos (−2; −1) y (1; 1). Entonces a = −3; f(−2) = log<sub>b</sub> 1 + c = −1, así que c = −1; f(1) = log<sub>b</sub> 4 − 1 = 1, así que log<sub>b</sub> 4 = 2 y b = 2. Fórmula: f(x) = log<sub>2</sub>(x + 3) − 1.</p>
+</section>
+<section class="bloque">
+  <h2>🎯 Juego: ¿cuál es la fórmula?</h2>
+  <p>Mirá la gráfica y escribí a, b y c. Usá coma para los decimales.</p>
+  <canvas id="cf-cv" class="lienzo" width="640" height="380" aria-label="Gráfica logarítmica con su asíntota y dos puntos marcados"></canvas>
+  <p class="resultado" id="cf-dat" aria-live="polite"></p>
+  <div class="control"><label for="cf-a">a =</label><input type="text" id="cf-a" inputmode="decimal"><label for="cf-b">b =</label><input type="text" id="cf-b" inputmode="decimal"><label for="cf-c">c =</label><input type="text" id="cf-c" inputmode="decimal"></div>
+  <div class="control"><button class="btn" id="cf-ok">Comprobar</button><button class="btn sec" id="cf-otro">Otra gráfica</button></div>
+  <p id="cf-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🔄 La inversa paso a paso</h2>
+  <p>Elegí una exponencial f(x) = b<sup>x</sup> + c y mirá cómo se obtiene su inversa: intercambiamos x e y, y despejamos con la definición de logaritmo.</p>
+  <div class="control"><label for="iv-b">b =</label><select id="iv-b"><option>2</option><option>3</option><option>5</option><option>10</option></select><label for="iv-c">c =</label><select id="iv-c"><option>−3</option><option>−2</option><option>−1</option><option selected>1</option><option>2</option><option>4</option></select><button class="btn" id="iv-ok">Ver los pasos</button></div>
+  <div id="iv-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Una estudiante resolvió así el análisis de f(x) = log<sub>2</sub>(x − 1) − 3. La resolución es incorrecta o está incompleta: ¿en qué línea está el primer error?</p>
+  <ol id="de-lineas">
+    <li><label><input type="radio" name="de" value="0"> D<sub>f</sub> = (1; +∞) y A.V. en x = 1.</label></li>
+    <li><label><input type="radio" name="de" value="1"> Raíz: log<sub>2</sub>(x − 1) = 3, entonces x − 1 = 6.</label></li>
+    <li><label><input type="radio" name="de" value="2"> Por lo tanto, x = 7.</label></li>
+    <li><label><input type="radio" name="de" value="3"> Ordenada al origen: f(0) = log<sub>2</sub>(−1) − 3.</label></li>
+  </ol>
+  <div class="control"><button class="btn" id="de-ok">Comprobar</button></div>
+  <p id="de-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

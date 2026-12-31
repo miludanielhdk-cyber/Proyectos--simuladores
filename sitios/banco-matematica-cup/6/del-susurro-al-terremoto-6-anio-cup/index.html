@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Del susurro al terremoto · Del susurro al terremoto</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función logarítmica como inversa de la exponencial, corrimientos, análisis completo y escalas de Richter, pH y decibeles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · La gráfica</a><a href="pagina2.html" class="">2 · Gráfica y fórmula</a><a href="pagina3.html" class="">3 · Escalas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del susurro al terremoto</span><h1>Del susurro al terremoto</h1><p class="bajada">La exponencial leída al revés: una función para medir lo minúsculo y lo enorme.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='20' y='20' width='360' height='260' rx='24' fill='#EAF2FB'/><line x1='60' y1='240' x2='360' y2='240' stroke='#174A86' stroke-width='3'/><line x1='80' y1='260' x2='80' y2='40' stroke='#174A86' stroke-width='3'/><line x1='70' y1='250' x2='340' y2='50' stroke='#999' stroke-width='2' stroke-dasharray='8 6'/><path d='M90 260 C 95 140, 120 110, 170 92 S 300 70, 360 64' fill='none' stroke='#F59E0B' stroke-width='6'/><path d='M60 238 C 160 236, 190 226, 210 200 S 228 120, 236 40' fill='none' stroke='#0E7C7B' stroke-width='5'/><path d='M250 250 l12 -30 l10 50 l12 -70 l10 80 l12 -50 l10 20' fill='none' stroke='#174A86' stroke-width='4' stroke-linejoin='round'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.voto .btn{margin:4px}.desl label{min-width:150px}.desl input[type=range]{flex:1;min-width:150px}.tabla-act td,.tabla-act th{padding:6px 8px}#dv-in{max-width:120px}</style>
+<section class="bloque">
+  <h2>🌎 La pregunta del sismo</h2>
+  <p>Un sismógrafo registra dos sismos: uno de <b>magnitud 4</b> y otro de <b>magnitud 8</b> en la escala de Richter. ¿El segundo es el doble de fuerte que el primero?</p>
+  <p class="voto">¿Qué pensás vos? Elegí una opción:<br>
+    <button class="btn sec" data-voto="0">Sí, 8 es el doble de 4</button><button class="btn sec" data-voto="1">Es mucho más que el doble</button><button class="btn sec" data-voto="2">Es menos que el doble</button></p>
+  <p id="voto-res" aria-live="polite"></p>
+  <p>Para responder con argumentos necesitamos una función nueva: la <b>función logarítmica</b>. En la clase 6 (pestaña "Escalas") volvemos a esta pregunta.</p>
+</section>
+<section class="bloque">
+  <h2>🔁 Dar vuelta la tabla</h2>
+  <p>En la secuencia anterior trabajamos con f(x) = 2<sup>x</sup>: elegimos el exponente y calculamos el resultado. Ahora preguntamos al revés: <b>si el resultado es 32, ¿cuál fue el exponente?</b> Como 2<sup>5</sup> = 32, la respuesta es 5, y la escribimos log<sub>2</sub> 32 = 5.</p>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>x</th><th>−2</th><th>−1</th><th>0</th><th>1</th><th>2</th><th>3</th></tr></thead>
+    <tbody><tr><th>2<sup>x</sup></th><td><span class="fr"><span>1</span><span>4</span></span></td><td><span class="fr"><span>1</span><span>2</span></span></td><td>1</td><td>2</td><td>4</td><td>8</td></tr></tbody></table></div>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>x</th><th><span class="fr"><span>1</span><span>4</span></span></th><th><span class="fr"><span>1</span><span>2</span></span></th><th>1</th><th>2</th><th>4</th><th>8</th></tr></thead>
+    <tbody><tr><th>log<sub>2</sub> x</th><td>−2</td><td>−1</td><td>0</td><td>1</td><td>2</td><td>3</td></tr></tbody></table></div>
+  <div class="clave"><strong>Saberes dinámicos.</strong> La función g(x) = log<sub>b</sub> x es la <b>inversa</b> de f(x) = b<sup>x</sup> (b &gt; 0, b ≠ 1): si el punto (p; q) está en la gráfica de f, el punto (q; p) está en la gráfica de g. Por definición, log<sub>b</sub> x = y ⇔ b<sup>y</sup> = x.</div>
+</section>
+<section class="bloque">
+  <h2>🪞 Simulador: el espejo y = x</h2>
+  <p>Elegí la base. Tocá "Reflejar" para ver cómo cada punto de la exponencial (naranja) se refleja en la recta y = x y cae sobre la logarítmica (verde).</p>
+  <div class="control desl"><label for="es-b">Base b: <b id="es-bv">2</b></label><input type="range" id="es-b" min="0" max="5" step="1" value="2" aria-label="Base de la exponencial"></div>
+  <div class="control"><button class="btn" id="es-ref">Reflejar los puntos</button><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="es-inv" checked> Mostrar la logarítmica</label></div>
+  <canvas id="es-cv" class="lienzo" width="640" height="420" aria-label="Gráfica de la exponencial, la recta y igual a x y la logarítmica"></canvas>
+  <p class="resultado" id="es-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🎯 Juego: ¿cuál es el exponente?</h2>
+  <p>Calculá el logaritmo sin calculadora. Sumá 5 aciertos seguidos.</p>
+  <p class="resultado" id="dv-preg" aria-live="polite"></p>
+  <div class="control"><label for="dv-in">Respuesta:</label><input type="text" id="dv-in" inputmode="numeric" autocomplete="off"><button class="btn" id="dv-ok">Comprobar</button><button class="btn sec" id="dv-otra">Otro</button></div>
+  <p id="dv-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

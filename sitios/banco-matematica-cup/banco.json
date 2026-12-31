@@ -192,6 +192,18 @@
    "carpeta": "al-doble-a-la-mitad-6-anio-cup",
    "emoji": "📈",
    "revisada": "29/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "09",
+   "titulo": "Del susurro al terremoto",
+   "tema": "Función logarítmica",
+   "unidad": "Funciones racionales, exponenciales y logarítmicas",
+   "descripcion": "La logarítmica como inversa de la exponencial: espejo y = x, graficador de log con corrimientos y análisis completo, de la gráfica a la fórmula, Richter, pH, decibeles, mapa sonoro del colegio y lista de cotejo.",
+   "carpeta": "del-susurro-al-terremoto-6-anio-cup",
+   "emoji": "🌎",
+   "revisada": "31/12/2026"
   }
  ]
 }

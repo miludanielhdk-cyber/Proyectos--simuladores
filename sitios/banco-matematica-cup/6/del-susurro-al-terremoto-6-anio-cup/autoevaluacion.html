@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Del susurro al terremoto</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función logarítmica como inversa de la exponencial, corrimientos, análisis completo y escalas de Richter, pH y decibeles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · La gráfica</a><a href="pagina2.html" class="">2 · Gráfica y fórmula</a><a href="pagina3.html" class="">3 · Escalas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del susurro al terremoto</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "¿Cuál es la inversa de f(x) = 2ˣ?", "ops": ["log₂ x", "x²", "<span class=\"fr\"><span>1</span><span>2ˣ</span></span>", "<math class=\"mat\" display=\"inline\" displaystyle=\"true\"><msqrt><mrow><mtext>x</mtext></mrow></msqrt></math>"], "pista": "La inversa responde: ¿a qué exponente hay que elevar 2 para obtener x?"}, {"q": "Si (3; 125) pertenece a f(x) = 5ˣ, ¿qué punto pertenece a log₅ x?", "ops": ["(125; 3)", "(3; 125)", "(−3; 125)", "(125; −3)"], "pista": "Se intercambian las coordenadas."}, {"q": "¿Cuál es el dominio de f(x) = log₂ x?", "ops": ["(0; +∞)", "ℝ", "[0; +∞)", "(1; +∞)"], "pista": "2ˣ siempre es positivo: no hay exponente que dé 0 ni un negativo."}, {"q": "¿Por qué punto pasan todas las funciones y = log<sub>b</sub> x?", "ops": ["(1; 0)", "(0; 1)", "(0; 0)", "(b; 0)"], "pista": "Cualquier base elevada a 0 da 1."}, {"q": "¿Cuál es la A.V. de f(x) = log₃(x + 5) − 2?", "ops": ["x = −5", "x = 5", "x = −2", "y = −2"], "pista": "x + 5 = x − (−5): la gráfica se corre 5 a la izquierda."}, {"q": "¿Cuál es la raíz de f(x) = log₂(x − 1) − 3?", "ops": ["x = 9", "x = 7", "x = 4", "x = 1"], "pista": "log₂(x − 1) = 3, entonces x − 1 = 2³."}, {"q": "¿Cómo es y = log₀,₅ x?", "ops": ["Decreciente", "Creciente", "Constante", "No está definida"], "pista": "La base está entre 0 y 1."}, {"q": "¿Cuál es la inversa de f(x) = 3ˣ − 2?", "ops": ["log₃(x + 2)", "log₃(x − 2)", "log₃ x − 2", "3ˣ + 2"], "pista": "Intercambiá: x = 3ʸ − 2, entonces 3ʸ = x + 2."}, {"q": "Un sismo de magnitud 6 comparado con uno de magnitud 4: su amplitud es…", "ops": ["100 veces mayor", "el doble", "1,5 veces mayor", "20 veces mayor"], "pista": "Cada punto de Richter multiplica la amplitud por 10."}, {"q": "Si el nivel sonoro pasa de 50 dB a 80 dB, la intensidad se multiplica por…", "ops": ["1.000", "30", "3", "1,6"], "pista": "Cada 10 dB la intensidad se multiplica por 10."}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

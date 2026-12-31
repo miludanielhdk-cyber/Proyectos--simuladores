@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La gráfica de la función logarítmica · Del susurro al terremoto</title>
+<meta name="description" content="Sitio de Matemática de 6° año del CUP: función logarítmica como inversa de la exponencial, corrimientos, análisis completo y escalas de Richter, pH y decibeles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · La gráfica</a><a href="pagina2.html" class="">2 · Gráfica y fórmula</a><a href="pagina3.html" class="">3 · Escalas</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Del susurro al terremoto</span><h1>La gráfica de la función logarítmica</h1><p class="bajada">Dominio, imagen, raíz, asíntota y corrimientos, con graficador y GeoGebra.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='20' y='20' width='360' height='260' rx='24' fill='#FFF4E0'/><line x1='60' y1='240' x2='360' y2='240' stroke='#174A86' stroke-width='3'/><line x1='80' y1='260' x2='80' y2='40' stroke='#174A86' stroke-width='3'/><line x1='70' y1='250' x2='340' y2='50' stroke='#999' stroke-width='2' stroke-dasharray='8 6'/><path d='M90 260 C 95 140, 120 110, 170 92 S 300 70, 360 64' fill='none' stroke='#F59E0B' stroke-width='6'/><path d='M60 238 C 160 236, 190 226, 210 200 S 228 120, 236 40' fill='none' stroke='#0E7C7B' stroke-width='5'/><path d='M250 250 l12 -30 l10 50 l12 -70 l10 80 l12 -50 l10 20' fill='none' stroke='#174A86' stroke-width='4' stroke-linejoin='round'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.desl label{min-width:150px}.desl input[type=range]{flex:1;min-width:150px}.tabla-act td,.tabla-act th{padding:6px 8px}#gl-tab th{text-align:left;background:#EEF3FA;color:var(--navy)}</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: la gráfica de y = log<sub>b</sub> x</h2>
+  <p>Todo lo que sabemos de b<sup>x</sup> se "da vuelta": su imagen (0; +∞) pasa a ser el dominio de la logarítmica, y su A.H. en y = 0 pasa a ser una A.V. en x = 0.</p>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Característica</th><th>b &gt; 1 (ej.: log<sub>2</sub> x)</th><th>0 &lt; b &lt; 1 (ej.: log<sub>0,5</sub> x)</th></tr></thead>
+    <tbody>
+      <tr><td>Dominio D<sub>f</sub></td><td colspan="2">(0; +∞)</td></tr>
+      <tr><td>Imagen I<sub>f</sub></td><td colspan="2">ℝ</td></tr>
+      <tr><td>Raíz C<sup>0</sup></td><td colspan="2">{1}, porque b<sup>0</sup> = 1</td></tr>
+      <tr><td>Asíntota</td><td colspan="2">A.V. en x = 0</td></tr>
+      <tr><td>Punto conocido</td><td colspan="2">(b; 1), porque b<sup>1</sup> = b</td></tr>
+      <tr><td>Crecimiento</td><td>creciente</td><td>decreciente</td></tr>
+      <tr><td>C<sup>+</sup> y C<sup>−</sup></td><td>C<sup>+</sup> = (1; +∞); C<sup>−</sup> = (0; 1)</td><td>C<sup>+</sup> = (0; 1); C<sup>−</sup> = (1; +∞)</td></tr>
+    </tbody></table></div>
+  <div class="clave teal"><strong>TIP.</strong> La gráfica nunca toca el eje y: se acerca cada vez más a él. Y no existe log<sub>2</sub>(−4): ningún exponente hace que 2<sup>x</sup> dé un número negativo.</div>
+</section>
+<section class="bloque">
+  <h2>↔️ Tabla de corrimientos: f(x) = log<sub>b</sub>(x − a) + c</h2>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Fórmula</th><th>¿Qué pasa con la gráfica de log<sub>b</sub> x?</th><th>A.V. y dominio</th></tr></thead>
+    <tbody>
+      <tr><td>log<sub>2</sub>(x − 3)</td><td>Se corre 3 unidades a la derecha.</td><td>x = 3; (3; +∞)</td></tr>
+      <tr><td>log<sub>2</sub>(x + 1)</td><td>Se corre 1 unidad a la izquierda.</td><td>x = −1; (−1; +∞)</td></tr>
+      <tr><td>log<sub>2</sub> x + 2</td><td>Se corre 2 unidades hacia arriba.</td><td>x = 0; (0; +∞)</td></tr>
+      <tr><td>log<sub>2</sub> x − 4</td><td>Se corre 4 unidades hacia abajo.</td><td>x = 0; (0; +∞)</td></tr>
+    </tbody></table></div>
+  <div class="clave"><strong>TIP.</strong> "x + 1" corre a la <b>izquierda</b>, porque x + 1 = x − (−1). La A.V. siempre está donde el argumento vale 0.</div>
+</section>
+<section class="bloque">
+  <h2>📈 Graficador con análisis completo</h2>
+  <p>Elegí la base y mové a y c. El sitio dibuja f(x) = log<sub>b</sub>(x − a) + c y arma el análisis completo. Antes de mirar la tabla, anticipá la A.V. y la raíz.</p>
+  <div class="control"><label for="gl-b">Base b:</label><select id="gl-b"><option value="2" selected>2</option><option value="3">3</option><option value="10">10 (log)</option><option value="2.718281828459045">e (ln)</option><option value="0.5">0,5</option></select></div>
+  <div class="control desl"><label for="gl-a">a: <b id="gl-av">0</b></label><input type="range" id="gl-a" min="-5" max="5" step="1" value="0"></div>
+  <div class="control desl"><label for="gl-c">c: <b id="gl-cv">0</b></label><input type="range" id="gl-c" min="-4" max="4" step="1" value="0"></div>
+  <p class="resultado" id="gl-form" aria-live="polite"></p>
+  <canvas id="gl-cvs" class="lienzo" width="640" height="400" aria-label="Gráfica de la función logarítmica con su asíntota vertical"></canvas>
+  <div style="overflow-x:auto"><table class="tabla-act" id="gl-tab" aria-live="polite"></table></div>
+</section>
+<section class="bloque">
+  <h2>🧮 GeoGebra: transformaciones de la función logarítmica</h2>
+  <p>En el applet tocá "Función logarítmica" y mové los deslizadores. Comprobá con la tabla de corrimientos.</p>
+  <div class="geogebra"><iframe src="https://www.geogebra.org/material/iframe/id/gyadtCs8/width/800/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false" title="GeoGebra: transformaciones de funciones exponenciales y logarítmicas" loading="lazy" allowfullscreen></iframe></div>
+  <p><small>Si el applet no carga, abrilo en <a href="https://www.geogebra.org/m/gyadtCs8" target="_blank" rel="noopener">geogebra.org/m/gyadtCs8</a>.</small></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+/* ===== Rumbo a la 718 · estilos propios del sitio de ingreso (se suman a estilos.css) ===== */
+:root{--navy:#1E3A5F}
+
+/* portada con mascota */
+.portada img.mascota{max-height:280px;width:auto;margin:0 auto;display:block;filter:drop-shadow(0 8px 14px rgba(23,74,134,.18))}
+.acciones-portada{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+a.btn{display:inline-block;text-decoration:none}
+
+/* barra de PDF por sección */
+.barra-pdf{display:flex;justify-content:flex-end;margin:-6px 0 4px}
+.btn-pdf{font-size:.85rem;padding:7px 14px}
+.tit-papel{display:none}
+
+/* recorrido (mapa del sitio) */
+.recorrido{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:paso}
+.recorrido .tarjeta{position:relative;padding-top:26px}
+.recorrido .tarjeta::before{counter-increment:paso;content:counter(paso);position:absolute;top:-14px;left:16px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 1rem "Baloo 2",sans-serif}
+@media (max-width:900px){.recorrido{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.recorrido{grid-template-columns:1fr}}
+
+/* estrategias */
+.estrategias{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.estrategia{border-radius:16px;padding:14px 16px;background:#fff;border:2px solid var(--borde);border-left:8px solid var(--c,var(--naranja));break-inside:avoid}
+.estrategia h3{margin:0 0 4px;font-size:1.15rem}
+.estrategia p{margin:0}
+@media (max-width:700px){.estrategias{grid-template-columns:1fr}}
+
+/* esquemas de nombres de las operaciones */
+.esquema{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:10px 0}
+.esquema svg{width:100%;max-width:470px;height:auto;background:#fff;border-radius:14px;border:2px solid var(--borde)}
+.tabla-prop{width:100%;border-collapse:collapse;margin:10px 0}
+.tabla-prop th{background:var(--navy);color:#fff;padding:8px 12px;text-align:left}
+.tabla-prop td{border:1.5px solid var(--borde);padding:8px 12px;vertical-align:top}
+.tabla-prop td.ej{font-weight:800;color:var(--navy);white-space:nowrap}
+@media (max-width:640px){.tabla-prop td.ej{white-space:normal}}
+.cuenta{font-weight:800;font-size:1.12rem;color:var(--navy);line-height:1.9}
+.tachado{text-decoration:line-through;text-decoration-color:var(--coral);text-decoration-thickness:3px}
+.termino{display:inline-block;border:2px solid var(--naranja);border-radius:10px;padding:0 8px;margin:2px;background:#FFF8EC;font-weight:800}
+
+/* videos */
+.video{display:flex;gap:12px;align-items:center}
+.video .emoji{font-size:2.2rem}
+
+/* casilleros para completar */
+.casillero{display:inline-block;width:56px;height:30px;border:2px solid #7BA7D9;border-radius:6px;vertical-align:middle;background:#F4F8FD;margin:0 4px}
+.cajita{display:inline-block;width:30px;height:28px;border:2px solid #C98A5A;border-radius:5px;vertical-align:middle;margin-left:8px;background:#fff}
+
+/* galera de la división */
+.galera{border-collapse:collapse;font-size:1.5rem;font-weight:800;color:var(--navy);margin:6px 0}
+.galera td{padding:4px 14px}
+.galera .g-d{border-left:3px solid var(--navy);border-bottom:3px solid var(--navy)}
+.galera .g-r{color:var(--coral)} .galera .g-c{color:var(--teal)}
+.dr-svg{width:100%;max-width:620px;height:auto;display:block}
+
+/* tablas de multiplicar */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip-tabla{background:var(--cielo);border-radius:999px;padding:5px 12px;font-weight:800;cursor:pointer}
+.chip-tabla input{accent-color:var(--navy);margin-right:4px}
+.tb-preg{font:800 clamp(2rem,7vw,3.2rem) "Baloo 2",sans-serif;color:var(--navy);text-align:center;margin:8px 0}
+.tb-hueco{display:inline-block;min-width:1.6em;border-bottom:4px solid var(--naranja);color:var(--naranja)}
+.tb-caja{background:var(--crema);border-radius:16px;padding:16px;text-align:center}
+.tb-caja input[type=number]{width:110px;font-size:1.5rem}
+.tabla-pit{border-collapse:collapse;margin:8px auto;font-weight:800}
+.tabla-pit th{background:var(--navy);color:#fff;width:42px;height:38px}
+.tabla-pit td{border:1.5px solid var(--borde);width:42px;height:38px;text-align:center;cursor:pointer;background:#fff}
+.tabla-pit td:hover,.tabla-pit td.tp-linea{background:#FFF4DC}
+.tabla-pit td.tp-sel{background:var(--naranja);color:var(--navy)}
+.tabla-pit.tp-tapada td span{visibility:hidden}
+.tabla-pit.tp-tapada td.tp-visto span{visibility:visible}
+.tabla-pit.papel td{cursor:default;background:#fff!important}
+@media (max-width:520px){.tabla-pit th,.tabla-pit td{width:30px;height:30px;font-size:.85rem}}
+
+/* rutas y carteles (problemas) */
+.fig-centro{display:flex;justify-content:center;margin:8px 0}
+.fig-centro svg{width:100%;height:auto}
+
+/* actividades del armador del cuadernillo (mismo aspecto que .act) */
+.actp{border:2px solid var(--borde);border-radius:14px;padding:14px 16px;margin:12px 0;break-inside:avoid}
+.actp h4{margin:0 0 6px;color:var(--navy);font-size:1.05rem}
+.actp h4 b{color:var(--naranja)}
+.actp ol{margin:6px 0;padding-left:22px}
+.actp ol.cols{columns:2;column-gap:30px}
+.actp li{margin:6px 0 14px;break-inside:avoid}
+.act ol.cols3,.actp ol.cols3{columns:3;column-gap:24px}
+@media (max-width:640px){.act ol.cols,.actp ol.cols,.act ol.cols3,.actp ol.cols3{columns:1}}
+
+/* armador */
+.armar-lista{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 18px;margin:12px 0}
+.armar-lista label{display:flex;gap:8px;align-items:flex-start;background:var(--cielo);border-radius:12px;padding:8px 12px;cursor:pointer}
+.armar-lista input{accent-color:var(--navy);margin-top:5px}
+@media (max-width:640px){.armar-lista{grid-template-columns:1fr}}
+.hoja{background:#fff;border-radius:var(--radio);box-shadow:var(--sombra);padding:22px;margin:0 0 22px}
+.hoja.oculta{display:none}
+.hoja-portada{text-align:center}
+.hoja-portada img.logo-papel{width:120px;height:auto}
+.hoja-portada h1{font-size:2.4rem}
+.hoja-portada .datos-papel{text-align:left;max-width:520px;margin:18px auto;line-height:2.4}
+.hoja h2.tit-hoja{border-bottom:4px solid var(--naranja);padding-bottom:4px}
+.clave-papel ol{margin:4px 0;padding-left:22px}
+.clave-papel h4{margin:10px 0 2px;color:var(--navy)}
+
+/* ---- impresión ---- */
+@media print{
+  body{font-size:11.5pt}
+  .barra-pdf,.acciones-portada{display:none!important}
+  .portada img.mascota{display:none}
+  section.bloque{margin:0 0 10mm}
+  body.imprimir-seccion main section.bloque:not(.a-imprimir){display:none!important}
+  body.imprimir-seccion .portada,body.imprimir-seccion .reg-pdf-final{display:none!important}
+  body.imprimir-seccion .tit-papel{display:block;border-bottom:3px solid var(--naranja);margin:0 0 10px;padding-bottom:6px}
+  .tit-papel b{display:block;color:var(--navy)} .tit-papel span{display:block;font:800 16pt "Baloo 2",sans-serif;color:var(--navy)}
+  .tit-papel span.tit-datos{font:600 10.5pt Nunito,sans-serif;color:#333;margin-top:6px}
+  .estrategia,.tabla-prop th,.tabla-pit th,.termino,.casillero,.clave{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  /* armador */
+  body.armador .encabezado,body.armador .portada,body.armador #armar,body.armador .reg-barra{display:none!important}
+  body.armador main{padding:0}
+  .hoja{box-shadow:none;padding:0;margin:0;border-radius:0}
+  .hoja:not(.oculta) ~ .hoja:not(.oculta){break-before:page}
+  .act ol.cols,.actp ol.cols{columns:2} .act ol.cols3,.actp ol.cols3{columns:3}
+}
+
+/* chip del encabezado: en pantallas chicas pasa abajo y puede ocupar dos renglones */
+@media (max-width:640px){
+  .encabezado .contenedor{flex-wrap:wrap}
+  .encabezado .escuela{flex:1 1 0;min-width:0}
+  .encabezado .curso-chip{margin-left:0;white-space:normal;flex-basis:100%;text-align:center}
+}
+
+/* casilleros donde el estudiante escribe o elige (=/≠, V/F, números) */
+.reg-casillero{width:70px;height:34px;border:2px solid #7BA7D9;border-radius:6px;background:#F4F8FD;vertical-align:middle;margin:0 4px;
+  font:800 1.05rem Nunito,sans-serif;color:var(--navy);text-align:center;text-align-last:center;padding:0 4px}
+select.reg-casillero{cursor:pointer;-webkit-appearance:none;appearance:none}
+.reg-casillero.reg-cajita{width:46px;border-color:#C98A5A;background:#fff;margin-left:8px}
+.reg-casillero:focus{outline:3px solid var(--naranja);outline-offset:1px}
+@media print{.reg-casillero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+select.reg-casillero{background-image:linear-gradient(45deg,transparent 50%,#7BA7D9 50%),linear-gradient(135deg,#7BA7D9 50%,transparent 50%);
+  background-position:calc(100% - 9px) 55%,calc(100% - 4px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:14px}
+@media print{select.reg-casillero{background-image:none}}
+
+/* barra de progreso */
+.progreso .prog-cab{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;color:var(--navy);font-size:1.1rem}
+.progreso .prog-num{font:800 1.25rem "Baloo 2",sans-serif;color:var(--naranja)}
+.prog-pista{height:22px;background:#E6EEF8;border-radius:999px;overflow:hidden;margin:8px 0;box-shadow:inset 0 1px 3px rgba(0,0,0,.08)}
+.prog-relleno{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--naranja),var(--teal));transition:width .5s ease}
+.progreso.completa .prog-relleno{background:linear-gradient(90deg,var(--teal),#16A34A)}
+.prog-msg{margin:4px 0 0;font-weight:700}
+.prog-bloques{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.prog-chip{background:var(--cielo);border-radius:999px;padding:4px 12px;font-weight:800;color:var(--navy);font-size:.9rem}
+.prog-chip.lleno{background:#DCFCE7;color:#166534}
+.prog-detalle{margin:6px 0 0;color:#374151}
+.insignia{display:inline-block;background:#DCFCE7;color:#166534;border-radius:999px;padding:2px 10px;font-size:.82rem;font-weight:800;margin-left:6px;vertical-align:middle}
+.act.act-ok{border-color:#86EFAC}
+.prog-flotante{position:fixed;left:50%;bottom:14px;transform:translate(-50%,140%);z-index:30;background:var(--navy);color:#fff;border-radius:999px;padding:8px 16px;
+  display:flex;align-items:center;gap:12px;box-shadow:0 8px 22px rgba(0,0,0,.25);font-weight:800;font-size:.9rem;transition:transform .3s ease;width:min(520px,calc(100% - 24px))}
+.prog-flotante.visible{transform:translate(-50%,0)}
+.prog-flotante .prog-pista{flex:1;height:12px;margin:0;background:rgba(255,255,255,.25)}
+.prog-flotante span{white-space:nowrap}
+@media (max-width:480px){.prog-flotante{font-size:.78rem;gap:8px}}
+@media (prefers-reduced-motion:reduce){.prog-relleno,.prog-flotante{transition:none}}
+
+/* reloj de arena del simulador de tablas */
+.tb-fila{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}
+.tb-arena{display:flex;flex-direction:column;align-items:center;gap:2px}
+.tb-arena svg.arena{width:62px;height:auto}
+.tb-seg{font:800 1.1rem "Baloo 2",sans-serif;color:var(--navy)}
+.tb-arena.apurado .tb-seg{color:var(--coral)}
+.tb-arena.apurado svg{animation:latido .6s ease-in-out infinite alternate}
+@keyframes latido{to{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.tb-arena.apurado svg{animation:none}}
+
+/* licencia Creative Commons */
+.licencia{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.cc-sello{display:inline-flex;align-items:center;gap:6px;background:#1F2937;color:#fff;border-radius:8px;padding:6px 10px;font:800 .95rem Nunito,sans-serif;text-decoration:none;white-space:nowrap}
+.cc-sello svg{width:26px;height:26px}
+.licencia p{margin:0;flex:1;min-width:240px}
+
+/* casilleros de respuesta: renglón, exponentes y números largos */
+.resp-linea{margin:8px 0 2px;font-weight:700;color:var(--navy);line-height:2.2}
+.reg-casillero.reg-ancho,.casillero.ancho{width:118px}
+.reg-casillero.reg-mini{width:38px;height:26px;font-size:.85rem;padding:0 2px;margin:0 2px}
+.casillero.mini{width:26px;height:20px;margin:0 2px}
+sup .reg-casillero,sup .casillero{vertical-align:baseline}
+.tabla-act td .reg-casillero{margin:0}
+/* leyendas del estado de cada actividad */
+.insignia.est-revisar{background:#FFF4DC;color:#92400E}
+.insignia.est-proceso{background:#EEF2FF;color:#3730A3}
+.act.act-revisar{border-color:#FCD34D}
+.prog-envio{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px;padding-top:12px;border-top:2px dashed var(--borde)}
+.prog-envio-txt{font-size:.92rem;color:#4B5563}
+.prog-envio .reg-msg{flex-basis:100%;margin:0}
+.reg-casillero.reg-corto{width:46px}
+.casillero.corto{width:36px}
+
+/* impresión del cuadernillo en A4: mismo diseño del sitio y menos huecos en blanco */
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  main .contenedor{max-width:none;padding:0}
+  .hoja h2,.hoja h3,.hoja h4{break-after:avoid}
+  .actp,.clave,.tabla-prop,.estrategias,.grid2,.grid3{break-inside:auto}
+  .actp li,.tabla-prop tr,.estrategia,.tarjeta,.esquema svg,.fig-centro{break-inside:avoid}
+  .hoja img,.hoja svg,.hoja table{max-width:100%}
+}
+
+/* video introductorio (vertical) en Inicio */
+.video-intro{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:center}
+.video-marco{border-radius:18px;overflow:hidden;box-shadow:0 10px 24px rgba(23,74,134,.22);background:#0B1B33;aspect-ratio:9/16;max-height:570px}
+.video-marco video{width:100%;height:100%;display:block;object-fit:contain;background:#0B1B33}
+.video-tip{font-size:.95rem;color:#4B5563}
+@media (max-width:700px){.video-intro{grid-template-columns:1fr}.video-marco{max-width:320px;margin:0 auto}}
+
+/* ===== Diagnóstico ===== */
+.dg-cab{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-weight:800;color:var(--navy);flex-wrap:wrap}
+.dg-pista{height:12px;border-radius:999px;background:var(--cielo);overflow:hidden;margin:8px 0 18px}.dg-pista div{height:100%;background:var(--teal);width:0;transition:width .25s}
+.dg-eje{display:inline-block;background:var(--cielo);color:var(--navy);border-radius:999px;padding:3px 12px;font-weight:800;font-size:.88rem}
+.dg-q{font-size:1.25rem;font-weight:700;color:var(--tinta);margin:14px 0}.dg-q:focus{outline:none}
+.dg-fig svg{width:100%;max-width:520px;height:auto;display:block;margin:6px 0 12px}
+.dg-ops{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.dg-op{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 14px;border:2px solid var(--borde);border-radius:14px;font-weight:700;cursor:pointer;background:#fff}
+.dg-op:hover{background:var(--cielo)}.dg-op:has(input:checked){border-color:var(--teal);background:#E7F5F4}.dg-op:has(input:focus-visible){outline:3px solid var(--naranja2)}
+.dg-op input{accent-color:var(--teal);width:18px;height:18px;flex:none}.dg-op.nose{border-style:dashed;color:#4B5563}
+.dg-num{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:800;font-size:1.15rem;margin-bottom:12px}
+.dg-num input{font:inherit;width:170px;padding:10px 12px;border:2px solid #7BA7D9;border-radius:12px;background:#F4F8FD;text-align:center}.dg-num input:focus{outline:3px solid var(--naranja2)}
+.dg-nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}.btn:disabled{opacity:.45;cursor:not-allowed}
+.dg-res{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.dg-tar{border:2px solid var(--borde);border-left:8px solid var(--c);border-radius:14px;padding:12px 14px}.dg-tar h3{margin:0 0 4px;font-size:1.1rem}.dg-tar p{margin:0 0 6px;font-weight:700}
+.dg-txt{width:100%;font:inherit;border:2px solid var(--borde);border-radius:12px;padding:10px 12px;min-height:84px}
+.tabla-hor{border-collapse:collapse;margin:8px 0 14px;background:#fff}.tabla-hor th{background:var(--navy);color:#fff;padding:8px 18px}.tabla-hor td{border:1.5px solid var(--borde);padding:8px 18px;text-align:center}
+.sr{position:absolute;left:-9999px}
+.pag-diag [data-reg-pdf]{display:none}
+.eje-rep{border-left:8px solid var(--c)}.eje-rep .ej{background:var(--cielo);border-radius:12px;padding:12px 14px;margin:10px 0}
+.sim{border:2px dashed var(--teal);border-radius:14px;padding:14px;margin:12px 0}
+.vp{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:560px}.vp div{border:1.5px solid var(--borde);border-radius:8px;text-align:center;padding:6px 2px;font-size:.78rem;color:#4B5563}.vp b{display:block;font-size:1.5rem;color:var(--navy)}
+.bf{display:flex;height:42px;border:2px solid var(--navy);border-radius:8px;overflow:hidden;margin:6px 0}.bf i{flex:1;border-right:1.5px solid var(--navy)}.bf i:last-child{border:0}.bf i.on{background:var(--naranja)}.bf.b i.on{background:var(--teal)}
+.zorro{font-size:7.5rem;text-align:center;line-height:1}
+@media(max-width:640px){.dg-ops,.dg-res{grid-template-columns:1fr}.dg-q{font-size:1.12rem}.zorro{font-size:4.5rem}}
+/* versión en papel */
+.papel-it{display:grid;grid-template-columns:28px 1fr;gap:4px 8px;padding:7px 0;border-bottom:1px solid #D5DCE4;break-inside:avoid}.papel-it .dg-fig svg{max-width:330px;margin:4px 0}
+.papel-ops{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:4px}.papel-ops span.o::before{content:"";display:inline-block;width:12px;height:12px;border:1.5px solid #1F2937;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.papel h3{margin:12px 0 2px;break-after:avoid}.papel-dat{display:flex;flex-wrap:wrap;gap:8px 24px;margin:8px 0;font-weight:700}
+@media print{.papel{font-size:10.5pt}.papel-it .dg-fig svg{max-width:250px}.pag-papel .portada,.pag-papel .pie{display:none!important}}
+@media(max-width:640px){.vp{grid-template-columns:repeat(3,minmax(0,1fr))}.eje-rep .grid2>div{min-width:0}.sim{min-width:0}}
+.grid2>*,.grid3>*{min-width:0}

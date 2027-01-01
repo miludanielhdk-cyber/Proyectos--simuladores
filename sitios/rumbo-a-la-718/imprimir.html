@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Versión en papel · Rumbo a la 718</title>
+<meta name="description" content="Diagnóstico de saberes previos y repaso de Matemática para ingresantes a 1° año de la Escuela Provincial N° 718 Libertad, Rada Tilly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/ingreso.css">
+</head>
+<body class="pag-papel">
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Escudo de la Escuela N° 718">
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · Ingreso a 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html">Inicio</a><a href="diagnostico.html">Diagnóstico</a><a href="repaso.html">Repaso</a><a href="actividades.html">Actividades</a><a href="cierre.html">Cierre</a><a href="imprimir.html" class="activo">🖨️ Versión en papel</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rumbo a la 718 · Ingreso a 1° año</span><h1>Diagnóstico en papel</h1><p class="bajada">Las mismas 20 preguntas del diagnóstico, para resolver sin conexión ni celular.</p></div>
+  <div class="zorro" aria-hidden="true">📄</div>
+</div></div>
+<main><div class="contenedor">
+<section class="bloque no-print"><p style="margin-top:0">Imprimí la hoja o guardala como PDF en tamaño A4.</p><button class="btn" id="pap-btn">🖨️ Imprimir o guardar en PDF</button><p class="reg-msg" id="pap-msg" aria-live="polite"></p></section>
+<section class="bloque papel"><h2>Diagnóstico inicial de Matemática · 1° año</h2><div class="papel-dat"><span>Nombre y apellido: ______________________________</span><span>Curso: ________</span><span>Fecha: ____________</span></div><p>No lleva nota. Resolvé sin calculadora y dejá escritas tus cuentas en una hoja aparte. Si algo no lo sabés, marcá "Todavía no lo sé".</p><div id="papel"></div></section>
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div></footer>
+<script src="js/comun.js"></script><script src="js/preguntas.js"></script><script src="js/papel.js"></script>
+</body>
+</html>

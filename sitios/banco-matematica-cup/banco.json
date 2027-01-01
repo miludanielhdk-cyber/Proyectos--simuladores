@@ -204,6 +204,18 @@
    "carpeta": "del-susurro-al-terremoto-6-anio-cup",
    "emoji": "🌎",
    "revisada": "31/12/2026"
+  },
+  {
+   "curso_id": "CUP-6",
+   "anio": "6",
+   "nn": "10",
+   "titulo": "Despejar el tiempo",
+   "tema": "Ecuaciones exponenciales y logarítmicas",
+   "unidad": "Funciones racionales, exponenciales y logarítmicas",
+   "descripcion": "Cuatro caminos para despejar la incógnita del exponente: definición, igualar bases, factor común y logaritmos. Simulador del ahorro, rompecabezas de pasos, resolución gráfica en vivo, carbono 14, verificador de soluciones y lista de cotejo.",
+   "carpeta": "despejar-el-tiempo-6-anio-cup",
+   "emoji": "⏳",
+   "revisada": "01/01/2027"
   }
  ]
 }

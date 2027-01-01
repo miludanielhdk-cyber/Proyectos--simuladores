@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Igualar bases y sacar factor común · Despejar el tiempo</title>
+<meta name="description" content="Sitio de Matemática de 6° año: ecuaciones exponenciales y logarítmicas para despejar el tiempo en modelos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">1 · Bases y factor común</a><a href="pagina2.html" class="">2 · Logaritmos</a><a href="pagina3.html" class="">3 · Verificar</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Despejar el tiempo</span><h1>Igualar bases y sacar factor común</h1><p class="bajada">Cuando los números son potencias de la misma base, los exponentes hablan por sí solos.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='20' y='20' width='360' height='260' rx='24' fill='#E8F4F4'/><text x='200' y='130' text-anchor='middle' font-family='Nunito,sans-serif' font-size='54' font-weight='800' fill='#174A86'>3²ˣ = 3³</text><text x='200' y='210' text-anchor='middle' font-family='Nunito,sans-serif' font-size='44' font-weight='800' fill='#F59E0B'>2x = 3</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.control input[type=text]{max-width:110px}.pasos{list-style:none;padding:0;margin:10px 0}.pasos .paso{display:flex;align-items:center;gap:8px;border:2px solid var(--borde);border-radius:12px;padding:8px 10px;margin:6px 0;background:#fff;font-size:1.1rem}.pasos .paso.bien{border-color:var(--verde);background:#EAF7EF}.pasos .paso.mal{border-color:var(--coral);background:#FDECEC}.pasos .paso span.t{flex:1}.pasos button{min-width:40px;padding:6px 8px;font-size:1rem}</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: igualar las bases</h2>
+  <p>Si dos potencias de la <b>misma base</b> a (con a &gt; 0 y a ≠ 1) son iguales, sus exponentes también lo son:</p>
+  <div class="clave"><strong>a<sup>m</sup> = a<sup>n</sup> ⇒ m = n</strong><br>Vale porque la función exponencial es inyectiva: cada valor de la imagen proviene de un único x.</div>
+  <p><b>Ejemplo.</b> 9<sup>x</sup> = 27. Escribimos 9 = 3<sup>2</sup> y 27 = 3<sup>3</sup>: 3<sup>2x</sup> = 3<sup>3</sup>, entonces 2x = 3 y x = <span class="fr"><span>3</span><span>2</span></span>.</p>
+  <p><b>Verificación.</b> 9<sup>1,5</sup> = 27 ✔️</p>
+</section>
+<section class="bloque">
+  <h2>🧲 Saberes dinámicos: factor común</h2>
+  <p>Cuando hay una suma o resta de potencias de igual base, descomponemos con el producto de potencias de igual base y sacamos factor común la que se repite:</p>
+  <div class="clave teal">2<sup>x+1</sup> = 2 · 2<sup>x</sup> &nbsp;·&nbsp; 2<sup>x−1</sup> = <span class="fr"><span>1</span><span>2</span></span> · 2<sup>x</sup> &nbsp;·&nbsp; 3<sup>x+2</sup> = 9 · 3<sup>x</sup></div>
+  <p><b>Ejemplo.</b> 2<sup>x+1</sup> + 2<sup>x</sup> = 48 ⇒ 2<sup>x</sup> · (2 + 1) = 48 ⇒ 2<sup>x</sup> = 16 ⇒ x = 4.</p>
+  <div class="clave" style="border-left-color:var(--coral)"><strong>TIP:</strong> 2<sup>x+1</sup> + 2<sup>x</sup> NO es 2<sup>2x+1</sup>. Los exponentes se suman cuando se <b>multiplican</b> potencias de igual base, no cuando se suman.</div>
+</section>
+<section class="bloque">
+  <h2>🎯 Juego: ¿qué potencia es?</h2>
+  <p>Escribí el exponente que hace verdadera la igualdad. Si es una fracción, usá dos puntos (por ejemplo, 3:2) o coma decimal.</p>
+  <p class="resultado" id="qp-eq" aria-live="polite"></p>
+  <div class="control"><label for="qp-x">x =</label><input type="text" id="qp-x" inputmode="decimal"><button class="btn" id="qp-ok">Comprobar</button><button class="btn sec" id="qp-otro">Otra</button><span id="qp-pts"></span></div>
+  <p id="qp-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🧩 Rompecabezas de pasos</h2>
+  <p>Los pasos de la resolución están desordenados. Ordenalos con las flechas y tocá <b>Comprobar</b>. Cada paso tiene que justificarse con el anterior.</p>
+  <p class="resultado" id="rp-tit" aria-live="polite"></p>
+  <div class="pasos" id="rp-lista" role="list"></div>
+  <div class="control"><button class="btn" id="rp-ok">Comprobar</button><button class="btn sec" id="rp-otro">Otro rompecabezas</button></div>
+  <p id="rp-res" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Así resolvió Martín la ecuación 3<sup>x+2</sup> − 3<sup>x</sup> = 72. La resolución es incorrecta: ¿en qué línea está el primer error?</p>
+  <ol id="de1-lineas">
+    <li><label><input type="radio" name="de1" value="0"> 3<sup>x</sup> · 3<sup>2</sup> − 3<sup>x</sup> = 72</label></li>
+    <li><label><input type="radio" name="de1" value="1"> 3<sup>x</sup> · (9 − 1) = 72</label></li>
+    <li><label><input type="radio" name="de1" value="2"> 3<sup>x</sup> = 9</label></li>
+    <li><label><input type="radio" name="de1" value="3"> x = 3</label></li>
+  </ol>
+  <div class="control"><button class="btn" id="de1-ok">Comprobar</button></div>
+  <p id="de1-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

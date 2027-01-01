@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecuaciones logarítmicas: ¿toda solución sirve? · Despejar el tiempo</title>
+<meta name="description" content="Sitio de Matemática de 6° año: ecuaciones exponenciales y logarítmicas para despejar el tiempo en modelos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Bases y factor común</a><a href="pagina2.html" class="">2 · Logaritmos</a><a href="pagina3.html" class="activo">3 · Verificar</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Despejar el tiempo</span><h1>Ecuaciones logarítmicas: ¿toda solución sirve?</h1><p class="bajada">Definición, propiedades y una regla de oro: el argumento de un logaritmo tiene que ser positivo.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='20' y='20' width='360' height='260' rx='24' fill='#E8F4F4'/><text x='140' y='150' text-anchor='middle' font-family='Nunito,sans-serif' font-size='60' font-weight='800' fill='#0E7C7B'>x = 9</text><text x='290' y='150' text-anchor='middle' font-family='Nunito,sans-serif' font-size='44' font-weight='800' fill='#C0392B' text-decoration='line-through'>x = −1</text><text x='200' y='230' text-anchor='middle' font-size='56'>✅</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.control input[type=text]{max-width:110px}.control select{max-width:100%}</style>
+<section class="bloque">
+  <h2>📘 Saberes dinámicos: ecuaciones logarítmicas</h2>
+  <p><b>Primer caso: un solo logaritmo igualado a un número.</b> Se aplica la definición: log<sub>a</sub> A = c ⇔ a<sup>c</sup> = A.</p>
+  <p>log<sub>2</sub>(x − 1) = 3 ⇒ x − 1 = 2<sup>3</sup> = 8 ⇒ x = 9.</p>
+  <p><b>Segundo caso: varios logaritmos de la misma base.</b> Se agrupan con las propiedades hasta llegar a log<sub>a</sub> A = log<sub>a</sub> B (entonces A = B) o a log<sub>a</sub> A = c.</p>
+  <div style="overflow-x:auto"><table class="tabla-act">
+    <thead><tr><th>Propiedad</th><th>Simbolización</th><th>Ejemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Logaritmo de un producto</td><td>log<sub>a</sub>(M · N) = log<sub>a</sub> M + log<sub>a</sub> N</td><td>log<sub>2</sub> x + log<sub>2</sub> 4 = log<sub>2</sub>(4x)</td></tr>
+      <tr><td>Logaritmo de un cociente</td><td>log<sub>a</sub> <span class="fr"><span>M</span><span>N</span></span> = log<sub>a</sub> M − log<sub>a</sub> N</td><td>log<sub>3</sub> x − log<sub>3</sub> 2 = log<sub>3</sub> <span class="fr"><span>x</span><span>2</span></span></td></tr>
+      <tr><td>Logaritmo de una potencia</td><td>log<sub>a</sub> M<sup>k</sup> = k · log<sub>a</sub> M</td><td>2 · log x = log x<sup>2</sup></td></tr>
+    </tbody></table></div>
+  <div class="clave" style="border-left-color:var(--coral)"><strong>Regla de oro:</strong> el argumento de un logaritmo tiene que ser <b>positivo</b>. Anotá las condiciones antes de resolver y <b>verificá</b> al final: al juntar logaritmos pueden aparecer valores que no son solución.</div>
+</section>
+<section class="bloque">
+  <h2>✅ Verificador de soluciones</h2>
+  <p>Elegí una ecuación, resolvela en tu carpeta y probá cada valor que obtengas. El verificador revisa los argumentos y los dos miembros.</p>
+  <div class="control"><label for="vs-e">Ecuación</label><select id="vs-e"></select></div>
+  <div class="control"><label for="vs-x">x =</label><input type="text" id="vs-x" inputmode="decimal"><button class="btn" id="vs-ok">Verificar</button></div>
+  <div id="vs-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🕵️ Detective de errores</h2>
+  <p>Así resolvió Sofía la ecuación log(x − 3) + log x = 1. La resolución es incorrecta o está incompleta: ¿en qué línea está el primer error?</p>
+  <ol id="de2-lineas">
+    <li><label><input type="radio" name="de2" value="0"> log[x · (x − 3)] = 1</label></li>
+    <li><label><input type="radio" name="de2" value="1"> x<sup>2</sup> − 3x = 10</label></li>
+    <li><label><input type="radio" name="de2" value="2"> x = 5 o x = −2</label></li>
+    <li><label><input type="radio" name="de2" value="3"> Las dos son soluciones.</label></li>
+  </ol>
+  <div class="control"><button class="btn" id="de2-ok">Comprobar</button></div>
+  <p id="de2-res" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

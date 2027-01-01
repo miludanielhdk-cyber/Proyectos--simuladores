@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Despejar el tiempo · Despejar el tiempo</title>
+<meta name="description" content="Sitio de Matemática de 6° año: ecuaciones exponenciales y logarítmicas para despejar el tiempo en modelos reales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>.potfr{white-space:nowrap}.potfr sup{font-size:.62em;vertical-align:1.1em;line-height:0}.potfr sup .fr>span:first-child{border-bottom-width:1.5px}math.mat mfrac{font-size:.95em}</style>
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 6° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Bases y factor común</a><a href="pagina2.html" class="">2 · Logaritmos</a><a href="pagina3.html" class="">3 · Verificar</a><a href="cotejo.html" class="">Lista de cotejo</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Despejar el tiempo</span><h1>Despejar el tiempo</h1><p class="bajada">Si el dinero crece un 5 % por mes, ¿cuándo se duplica? La respuesta está escondida en un exponente.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='20' y='20' width='360' height='260' rx='24' fill='#FFF7E6'/><circle cx='200' cy='140' r='78' fill='#fff' stroke='#174A86' stroke-width='8'/><path d='M200 140 L200 88 M200 140 L238 160' stroke='#F59E0B' stroke-width='9' stroke-linecap='round'/><circle cx='200' cy='140' r='8' fill='#174A86'/><text x='200' y='262' text-anchor='middle' font-family='Nunito,sans-serif' font-size='30' font-weight='800' fill='#0E7C7B'>1,05ᵗ = 2</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:640px;height:auto;display:block;margin:10px auto;border:1px solid var(--borde);border-radius:12px;background:#fff}.control input[type=text]{max-width:110px}.tabla-dup td.hit{background:#FFF1D6;font-weight:800}.camino-eq{font-size:1.35rem;font-weight:800;color:var(--navy);text-align:center;margin:8px 0}</style>
+<section class="bloque">
+  <h2>💰 La pregunta de Juan</h2>
+  <p>Juan deposita <b>$3000</b> en un banco que ofrece un interés compuesto del <b>5 % mensual</b>. Después de t meses tiene M(t) = 3000 · 1,05<sup>t</sup>. ¿En cuántos meses se duplica su dinero?</p>
+  <p>Fijate que la incógnita quedó <b>en el exponente</b>: 3000 · 1,05<sup>t</sup> = 6000. Para despejarla no alcanza con "pasar" números. En esta secuencia vamos a aprender a <b>despejar el tiempo</b>.</p>
+  <div class="clave"><strong>Antes de seguir:</strong> anotá en tu carpeta una estimación. ¿10 meses? ¿20? ¿40?</div>
+</section>
+<section class="bloque">
+  <h2>⏱️ Simulador: ¿cuándo se multiplica mi ahorro?</h2>
+  <p>Elegí el capital, la tasa mensual y la meta. El simulador recorre los meses hasta superar la meta. Después mirá la cuenta exacta con logaritmos (la trabajamos en la clase 4).</p>
+  <div class="control"><label for="du-c">Capital ($)</label><input type="text" id="du-c" value="3000" inputmode="decimal">
+    <label for="du-i">Tasa (% mensual)</label><input type="text" id="du-i" value="5" inputmode="decimal">
+    <label for="du-k">Meta</label><select id="du-k"><option value="2">el doble</option><option value="3">el triple</option><option value="10">diez veces</option></select>
+    <button class="btn" id="du-ok">Simular</button></div>
+  <div id="du-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🗺️ Cuatro caminos para una ecuación</h2>
+  <p>Antes de resolver, mirá la ecuación. Su forma te dice qué camino conviene.</p>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">📖</span><h3>1. Definición</h3><p>Un solo logaritmo igualado a un número.</p><p class="camino-eq">log<sub>2</sub> x = 5 ⇒ x = 2<sup>5</sup></p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">🧩</span><h3>2. Igualar bases</h3><p>Los dos miembros se escriben como potencias de la misma base.</p><p class="camino-eq">9<sup>x</sup> = 27 ⇒ 3<sup>2x</sup> = 3<sup>3</sup></p></div>
+    <div class="tarjeta" style="--c:var(--coral)"><span class="emoji">🧲</span><h3>3. Factor común</h3><p>Una suma o resta de potencias de igual base.</p><p class="camino-eq">2<sup>x+1</sup> + 2<sup>x</sup> = 2<sup>x</sup> · 3</p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">🔑</span><h3>4. Logaritmos</h3><p>Las bases no se pueden igualar: se aplica log en los dos miembros.</p><p class="camino-eq">3<sup>x</sup> = 20 ⇒ x · log 3 = log 20</p></div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🎯 Juego: ¿qué camino elijo?</h2>
+  <p>Mirá la ecuación y elegí el camino más conveniente. Son 8 rondas.</p>
+  <p class="resultado" id="ce-eq" aria-live="polite"></p>
+  <div class="control" id="ce-ops">
+    <button class="btn sec" data-camino="0">Definición</button><button class="btn sec" data-camino="1">Igualar bases</button>
+    <button class="btn sec" data-camino="2">Factor común</button><button class="btn sec" data-camino="3">Logaritmos</button>
+  </div>
+  <p id="ce-res" aria-live="polite"></p>
+  <div class="control"><button class="btn" id="ce-sig">Siguiente</button><span id="ce-pts"></span></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 6° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-/* ===== Rumbo a la 718 · simuladores del repaso ===== */
+/* ===== Primeros pasos en la 718 · simuladores del repaso ===== */
 document.addEventListener("DOMContentLoaded", () => {
   const $ = i => document.getElementById(i), NOM = ["Centenas de mil", "Decenas de mil", "Unidades de mil", "Centenas", "Decenas", "Unidades"];
   const vp = () => { const n = Math.min(999999, Math.max(0, parseInt($("vp-n").value, 10) || 0)), c = String(n).padStart(6, "0"); $("vp").innerHTML = NOM.map((t, i) => `<div>${t}<b>${c[i]}</b>${fmt(c[i] * 10 ** (5 - i))}</div>`).join(""); };

@@ -1,4 +1,4 @@
-/* ===== Rumbo a la 718 · preguntas del diagnóstico (A) y del cierre (B) =====
+/* ===== Primeros pasos en la 718 · preguntas del diagnóstico (A) y del cierre (B) =====
    Las dos formas son equivalentes: la pregunta 1 de A y la 1 de B evalúan lo mismo.
    t:"op"  -> opciones; la primera es la correcta (se muestran mezcladas). err: qué puede indicar cada opción incorrecta.
    t:"num" -> se escribe un número. v: respuesta. err: {valor: qué puede indicar}. */

@@ -1,4 +1,4 @@
-/* ===== Rumbo a la 718 · diagnóstico (forma A) y cierre (forma B) =====
+/* ===== Primeros pasos en la 718 · diagnóstico (forma A) y cierre (forma B) =====
    No muestra aciertos mientras se resuelve. Guarda el avance en el dispositivo, por estudiante.
    Al terminar muestra un resumen por eje y envía el detalle a la planilla del docente. */
 window.addEventListener("load", () => {
@@ -11,7 +11,7 @@ window.addEventListener("load", () => {
     return;
   }
   const norm = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, "");
-  const KEY = "rumbo718-diag:" + forma + ":" + [d.curso, d.apellido, d.nombre].map(norm).join("|");
+  const KEY = "pasos718-diag:" + forma + ":" + [d.curso, d.apellido, d.nombre].map(norm).join("|");
   let mem = null;
   const leerE = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return mem; } };
   const guardarE = () => { mem = E; try { localStorage.setItem(KEY, JSON.stringify(E)); } catch (e) { } };
@@ -87,7 +87,7 @@ ${p.t === "op" ? `<div class="dg-ops" role="radiogroup" aria-label="Opciones">${
     const ejes = R.map(x => `${x.n}: ${x.b}/${x.t}`).join(" | ");
     const det = P.map((p, i) => `${i + 1}. ${ok(i) ? "✔" : "✘"} ${dada(i)}${ok(i) ? "" : ` (${pinta(i)})`}`).join("\n");
     const carga = { clave: REG.CLAVE_ENVIO, inst: REG.INST, anio: REG.ANIO, curso: d.curso, apellido: d.apellido, nombre: d.nombre, fecha: REG.fechaAR(d.fecha),
-      sitio: "Rumbo a la 718 · " + NOMBRE, url: location.href.split("#")[0], auto: `${b} de ${P.length}`, autoPct: Math.round(b / P.length * 100), intentos: 1,
+      sitio: "Primeros pasos en la 718 · " + NOMBRE, url: location.href.split("#")[0], auto: `${b} de ${P.length}`, autoPct: Math.round(b / P.length * 100), intentos: 1,
       acts: `${Object.keys(E.r).length} de ${P.length}`, examen: "", respuestas: `EJES | ${ejes} |\n${det}${E.txt ? `\nComentario: ${E.txt}` : ""}`, progreso: ejes };
     try {
       const url = await REG.endpoint();

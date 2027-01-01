@@ -1,9 +1,9 @@
-/* ===== Rumbo a la 718 · barra de progreso de las actividades ===== */
+/* ===== Primeros pasos en la 718 · barra de progreso de las actividades ===== */
 /* ---------- 8. Barra de progreso: actividades resueltas correctamente ----------
    window.CORRIGE (en actividades.html y autoevaluacion.html): para cada .act, en orden,
    { c: [{ s: índice del casillero, v: valor esperado }], j: 1 si además tiene justificaciones que se revisan en clase }.
    Cada respuesta va en su propio casillero, así la corrección automática no depende de cómo se escriban los cálculos. */
-const PROG_KEY = "rumbo-a-la-718-progreso";
+const PROG_KEY = "primeros-pasos-718-progreso";
 const leerProg = () => { try { return JSON.parse(localStorage.getItem(PROG_KEY)) || {}; } catch (e) { return {}; } };
 const guardarProg = p => { try { localStorage.setItem(PROG_KEY, JSON.stringify(p)); } catch (e) { } };
 // normaliza lo que escribe el estudiante: sin espacios, sin puntos de miles, sin $ y en mayúsculas (V/F)

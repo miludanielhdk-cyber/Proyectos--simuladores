@@ -198,7 +198,7 @@ window.REG = (() => {
     let confirmar = false;
     sec.querySelector("#reg-borrar").onclick = e => {
       if (!confirmar) { confirmar = true; e.target.textContent = "⚠️ Tocá otra vez para confirmar"; setTimeout(() => { confirmar = false; e.target.textContent = "🗑️ Borrar mis datos y respuestas"; }, 4000); return; }
-      borrar(CLAVE_DATOS); borrar(CLAVE_SITIO); try { Object.keys(localStorage).filter(k => k.startsWith("rumbo718-diag:") || k === "rumbo-a-la-718-progreso").forEach(k => localStorage.removeItem(k)); } catch (e) { } location.reload();
+      borrar(CLAVE_DATOS); borrar(CLAVE_SITIO); try { Object.keys(localStorage).filter(k => k.startsWith("pasos718-diag:") || k === "primeros-pasos-718-progreso").forEach(k => localStorage.removeItem(k)); } catch (e) { } location.reload();
     };
   }
 

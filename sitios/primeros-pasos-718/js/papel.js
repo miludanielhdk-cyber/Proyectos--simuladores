@@ -1,4 +1,4 @@
-/* ===== Rumbo a la 718 · versión en papel del diagnóstico (sin respuestas) ===== */
+/* ===== Primeros pasos en la 718 · versión en papel del diagnóstico (sin respuestas) ===== */
 (() => {
   // orden fijo de las opciones en el papel, para que la respuesta correcta no quede siempre primera
   const ORD = [[1, 0, 2, 3], [3, 1, 0, 2], [2, 1, 3, 0], [0, 2, 1, 3]]; let k = 0, n = 0;

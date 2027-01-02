@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parejas de ángulos · Rumbo al Chenque: rectas y ángulos</title>
+<meta name="description" content="Rectas y ángulos en el cerro Chenque: notación, sistema sexagesimal, relaciones entre ángulos, mediatriz y bisectriz, con simuladores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Sexagesimal</a><a href="pagina2.html" class="activo">Parejas de ángulos</a><a href="pagina3.html" class="">Regla y compás</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rumbo al Chenque: rectas y ángulos</span><h1>Parejas de ángulos</h1><p class="bajada">Opuestos por el vértice, adyacentes, complementarios y suplementarios.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img"><rect width="400" height="300" rx="24" fill="#E7F5F4"/><line x1="40" y1="160" x2="360" y2="160" stroke="#174A86" stroke-width="6"/><line x1="110" y1="270" x2="290" y2="50" stroke="#F59E0B" stroke-width="6"/><path d="M250 160 A50 50 0 0 0 232 122" fill="none" stroke="#0E7C7B" stroke-width="5"/><path d="M150 160 A50 50 0 0 0 168 198" fill="none" stroke="#0E7C7B" stroke-width="5"/><text x="258" y="140" font-size="24" fill="#174A86" font-family="sans-serif">α</text><text x="120" y="195" font-size="24" fill="#174A86" font-family="sans-serif">α</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.lienzo{width:100%;max-width:520px;height:auto;display:block;margin:0 auto;background:#F8FBFF;border-radius:16px;border:2px solid var(--borde)}</style>
+<section class="bloque">
+  <h2>🧩 Ángulos consecutivos</h2>
+  <p>Dos ángulos son <b>consecutivos</b> cuando comparten el vértice y un lado, sin superponerse: son "vecinos". Por ejemplo, dos porciones de pizza que están una al lado de la otra. Pueden medir cualquier valor.</p>
+</section>
+<section class="bloque">
+  <h2>✂️ Dos rectas que se cortan</h2>
+  <p>Cuando dos rectas se cortan, se forman cuatro ángulos. Mové el deslizador y observá qué ángulos son siempre iguales y cuáles suman 180°.</p>
+  <svg id="rc-svg" class="lienzo" viewBox="0 0 400 260" role="img" aria-label="Dos rectas que se cortan formando cuatro ángulos"></svg>
+  <div class="control"><label for="rc-r">α =</label><input type="range" id="rc-r" min="10" max="170" value="58"></div>
+  <p class="resultado" id="rc-out" aria-live="polite"></p>
+  <div class="grid2">
+    <div class="clave"><strong>Opuestos por el vértice</strong><br>Los lados de uno son las semirrectas opuestas de los lados del otro. <b>Son iguales</b>: α = γ y β = δ.<br>¿Por qué? α y γ son adyacentes al mismo ángulo β, así que los dos miden 180° − β.</div>
+    <div class="clave teal"><strong>Adyacentes</strong><br>Son consecutivos y, además, sus otros lados son semirrectas opuestas. <b>Suman 180°</b>: α + β = 180°.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🤝 Complemento y suplemento</h2>
+  <p>Dos ángulos son <b>complementarios</b> si suman 90° y <b>suplementarios</b> si suman 180°. Escribí un ángulo y calculá.</p>
+  <div class="control"><input type="number" id="cp-d" min="0" max="180" value="52" aria-label="Grados">° <input type="number" id="cp-m" min="0" max="59" value="18" aria-label="Minutos">′ <input type="number" id="cp-s" min="0" max="59" value="0" aria-label="Segundos">″ <button class="btn" id="cp-calc">Calcular</button></div>
+  <div id="cp-res" aria-live="polite"></div>
+</section>
+<section class="bloque">
+  <h2>🏷️ ¿Qué ángulo es?</h2>
+  <p>Leé la medida y elegí la clasificación correcta. ¡Sumá una racha!</p>
+  <p class="resultado" id="cl-q"></p>
+  <div class="control" id="cl-ops"></div>
+  <p id="cl-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

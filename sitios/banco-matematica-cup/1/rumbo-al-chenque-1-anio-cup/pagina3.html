@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller de regla y compás · Rumbo al Chenque: rectas y ángulos</title>
+<meta name="description" content="Rectas y ángulos en el cerro Chenque: notación, sistema sexagesimal, relaciones entre ángulos, mediatriz y bisectriz, con simuladores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Sexagesimal</a><a href="pagina2.html" class="">Parejas de ángulos</a><a href="pagina3.html" class="activo">Regla y compás</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rumbo al Chenque: rectas y ángulos</span><h1>Taller de regla y compás</h1><p class="bajada">Perpendiculares y paralelas con la escuadra; mediatriz y bisectriz con el compás. Paso a paso y con puntos que podés mover.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img"><rect width="400" height="300" rx="24" fill="#FFF8EC"/><line x1="100" y1="200" x2="300" y2="200" stroke="#174A86" stroke-width="6"/><circle cx="100" cy="200" r="8" fill="#174A86"/><circle cx="300" cy="200" r="8" fill="#174A86"/><path d="M180 60 A140 140 0 0 1 180 340" fill="none" stroke="#0E7C7B" stroke-width="3" stroke-dasharray="6 6" transform="translate(-30 -70)"/><path d="M220 60 A140 140 0 0 0 220 340" fill="none" stroke="#0E7C7B" stroke-width="3" stroke-dasharray="6 6" transform="translate(30 -70)"/><line x1="200" y1="40" x2="200" y2="280" stroke="#F59E0B" stroke-width="5"/><circle cx="200" cy="200" r="7" fill="#F59E0B"/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.lienzo{width:100%;max-width:560px;height:auto;display:block;margin:0 auto;background:#FFFDF8;border-radius:16px;border:2px solid var(--borde)}
+.paso-txt{background:var(--cielo);border-radius:12px;padding:10px 14px;min-height:3.2em;font-weight:600}
+.arco{fill:none;stroke:#0E7C7B;stroke-width:2.5;stroke-dasharray:5 5}
+.dib{animation:dib .6s ease both}@keyframes dib{from{opacity:0}to{opacity:1}}
+.mov{cursor:grab;touch-action:none}
+.chip{display:inline-block;background:var(--cielo);border-radius:999px;padding:4px 12px;font-weight:800;color:var(--navy);margin:2px}
+</style>
+<section class="bloque">
+  <h2>📐 Perpendicular y paralela con escuadra</h2>
+  <p>La escuadra tiene un ángulo recto: por eso sirve para trazar perpendiculares. Y con dos perpendiculares seguidas aparece una paralela. Avanzá paso a paso; podés mover el punto p.</p>
+  <svg id="es-svg" class="lienzo" viewBox="0 0 440 300" role="img" aria-label="Construcción animada de una perpendicular y una paralela con escuadra"></svg>
+  <p class="paso-txt" id="es-txt" aria-live="polite"></p>
+  <div class="control"><button class="btn sec" id="es-ant">◀ Paso anterior</button><button class="btn" id="es-sig">Paso siguiente ▶</button><button class="btn sec" id="es-rei">🔄 Empezar de nuevo</button></div>
+</section>
+<section class="bloque">
+  <h2>📏 Mediatriz de un segmento</h2>
+  <p>La <b>mediatriz</b> es la recta perpendicular al segmento que pasa por su punto medio. Todos sus puntos están <b>a la misma distancia</b> de los dos extremos. Avanzá paso a paso; podés mover los puntos a y b.</p>
+  <svg id="mz-svg" class="lienzo" viewBox="0 0 440 300" role="img" aria-label="Construcción animada de la mediatriz"></svg>
+  <p class="paso-txt" id="mz-txt" aria-live="polite"></p>
+  <div class="control"><button class="btn sec" id="mz-ant">◀ Paso anterior</button><button class="btn" id="mz-sig">Paso siguiente ▶</button><button class="btn sec" id="mz-rei">🔄 Empezar de nuevo</button></div>
+</section>
+<section class="bloque">
+  <h2>📐 Bisectriz de un ángulo</h2>
+  <p>La <b>bisectriz</b> es la semirrecta que sale del vértice y divide al ángulo en dos ángulos iguales. Sus puntos están a la misma distancia de los dos lados. Elegí la amplitud y avanzá paso a paso.</p>
+  <svg id="bz-svg" class="lienzo" viewBox="0 0 440 300" role="img" aria-label="Construcción animada de la bisectriz"></svg>
+  <div class="control"><label for="bz-r">Ángulo:</label><input type="range" id="bz-r" min="20" max="170" value="76"><span class="chip" id="bz-v"></span></div>
+  <p class="paso-txt" id="bz-txt" aria-live="polite"></p>
+  <div class="control"><button class="btn sec" id="bz-ant">◀ Paso anterior</button><button class="btn" id="bz-sig">Paso siguiente ▶</button><button class="btn sec" id="bz-rei">🔄 Empezar de nuevo</button></div>
+</section>
+<section class="bloque">
+  <h2>🗺️ El tesoro del Chenque</h2>
+  <p>El tesoro está a la misma distancia de la antena (a) que del mirador (b), y a la misma distancia del camino 1 que del camino 2. Tocá el mapa donde creas que está. Si necesitás ayuda, mostrá las líneas.</p>
+  <svg id="ts-svg" class="lienzo" viewBox="0 0 450 280" role="img" aria-label="Mapa del cerro Chenque para buscar el tesoro"></svg>
+  <div class="control"><button class="btn sec" id="ts-mz">Mostrar mediatriz de ab</button><button class="btn sec" id="ts-bz">Mostrar bisectriz</button><button class="btn sec" id="ts-rei">🔄 Reiniciar</button></div>
+  <p id="ts-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

@@ -50,6 +50,18 @@
    "revisada": "30/12/2026"
   },
   {
+   "curso_id": "CUP-1",
+   "anio": "1",
+   "nn": "05",
+   "titulo": "Rumbo al Chenque: rectas y ángulos",
+   "tema": "Geometría I: elementos fundamentales y ángulos",
+   "unidad": "Geometría · Construcciones básicas de rectas y ángulos",
+   "descripcion": "Punto, recta y plano, sistema sexagesimal, parejas de ángulos, mediatriz y bisectriz en un mapa del cerro Chenque. Transportador virtual, detective de canjes, taller animado de escuadra, regla y compás, y búsqueda del tesoro.",
+   "carpeta": "rumbo-al-chenque-1-anio-cup",
+   "emoji": "🧭",
+   "revisada": "02/01/2027"
+  },
+  {
    "curso_id": "CUP-2",
    "anio": "2",
    "nn": "01",

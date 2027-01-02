@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Rumbo al Chenque: rectas y ángulos</title>
+<meta name="description" content="Rectas y ángulos en el cerro Chenque: notación, sistema sexagesimal, relaciones entre ángulos, mediatriz y bisectriz, con simuladores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Sexagesimal</a><a href="pagina2.html" class="">Parejas de ángulos</a><a href="pagina3.html" class="">Regla y compás</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rumbo al Chenque: rectas y ángulos</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "¿Cómo se nombran las rectas según la notación del cuadernillo?", "ops": ["Con letras mayúsculas (A, B, C)", "Con letras minúsculas (a, b, c)", "Con letras griegas (α, β)", "Con números"], "pista": "Los puntos van con minúsculas y los planos con letras griegas."}, {"q": "¿Cuántas rectas pasan por dos puntos distintos?", "ops": ["Una sola", "Dos", "Ninguna", "Infinitas"], "pista": "Por un punto pasan infinitas; si fijamos dos puntos, queda determinada una."}, {"q": "¿Cuántos minutos hay en 4°?", "ops": ["240′", "40′", "400′", "24′"], "pista": "1° = 60′.", "chk": "M(4*60)"}, {"q": "¿Cuánto es 35° 40′ + 20° 30′?", "ops": ["56° 10′", "57° 10′", "56° 70′", "55° 10′"], "pista": "40′ + 30′ = 70′ = 1° 10′.", "chk": "g(35,40)+g(20,30)"}, {"q": "¿Cuánto es 90° − 28° 45′?", "ops": ["61° 15′", "62° 55′", "62° 15′", "61° 55′"], "pista": "Escribí 90° como 89° 60′.", "chk": "g(90)-g(28,45)"}, {"q": "¿Cuánto es 50° 20′ : 4?", "ops": ["12° 35′", "12° 5′", "12° 50′", "13° 5′"], "pista": "50° : 4 = 12° y sobran 2° = 120′; 120′ + 20′ = 140′; 140′ : 4 = 35′.", "chk": "div(g(50,20),4)"}, {"q": "Un ángulo de 135° es…", "ops": ["obtuso", "agudo", "llano", "cóncavo"], "pista": "Está entre 90° y 180°.", "chk": "clasif(135)"}, {"q": "¿Cuál es el suplemento de 64° 25′?", "ops": ["115° 35′", "25° 35′", "116° 35′", "115° 75′"], "pista": "Suplementarios: suman 180°.", "chk": "g(180)-g(64,25)"}, {"q": "Dos rectas se cortan y uno de los ángulos mide 48°. ¿Cuánto mide su opuesto por el vértice?", "ops": ["48°", "132°", "42°", "312°"], "pista": "Los ángulos opuestos por el vértice son iguales.", "chk": "g(48)"}, {"q": "Todos los puntos de la mediatriz de un segmento…", "ops": ["están a la misma distancia de los dos extremos", "están a la misma distancia de los dos lados de un ángulo", "pertenecen al segmento", "forman un ángulo de 45° con el segmento"], "pista": "La mediatriz es perpendicular al segmento en su punto medio."}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

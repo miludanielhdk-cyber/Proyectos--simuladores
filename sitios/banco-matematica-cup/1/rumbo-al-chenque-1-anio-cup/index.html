@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rectas y ángulos · Rumbo al Chenque: rectas y ángulos</title>
+<meta name="description" content="Rectas y ángulos en el cerro Chenque: notación, sistema sexagesimal, relaciones entre ángulos, mediatriz y bisectriz, con simuladores.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">Sexagesimal</a><a href="pagina2.html" class="">Parejas de ángulos</a><a href="pagina3.html" class="">Regla y compás</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Rumbo al Chenque: rectas y ángulos</span><h1>Rectas y ángulos</h1><p class="bajada">Puntos, rectas, planos y ángulos en el cerro Chenque. Probá el transportador virtual y el juego "Ojo de piloto".</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img"><rect width="400" height="300" rx="24" fill="#E8F1FB"/><path d="M0 230 L90 150 L150 175 L230 95 L300 150 L400 120 L400 300 L0 300Z" fill="#0E7C7B" opacity=".25"/><line x1="230" y1="95" x2="230" y2="45" stroke="#174A86" stroke-width="5"/><circle cx="230" cy="42" r="7" fill="#F59E0B"/><line x1="60" y1="250" x2="360" y2="250" stroke="#174A86" stroke-width="5"/><line x1="120" y1="250" x2="300" y2="110" stroke="#F59E0B" stroke-width="5"/><path d="M175 250 A55 55 0 0 0 163 217" fill="none" stroke="#174A86" stroke-width="4"/><text x="185" y="238" font-size="26" fill="#174A86" font-family="sans-serif">α</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.lienzo{width:100%;max-width:520px;height:auto;display:block;margin:0 auto;background:#F8FBFF;border-radius:16px;border:2px solid var(--borde)}
+.manija{cursor:grab;touch-action:none}.chip{display:inline-block;background:var(--cielo);border-radius:999px;padding:4px 12px;font-weight:800;color:var(--navy);margin:2px}
+.niveles button.on{background:var(--navy);color:#fff}
+</style>
+<section class="bloque">
+  <h2>🗺️ La pregunta del Chenque</h2>
+  <p>Imaginá un mapa del cerro con una antena y un mirador. <b>¿Hay algún lugar que esté a la misma distancia de los dos? ¿Hay uno solo o hay más?</b> Anotá tu apuesta en la carpeta, sin borrarla: la vas a poner a prueba en la página "Regla y compás".</p>
+</section>
+<section class="bloque">
+  <h2>📍 Los elementos fundamentales</h2>
+  <p>En geometría usamos objetos "ideales": no tienen grosor y algunos no tienen fin. ¡El Albatros los encuentra por todo Comodoro!</p>
+  <div class="grid3">
+    <div class="tarjeta" style="--c:var(--naranja)"><span class="emoji">•</span><h3>Punto</h3><p>Indica una posición. Se nombra con <b>minúscula</b>: a, b, c. Ejemplo: la antena del Chenque vista de lejos.</p></div>
+    <div class="tarjeta" style="--c:var(--teal)"><span class="emoji">↔️</span><h3>Recta</h3><p>No tiene principio ni fin. Se nombra con <b>mayúscula</b>: A, B, C. Por dos puntos pasa una sola recta.</p></div>
+    <div class="tarjeta" style="--c:var(--violeta)"><span class="emoji">🟦</span><h3>Plano</h3><p>Superficie lisa e ilimitada. Se nombra con <b>letra griega</b>: α, β, γ. Ejemplo: el mar en calma.</p></div>
+  </div>
+  <div class="clave"><strong>Semirrecta y segmento</strong><br>Un punto divide a una recta en dos <b>semirrectas</b>: cada una tiene un <b>origen</b> y no tiene fin. Un <b>segmento</b> es la parte de la recta entre dos puntos, sus <b>extremos</b> (por ejemplo, el segmento mn).</div>
+  <div class="clave teal"><strong>Dos rectas en el plano pueden ser…</strong><br><b>Paralelas</b>: no se cortan nunca. <b>Secantes</b>: se cortan en un punto. Si al cortarse forman cuatro ángulos rectos, son <b>perpendiculares</b>.</div>
+</section>
+<section class="bloque">
+  <h2>📐 Transportador virtual</h2>
+  <p>Un <b>ángulo</b> está formado por dos semirrectas con el mismo origen, el <b>vértice</b>. Arrastrá el punto naranja (o usá el deslizador) y mirá cómo cambia la medida y la clasificación.</p>
+  <svg id="tr-svg" class="lienzo" viewBox="0 0 400 230" role="img" aria-label="Transportador con un ángulo que se puede abrir y cerrar"></svg>
+  <div class="control"><label for="tr-r">Abrí el ángulo:</label><input type="range" id="tr-r" min="0" max="360" value="50"><button class="btn sec" id="tr-90">Probar 90°</button><button class="btn sec" id="tr-180">Probar 180°</button></div>
+  <p class="resultado" id="tr-out" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>✈️ Juego "Ojo de piloto"</h2>
+  <p>Los pilotos y los navegantes estiman ángulos "a ojo". Mirá el ángulo, escribí tu estimación y comprobá. Hay tres niveles: el tercero es <b>contrarreloj</b> (60 segundos).</p>
+  <div class="control niveles" role="group" aria-label="Nivel"><button class="btn sec on" data-nivel="1">Nivel 1 · de 10 en 10</button><button class="btn sec" data-nivel="2">Nivel 2 · cualquier ángulo</button><button class="btn sec" data-nivel="3">Nivel 3 · contrarreloj</button></div>
+  <svg id="oj-svg" class="lienzo" viewBox="0 0 400 230" role="img" aria-label="Ángulo para estimar"></svg>
+  <div class="control"><label for="oj-x">Mi estimación:</label><input type="number" id="oj-x" min="0" max="360"> °<button class="btn navy" id="oj-ver">Comprobar</button><button class="btn sec" id="oj-otro">Otro ángulo</button></div>
+  <p id="oj-fb" aria-live="polite"></p>
+  <p><span class="chip" id="oj-pts">Puntos: 0</span> <span class="chip" id="oj-reloj">⏱️ -</span></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 1° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

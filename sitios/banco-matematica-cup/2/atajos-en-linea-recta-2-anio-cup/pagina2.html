@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora y fábrica de ternas · Atajos en línea recta</title>
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: teorema de Pitágoras, con demostración animada, laboratorio, calculadora y Misión dron.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Laboratorio</a><a href="pagina2.html" class="activo">Calculadora y ternas</a><a href="pagina3.html" class="">Misión dron</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Atajos en línea recta</span><h1>Calculadora y fábrica de ternas</h1><p class="bajada">Hipotenusa o cateto, paso a paso. Y una fábrica para crear ternas pitagóricas.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='120' y='40' width='160' height='220' rx='22' fill='#174A86'/><rect x='140' y='62' width='120' height='50' rx='8' fill='#E8F4FB'/><text x='250' y='98' text-anchor='end' font-size='28' font-weight='800' fill='#174A86'><math class="mat" displaystyle="true"><msqrt><mn>169</mn></msqrt></math></text><rect x='140' y='128' width='34' height='30' rx='6' fill='#F59E0B'/><rect x='182' y='128' width='34' height='30' rx='6' fill='#fff'/><rect x='224' y='128' width='34' height='30' rx='6' fill='#fff'/><rect x='140' y='168' width='34' height='30' rx='6' fill='#fff'/><rect x='182' y='168' width='34' height='30' rx='6' fill='#F59E0B'/><rect x='224' y='168' width='34' height='30' rx='6' fill='#fff'/><rect x='140' y='208' width='34' height='30' rx='6' fill='#fff'/><rect x='182' y='208' width='34' height='30' rx='6' fill='#fff'/><rect x='224' y='208' width='34' height='30' rx='6' fill='#F59E0B'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#cp-tipo{max-width:100%;white-space:normal}
+.ternas{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ternas span{background:var(--cielo);border-radius:999px;padding:6px 12px;font-weight:800;color:var(--navy)}
+</style>
+<section class="bloque">
+  <h2>🧮 Calculadora paso a paso</h2>
+  <p>Elegí qué lado querés calcular y escribí las medidas que conocés. La calculadora muestra cada paso. Si la raíz no es exacta, la aproxima a los décimos.</p>
+  <div class="control">
+    <label for="cp-tipo">Busco:</label>
+    <select id="cp-tipo"><option value="hip">la hipotenusa (sé los catetos)</option><option value="cat">un cateto (sé la hipotenusa y un cateto)</option></select>
+  </div>
+  <div class="control">
+    <label for="cp-1" id="cp-l1">Cateto a =</label><input type="number" id="cp-1" min="1" value="12">
+    <label for="cp-2" id="cp-l2">Cateto b =</label><input type="number" id="cp-2" min="1" value="5">
+    <select id="cp-u" aria-label="Unidad"><option>cm</option><option>m</option><option>dm</option><option>km</option></select>
+    <button class="btn" id="cp-ok">Calcular</button>
+  </div>
+  <ol class="pasos" id="cp-pasos" aria-live="polite"></ol>
+  <div class="clave"><strong>Recordá</strong><br>Hipotenusa: c = <math class="mat" displaystyle="true"><msqrt><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></msqrt></math> · Cateto: a = <math class="mat" displaystyle="true"><msqrt><msup><mi>c</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></msqrt></math>. La raíz se aplica al <b>resultado</b> de la suma o de la resta.</div>
+</section>
+
+<section class="bloque">
+  <h2>🏭 Fábrica de ternas pitagóricas</h2>
+  <p>Una <b>terna pitagórica</b> son tres números naturales que cumplen a² + b² = c². Hay dos maneras de fabricarlas:</p>
+  <div class="grid2">
+    <div>
+      <h3>1 · Multiplicar una terna</h3>
+      <div class="control">
+        <label for="ft-t">Terna</label>
+        <select id="ft-t"><option value="3,4,5">3, 4, 5</option><option value="5,12,13">5, 12, 13</option><option value="8,15,17">8, 15, 17</option><option value="7,24,25">7, 24, 25</option></select>
+        <label for="ft-k">× k =</label><input type="number" id="ft-k" min="1" max="50" value="3">
+        <button class="btn" id="ft-ok">Fabricar</button>
+      </div>
+      <div id="ft-res" aria-live="polite"></div>
+    </div>
+    <div>
+      <h3>2 · La receta de Euclides</h3>
+      <p>Elegí dos números naturales m &gt; n. Entonces a = m² − n², b = 2 · m · n y c = m² + n².</p>
+      <div class="control">
+        <label for="eu-m">m =</label><input type="number" id="eu-m" min="2" max="30" value="2">
+        <label for="eu-n">n =</label><input type="number" id="eu-n" min="1" max="29" value="1">
+        <button class="btn" id="eu-ok">Fabricar</button>
+      </div>
+      <div id="eu-res" aria-live="polite"></div>
+    </div>
+  </div>
+  <p><b>Tu colección de ternas:</b></p>
+  <div class="ternas" id="ft-col"><span>3, 4, 5</span></div>
+</section>
+
+<section class="bloque">
+  <h2>⚡ Desafío relámpago</h2>
+  <p>Calculá el lado que falta en tu carpeta (todos dan número natural) y escribilo.</p>
+  <p class="resultado" id="dr-enun"></p>
+  <div class="control"><label for="dr-x">x =</label><input type="number" id="dr-x" min="1"><button class="btn navy" id="dr-ver">Verificar</button><button class="btn sec" id="dr-nuevo">Otro</button></div>
+  <p id="dr-fb" aria-live="polite"></p>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

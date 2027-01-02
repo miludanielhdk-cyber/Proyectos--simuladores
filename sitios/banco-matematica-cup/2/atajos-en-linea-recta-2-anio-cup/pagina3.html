@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misión dron · Atajos en línea recta</title>
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: teorema de Pitágoras, con demostración animada, laboratorio, calculadora y Misión dron.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Laboratorio</a><a href="pagina2.html" class="">Calculadora y ternas</a><a href="pagina3.html" class="activo">Misión dron</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Atajos en línea recta</span><h1>Misión dron</h1><p class="bajada">El dron del club vuela en línea recta. ¿Cuántos metros recorre? Resolvé las misiones antes de que se agote la batería.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><path d='M0 250 L400 250 L400 300 L0 300Z' fill='#E8F4FB'/><line x1='70' y1='240' x2='310' y2='80' stroke='#F59E0B' stroke-width='4' stroke-dasharray='10 8'/><polyline points='70,240 310,240 310,80' fill='none' stroke='#0E7C7B' stroke-width='3' stroke-dasharray='4 6'/><line x1='330' y1='250' x2='330' y2='130' stroke='#174A86' stroke-width='5'/><circle cx='330' cy='130' r='6' fill='#174A86'/><line x1='330' y1='130' x2='360' y2='110' stroke='#174A86' stroke-width='4'/><line x1='330' y1='130' x2='300' y2='112' stroke='#174A86' stroke-width='4'/><line x1='330' y1='130' x2='330' y2='165' stroke='#174A86' stroke-width='4'/><text x='290' y='90' font-size='42'>🚁</text><circle cx='70' cy='240' r='9' fill='#174A86'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#md-svg{width:100%;height:auto;background:#F5FAFD;border-radius:14px;border:2px solid var(--borde)}
+.tablero{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.bateria{flex:1;min-width:180px;height:22px;border:3px solid var(--navy);border-radius:8px;overflow:hidden;position:relative}
+.bateria span{display:block;height:100%;background:var(--verde);transition:width .4s,background .4s}
+.chip{background:var(--navy);color:#fff;border-radius:999px;padding:6px 14px;font-weight:800}
+.dp-ops{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0}
+.dp-ops button{font:inherit;font-weight:800;color:var(--navy);background:#fff;border:2px solid var(--borde);border-radius:14px;padding:10px;min-height:56px;cursor:pointer}
+.dp-ops button:hover{background:var(--cielo)} .dp-ops button:focus-visible{outline:3px solid var(--naranja2)}
+.dp-ops button.bien{border-color:var(--verde);background:#E8F7EE} .dp-ops button.mal{border-color:var(--coral);background:#FDECEC}
+.dp-ops svg,.dp-dib svg{width:100%;max-width:240px;height:auto;display:block;margin:0 auto}
+.dp-hecho{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center}
+@media (max-width:600px){.dp-ops.dib{grid-template-columns:1fr 1fr}.dp-ops.plan{grid-template-columns:1fr}.dp-hecho{grid-template-columns:1fr}}
+</style>
+<section class="bloque">
+  <h2>🚁 Misión dron</h2>
+  <p>El dron del club de ciencias sale de la <b>base</b> 🏠 y vuela <b>en línea recta</b> hasta el objetivo. En el mapa, <b>cada cuadradito mide 100 m</b>. Contá cuántos cuadraditos se desplaza hacia el costado y hacia arriba o abajo (esos son los catetos) y calculá la distancia en metros. Si la raíz no es exacta, redondeá a los metros.</p>
+  <div class="tablero">
+    <span class="chip" id="md-mision">Misión 1 de 6</span>
+    <span class="chip" id="md-pts" style="background:var(--teal)">Puntos: 0</span>
+    <div class="bateria" role="progressbar" aria-label="Batería del dron" aria-valuemin="0" aria-valuemax="100" id="md-bat-w"><span id="md-bat" style="width:100%"></span></div>
+  </div>
+  <svg id="md-svg" viewBox="-18 -14 558 372" role="img" aria-label="Mapa cuadriculado con la base del dron y el objetivo"></svg>
+  <p class="resultado" id="md-enun" aria-live="polite"></p>
+  <div class="control">
+    <label for="md-x">Distancia =</label><input type="number" id="md-x" min="1" style="width:110px"> <b>m</b>
+    <button class="btn navy" id="md-ver">Enviar el dron</button>
+    <button class="btn sec" id="md-pista">💡 Pista</button>
+    <button class="btn" id="md-nueva">🔄 Nueva partida</button>
+  </div>
+  <div id="md-fb" aria-live="polite"></div>
+  <div class="clave"><strong>¿Cómo se juega?</strong><br>Primero mirá el mapa tranquilo: la batería recién empieza a bajar cuando tocás el casillero de la respuesta. Después baja de a poco con el tiempo y con cada error. Si respondés bien, el dron vuela y ganás puntos según la batería que te queda. Con la pista perdés un poco de batería, pero ves los catetos dibujados.</div>
+</section>
+
+<section class="bloque" id="dibujo">
+  <h2>🧭 Del problema al dibujo</h2>
+  <p>En un problema, lo más difícil suele ser decidir <b>qué lado es cada dato</b>. Acá lo resolvés en tres pasos: elegís el dibujo, elegís el planteo y calculás. Son 5 problemas y cada paso que te sale al primer intento suma una estrella.</p>
+  <div class="tablero"><span class="chip" id="dp-num">Problema 1 de 5</span><span class="chip" id="dp-est" style="background:var(--teal)">⭐ 0 de 15</span></div>
+  <p class="clave" id="dp-enun" aria-live="polite" style="font-weight:700"></p>
+  <div id="dp-paso"></div>
+  <div id="dp-fb" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

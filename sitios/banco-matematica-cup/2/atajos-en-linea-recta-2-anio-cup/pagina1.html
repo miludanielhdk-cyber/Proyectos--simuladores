@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio del triángulo · Atajos en línea recta</title>
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: teorema de Pitágoras, con demostración animada, laboratorio, calculadora y Misión dron.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="activo">Laboratorio</a><a href="pagina2.html" class="">Calculadora y ternas</a><a href="pagina3.html" class="">Misión dron</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Atajos en línea recta</span><h1>Laboratorio del triángulo</h1><p class="bajada">Arrastrá los vértices, mirá los cuadrados sobre los lados y descubrí cuándo el triángulo es rectángulo.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><line x1='60' y1='40' x2='60' y2='260' stroke='#CBD5E1'/><line x1='90' y1='40' x2='90' y2='260' stroke='#CBD5E1'/><line x1='120' y1='40' x2='120' y2='260' stroke='#CBD5E1'/><line x1='150' y1='40' x2='150' y2='260' stroke='#CBD5E1'/><line x1='180' y1='40' x2='180' y2='260' stroke='#CBD5E1'/><line x1='210' y1='40' x2='210' y2='260' stroke='#CBD5E1'/><line x1='240' y1='40' x2='240' y2='260' stroke='#CBD5E1'/><line x1='270' y1='40' x2='270' y2='260' stroke='#CBD5E1'/><line x1='300' y1='40' x2='300' y2='260' stroke='#CBD5E1'/><line x1='330' y1='40' x2='330' y2='260' stroke='#CBD5E1'/><line x1='360' y1='40' x2='360' y2='260' stroke='#CBD5E1'/><line x1='60' y1='40' x2='360' y2='40' stroke='#CBD5E1'/><line x1='60' y1='70' x2='360' y2='70' stroke='#CBD5E1'/><line x1='60' y1='100' x2='360' y2='100' stroke='#CBD5E1'/><line x1='60' y1='130' x2='360' y2='130' stroke='#CBD5E1'/><line x1='60' y1='160' x2='360' y2='160' stroke='#CBD5E1'/><line x1='60' y1='190' x2='360' y2='190' stroke='#CBD5E1'/><line x1='60' y1='220' x2='360' y2='220' stroke='#CBD5E1'/><line x1='60' y1='250' x2='360' y2='250' stroke='#CBD5E1'/><polygon points='90,230 270,230 90,100' fill='#E8F4FB' stroke='#174A86' stroke-width='4'/><circle cx='90' cy='230' r='10' fill='#F59E0B'/><circle cx='270' cy='230' r='10' fill='#0E7C7B'/><circle cx='90' cy='100' r='10' fill='#7C5CC4'/><text x='300' y='95' font-size='54'>👆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.lab{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:start}
+@media (max-width:760px){.lab{grid-template-columns:1fr}}
+#lab-svg{width:100%;height:auto;touch-action:none;background:#fff;border-radius:14px;border:2px solid var(--borde)}
+#lab-svg .vert{cursor:grab}
+#lab-svg .vert:focus{outline:none}
+#lab-svg .vert:focus circle{stroke:var(--navy);stroke-width:4}
+.tabla-lab{width:100%;border-collapse:collapse}
+.tabla-lab td,.tabla-lab th{padding:6px 8px;border-bottom:1px solid var(--borde);text-align:center}
+.veredicto{font:800 1.3rem "Baloo 2",sans-serif;border-radius:14px;padding:10px 14px;text-align:center}
+.veredicto.rect{background:#E8F7EE;color:var(--verde)} .veredicto.acut{background:var(--cielo);color:var(--navy)} .veredicto.obtus{background:#FDECEC;color:#B42318}
+.retos{list-style:none;padding:0;margin:0}
+.retos li{padding:8px 10px;border-radius:10px;margin:6px 0;background:#F8FAFC;border:2px solid var(--borde)}
+.retos li.hecho{background:#E8F7EE;border-color:var(--verde)}
+.retos li.hecho::before{content:"✔️ "}
+</style>
+<section class="bloque">
+  <h2>🧪 Laboratorio del triángulo</h2>
+  <p>Arrastrá los tres vértices (con el mouse o con el dedo; también podés tocarlos y moverlos con las flechas del teclado). Sobre cada lado aparece su cuadrado con el <b>área</b> en cuadraditos. Compará: ¿cuándo la suma de los dos cuadrados chicos es igual al grande?</p>
+  <div class="lab">
+    <svg id="lab-svg" viewBox="0 0 360 360" role="application" aria-label="Cuadrícula con un triángulo de vértices movibles y los cuadrados construidos sobre sus lados"></svg>
+    <div>
+      <table class="tabla-lab" aria-live="polite">
+        <thead><tr><th>Lado</th><th>Área del cuadrado</th><th>Medida</th></tr></thead>
+        <tbody id="lab-tabla"></tbody>
+      </table>
+      <p class="resultado" id="lab-comp" style="text-align:center"></p>
+      <div class="veredicto" id="lab-ver" aria-live="polite"></div>
+      <div class="control" style="justify-content:center"><button class="btn sec" id="lab-reset">↺ Volver al 3-4-5</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque">
+  <h2>🏅 Retos del laboratorio</h2>
+  <p>Mové los vértices hasta lograr cada reto. Se marcan solos.</p>
+  <ul class="retos" id="lab-retos">
+    <li data-reto="r1">Un triángulo rectángulo con la hipotenusa de área 100 (hipotenusa 10).</li>
+    <li data-reto="r2">Un triángulo rectángulo "inclinado": ningún lado horizontal ni vertical.</li>
+    <li data-reto="r3">Un triángulo rectángulo isósceles (catetos iguales).</li>
+    <li data-reto="r4">Un triángulo obtusángulo: el cuadrado grande es más grande que la suma de los otros dos.</li>
+  </ul>
+  <p id="lab-retos-fb" aria-live="polite"></p>
+</section>
+
+<section class="bloque">
+  <h2>✅ ¿Es rectángulo? (recíproco del teorema)</h2>
+  <p>Escribí las medidas de los tres lados. Si el cuadrado del mayor es igual a la suma de los cuadrados de los otros dos, el triángulo es rectángulo.</p>
+  <div class="control">
+    <label for="rc-a">Lado 1</label><input type="number" id="rc-a" min="1" value="9">
+    <label for="rc-b">Lado 2</label><input type="number" id="rc-b" min="1" value="40">
+    <label for="rc-c">Lado 3</label><input type="number" id="rc-c" min="1" value="41">
+    <button class="btn" id="rc-ok">Comprobar</button>
+  </div>
+  <div id="rc-res" aria-live="polite"></div>
+  <div class="clave"><strong>Para comparar</strong><br>Si c es el lado mayor: a² + b² = c² → rectángulo · a² + b² &gt; c² → acutángulo · a² + b² &lt; c² → obtusángulo.</div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

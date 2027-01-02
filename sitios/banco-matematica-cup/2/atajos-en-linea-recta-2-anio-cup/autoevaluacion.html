@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoevaluación · Atajos en línea recta</title>
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: teorema de Pitágoras, con demostración animada, laboratorio, calculadora y Misión dron.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">Laboratorio</a><a href="pagina2.html" class="">Calculadora y ternas</a><a href="pagina3.html" class="">Misión dron</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="activo">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Atajos en línea recta</span><h1>Autoevaluación</h1><p class="bajada">10 preguntas con corrección inmediata. Si te equivocás, aparece una pista.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">🏆</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<script>window.QUIZ=[{"q": "En un triángulo rectángulo, el lado opuesto al ángulo recto se llama…", "ops": ["hipotenusa", "cateto mayor", "base", "altura"], "pista": "Los catetos forman el ángulo recto; el lado opuesto es la hipotenusa."}, {"q": "Los catetos miden 6 cm y 8 cm. ¿Cuánto mide la hipotenusa?", "ops": ["10 cm", "14 cm", "100 cm", "48 cm"], "pista": "6² + 8² = 36 + 64 = 100, y <math class=\"mat\" displaystyle=\"true\"><msqrt><mn>100</mn></msqrt></math> = 10."}, {"q": "La hipotenusa mide 13 cm y un cateto, 5 cm. ¿Cuánto mide el otro cateto?", "ops": ["12 cm", "8 cm", "18 cm", "144 cm"], "pista": "Para un cateto se resta: 169 − 25 = 144, y <math class=\"mat\" displaystyle=\"true\"><msqrt><mn>144</mn></msqrt></math> = 12."}, {"q": "¿Cuál de estas es una terna pitagórica?", "ops": ["8, 15 y 17", "4, 5 y 6", "2, 3 y 4", "6, 8 y 12"], "pista": "Comprobá si a² + b² = c²: 64 + 225 = 289 = 17²."}, {"q": "La relación a² + b² = c² se cumple…", "ops": ["solo en los triángulos rectángulos", "en todos los triángulos", "solo en los equiláteros", "solo en los isósceles"], "pista": "Probá con un triángulo de lados 4, 5 y 6: 16 + 25 ≠ 36."}, {"q": "¿Cuánto mide la diagonal de un rectángulo de 9 cm por 12 cm?", "ops": ["15 cm", "21 cm", "225 cm", "108 cm"], "pista": "81 + 144 = 225, y <math class=\"mat\" displaystyle=\"true\"><msqrt><mn>225</mn></msqrt></math> = 15."}, {"q": "Un triángulo tiene lados de 5 cm, 6 cm y 7 cm. Entonces…", "ops": ["no es rectángulo", "es rectángulo", "no se puede construir", "falta información para decidir"], "pista": "5² + 6² = 61 y 7² = 49: no son iguales."}, {"q": "Una escalera de 10 m está apoyada en una pared con el pie a 6 m. ¿A qué altura llega?", "ops": ["8 m", "4 m", "16 m", "64 m"], "pista": "100 − 36 = 64, y <math class=\"mat\" displaystyle=\"true\"><msqrt><mn>64</mn></msqrt></math> = 8."}, {"q": "Si en un triángulo rectángulo a² + b² = 169, la hipotenusa mide…", "ops": ["13", "84,5", "169", "26"], "pista": "c² = 169, entonces c = <math class=\"mat\" displaystyle=\"true\"><msqrt><mn>169</mn></msqrt></math>."}, {"q": "En una cuadrícula, un punto está 5 cuadraditos a la derecha y 12 arriba de otro. ¿A qué distancia están?", "ops": ["13 cuadraditos", "17 cuadraditos", "60 cuadraditos", "7 cuadraditos"], "pista": "Los desplazamientos son los catetos: 25 + 144 = 169."}];</script>
+<section class="bloque">
+  <span class="marcador" id="marcador" aria-live="polite">Puntaje: 0</span>
+  <div id="quiz"></div>
+  <div id="quiz-fin" aria-live="polite"></div>
+  <button class="btn navy" id="quiz-reiniciar">🔄 Empezar de nuevo (cambia el orden de las opciones)</button>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

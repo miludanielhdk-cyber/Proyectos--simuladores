@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atajos en línea recta · Matemática 2° año</title>
+<meta name="claude:search" content="Sitio de Matemática de 2° año: teorema de Pitágoras. Demostración animada con áreas, laboratorio con triángulo para arrastrar, calculadora paso a paso, fábrica de ternas, juego Misión dron, guía Del problema al dibujo, actividades con clave, autoevaluación y recursos.">
+<meta name="description" content="Sitio de Matemática de 2° año del CUP: teorema de Pitágoras, con demostración animada, laboratorio, calculadora y Misión dron.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#174A86}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-cup.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">CUP</span>
+  <div class="escuela">Colegio Universitario Patagónico "Profesora Adriana Librandi"<small>Comodoro Rivadavia · Nivel secundario</small></div>
+  <span class="curso-chip">Matemática · 2° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">Laboratorio</a><a href="pagina2.html" class="">Calculadora y ternas</a><a href="pagina3.html" class="">Misión dron</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Atajos en línea recta</span><h1>Atajos en línea recta</h1><p class="bajada">Catetos, hipotenusa y la relación más famosa de la geometría: a² + b² = c².</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><rect x='150' y='170' width='80' height='80' fill='#0E7C7B' opacity='.35' stroke='#0E7C7B' stroke-width='3'/><rect x='230' y='110' width='60' height='60' fill='#F59E0B' opacity='.35' stroke='#F59E0B' stroke-width='3'/><polygon points='150,170 230,170 230,110' fill='#fff' stroke='#174A86' stroke-width='4'/><polygon points='150,170 230,110 170,30 90,90' fill='#7C5CC4' opacity='.3' stroke='#7C5CC4' stroke-width='3'/><polyline points='218,170 218,158 230,158' fill='none' stroke='#F59E0B' stroke-width='3'/><text x='190' y='212' text-anchor='middle' font-size='22' font-weight='800' fill='#174A86'>a²</text><text x='260' y='148' text-anchor='middle' font-size='22' font-weight='800' fill='#174A86'>b²</text><text x='160' y='105' text-anchor='middle' font-size='22' font-weight='800' fill='#174A86'>c²</text><circle cx='330' cy='60' r='20' fill='#F59E0B' opacity='.8'/></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+.lab-svg{width:100%;max-width:420px;height:auto;display:block;margin:0 auto;touch-action:none}
+.opc-lado{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.formula{font:800 clamp(1.6rem,5vw,2.4rem) "Baloo 2",sans-serif;color:var(--navy);text-align:center;margin:8px 0}
+.formula .c1{color:var(--teal)} .formula .c2{color:var(--naranja)} .formula .c3{color:var(--violeta)}
+.demo-txt{min-height:4.5em}
+</style>
+<section class="bloque">
+  <h2>📐 El triángulo rectángulo</h2>
+  <p>Un <b>triángulo rectángulo</b> tiene un ángulo recto (de 90°). Sus lados tienen nombre propio:</p>
+  <div class="grid2">
+    <div class="clave"><strong>Catetos</strong><br>Son los dos lados que <b>forman</b> el ángulo recto.</div>
+    <div class="clave teal"><strong>Hipotenusa</strong><br>Es el lado <b>opuesto</b> al ángulo recto. Siempre es el lado más largo.</div>
+  </div>
+  <p>¡Ojo! La hipotenusa no es "el lado inclinado": si girás el triángulo, sigue siendo el lado que está enfrente del ángulo recto.</p>
+</section>
+
+<section class="bloque">
+  <h2>🎯 ¿Cateto o hipotenusa?</h2>
+  <p>Mirá el lado pintado de naranja y elegí. Los triángulos aparecen girados para que no te confíes.</p>
+  <svg class="lab-svg" id="ch-svg" viewBox="0 0 300 220" role="img" aria-label="Triángulo rectángulo con un lado resaltado"></svg>
+  <div class="opc-lado control">
+    <button class="btn" id="ch-cat">Es un cateto</button>
+    <button class="btn navy" id="ch-hip">Es la hipotenusa</button>
+  </div>
+  <p id="ch-fb" class="resultado" aria-live="polite" style="text-align:center"></p>
+  <p style="text-align:center;min-height:48px;margin:0"><button class="btn sec" id="ch-sig" hidden>Siguiente triángulo →</button></p>
+  <p style="text-align:center"><span class="marcador" id="ch-pts" style="position:static">Aciertos: 0 de 0</span></p>
+</section>
+
+<section class="bloque">
+  <h2>✨ El teorema de Pitágoras</h2>
+  <p>En todo triángulo rectángulo, el <b>cuadrado de la hipotenusa</b> es igual a la <b>suma de los cuadrados de los catetos</b>.</p>
+  <p class="formula"><span class="c1">a²</span> + <span class="c2">b²</span> = <span class="c3">c²</span></p>
+  <p>Con áreas: si construimos un cuadrado sobre cada lado, el área del cuadrado de la hipotenusa es igual a la suma de las áreas de los otros dos. Con catetos 3 y 4: 9 + 16 = 25, y la hipotenusa mide <math class="mat" displaystyle="true"><msqrt><mn>25</mn></msqrt></math> = 5.</p>
+</section>
+
+<section class="bloque">
+  <h2>🎬 Demostración animada</h2>
+  <p>Dentro de un cuadrado de lado a + b ponemos cuatro triángulos rectángulos iguales. Mirá qué queda libre antes y después de moverlos. Cambiá los catetos con los deslizadores.</p>
+  <div class="control">
+    <label for="dm-a">a =</label><input type="range" id="dm-a" min="1" max="6" value="3"><b id="dm-av">3</b>
+    <label for="dm-b">b =</label><input type="range" id="dm-b" min="1" max="6" value="4"><b id="dm-bv">4</b>
+  </div>
+  <svg class="lab-svg" id="dm-svg" viewBox="-10 -10 320 320" role="img" aria-label="Cuadrado de lado a más b con cuatro triángulos rectángulos que se reacomodan"></svg>
+  <div class="control" style="justify-content:center">
+    <button class="btn sec" id="dm-prev">⏮️ Antes</button>
+    <button class="btn" id="dm-next">▶️ Mover los triángulos</button>
+  </div>
+  <div class="clave teal demo-txt" id="dm-txt" aria-live="polite"></div>
+</section>
+
+</div></main>
+<footer class="pie"><div>Matemática 2° año · Colegio Universitario Patagónico "Profesora Adriana Librandi" · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por los docentes del espacio curricular.</div><div class="pie-licencia"><a class="cc-chip" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener"><span class="cc-ico">cc</span>CC BY-NC-SA 4.0</a><span>Este material está bajo una Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional. Podés copiarlo, compartirlo y adaptarlo citando al Departamento de Matemática del Colegio Universitario Patagónico &quot;Profesora Adriana Librandi&quot;, sin fines comerciales y compartiendo tus adaptaciones con esta misma licencia.</span></div><div class="pie-banco"><a href="https://banco-matematica-cup.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

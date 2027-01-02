@@ -110,6 +110,18 @@
    "revisada": "30/12/2026"
   },
   {
+   "curso_id": "CUP-2",
+   "anio": "2",
+   "nn": "05",
+   "titulo": "Atajos en línea recta",
+   "tema": "Teorema de Pitágoras",
+   "unidad": "Unidad 3 · Geometría y medida · Pitágoras",
+   "descripcion": "Catetos e hipotenusa, teorema y recíproco, ternas, diagonales y distancias con un club de ciencias, un mástil y un dron. Demostración animada, laboratorio para arrastrar, Misión dron y guía \"Del problema al dibujo\".",
+   "carpeta": "atajos-en-linea-recta-2-anio-cup",
+   "emoji": "📐",
+   "revisada": "02/01/2027"
+  },
+  {
    "curso_id": "CUP-6",
    "anio": "6",
    "nn": "01",

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descifradores de enigmas · Ecuaciones con números naturales</title>
+<meta name="claude:search" content="Sitio interactivo de Matemática para primer año de secundaria sobre lenguaje simbólico y ecuaciones con números naturales. Los estudiantes leen explicaciones, usan una balanza manipulable y otros simuladores, resuelven actividades con clave de corrección y hacen una autoevaluación. Diseño de cuaderno escolar en azul, naranja y crema.">
+<meta name="description" content="Sitio de Matemática de 1° año: del lenguaje coloquial al simbólico y ecuaciones con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="activo">Inicio</a><a href="pagina1.html" class="">1 · Traductor</a><a href="pagina2.html" class="">2 · Resolver</a><a href="pagina3.html" class="">3 · Perímetros</a><a href="pagina4.html" class="">4 · Fábrica</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Descifradores de enigmas</span><h1>Descifradores de enigmas</h1><p class="bajada">Pensé un número… ¿Cuál? Con el lenguaje simbólico y las ecuaciones vamos a descifrar los enigmas del rally por Rada Tilly.</p></div>
+  <div aria-hidden="true"><svg viewBox='0 0 400 300' role='img' aria-hidden='true'><circle cx='200' cy='150' r='125' fill='#F59E0B' opacity='.15'/><polygon points='185,240 215,240 200,95' fill='#CBD5E1' stroke='#1E3A5F' stroke-width='4'/><rect x='80' y='88' width='240' height='9' rx='4' fill='#1E3A5F'/><path d='M95 97 L65 175 M95 97 L125 175 M305 97 L275 175 M305 97 L335 175' stroke='#94A3B8' stroke-width='2'/><rect x='55' y='175' width='80' height='7' rx='3' fill='#1E3A5F'/><rect x='265' y='175' width='80' height='7' rx='3' fill='#1E3A5F'/><rect x='62' y='140' width='34' height='34' rx='4' fill='#F59E0B' stroke='#1E3A5F' stroke-width='3'/><text x='79' y='165' text-anchor='middle' font-size='22' font-weight='800' fill='#1E3A5F'>x</text><rect x='102' y='156' width='16' height='16' fill='#0E7C7B'/><g fill='#0E7C7B'><rect x='272' y='156' width='16' height='16'/><rect x='290' y='156' width='16' height='16'/><rect x='308' y='156' width='16' height='16'/><rect x='326' y='156' width='14' height='16'/><rect x='281' y='138' width='16' height='16'/><rect x='299' y='138' width='16' height='16'/></g><text x='200' y='60' text-anchor='middle' font-size='30' font-weight='800' fill='#0E7C7B'>x + 1 = 6</text><text x='200' y='280' text-anchor='middle' font-size='18' fill='#1E3A5F'>¿Cuánto pesa la caja?</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>
+#balanza svg{width:100%;max-width:520px;display:block;margin:0 auto}
+.bal-botones{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.estaciones{counter-reset:est;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.estaciones li{background:#FFF4DC;border-radius:12px;padding:10px 12px;border-left:5px solid var(--naranja,#F59E0B)}
+.estaciones li b{color:var(--navy)}
+</style>
+<section class="bloque">
+  <h2>🦊 El primer enigma del rally</h2>
+  <p>En un poste de la costanera de Rada Tilly apareció este cartel:</p>
+  <div class="clave"><strong>"Pensé un número, lo multipliqué por 3 y le sumé 8. Obtuve 35. ¿Qué número pensé?"</strong></div>
+  <p>Podemos probar números o <b>descifrar</b> el enigma con lenguaje simbólico. Si llamamos <b>x</b> al número pensado, el enigma dice:</p>
+  <p class="resultado" style="font-size:1.6rem;text-align:center">3x + 8 = 35</p>
+  <p>Eso es una <b>ecuación</b>: una igualdad con un número desconocido, la <b>incógnita</b>. Lo que está a la izquierda del igual es el <b>primer miembro</b> y lo que está a la derecha, el <b>segundo miembro</b>. El número que hace que la igualdad se cumpla es la <b>solución</b>.</p>
+  <details class="resp"><summary>🔓 Ver cómo se descifra (intentalo primero)</summary><div class="resp-cuerpo">
+  <div class="grid2">
+    <div class="clave teal"><strong>Para resolver, deshacemos en orden inverso</strong><br>Al número primero lo multiplicaron por 3 y después le sumaron 8. Entonces primero restamos 8 y después dividimos por 3:<br>3x + 8 = 35 → 3x = 27 → x = 9</div>
+    <div class="clave"><strong>Verificamos</strong><br>Reemplazamos x por 9: 3 · 9 + 8 = 27 + 8 = 35 ✔<br>El zorro había pensado el <b>9</b>.</div>
+  </div>
+  </div></details>
+</section>
+<section class="bloque">
+  <h2>⚖️ Balanza manipulable</h2>
+  <p>Una ecuación es como una balanza en equilibrio. Cada caja naranja pesa <b>x</b> kg (todas lo mismo) y cada cuadradito verde es una pesa de <b>1 kg</b>. Usá los botones para dejar <b>una caja sola</b> en un platillo, sin que la balanza se desequilibre.</p>
+  <div class="control"><label for="bal-nivel">Nivel:</label>
+    <select id="bal-nivel"><option value="1">Cajas en un solo platillo</option><option value="2">Cajas en los dos platillos</option></select>
+    <button class="btn navy" id="bal-nuevo">🔄 Otra balanza</button></div>
+  <div id="balanza"></div>
+  <p class="resultado" style="text-align:center">Ecuación: <span id="bal-ec" aria-live="polite"></span></p>
+  <div class="bal-botones">
+    <button class="btn" id="bal-pesa">➖ 1 pesa de cada platillo</button>
+    <button class="btn" id="bal-caja">➖ 1 caja de cada platillo</button>
+    <span class="control" style="margin:0"><label for="bal-n">Repartir en</label><input type="number" id="bal-n" min="2" max="9" value="2" style="width:70px"><button class="btn" id="bal-div">➗ partes iguales</button></span>
+    <button class="btn sec" id="bal-trampa">🤔 ¿Y si saco 1 pesa de un solo platillo?</button>
+  </div>
+  <ol class="pasos" id="bal-pasos"></ol>
+  <div class="control"><label for="bal-x">¿Cuánto pesa cada caja? x =</label><input type="number" id="bal-x" min="0"><button class="btn navy" id="bal-ver">Comprobar</button></div>
+  <p id="bal-fb" aria-live="polite"></p>
+</section>
+<section class="bloque">
+  <h2>🗺️ Las estaciones del rally</h2>
+  <p>A lo largo de la secuencia vamos a preparar un rally de enigmas por Rada Tilly. Estas son las estaciones (las resolvés en la clase 7 y están en la página de Actividades):</p>
+  <ol class="estaciones">
+    <li><b>1 · Consecutivos</b><br>Tres números seguidos que suman 72.</li>
+    <li><b>2 · Edades</b><br>Valentina y su hermano.</li>
+    <li><b>3 · Figuritas</b><br>Juli, Santi y un regalo que empareja.</li>
+    <li><b>4 · Colectivo</b><br>De Comodoro a Rada Tilly: bajan y suben pasajeros.</li>
+    <li><b>5 · Alfajores</b><br>Chocolate y dulce de leche en una caja.</li>
+  </ol>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>

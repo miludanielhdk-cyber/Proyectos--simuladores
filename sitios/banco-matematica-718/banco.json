@@ -50,6 +50,18 @@
    "revisada": "30/12/2026"
   },
   {
+   "curso_id": "718-1",
+   "anio": "1",
+   "nn": "05",
+   "titulo": "Descifradores de enigmas",
+   "tema": "Del lenguaje coloquial al simbólico: ecuaciones con naturales",
+   "unidad": "Ecuaciones",
+   "descripcion": "Traducir enigmas a símbolos y resolver ecuaciones de uno y dos pasos, con paréntesis, con x en los dos miembros y con perímetros. Balanza manipulable, taller de pasos, explorador de perímetros y fábrica de enigmas.",
+   "carpeta": "descifradores-de-enigmas-1-anio-718",
+   "emoji": "🗝️",
+   "revisada": "02/01/2027"
+  },
+  {
    "curso_id": "718-3",
    "anio": "3",
    "nn": "01",

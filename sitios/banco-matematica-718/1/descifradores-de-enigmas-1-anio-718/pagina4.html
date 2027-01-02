@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es" data-registro="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábrica de enigmas · Descifradores de enigmas</title>
+<meta name="description" content="Sitio de Matemática de 1° año: del lenguaje coloquial al simbólico y ecuaciones con números naturales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>:root{--navy:#1E3A5F}</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <img class="logo" src="img/logo-718.png" alt="Logo de la institución" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="logo-badge" aria-hidden="true">718</span>
+  <div class="escuela">Escuela Provincial N° 718 "Libertad"<small>Rada Tilly · Nivel secundario · Prof. y Mg. Hugo D. Karlau</small></div>
+  <span class="curso-chip">Matemática · 1° año</span>
+</div></header>
+<nav class="menu" aria-label="Páginas del sitio"><div class="contenedor"><a href="index.html" class="">Inicio</a><a href="pagina1.html" class="">1 · Traductor</a><a href="pagina2.html" class="">2 · Resolver</a><a href="pagina3.html" class="">3 · Perímetros</a><a href="pagina4.html" class="activo">4 · Fábrica</a><a href="actividades.html" class="">Actividades</a><a href="autoevaluacion.html" class="">Autoevaluación</a><a href="recursos.html" class="">Recursos</a></div></nav>
+<div class="portada"><div class="contenedor">
+  <div><span class="etiqueta">Descifradores de enigmas</span><h1>Fábrica de enigmas</h1><p class="bajada">Ahora te toca a vos: inventá enigmas y desafiá a tus compañeros.</p></div>
+  <div aria-hidden="true"><svg viewBox="0 0 400 300" role="img" aria-hidden="true"><circle cx="200" cy="150" r="120" fill="#F59E0B" opacity=".18"/><circle cx="200" cy="150" r="86" fill="#fff"/><text x="200" y="182" text-anchor="middle" font-size="96">📘</text></svg></div>
+</div></div>
+<main><div class="contenedor">
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+<section class="bloque">
+  <h2>🏭 Fábrica de enigmas</h2>
+  <p>Inventar un enigma es la mejor prueba de que entendiste las ecuaciones. Elegí un número secreto y dos operaciones. La fábrica escribe el enigma y guarda la ecuación bajo candado para que un compañero lo descifre.</p>
+  <div class="control"><label for="fb-num">Número secreto:</label><input type="number" id="fb-num" min="1" value="12" style="width:90px"></div>
+  <div class="control"><span>Primero</span><label for="fb-op1" class="sr">Primera operación</label>
+    <select id="fb-op1"><option value="por">lo multiplico por</option><option value="mas">le sumo</option><option value="menos">le resto</option><option value="div">lo divido por</option></select>
+    <input type="number" id="fb-n1" min="1" value="4" style="width:80px" aria-label="Número de la primera operación"></div>
+  <div class="control"><span>Después</span><label for="fb-op2" class="sr">Segunda operación</label>
+    <select id="fb-op2"><option value="menos">le resto</option><option value="mas">le sumo</option><option value="por">lo multiplico por</option><option value="div">lo divido por</option></select>
+    <input type="number" id="fb-n2" min="1" value="5" style="width:80px" aria-label="Número de la segunda operación"></div>
+  <button class="btn" id="fb-crear">🧩 Crear enigma</button>
+  <div id="fb-res" aria-live="polite" style="margin-top:12px"></div>
+  <div id="fb-modo" hidden>
+    <h3>🔓 Turno del compañero</h3>
+    <div class="control"><label for="fb-resp">El número pensado es:</label><input type="number" id="fb-resp" min="0" style="width:100px"><button class="btn navy" id="fb-probar">Probar</button></div>
+    <p id="fb-fb" aria-live="polite"></p>
+  </div>
+</section>
+<section class="bloque">
+  <h2>✅ ¿Mi enigma está bien hecho?</h2>
+  <div class="grid2">
+    <div class="clave"><strong>Un buen enigma…</strong><br>• dice en orden lo que le pasa al número;<br>• tiene una sola respuesta;<br>• da un número natural en cada paso;<br>• se puede verificar.</div>
+    <div class="clave teal"><strong>Cuidado con las palabras</strong><br>"Lo multipliqué por 2 y le sumé 6" → 2x + 6.<br>"Le sumé 6 y al resultado lo multipliqué por 2" → 2 · (x + 6).<br>El orden de las palabras cambia la ecuación.</div>
+  </div>
+</section>
+<section class="bloque">
+  <h2>🦊 Cómo resolver cualquier enigma en 5 pasos</h2>
+  <ol class="pasos">
+    <li><b>Leo</b> con atención y marco los datos y la pregunta.</li>
+    <li><b>Elijo la incógnita</b>: "x = …" (por ejemplo, x = edad del hermano).</li>
+    <li><b>Planteo</b> la ecuación traduciendo el enunciado.</li>
+    <li><b>Resuelvo</b> con el pasaje de términos.</li>
+    <li><b>Verifico</b> en el enunciado y <b>respondo</b> con una oración completa.</li>
+  </ol>
+</section>
+
+</div></main>
+<footer class="pie"><div>Prof. y Mg. Hugo D. Karlau · Matemática 1° año · Escuela Provincial N° 718 "Libertad" · Rada Tilly · Nivel secundario</div><div class="pie-ia">🤖 Sitio diseñado con inteligencia artificial y revisado por el docente.</div><div class="pie-banco"><a href="https://banco-matematica-718.netlify.app">📚 Volver al Banco de recursos de Matemática</a></div></footer>
+<script src="js/comun.js"></script>
+<script src="js/tema.js"></script>
+</body>
+</html>
